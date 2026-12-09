@@ -1,0 +1,189 @@
+# The Wizard's Lost Familiar
+
+Map file: `wizards-lost-familiar` · Slot: Opening · Spooky puzzle, about 60 minutes · Map version 3 · Status: Ready · Built on map guide v1, no fight tables; v3 rebuild due
+
+## Synopsis
+
+Old wizard Fennick's cat has vanished somewhere in his tower, and without the cat on its cushion the tower is slowly folding itself away. Find Mister Whiskerton before midnight, before the tower shuts for a hundred years. Likely reward: 20 gold each, and a grateful wizard.
+
+## Hook
+
+Find the wizard's cat before the tower folds itself shut.
+
+## Opponent
+
+Sable, Fennick's sacked apprentice, who lured the cat away with stolen catnip so the tower folds up with Fennick inside, leaving it to her. Stage 0: Sable and two animated brooms that sweep anyone in their way.
+
+## Opponent numbers
+
+Use the row for the heroes' level, and the number for your difficulty (Easy / Normal / Hard). Never make up an opponent's numbers. To hit means its attack bonus: it needs the hero's armour class minus that bonus (never less than 2). Saves is its bonus on every saving throw. Damage is per attack, with the dice rolled honestly.
+
+### Animated broom (each broom is one token)
+
+Attack: sweep. Move 5 squares. A hit also sweeps the hero 1 square back.
+
+| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+|---|---|---|---|---|---|---|
+| 1 | 15 | 4 / 8 / 12 | +2 / +3 / +4 | 1d4+1 / 1d4+1 / 1d4+2 | one attack | -1 / +0 / +1 |
+| 2 | 15 | 7 / 13 / 19 | +2 / +3 / +4 | 1d4+2 / 1d4+2 / 1d4+3 | one attack | -1 / +0 / +1 |
+| 3 | 16 | 9 / 18 / 27 | +3 / +4 / +5 | 1d4+3 / 1d4+3 / 1d4+4 | one attack | +0 / +1 / +2 |
+| 4 | 16 | 11 / 22 / 33 | +3 / +4 / +5 | 1d4+4 / 1d4+4 / 1d4+5 | one attack | +0 / +1 / +2 |
+| 5 | 17 | 14 / 27 / 40 | +4 / +5 / +6 | 1d4+5 / 1d4+5 / 1d4+6 | one attack | +1 / +2 / +3 |
+| 6 | 17 | 16 / 32 / 48 | +4 / +5 / +6 | 1d4+6 / 1d4+6 / 1d4+7 | one attack | +1 / +2 / +3 |
+
+### Sable
+
+Attack: fire bolt, range 24. Move 6 squares. Leader: two attacks a turn from level 4. Once a fight, a gust of wind: everyone within 2 squares of her is pushed 2 squares away.
+
+| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+|---|---|---|---|---|---|---|
+| 1 | 12 | 6 / 12 / 18 | +3 / +4 / +5 | 1d10 / 1d10 / 1d10+1 | one attack | +2 / +3 / +4 |
+| 2 | 12 | 10 / 19 / 28 | +3 / +4 / +5 | 1d10+1 / 1d10+1 / 1d10+2 | one attack | +2 / +3 / +4 |
+| 3 | 13 | 13 / 26 / 39 | +4 / +5 / +6 | 1d10+2 / 1d10+2 / 1d10+3 | one attack | +3 / +4 / +5 |
+| 4 | 13 | 17 / 34 / 51 | +4 / +5 / +6 | 1d10+3 / 1d10+3 / 1d10+4 | two attacks | +3 / +4 / +5 |
+| 5 | 14 | 21 / 41 / 61 | +5 / +6 / +7 | 1d10+4 / 1d10+4 / 1d10+5 | two attacks | +4 / +5 / +6 |
+| 6 | 14 | 24 / 48 / 72 | +5 / +6 / +7 | 1d10+5 / 1d10+5 / 1d10+6 | two attacks | +4 / +5 / +6 |
+
+Anyone else who fights (a bystander, a guard dog nobody mentioned): use the closest opponent above, at the same row.
+
+## Clock
+
+At midnight the wandering spell finishes and the tower folds shut, with anyone inside it, for a hundred years. The game opens at nine at night, three hours. Every half hour the tower shudders and one room's doors swap places: say which, and that the clock is running.
+
+## Start (for the setup sheet)
+
+- **Starting area:** Courtyard and hall. Wolf in the middle, as the tower courtyard. Swan above Wolf, as the great hall.
+- **Furnishings:** Barrel on Wolf A2; Bush on Wolf E2.
+- **People:** M5, Ambrose Fennick, in his nightcap, waving a lamp, on Wolf C3.
+- **Heroes:** Player 1 on Wolf B2, Player 2 on Wolf C2, Player 3 on Wolf D2, Player 4 on Wolf C4.
+
+## Areas
+
+### A1. Courtyard and hall (Wolf, Swan; Ground)
+
+**Lay:** Wolf in the middle, as the tower courtyard. Swan above Wolf, as the great hall.
+
+A crooked tower against the stars. Fennick meets them in the courtyard, frantic. The great hall has the cat's empty food bowl on the dais.
+
+**Ways on:**
+
+- The tower door (Wolf C1) into the hall.
+- The stairs up from the hall (Stairs 1 down on Swan B2) to the library.
+- A trapdoor in the hall floor (Trapdoor 1 down on Swan D4), found by searching, down to the cellar.
+
+**To find** (offer these as search options, mixed with red herrings of your own):
+
+- The cat's bowl: a trail of catnip leading to the trapdoor.
+- Fennick's coat: card 14, Healing potion, which he gives to whoever asks kindly.
+- The well at Wolf B3: an echoing meow, from the cellar below.
+
+### A2. Cellar and cistern (Mole, Toad; Cellar)
+
+**Lay:** Mole, with Toad to its right as the old cistern.
+
+Jars, shelves and dripping water. The cat came through here, but Sable's catnip trail goes on.
+
+**Ways on:**
+
+- Up the trapdoor (Trapdoor 1 up on Mole C2).
+- Toad's south doorway: an old drain that comes out in the courtyard, five minutes.
+
+**To find** (offer these as search options, mixed with red herrings of your own):
+
+- Sable's dropped pouch: more catnip, and a note: "Keep the cat from the roof till midnight."
+- A jar of pickled newts: nothing useful.
+- A loose stone: 6 gold Fennick forgot.
+
+### A3. Library (Raven, Owl; Upper 1)
+
+**Lay:** Raven on Upper 1, as the reading room with its fire. Owl to the right of Raven, as the stacks.
+
+Books stacked to the ceiling, some of them flapping. One animated broom sweeps here.
+
+**Ways on:**
+
+- Down the stairs (Stairs 1 up on Raven A2).
+- A ladder in the stacks (Ladder 1 down on Owl C2) up to the laboratory.
+
+**To find** (offer these as search options, mixed with red herrings of your own):
+
+- Fennick's spellbook (Owl D3): the tower spell is tied to the cat's cushion on the roof. A hero with Linguist reads it straight away; anyone else needs an intelligence check (difficulty 12).
+- A flapping book: it bites. 1 damage and a good laugh.
+- The fireplace: warm, and a ginger hair on the rug.
+- Fennick's desk drawer: a short ash wand with three notches, unknown until identified. Fennick lets a hero keep it if the tower is saved.
+
+### A4. Laboratory and roof (Heron, Hawk, Seal; Upper 2)
+
+**Lay:** Heron on Upper 2, as the laboratory. Hawk to the left of Heron, as the store room. Seal to the right of Heron, as the open roof with the cat's cushion.
+
+Bubbling flasks, a stuffed crocodile, and the door out to the roof, where Mister Whiskerton's cushion sits on the old telescope stand. Sable waits here for midnight.
+
+**Ways on:**
+
+- Down the ladder (Ladder 1 up on Heron B2).
+- The roof door (Heron E3 to Seal A3).
+
+**To find** (offer these as search options, mixed with red herrings of your own):
+
+- The store room: card 19, Alchemist's fire, and card 24, Smoke pellet.
+- A bubbling flask: a sleepy-looking potion. Drinking it puts the drinker to sleep for a round.
+- Mister Whiskerton himself, hiding in the stuffed crocodile (Hawk D4), drowsy on catnip. He purrs at anyone who scratches his ears.
+- Among the wizard's papers, sealed with wax: card 35, Scroll of Revival.
+
+## Links between levels
+
+- Stairs 1: down on Swan B2, up on Raven A2.
+- Trapdoor 1: down on Swan D4, up on Mole C2.
+- Ladder 1: down on Owl C2, up on Heron B2.
+
+## The cat
+
+Mister Whiskerton is monster token M1 once found: a large ginger cat, drowsy, who goes where he's carried. While Sable has catnip, he wanders towards her.
+
+## Twist
+
+The cat isn't lost, he's the tower's anchor. Fennick's spell is tied to Mister Whiskerton sitting on his cushion on the roof. Sable didn't steal him: she just kept him away from the cushion.
+
+## Exits and rewards
+
+| Exit | What happens | Reward |
+|---|---|---|
+| Win | Mister Whiskerton is back on his cushion before midnight. The tower stops folding, and Sable flees or is caught. | 20 gold each |
+| Partial | The tower is saved, but Sable escapes with Fennick's spellbook, or one floor folds away for good. | 10 gold each |
+| Lose | Midnight. The tower folds shut, and the heroes are thrown out into the courtyard as it vanishes. | Nothing |
+
+Found gold on this map comes only from the To find lists above. Any card a hero takes is a printed card by number; give the usual instructions (section 8c of the DM file).
+
+## Loot
+
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; buying costs double. Gold and cards come only from the To find lists.
+
+| Area | Find | Value |
+|---|---|---|
+| A1 | Card 14, Healing potion | 10 |
+| A2 | 6 gold | - |
+| A4 | Card 19, Alchemist's fire | 5 |
+| A4 | Card 24, Smoke pellet | 3 |
+| A4 | Card 35, Scroll of Revival | 25 |
+| A3 | Rarest find: Wand of magic missiles (blank card) | 50 |
+
+**Rarest find: Wand of magic missiles.** Fennick's desk drawer: a short ash wand with three notches, unknown until identified. Fennick lets a hero keep it if the tower is saved. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Wand of magic missiles.** Main hand, magic. Three charges, back each mission. Action: one charge fires Magic Missile (3 darts, 1d4 + 1 each, never miss). **Value 50.** An unknown item can't be used until it's identified.
+
+## Mission information (for sale at the Lantern Tavern)
+
+Four pieces of information about this mission, sold by the trader for 10 gold each, at the Tavern, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in Mrs Bramble's voice.
+
+1. **The opponent.** Sable, the wizard's sacked apprentice, and two animated brooms that sweep anyone in their way.
+2. **The challenge.** The tower is folding shut and its rooms keep swapping round. You'll have half an hour before the doors move again.
+3. **A hint.** The cat isn't lost, he's being kept away from somewhere. Find his cushion and you'll know why.
+4. **The rarest find.** Old Fennick has a notched wand in his study. He's terrible at keeping track of it.
+
+## The longer nights
+
+Fennick mutters that his star charts are wrong: "the nights are longer than the stars say they should be".
+
+## Kit check
+
+Tiles used: Wolf (tile 10), Swan (tile 4), Mole (tile 7), Toad (tile 9), Raven (tile 1), Owl (tile 2), Heron (tile 5), Hawk (tile 6), Seal (tile 8). 9 faces, each from a different tile.
+
+Checked against the printed tiles: every join has a way through, no tile is used on both sides, and every token and link sits on a square it is allowed on.

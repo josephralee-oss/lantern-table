@@ -1,2 +1,3 @@
-# lantern-table
-Files for lantern board game
+# Lantern Table
+
+Game files for Lantern Table, read by the Lantern DM file. Start at campaign.md.
