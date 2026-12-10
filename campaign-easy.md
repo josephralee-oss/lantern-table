@@ -9,7 +9,8 @@ Easy follows a fixed route: the Lantern Tavern names the next mission from the p
 | 1.3 | Shard 1 mission: Lantern picks 1 that suits the group | Shard 1, full gold; go to 2.1 | Shard 1, half gold; go to 2.1 | Shard 1, no gold; go to 2.1 | 3 | Shard 1 always comes home |
 | 2.1 | Locate shard 2: Lantern picks a locate mission | Location, full gold; go to 2.2 | Location, half gold; go to 2.2 | Location, no gold; go to 2.2 | 3 |  |
 | 2.2 | Get shard 2: Lantern picks a get mission | Shard 2, full gold; go to 2.3 | Shard 2, half gold; go to 2.3 | Shard 2, no gold; go to 2.3 | 4 |  |
-| 2.3 | Defend the base | Full gold, a captured acolyte reveals where shard 3 is; go to 2.5 | Base held, half gold; go to 2.4 | Lantern stolen with all shards, no gold; go to 2.4 | 4 |  |
+| 2.3 | Defend the base | Full gold, a captured acolyte reveals where shard 3 is; go to 2.5 | Base held, half gold; go to 2.4 | Lantern stolen with all shards, no gold; go to 2.3b | 4 |  |
+| 2.3b | Get the lantern back: Lantern picks a get mission | Lantern and all shards back, full gold; go to 2.4 | Lantern and all shards back, half gold; go to 2.4 | Lantern and all shards back, no gold; go to 2.4 | 4 | Only after losing 2.3 |
 | 2.4 | Locate shard 3: Lantern picks a locate mission | Location, full gold; go to 2.5 | Location, half gold; go to 2.5 | Location, no gold; go to 2.5 | 4 |  |
 | 2.5 | Get shard 3: Lantern picks a get mission | Shard 3, full gold; go to 2.6 | Shard 3, half gold; go to 2.6 | Shard 3, no gold; go to 2.6 | 5 |  |
 | 2.6 | Locate shard 4: Lantern picks a locate mission | Location, full gold; go to 2.7 | Location, half gold; go to 2.7 | Location, no gold; go to 2.7 | 5 |  |

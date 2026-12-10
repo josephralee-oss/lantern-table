@@ -9,7 +9,8 @@ On Normal the Lantern Tavern offers a choice at every step, shown in the Mission
 | 1.3 | Shard 1 mission: choose from those that suit the group | Shard 1, full gold; go to 2.1 | Shard 1, half gold; go to 2.1 | Shard 1, no gold; go to 2.1 | 3 | Shard 1 always comes home |
 | 2.1 | Locate shard 2: choose from 2 locate missions or a raid | Location, full gold; go to 2.2 | Half the clue, half gold; go to 2.1 (new map) | No gold; go to 2.1 (new map) | 3 |  |
 | 2.2 | Get shard 2: choose from 3 get missions | Shard 2, full gold; go to 2.3 | Shard 2, half gold; go to 2.3 | No gold; go to 2.2 (new map) | 4 |  |
-| 2.3 | Defend the base | Full gold, a captured acolyte reveals where shard 3 is; go to 2.5 | Base held, half gold; go to 2.4 | Lantern stolen with all shards, no gold; go to 2.4 | 4 | Never repeated |
+| 2.3 | Defend the base | Full gold, a captured acolyte reveals where shard 3 is; go to 2.5 | Base held, half gold; go to 2.4 | Lantern stolen with all shards, no gold; go to 2.3b | 4 | Never repeated |
+| 2.3b | Get the lantern back: choose from 3 get missions | Lantern and all shards back, full gold; go to 2.4 | Lantern and all shards back, half gold; go to 2.4 | No gold; go to 2.3b (new map) | 4 | Only after losing 2.3 |
 | 2.4 | Locate shard 3: choose from 2 locate missions or a raid | Location, full gold; go to 2.5 | Half the clue, half gold; go to 2.4 (new map) | No gold; go to 2.4 (new map) | 4 |  |
 | 2.5 | Get shard 3: choose from 3 get missions | Shard 3, full gold; go to 2.6 | Shard 3, half gold; go to 2.6 | No gold; go to 2.5 (new map) | 5 |  |
 | 2.6 | Locate shard 4: choose from 2 locate missions or a raid | Location, full gold; go to 2.7 | Half the clue, half gold; go to 2.6 (new map) | No gold; go to 2.6 (new map) | 5 |  |
