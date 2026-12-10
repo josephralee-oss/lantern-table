@@ -1,6 +1,6 @@
 # Ashes at Thornwick Mill
 
-Map file: `thornwick-mill` · Slot: Opening · Dark mystery, about 60 minutes · Map version 3 · Status: Ready · Built on map guide v1, no fight tables; v3 rebuild due
+Map file: `thornwick-mill` · Slot: Opening (step 1.1 or 1.2) · Level 1 only · Audience: Grown-up · Dark mystery, about 75 minutes · Map version 4 · Status: Ready · Built on map guide v4
 
 ## Synopsis
 
@@ -12,56 +12,141 @@ A mill burned with the miller inside, and an innocent man hangs at noon.
 
 ## Opponent
 
-Crake, steward to the magistrate Sir Aldous Fenn. He set the fire on his master's orders: Fenn holds the miller's debts and wants the mill gone before the new toll road comes through. Crake has the village constables at his back and a lot to lose. Fenn himself never lifts a hand.
+Crake, steward to the magistrate Sir Aldous Fenn. He set the fire on his master's orders: Fenn holds the miller's debts and wants the mill gone before the new toll road comes through. Crake has the village constables at his back, a purse to hire roughs with, and a lot to lose. Fenn himself never lifts a hand.
 
 ## Opponent numbers
 
-Use the row for the heroes' level, and the number for your difficulty (Easy / Normal / Hard). Never make up an opponent's numbers. To hit means its attack bonus: it needs the hero's armour class minus that bonus (never less than 2). Saves is its bonus on every saving throw. Damage is per attack, with the dice rolled honestly.
+This map is played at level 1 only. These are each opponent's plain numbers. In a fight, the numbers in the fight's table or rating row replace them. Never make up an opponent's numbers. To hit means its attack bonus: it needs the hero's armour class minus that bonus (never less than 2). Saves is its bonus on every saving throw. Damage is per attack, with the dice rolled honestly.
+
+### Hired rough (each rough is one token)
+
+Attack: cudgel or ash rake, melee. Move 6 squares. A **big** rough has half as many hit points again and does 1 more damage.
+
+**Nature:** Paid, not loyal. Fights while his side outnumbers the heroes. Badly hurt (a quarter of his hit points or less), or the last rough left, he flees on his turn. A rough who surrenders or is caught says who paid him: "the man with the limp".
+
+| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+|---|---|---|---|---|---|---|
+| 1 | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
+
+### Mastiff (each mastiff is one token)
+
+Attack: bite, melee. Move 8 squares. On a hit the hero makes a strength save (difficulty 11) or is knocked prone.
+
+**Nature:** Trained to guard. Fights on until badly hurt, then flees on its turn. If every rough has fled or fallen, it flees.
+
+| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+|---|---|---|---|---|---|---|
+| 1 | 12 | 7 | +4 | 1d6+1 | one attack | +1 |
 
 ### Constable (each constable is one token)
 
-Attack: cudgel. Move 6 squares. Follows orders until shown proof, then stands aside.
+Attack: cudgel, melee. Move 6 squares. A **big** constable has half as many hit points again and does 1 more damage.
+
+**Nature:** Follows orders, not Crake. Shown proof (see F2), every constable falters for one round. When Crake falls or is taken, every constable surrenders at once.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
-| 1 | 13 | 5 / 9 / 13 | +2 / +3 / +4 | 1d6+1 / 1d6+1 / 1d6+2 | one attack | +0 / +1 / +2 |
-| 2 | 13 | 7 / 14 / 21 | +2 / +3 / +4 | 1d6+2 / 1d6+2 / 1d6+3 | one attack | +0 / +1 / +2 |
-| 3 | 14 | 10 / 20 / 30 | +3 / +4 / +5 | 1d6+3 / 1d6+3 / 1d6+4 | one attack | +1 / +2 / +3 |
-| 4 | 14 | 13 / 25 / 37 | +3 / +4 / +5 | 1d6+4 / 1d6+4 / 1d6+5 | one attack | +1 / +2 / +3 |
-| 5 | 15 | 16 / 31 / 46 | +4 / +5 / +6 | 1d6+5 / 1d6+5 / 1d6+6 | one attack | +2 / +3 / +4 |
-| 6 | 15 | 18 / 36 / 54 | +4 / +5 / +6 | 1d6+6 / 1d6+6 / 1d6+7 | one attack | +2 / +3 / +4 |
+| 1 | 13 | 9 | +3 | 1d6+1 | one attack | +1 |
 
 ### Crake
 
-Attack: short sword. Move 5 squares. Leader: two attacks a turn from level 4. Limps. Once a fight, smashes a lamp of oil: one square and every square next to it burn (1d6 fire on entering) until the end of the next round.
+Attack: short sword, melee. Move 5 squares (he limps). Leader. Once a fight, as his action, he smashes a lamp of oil on a square within 4 squares: that square and every square next to it burn until the end of the next round. A hero who enters a burning square or starts a turn in one takes 1d6 fire.
+
+**Nature:** A cornered man. He never surrenders while a constable still stands. Alone and badly hurt, he throws down his sword and blames Sir Aldous for everything.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
-| 1 | 13 | 8 / 15 / 22 | +3 / +4 / +5 | 1d6+2 / 1d6+2 / 1d6+3 | one attack | +1 / +2 / +3 |
-| 2 | 13 | 12 / 24 / 36 | +3 / +4 / +5 | 1d6+3 / 1d6+3 / 1d6+4 | one attack | +1 / +2 / +3 |
-| 3 | 14 | 17 / 33 / 49 | +4 / +5 / +6 | 1d6+4 / 1d6+4 / 1d6+5 | one attack | +2 / +3 / +4 |
-| 4 | 14 | 21 / 42 / 63 | +4 / +5 / +6 | 1d6+5 / 1d6+5 / 1d6+6 | two attacks | +2 / +3 / +4 |
-| 5 | 15 | 26 / 51 / 76 | +5 / +6 / +7 | 1d6+6 / 1d6+6 / 1d6+7 | two attacks | +3 / +4 / +5 |
-| 6 | 15 | 30 / 60 / 90 | +5 / +6 / +7 | 1d6+7 / 1d6+7 / 1d6+8 | two attacks | +3 / +4 / +5 |
+| 1 | 13 | 20 | +4 | 1d8+2 | one attack | +2 |
 
 ### Sir Aldous Fenn
 
-Attack: cane. Move 6 squares. Never fights. Calls for the constables and, if cornered, offers each hero a fat purse to forget the whole thing.
+Never fights. If a fight starts in front of him he steps back behind his constables. Cornered, he offers each hero a fat purse (15 gold) to forget the whole thing. Taking it is a loss.
 
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 11 | 5 / 10 / 15 | +1 / +2 / +3 | 1d4 / 1d4 / 1d4+1 | one attack | +2 / +3 / +4 |
-| 2 | 11 | 8 / 16 / 24 | +1 / +2 / +3 | 1d4+1 / 1d4+1 / 1d4+2 | one attack | +2 / +3 / +4 |
-| 3 | 12 | 11 / 22 / 33 | +2 / +3 / +4 | 1d4+2 / 1d4+2 / 1d4+3 | one attack | +3 / +4 / +5 |
-| 4 | 12 | 14 / 28 / 42 | +2 / +3 / +4 | 1d4+3 / 1d4+3 / 1d4+4 | one attack | +3 / +4 / +5 |
-| 5 | 13 | 17 / 34 / 51 | +3 / +4 / +5 | 1d4+4 / 1d4+4 / 1d4+5 | one attack | +4 / +5 / +6 |
-| 6 | 13 | 20 / 40 / 60 | +3 / +4 / +5 | 1d4+5 / 1d4+5 / 1d4+6 | one attack | +4 / +5 / +6 |
+Anyone else who fights (a bystander, a guard dog nobody mentioned): use the hired rough's numbers.
 
-Anyone else who fights (a bystander, a guard dog nobody mentioned): use the closest opponent above, at the same row.
+## Combat difficulty
+
+Sized by the map guide (version 4, section 6) for level 1 heroes: each fight's adjusted XP matches the anchor for the number of heroes and the setting, big changes first and then hit points and damage. No simulation is used. Both fights are on every route: there is no optional fight. The tables are balanced for **3 or 4 heroes**; the rows for 1 and 2 heroes are a rough guide.
+
+| Setting | Rank |
+|---|---|
+| Easy | 1 of 6, Gentle (0.6 times Normal) |
+| Normal | 3 of 6, Steady |
+| Hard | 5 of 6, Hard (1.45 times Normal) |
+
+The sums have only been play-tested at level 3. Level 1 heroes have few hit points, so one bad round costs more here than the sums suggest. Watch the first play tests.
+
+## Fights
+
+Use the row for the number of heroes and the column for your difficulty: that is exactly who fights, with exactly those numbers. With 3 or 4 heroes and a party rating in the save, use the Party rating section instead. Never add or remove anyone.
+
+### F1. The ash-rakers at the burned mill (on every route)
+
+**Where and when:** A2. Crake has paid a gang of roughs to rake the ashes for the miller's body and carry off the door bar before anyone looks closely. They arrive along the millrace bank as soon as the party finishes its first search at the mill, or the moment the trapdoor is opened, whichever comes first. They have been told to leave no witnesses, and they attack. Talking does not stop them.
+
+**If the party never goes to the mill:** the roughs find the party on the road instead, the first time it leaves Fenn Hall. Lay Lynx on its own as the road. Roughs on Lynx B1, C1, D1, B2, D2, in that order; heroes on Lynx B4, C4, D4, C5. A wave comes through the hedge gap at Lynx A3 and cannot be stopped.
+
+**Placing tokens:** Otter C2, Otter D2, Otter E2, Fox A2, Fox A1, Fox B1, in that order. The mastiff and the big ones go on the last squares used.
+
+**The wave and the plank.** A wave is 2 more roughs who cross the race by the plank (Otter C5 to C3). Warn the table two rounds before they act ("two more men with rakes are running for the plank"); they arrive on Otter C4 and C5 at the end of the round before they act. **Stopping it:** a hero on or next to Otter C3 can heave the plank into the race (an action, strength check, difficulty 10). Once it is gone no later wave comes; a wave already warned wades across and still arrives. Always offer this as a lettered option to a hero who can reach it.
+
+**After the fight.** One rough carries a purse of 5 gold in new coins stamped with the Fenn crest. That purse, or a caught rough's word, is a piece of proof.
+
+| Heroes | Easy | Normal | Hard |
+|---|---|---|---|
+| 1 (rough guide) | 1 rough: 7 hit points, armour class 12, +4 to hit, 1d6+2 | 2 roughs: 5 hit points, armour class 12, +4 to hit, 1d6 | 2 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+1 |
+| 2 (rough guide) | 2 roughs: 5 hit points, armour class 12, +4 to hit, 1d6+1 | 2 roughs: 5 hit points, armour class 12, +4 to hit, 1d6; 1 mastiff: 6 hit points, armour class 12, +4 to hit, 1d6 | 2 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2 |
+| 3 | 2 roughs: 6 hit points, armour class 12, +4 to hit, 1d6; 1 mastiff: 5 hit points, armour class 12, +4 to hit, 1d6+1 | 3 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2 | 2 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2; a wave of 2 roughs (numbers as the ones that are not big) acting from round 5 |
+| 4 | 2 roughs: 7 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 6 hit points, armour class 12, +4 to hit, 1d6+1 | 2 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 8 hit points, armour class 12, +4 to hit, 1d6+1 | 2 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 2 mastiffs: 7 hit points, armour class 12, +4 to hit, 1d6+1; waves of 2 roughs (numbers as the ones that are not big) acting from rounds 3 and 5 |
+
+### F2. Crake at the gallows (on every route)
+
+**Where and when:** A1, on Lynx, the moment the party accuses Crake, frees or shields the tinker, or tries to stop the hanging. If the party has done none of these by half past eleven, Crake starts the hanging early and the party must act or lose. If the party corners Crake at Fenn Hall instead, the fight is there (A4, on Swan).
+
+**Placing tokens at the gallows:** Crake on Lynx D2. Constables on Lynx B2, D3, D4, B4, C4, D1, in that order, big ones last. A wave is 2 more constables running down the Hall road: they arrive on Lynx B1 and C1.
+
+**Placing tokens at Fenn Hall:** Crake on Swan C2. Constables on Swan B2, D2, B4, D4, A2, E2, in that order, big ones last. A wave arrives on Swan C5.
+
+**Proof.** The pieces of proof on this map are: Hob alive and standing with the party; Crake's letter; the charred door bar; the oil jars with the Fenn crest; the rough's purse or a caught rough's word. A hero holding proof can hold it up and shout it to the constables and the crowd (an action). The first time this is done with Hob or the letter, or with any two other pieces, every constable on the board falters for one round, and no later wave comes (a wave already warned still arrives). Always offer this as a lettered option to a hero who holds proof. Without proof the waves cannot be stopped.
+
+**Crake desperate.** In the rows where Crake has more hit points, he is fighting for his neck. Use the numbers in the row.
+
+**The tinker.** Ned Sallow stays in irons on Lynx C3 and takes no part. Nobody attacks him during the fight.
+
+| Heroes | Easy | Normal | Hard |
+|---|---|---|---|
+| 1 (rough guide) | Crake: 10 hit points, armour class 13, +4 to hit, 1d8 | Crake: 15 hit points, armour class 13, +4 to hit, 1d8+3 | Crake: 11 hit points, armour class 13, +4 to hit, 1d8; 1 constable: 7 hit points, armour class 13, +3 to hit, 1d6 |
+| 2 (rough guide) | Crake: 19 hit points, armour class 13, +4 to hit, 1d8+4 | Crake: 15 hit points, armour class 13, +4 to hit, 1d8+2; 1 constable: 9 hit points, armour class 13, +3 to hit, 1d6+2 | Crake: 14 hit points, armour class 13, +4 to hit, 1d8+1; 2 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 |
+| 3 | Crake: 10 hit points, armour class 13, +4 to hit, 1d8; 2 constables: 6 hit points, armour class 13, +3 to hit, 1d6 | Crake: 18 hit points, armour class 13, +4 to hit, 1d8+1; 3 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 | Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 3 constables: 10 hit points, armour class 13, +3 to hit, 1d6+2; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2 |
+| 4 | Crake: 18 hit points, armour class 13, +4 to hit, 1d8+1; 2 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 | Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 1 big constable: 15 hit points, armour class 13, +3 to hit, 1d6+2 | Crake: 32 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2; 1 big constable: 15 hit points, armour class 13, +3 to hit, 1d6+2; waves of 2 constables (numbers as the ones that are not big) acting from rounds 3 and 5 |
+
+## Party rating (3 or 4 heroes)
+
+When the save has a **party rating** and there are 3 or 4 heroes, build both fights from the party rating instead of the Easy, Normal and Hard columns (DM file section 9c). The rating played is the party rating.
+
+**Expected loot** (for the end-of-map scorecard, DM file section 9c): 20 gold for each hero, plus 57 for what there is to find (28 gold and one-use cards worth 29). That is 137 for 4 heroes and 117 for 3.
+
+1. **Fetch the rating tables** for the number of heroes, once, when the mission starts, at exactly the address below. Each row is a complete fight, numbers already worked out, and the rows climb in small steps, so any rating lands almost exactly.
+
+   - Level 1, 3 heroes: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/thornwick-mill-rating-1-3.md>
+   - Level 1, 4 heroes: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/thornwick-mill-rating-1-4.md>
+
+2. In the fight's table, take the row with the **highest rating at or below the rating played**. If the rating played is below the first row, use the first row as it is.
+3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
+4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
+5. With **1 or 2 heroes**, use the Fights tables instead: the Easy column below a rating of 800, Normal from 800 to 1224, Hard from 1225.
+
+Example: 4 heroes, rating played 1000, F2. On the 4 heroes page, the row at or below 1000 is rated 978: Crake: 19 hit points, armour class 13, +4 to hit, 1d8+2; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 1 big constable: 13 hit points, armour class 13, +3 to hit, 1d6+2. Extra hit points = (1000 - 978) / 4.1 = 5, added to Crake.
 
 ## Clock
 
-The tinker hangs at noon. The game opens at dawn: about six hours. Rough times: the green to the burned mill, a quarter of an hour; a proper search of the ashes, half an hour; the green to Fenn Hall, half an hour.
+The tinker hangs at noon.
+
+- **Easy:** the game opens at dawn, six hours before noon. There is time for everything.
+- **Normal:** the game opens at eight o'clock: four hours.
+- **Hard:** the game opens at nine o'clock: three hours.
+
+Times: a fight, ten minutes. Searching an area, ten minutes (a proper search of the ashes, half an hour). A proper conversation, fifteen minutes. The green to the burned mill, a quarter of an hour. The green to Fenn Hall, half an hour. The mill to Fenn Hall, three quarters of an hour.
 
 ## Start (for the setup sheet)
 
@@ -77,7 +162,7 @@ The tinker hangs at noon. The game opens at dawn: about six hours. Rough times: 
 
 **Lay:** Stag in the middle, as the green. Lynx to its right, as the road where the gallows stands. The only way between them is the gap in the hedge at Lynx A3.
 
-Half the village has come to see a hanging: a gallows on the road, the tinker in irons, and the smell of smoke still in the air.
+Half the village has come to see a hanging: a gallows on the road, the tinker in irons, and the smell of smoke still in the air. Crake stands by the gallows with a watch in his hand. He is polite, and he wants the heroes gone.
 
 **Ways on:**
 
@@ -87,15 +172,15 @@ Half the village has come to see a hanging: a gallows on the road, the tinker in
 **To find** (offer these as search options, mixed with red herrings of your own):
 
 - Ned Sallow, the tinker: he slept in the mill barn for a dry night and ran when the fire started. Lamp oil? He sells it. That is all the evidence there is.
-- Tilly, the apprentice: she got out through a window, and swears she heard Hob calling after the roof fell in. Nobody believes her.
+- Tilly, the apprentice: she got out through a window, and swears she heard Hob calling after the roof fell in. Nobody believes her. She will come to the mill if asked.
 - The crowd: three people saw three different strangers on the mill lane, but one of them mentions a man with a limp. Crake limps.
 - The tinker's cart (Stag E5): card 22, Flask of oil, and card 21, Caltrops.
 
 ### A2. The burned mill (Heron, Otter, Fox; Ground)
 
-**Lay:** Laid on its own, down the lane: Heron as the burned mill, Otter to its right as the millrace bank, and Fox to the right of Otter as the water meadow below the pond.
+**Lay:** Laid on its own, down the lane: Heron as the burned mill, Otter to its right as the millrace bank, and Fox to the right of Otter as the water meadow below the pond. The plank over the race runs from Otter C3 to Otter C5.
 
-Blackened beams and ash still warm underfoot (Rubble tokens on Heron A3 and D2). The half-burned wheel still stands in the race. Searching the ashes is hot, slow work.
+Blackened beams and ash still warm underfoot (Rubble tokens on Heron A3 and D2). The half-burned wheel still stands in the race. Searching the ashes is hot, slow work. Fight F1 happens here.
 
 **Ways on:**
 
@@ -104,8 +189,8 @@ Blackened beams and ash still warm underfoot (Rubble tokens on Heron A3 and D2).
 
 **To find** (offer these as search options, mixed with red herrings of your own):
 
-- The door frame: the mill door was barred from the outside. The bar is still there, charred.
-- In the long grass of the meadow (Fox B2): three empty lamp-oil jars stamped with the Fenn Hall crest.
+- The door frame: the mill door was barred from the outside. The bar is still there, charred. (Proof.)
+- In the long grass of the meadow (Fox B2): three empty lamp-oil jars stamped with the Fenn Hall crest. (Proof.)
 - The miller's strongbox in the ashes: melted shut with 9 gold fused inside. A strength check (difficulty 13) prises it open.
 
 ### A3. Under the mill (Mole, Toad; Cellar)
@@ -121,7 +206,7 @@ A low grain cellar and the stone race where the millwheel turns. Hob Thornwick i
 
 **To find** (offer these as search options, mixed with red herrings of your own):
 
-- Hob: he woke to the smell of lamp oil and saw Crake's face in the smoke. He will only speak to people he believes aren't the magistrate's men (Persuasion difficulty 13, or with Tilly beside them).
+- Hob: he woke to the smell of lamp oil and saw Crake's face in the smoke. He will only speak to people he believes aren't the magistrate's men (Persuasion difficulty 13, or with Tilly beside them). He can walk, slowly, with help. Hob alive at the gallows is the strongest proof there is.
 - Behind a loose stone: Hob's savings, 6 gold, and card 14, Healing potion, which he badly needs himself.
 
 ### A4. Fenn Hall (Swan, Owl; Ground)
@@ -138,10 +223,9 @@ Portraits and polished floors. Sir Aldous Fenn is courteous, busy and, as far as
 **To find** (offer these as search options, mixed with red herrings of your own):
 
 - The study desk (Owl D3): Hob's debts, bought up by Fenn this spring, and a surveyor's map with the new toll road drawn straight through the mill.
-- A letter in Crake's hand, kept in case he ever needed it: "It will be done Tuesday, while he sleeps."
+- A letter in Crake's hand, kept in case he ever needed it: "It will be done Tuesday, while he sleeps." (Proof, and the only thing that ties Fenn to the fire.)
 - The sideboard: card 27, Potion of heroism, and 8 gold in a silver dish.
 - Behind the magistrate's portrait in the study: a slim silver hand mirror, unknown until identified.
-- Locked in the magistrate's medicine chest: card 35, Scroll of Revival.
 
 ## Links between levels
 
@@ -151,43 +235,64 @@ Portraits and polished floors. Sir Aldous Fenn is courteous, busy and, as far as
 
 Hob Thornwick isn't dead. He woke to the smell of lamp oil, saw Crake's face in the smoke and got out through the wheel-race with burns on his arms. He is hiding in the grain cellar under the ruin, sure the magistrate will hang him too if he shows his face. Fenn gave the order but wrote nothing down himself: Crake's letter in the study is the only thing that ties the magistrate to the fire.
 
+## The shard (only when this is the party's second mission, step 1.2)
+
+When this map is played first (step 1.1) there is no shard here: skip this section.
+
+When it is played second, the first shard of the lantern is on this map, and the party must have it by the end. Hob fished it out of the millrace in the autumn and kept it in the mill. It is why the fire burned low and blue: the shard drank the heat. There is one shard. Put it in the first of these places the party reaches, and never say it could have been somewhere else:
+
+1. **A discovery, in the ashes (A2).** Any proper search of the mill floor turns it up on Heron C3: a sliver of crystal lying in a ring of cold, unburnt ash.
+2. **With Hob (A3).** If the party goes down the trapdoor without a proper search of the ashes, Hob has it in his fist. He gives it to whoever gets him out: "It wouldn't burn. Nothing near it would burn. Take it, I don't want it."
+3. **At the climax, on Crake.** If the party has found it in neither place when F2 starts, Crake picked it out of the ashes at dawn. It falls from his coat when he falls or surrenders.
+4. **If it is still not found,** Tilly presses it into a hero's hand in the closing scene: she found it in the ashes and thinks it should go with them.
+
+The moment a hero picks it up, read the shard script from the campaign page, word for word. In the closing scene, after the reward, give the level-up notice from the campaign page.
+
+**Until the campaign page carries them, use these two texts.**
+
+The shard script: "In your hand lies a sliver of crystal, no longer than a finger. It is warm, though it has no right to be, and it hums very faintly, like a note held just too low to hear. A slow gold light moves inside it, and where that light falls the shadows draw back a little further than they should. As you hold it the ache goes out of your arms, and your thoughts come quick and clear. Whatever this is, it was not meant to lie in the dark. And it seems to have noticed you."
+
+The level-up notice: "The shard's light has got into you. When you next set out, every one of you will be level 2. Mark it on your sheets before the next mission starts."
+
 ## Exits and rewards
 
 | Exit | What happens | Reward |
 |---|---|---|
 | Win | Ned Sallow walks free before noon, Hob is found alive, and Crake answers for the fire (and Fenn too, if they found the letter). | 20 gold each |
-| Partial | Ned is freed and Crake is taken, but Fenn walks free, or Hob dies of his burns. | 10 gold each |
-| Lose | Noon comes and Ned Sallow hangs, or the heroes are run out of Thornwick as troublemakers. | Nothing |
+| Partial | Ned is freed and Crake is taken, but Hob dies of his burns or is never found; or the party beats Crake with no proof at all, and the village is left unsure who to believe. | 10 gold each |
+| Lose | Noon comes and Ned Sallow hangs, the party is beaten in a fight, or a hero takes Fenn's purse. | Nothing |
 
 Example win speech: "Well done. An innocent man walks free, Hob Thornwick lives, and the men who burned the mill will answer for it. Thornwick won't forget you. That's a win."
 
-Found gold on this map comes only from the To find lists above. Any card a hero takes is a printed card by number; give the usual instructions (section 8c of the DM file).
+Found gold on this map comes only from the To find lists and the rough's purse. Any card a hero takes is a printed card by number; give the usual instructions (section 8c of the DM file).
 
 ## Loot
 
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; buying costs double. Gold and cards come only from the To find lists.
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; buying costs double. Gold and cards come only from the To find lists and the rough's purse.
 
 | Area | Find | Value |
 |---|---|---|
 | A1 | Card 22, Flask of oil | 2 |
 | A1 | Card 21, Caltrops | 2 |
 | A2 | 9 gold | - |
+| A2 | 5 gold, the rough's purse (after F1) | - |
 | A3 | Card 14, Healing potion | 10 |
 | A3 | 6 gold | - |
 | A4 | Card 27, Potion of heroism | 15 |
 | A4 | 8 gold | - |
-| A4 | Card 35, Scroll of Revival | 25 |
 | A4 | Rarest find: Mirror of true faces (blank card) | 35 |
 
-**Rarest find: Mirror of true faces.** Behind the magistrate's portrait in the study: a slim silver hand mirror, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Mirror of true faces.** Carried, magic. Once a mission, an action: look at someone in it to see their true face through any disguise or illusion, and whether they have just lied to you. **Value 35.** An unknown item can't be used until it's identified.
+**Rarest find: Mirror of true faces.** Behind the magistrate's portrait in the study: a slim silver hand mirror, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver mirror"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Mirror of true faces.** Carried, magic. Once a mission, an action: look at someone in it to see their true face through any disguise or illusion, and whether they have just lied to you. **Value 35.** An unknown item can't be used until it's identified.
+
+The Scroll of Revival that used to be in the medicine chest has been taken out: it was too much for a level 1 map.
 
 ## Mission information (for sale at the Lantern Tavern)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, at the Tavern, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in Mrs Bramble's voice.
+Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in Mrs Bramble's voice.
 
-1. **The opponent.** The magistrate's steward, a man called Crake, and the village constables. The magistrate himself never lifts a finger.
-2. **The challenge.** A race against the gallows: a tinker hangs at noon, and the witnesses are scared, lying or hiding.
-3. **A hint.** Listen to the apprentice. The miller may not be as dead as everyone thinks.
+1. **The opponent.** The magistrate's steward, a man called Crake, with the village constables behind him and hired roughs on his payroll. The magistrate himself never lifts a finger.
+2. **The challenge.** A race against the gallows: a tinker hangs at noon, and the witnesses are scared, lying or hiding. Expect two fights.
+3. **A hint.** Listen to the apprentice. The miller may not be as dead as everyone thinks. And the constables will listen to proof, if you have it in your hand.
 4. **The rarest find.** The magistrate keeps a silver mirror in his study that, folk say, shows a liar's true face.
 
 ## The longer nights
@@ -198,4 +303,6 @@ Tilly says the fire burned strangely low and blue, "like even the flames were co
 
 Tiles used: Stag (tile 3), Lynx (tile 6), Heron (tile 5), Otter (tile 11), Fox (tile 1), Mole (tile 7), Toad (tile 9), Swan (tile 4), Owl (tile 2). 9 faces, each from a different tile.
 
-Checked against the printed tiles: every join has a way through, no tile is used on both sides, and every token and link sits on a square it is allowed on.
+Most foes on the board at once: 6 (4 heroes, Hard). Tokens needed: M1 to M3 for the people, then up to 6 foe tokens and 2 for a wave.
+
+Every square named for a token, a find or a fight has been checked against the printed tiles by the build script.
