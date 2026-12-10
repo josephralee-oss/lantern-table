@@ -11,7 +11,7 @@ Do this quietly, then play it as if the map had always existed. Never show the p
 3. Choose 2 to 4 kinds of opponent (section 3) and write their numbers at the heroes' level.
 4. Set two fights on every route (a **main** fight, then the **climax**) and at most one **optional** fight (section 4), using the recipe in section 6 for the heroes' number and the difficulty.
 5. Give every opponent a Nature line (section 3) and every fight a "where and when" and a list of squares for the tokens.
-6. Set a clock (section 7), three exits (win, partial, lose) and the loot (section 8).
+6. Set a clock (section 7), three exits (win, partial, lose) and the loot (section 11).
 7. Keep it in your head as a map file, and play.
 
 ## 2. What a map file holds
@@ -258,5 +258,24 @@ Each map file says which version of the method it was built on (see the mission 
 - Every hazard and special ability gives its squares, damage, timing and when it is used; every fight's special rules are in one list and each has been checked against the three questions in section 4.
 - Each must-do fight at levels 1 and 2 has at least one foe that can take two hits.
 - Every story item says where it ends up and what the save records.
-- Every square named exists on its tile; the clock, exits and loot are set.
+- Every square named exists on its tile; the clock and exits are set.
+- The loot fits the budget for the map's level (section 11), and the map states its expected loot.
 - No em dashes in any player-facing text; plain words a child can follow.
+
+## 11. Loot
+
+Loot changes how hard the next mission is: gold buys potions, and the supplies part of the scorecard is measured against each map's expected loot. So every map of the same level gives about the same. Only level 1 has a budget so far; the other levels are still to be set.
+
+**Level 1 budget (opening missions).** New on 10 December 2026 and not yet play-tested. For scale: a level 1 hero starts with 8 to 15 gold, and a healing potion costs 20 to buy.
+
+| What | Budget | Notes |
+|---|---|---|
+| Win reward | 20 gold for each hero | Partial win 10 each. Lose nothing. |
+| Coins found | 20 gold in all, at most | In two or three places. A purse taken from a beaten foe counts. This is the DM file's limit. |
+| One-use cards | 3 or 4 printed cards, about 30 in value together | No single card worth more than 15. So no Greater healing, Potion of fire breath, Scroll of Revival or Mending salve at level 1. |
+| Rare find | One, worth 30 to 40, unknown until identified | Something useful or odd. Nothing that gives a lasting bonus to armour class, to hit, damage or saves, and no weapon or armour better than the heroes start with. |
+
+**Expected loot.** State it in the map file: the win reward for the whole party, plus the coins, plus the value of the one-use cards. The rare find is not counted. At level 1 that is 20 for each hero plus about 50: about 110 for 3 heroes and 130 for 4.
+
+**Where it goes.** Spread the finds across the areas so that a party that skips one area still finds most of it. List every find in the Loot table with its area and value. Never put loot behind the optional fight only.
+
