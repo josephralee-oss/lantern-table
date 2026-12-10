@@ -4,23 +4,23 @@ What Lantern should set up at each party rating (row at or below, then extra hit
 
 ## Party rating 500
 
-- **F1. The ash-rakers at the burned mill:** row 489: 2 roughs: 7 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 5 hit points, armour class 12, +4 to hit, 1d6. Extra hit points: 4, on one rough.
-- **F2. Crake at the gallows:** row 492: Crake: 16 hit points, armour class 13, +4 to hit, 1d8; 2 constables: 7 hit points, armour class 13, +3 to hit, 1d6. Extra hit points: 3, on Crake.
+- **F1. The ash-rakers at the burned mill:** row 495: 2 roughs: 6 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 6 hit points, armour class 12, +4 to hit, 1d6. Extra hit points: 2, on one rough.
+- **F2. Crake at the gallows:** row 492: Crake: 22 hit points, armour class 13, +4 to hit, 1d8; 2 constables: 8 hit points, armour class 13, +3 to hit, 1d6. Extra hit points: 4, on one constable.
 
 ## Party rating 900
 
-- **F1. The ash-rakers at the burned mill:** row 900: 1 rough: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big roughs: 13 hit points, armour class 12, +4 to hit, 1d6+3; 1 mastiff: 8 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points: 0, on one big rough.
-- **F2. Crake at the gallows:** row 873: Crake: 21 hit points, armour class 13, +4 to hit, 1d8+2; 1 constable: 9 hit points, armour class 13, +3 to hit, 1d6+1; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+2. Extra hit points: 6, on Crake.
+- **F1. The ash-rakers at the burned mill:** row 894: 1 rough: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+3; 1 mastiff: 8 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points: 2, on one big rough.
+- **F2. Crake at the gallows:** row 884: Crake: 30 hit points, armour class 13, +4 to hit, 1d8+2; 2 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2. Extra hit points: 7, on one big constable.
 
 ## Party rating 1150
 
-- **F1. The ash-rakers at the burned mill:** row 1136: 1 rough: 8 hit points, armour class 12, +4 to hit, 1d6+1; 3 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+3; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points: 4, on one big rough.
-- **F2. Crake at the gallows:** row 1138: Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 4 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2. Extra hit points: 3, on Crake.
+- **F1. The ash-rakers at the burned mill:** row 1139: 1 rough: 8 hit points, armour class 12, +4 to hit, 1d6+1; 3 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+3; 1 mastiff: 8 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points: 4, on one big rough.
+- **F2. Crake at the gallows:** row 1134: Crake: 46 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2. Extra hit points: 7, on one big constable.
 
 ## Party rating 1450
 
-- **F1. The ash-rakers at the burned mill:** row 1429: 4 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+3; 2 mastiffs: 7 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points: 6, on one big rough.
-- **F2. Crake at the gallows:** row 1428: Crake: 32 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2; waves of 2 constables (numbers as the ones that are not big) acting from rounds 3 and 5. Extra hit points: 3, on Crake.
+- **F1. The ash-rakers at the burned mill:** row 1429: 4 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+3; 2 mastiffs: 7 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points: 7, on one big rough.
+- **F2. Crake at the gallows:** row 1438: Crake: 48 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 10 hit points, armour class 13, +3 to hit, 1d6+2; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2; waves of 2 constables (numbers as the ones that are not big) acting from rounds 3 and 5. Extra hit points: 5, on one big constable.
 
 ## Other things to check on this map
 
