@@ -1,7 +1,8 @@
 LANTERN TABLE SAVE
-Kit: 10 | DM file: version 10.27
+Kit: 10 | DM file: version 10.28
 Difficulty: Normal
 Group: Adults and older children
+Dice: Lantern rolls every die
 Next campaign step: 1.2 | Week: 2
 Missions played:
   1. (1.1) The Dragon's Tax Bill - maps/dragons-tax-bill.md - WIN
