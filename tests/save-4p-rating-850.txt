@@ -1,5 +1,5 @@
 LANTERN TABLE SAVE
-Kit 10, DM file version 10.20
+Kit 10, DM file version 10.21
 Difficulty: Normal
 Group: Mixed ages
 Next campaign step: 2.1 | Week: 4

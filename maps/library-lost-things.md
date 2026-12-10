@@ -211,6 +211,8 @@ Bookworms 1 and 2 go on boss tokens B1 and B2 as in Placing tokens. Bookworms 3 
 
 When the save has a **party rating** and there are 3 or 4 heroes, build every fight from the party rating instead of the Easy, Normal and Hard columns (DM file section 9c). The rating played is the party rating.
 
+**Expected loot** (for the end-of-map scorecard, DM file section 9c): 25 gold for each hero, plus 20 for what there is to find (a healing potion and 10 gold). That is 120 for 4 heroes and 95 for 3.
+
 1. **Fetch the rating tables** for the heroes' level and number of heroes, once, when the mission starts, at exactly the address below. Each row on it is a complete fight, numbers already worked out, and the rows climb in small steps, so any rating lands almost exactly.
 
    - Level 3, 3 heroes: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/library-lost-things-rating-3-3.md>
