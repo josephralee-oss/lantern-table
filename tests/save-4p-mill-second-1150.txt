@@ -1,5 +1,5 @@
 LANTERN TABLE SAVE
-Kit: 10 | DM file: version 10.26
+Kit: 10 | DM file: version 10.27
 Difficulty: Normal
 Group: Adults and older children
 Next campaign step: 1.2 | Week: 2
