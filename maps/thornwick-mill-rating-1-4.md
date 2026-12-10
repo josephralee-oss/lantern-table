@@ -1,6 +1,6 @@
 # Ashes at Thornwick Mill: party rating tables, level 1, 4 heroes
 
-For the map file `maps/thornwick-mill.md`, section Party rating. Take the row with the highest rating at or below the rating played, set the fight up exactly as it says, then add extra hit points = (rating played - row rating) / rating per extra hit point, rounded, to the foe named. Everything the row doesn't give comes from the map file. **In F2, when Crake has anyone with him, raise his hit points by half as the very last step** (the row's number plus any extra hit points, times 1.5, rounded up).
+For the map file `maps/thornwick-mill.md`, section Party rating. Take the row with the highest rating at or below the rating played, set the fight up exactly as it says, then add extra hit points = (rating played - row rating) / rating per extra hit point, rounded, to the foe named. Everything the row doesn't give comes from the map file.
 
 ## F1. The ash-rakers at the burned mill
 

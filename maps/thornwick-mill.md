@@ -42,7 +42,7 @@ Attack: bite, melee. Move 8 squares. On a hit the hero makes a strength save (di
 
 Attack: cudgel, melee. Move 6 squares. A **big** constable has half as many hit points again and does 1 more damage.
 
-**Nature:** Follows orders, not Crake. Shown proof (see F2), one constable stands aside for good. When Crake falls or is taken, every constable surrenders at once.
+**Nature:** Follows orders: they have been told the heroes are the arsonists. Shown strong proof (see F2), one constable stands aside for good. The rest fight on, and they fight on when Crake falls. Badly hurt (a quarter of his hit points or less), a constable flees on his turn, within the limits on fleeing in the DM file. When the fight is over, any constable still standing but beaten gives himself up to the crowd.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -115,23 +115,20 @@ The first time the party shows strong proof to the constables, **one constable b
 - **Shown during the fight:** it is a hero's action to hold it up and shout it. Always offer this as a lettered option to a hero who holds strong proof, until it has been done.
 - In a row that has a wave (ratings of 1400 and more), strong proof also stops any wave that has not yet been warned. Without it the waves cannot be stopped.
 
-Proof never makes the constables hang back or miss a turn, and it never ends the fight: Crake still has to be beaten.
+Proof never makes the constables hang back or miss a turn, and it never ends the fight.
 
-**Crake's hit points: half as many again, applied last.** Every constable gives up the moment Crake falls, so beating him ends the fight. For that reason, whenever Crake has anyone with him, raise his hit points by half as the very last step of setting up the fight (map guide, section 8):
+**Crake fighting for his neck.** In the rows where Crake has more hit points and hits harder, he is desperate. Use the numbers in the row.
 
-- **From a party rating row:** take the row, add any extra hit points to the foe it names, and only then multiply Crake's hit points by 1.5, rounding up. A row that gives Crake 20, with 3 extra on Crake, makes 23, and then 35.
-- **From the Easy, Normal and Hard table below:** the numbers there already include it. Add nothing.
-
-When Crake fights alone, there is no raise. In the rows where he hits harder and has more hit points to begin with, he is fighting for his neck.
+**When Crake falls** the fight goes on: the constables keep fighting until they are beaten or flee. The fight ends when no foe is left standing.
 
 **The tinker.** Ned Sallow stays in irons on Lynx C3 and takes no part. Nobody attacks him during the fight.
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 1 (rough guide) | Crake: 10 hit points, armour class 13, +4 to hit, 1d8 | Crake: 15 hit points, armour class 13, +4 to hit, 1d8+3 | Crake: 17 hit points, armour class 13, +4 to hit, 1d8; 1 constable: 7 hit points, armour class 13, +3 to hit, 1d6 |
-| 2 (rough guide) | Crake: 19 hit points, armour class 13, +4 to hit, 1d8+4 | Crake: 23 hit points, armour class 13, +4 to hit, 1d8+2; 1 constable: 9 hit points, armour class 13, +3 to hit, 1d6+2 | Crake: 21 hit points, armour class 13, +4 to hit, 1d8+1; 2 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 |
-| 3 | Crake: 15 hit points, armour class 13, +4 to hit, 1d8; 2 constables: 6 hit points, armour class 13, +3 to hit, 1d6 | Crake: 27 hit points, armour class 13, +4 to hit, 1d8+1; 3 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 | Crake: 48 hit points, armour class 13, +4 to hit, 1d8+3; 2 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+2 |
-| 4 | Crake: 27 hit points, armour class 13, +4 to hit, 1d8+1; 2 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 | Crake: 30 hit points, armour class 13, +4 to hit, 1d8+2; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 1 big constable: 15 hit points, armour class 13, +3 to hit, 1d6+2 | Crake: 48 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2; 1 big constable: 15 hit points, armour class 13, +3 to hit, 1d6+2; waves of 2 constables (numbers as the ones that are not big) acting from rounds 3 and 5 |
+| 1 (rough guide) | Crake: 10 hit points, armour class 13, +4 to hit, 1d8 | Crake: 15 hit points, armour class 13, +4 to hit, 1d8+3 | Crake: 11 hit points, armour class 13, +4 to hit, 1d8; 1 constable: 7 hit points, armour class 13, +3 to hit, 1d6 |
+| 2 (rough guide) | Crake: 19 hit points, armour class 13, +4 to hit, 1d8+4 | Crake: 15 hit points, armour class 13, +4 to hit, 1d8+2; 1 constable: 9 hit points, armour class 13, +3 to hit, 1d6+2 | Crake: 14 hit points, armour class 13, +4 to hit, 1d8+1; 2 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 |
+| 3 | Crake: 10 hit points, armour class 13, +4 to hit, 1d8; 2 constables: 6 hit points, armour class 13, +3 to hit, 1d6 | Crake: 18 hit points, armour class 13, +4 to hit, 1d8+1; 3 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 | Crake: 32 hit points, armour class 13, +4 to hit, 1d8+3; 2 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+2 |
+| 4 | Crake: 18 hit points, armour class 13, +4 to hit, 1d8+1; 2 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 | Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 1 big constable: 15 hit points, armour class 13, +3 to hit, 1d6+2 | Crake: 32 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2; 1 big constable: 15 hit points, armour class 13, +3 to hit, 1d6+2; waves of 2 constables (numbers as the ones that are not big) acting from rounds 3 and 5 |
 
 ## Party rating (3 or 4 heroes)
 
