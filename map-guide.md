@@ -1,6 +1,6 @@
 # Lantern Table: making a map
 
-Version 5, 10 December 2026. For anyone building a map file, and for a Lantern who has to build a mission on the spot because the table wants one that has no map yet. A finished map file follows the shape of the ready map files (fetch one, such as `maps/library-lost-things.md`, to see a complete example).
+Version 6, 10 December 2026. For anyone building a map file, and for a Lantern who has to build a mission on the spot because the table wants one that has no map yet. A finished map file follows the shape of the ready map files (fetch one, such as `maps/library-lost-things.md`, to see a complete example).
 
 ## 1. If you are a Lantern building a map in the middle of a game
 
@@ -43,8 +43,10 @@ Good level 1 starting points: a weak minion has armour class 12 to 13, 7 to 9 hi
 
 - A fanatic leader: "Never surrenders and never falters. Leaves only by the skylight."
 - A summoned or mindless swarm: "Never flees or surrenders. If its master falls, it falters for one round, then fights on."
-- A selfish minion: "Fights while its side outnumbers the heroes. Badly hurt (a quarter of its hit points or less), or the last one left, it flees on its turn."
+- A selfish minion: "Paid, not loyal. Badly hurt (a quarter of its hit points or less), it flees on its turn, within the limits on fleeing in the DM file. Nothing else makes it run."
 - A hungry beast: "Badly hurt, or fed, it flees on its turn."
+
+Never write a Nature line that makes a foe leave or give up because of how the fight is going for its side ("fights while its side outnumbers the heroes", "gives up when the leader falls", "runs when half are down"). One kill then empties the board, and the fight is far easier than its rating. A foe leaves only when it is itself badly hurt, inside the DM file's limits on fleeing: nobody before the end of round 2, never the two strongest foes, never more than half the starting foes.
 
 ## 4. Fights
 
@@ -58,7 +60,20 @@ Good level 1 starting points: a weak minion has armour class 12 to 13, 7 to 9 hi
 
 **Most foes on the board at once:** 2 for 1 hero, 4 for 2 heroes, 5 for 3 heroes, 6 for 4 heroes. More can come later only as reinforcements (section 6).
 
-**Placing tokens.** List more squares than the largest row needs, in the order to use them, with big ones on the last squares used. Never place a foe next to a hero at the start unless the story says it is an ambush.
+**Placing tokens.** List more squares than the largest row needs, in the order to use them, with big ones on the last squares used. Never place a foe next to a hero at the start unless the story says it is an ambush. But place every foe **close enough to attack in round 1**: within one Move of where the heroes will be standing, or within range for a shooter. Say so in the map ("every rough moves up and attacks in round 1"), and say where the foes go instead if the heroes are somewhere else when the fight starts.
+
+**Keeping a fight as hard as its rating.** The sums in section 6 assume that every foe in the row is on the board and attacks on every one of its turns until it is beaten. Each rule below comes from a play test where a map broke that assumption and the fight turned out far easier than its number. (At Thornwick Mill, raising the party rating from 900 to 1150 gave an easier game, strain 19 against a target of 30, because of the map's own rules and not its numbers. With the rules below applied, the same rating gave strain 32.)
+
+- **No lost turns.** No foe spends a round only moving, waiting, watching or hiding. If the story wants a leader behind cover (a hedge, a pillar, a balcony), the cover holds for round 1 at most: write that from round 2 he comes out and fights like any other foe, and that he does not go back.
+- **The story never removes or freezes foes.** Proof, persuasion, a bribe or a clever trick may take **one plain foe** off the board, once, never the leader and never a big one. It never makes foes hang back, lose a turn or change sides, and it never ends the fight. Anything stronger than that must be counted in the sums as a smaller fight.
+- **The fight ends when no foe is left.** Never write "the fight ends when the leader falls" or "his men give up when he drops". Followers fight on and leave only by their own Nature lines. Otherwise the party kills one foe and skips the rest, and the leader's hit points become the whole fight.
+- **Abilities in the sums are used.** If a foe's special attack, lamp, breath or spell is counted in its numbers, say when it uses it: "the first turn he has a clear throw at two or more heroes, or at one if that is the best he will get".
+- **Hazards say exactly what they do.** For fire, smoke, a pit or a flood give: the squares, the damage and when it is taken (once a turn, on entering or starting a turn there), whether it can be crossed, whether it blocks sight, and how long it lasts. A hazard never walls a foe off from the heroes.
+- **Terrain that blocks sight says who can target whom.** Name the squares a hero must stand on to attack the foe behind it. It must not shelter a foe for more than round 1.
+- **Every number a player could question is written down.** Save difficulties, hazard damage and anything a foe's ability does go in the map file. A number left to memory gets changed at the table.
+- **At levels 1 and 2 a fight is not all weak foes.** One hit kills a weak foe and one Sleep can drop several, so at least one foe in each must-do fight has enough hit points to take two hits (a big one, a beast or the leader).
+- **One box for the special rules.** Put everything unusual about a fight in a short list headed "Special rules for this fight". Before the map is finished, read each one and ask: does it take a foe's turn away, take a foe off the board, or end the fight early? If yes, cut it down to the limits above or count it in the sums.
+- **Say where story items end up.** For anything the party must come away with (a shard, a letter, a key), say where it is found, who holds it, where it goes when the mission ends and what the save should say.
 
 ## 5. How hard: the targets and the rank
 
@@ -222,6 +237,12 @@ There is no simulation. A map is checked in two ways:
 1. **The sums:** every must-do fight lands close to its anchor size (section 6, step 5) for each playable level, for 3 and 4 heroes, on all three settings, and the rank in the Combat difficulty section matches.
 2. **Play tests:** AI play tests (and Joe's tests at the table) show whether the setting feels right: heroes down and losses as in section 5. If several play tests disagree with the sums in the same direction, change the anchor for every map, not just that map.
 
+**Reading a play test.** For each must-do fight, write down how many rounds it lasted, how much damage the heroes took and how many foes left without being beaten. A must-do fight that is over in 2 rounds, or costs the heroes less than about a tenth of their hit points, was too easy whatever the sums say. Before touching any number, look for the rule that took turns away (the list in section 4): a foe that never reached a hero, a leader who hid, foes who fled or stood aside, a wave that never came. Fix the rule first and test again. Change the anchors only when a fight that was played as written still misses.
+
+**One change at a time.** Between two play tests of the same map, change either the rating or the design, never both, or the result cannot be read. Test a map at the setting it will mostly be played at: a map tested only on Hard says nothing yet about Normal.
+
+**What has been tested so far.** The Library of Lost Things: Hard only, at level 3. Ashes at Thornwick Mill: Normal at level 1, at ratings of 900 and 1150. The level 1 anchors are an extrapolation, and nothing below Hard has been tested at level 3.
+
 Each map file says which version of the method it was built on (see the mission pool's Built on column).
 
 ## 10. Checklist
@@ -230,6 +251,12 @@ Each map file says which version of the method it was built on (see the mission 
 - Every must-do fight equals its anchor size for each playable level (Act 2: levels 3, 4 and 5), big changes first, then hit points and damage.
 - Every opponent has numbers at the heroes' level, a range, a Move, its abilities with any save difficulty, and a Nature line.
 - Every fight has where and when, token squares in order, and a full table for 1 to 4 heroes on all three settings (3 and 4 balanced, 1 and 2 a rough guide).
-- Reinforcements give a round, a warning and an entry point; summons give a timetable.
+- Reinforcements give a round, a warning and an entry point; summons give a timetable. No row rated below 1400 has either.
+- Every foe can reach and attack a hero in round 1, and none hides or waits after round 1.
+- No Nature line makes a foe leave because of how its side is doing; the fight ends only when no foe is left.
+- The story can remove at most one plain foe, once. Nothing freezes foes or ends the fight early.
+- Every hazard and special ability gives its squares, damage, timing and when it is used; every fight's special rules are in one list and each has been checked against the three questions in section 4.
+- Each must-do fight at levels 1 and 2 has at least one foe that can take two hits.
+- Every story item says where it ends up and what the save records.
 - Every square named exists on its tile; the clock, exits and loot are set.
 - No em dashes in any player-facing text; plain words a child can follow.
