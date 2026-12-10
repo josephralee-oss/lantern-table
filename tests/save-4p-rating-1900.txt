@@ -1,0 +1,77 @@
+LANTERN TABLE SAVE
+Kit 10, DM file version 10.20
+Difficulty: Hard
+Group: Mixed ages
+Next campaign step: 2.1 | Week: 4
+Missions played: 1. The Dragon's Tax Bill (dragons-tax-bill): win | 2. The Wizard's Lost Familiar (wizards-lost-familiar): win | 3. The Toad in Brambleford Well (brambleford-well): win
+Shards home: 1 | Lantern held: no | Half clue: none
+Raids done: 0
+Party rating: 1900 | Starting rating: 1450 (Hard)
+Last map scores: none yet
+Lantern Tavern introduced: yes
+Level-up still to apply: yes, to level 3
+
+HILDA STONEBROW (Dwarf Fighter), level 2
+HP 19/20 | AC 18 | Move 5 | Carry limit 14 | Gold 30 | Fate 2
+Loadout: Hammer and shield
+Picks: Kit: card 30 Potion of fire breath (used up). Choice 2: Skilled (Perception, Survival). Choice 3: Tinker. Level 2: Shield wall.
+Traits: Dwarf (sees in the dark, tough against poison). Skilled. Always on. Plus 2 to Perception and Survival.
+Abilities: Second Wind. Once a mission, bonus action: heal 1d10 plus your level. Say: Lantern, Second Wind. | Tinker. Outside a fight, ten minutes. Say: Lantern, Tinker, and what you fix or rig. | Action Surge. Once a mission, on your turn. Say: Lantern, Action Surge. | Shield wall. Once a fight, reaction, friend next to you attacked. I'll ask.
+Spell slots: none
+Equipped: 6 Warhammer (main hand), 7 Shield (off hand), 8 Chain mail (armour)
+Carried: 9 Handaxe, 9 Handaxe, 22 Flask of oil, 14 Healing potion, 40 Wand of magic missiles
+Blank cards: 40 "Wand of magic missiles. Magic. Your action: spend a charge to fire three darts, 1d4 plus 1 each, never miss. Three charges, all back each mission." Value 50. (2 charges left this mission; card notes "2 charges left") | Upgrades: none | Spell cards: none
+Story items: Silas's note (green ink confession)
+Lasting injuries and curses: none
+
+PIP WILLOWMERE (Halfling Cleric), level 2
+HP 12/17 | AC 17 | Move 5 | Carry limit 12 | Gold 34 | Fate 2
+Loadout: none (fixed cards)
+Picks: Kit: B, card 24 Smoke pellet and card 26 Potion of resistance. Choice 2: Healer. Choice 3: Scroll reader. Level 2: Extra slot.
+Traits: Halfling luck (roll a natural 1, roll again). Extra slot. Always on. One more spell slot a mission.
+Abilities: Healer. Your action, with a healer's kit, once per friend per mission. Say: Lantern, Healer on, and the friend. | Scroll reader. Your action, with a scroll card. Say: Lantern, read, and the scroll. | Channel Divinity. Once a mission, action. Say: Lantern, Turn Undead. Or: Lantern, Divine Spark on, and the target.
+Spell slots: 4 level 1 (1 used this mission; restored at the Tavern rest)
+Equipped: 10 Mace (main hand), 7 Shield (off hand), 11 Scale mail (armour), 12 Holy symbol (worn)
+Carried: 13 Healer's kit, 14 Healing potion, 14 Healing potion, 14 Healing potion, 24 Smoke pellet, 26 Potion of resistance, 36 Mending salve, 28 Potion of water breathing, 22 Flask of oil, 41 Unknown copper ring
+Blank cards: 41 "Unknown copper ring, warm to the touch" (unidentified, no value) | Upgrades: none
+Spell cards: S5 Sacred Flame, S6 Bless, S8 Cure Wounds, S9 Healing Word
+Story items: the thugs' orders ("Stop the collectors... C."), Sable's note ("Keep the cat from the roof till midnight."), Sable's pouch of catnip
+Lasting injuries and curses: none
+
+
+TAMSIN GREAVES (Human Ranger), level 2
+HP 20/20 | AC 14 | Move 6 | Carry limit 12 | Gold 22 | Fate 2
+Loadout: Bow
+Picks: Kit: 1 Masterwork longbow (plus 1 to hit on card 32). Choice 2: Keen senses. Choice 3: Swimmer and climber. Level 2: Steady aim.
+Traits: Natural explorer (never lost outdoors, can always find and follow a trail). Keen senses. Always on. Plus 2 to Perception. | Swimmer and climber. Always on. Swim and climb at full speed. | Archer's eye. Always on. Plus 2 to hit with bows and crossbows.
+Abilities: Favoured enemy. Twice a mission, Hunter's Mark with no slot. Say: Lantern, Hunter's Mark on, and the foe. | Steady aim. Bonus action, if you haven't moved. Say: Lantern, Steady aim.
+Spell slots: 2 level 1 (0 used; restored at the Tavern rest)
+Equipped: 32 Longbow (both hands, upgrade: plus 1 to hit), 3 Leather armour (armour)
+Carried: 1 Shortsword, 1 Shortsword, 14 Healing potion
+Blank cards: none | Upgrades: card 32, plus 1 to hit
+Spell cards: S18 Hunter's Mark, S46 Ensnaring Strike, S47 Goodberry
+Story items: none
+Lasting injuries and curses: none
+
+SERETH VAEL (Elf Wizard), level 2
+HP 12/12 | AC 13 | Move 6 | Carry limit 10 | Gold 18 | Fate 2
+Loadout: none (fixed cards)
+Picks: Kit: 1 Fine robes (plus 1 armour on card 16). Choice 2: Alert. Choice 3: Item lore. Level 2: Arcane recovery.
+Traits: Elf (sees in the dark). Alert. Always on. Plus 2 to initiative. | Item lore. Always on. Use 4 magic items at once, not 3. | Scholar. Always on. Arcana plus 7.
+Abilities: Arcane recovery. Once a mission, outside a fight. Say: Lantern, Arcane recovery.
+Spell slots: 3 level 1 (0 used; restored at the Tavern rest)
+Equipped: 15 Wand (main hand), 2 Dagger (off hand), 16 Robes (worn, upgrade: plus 1 armour)
+Carried: 14 Healing potion
+Blank cards: none | Upgrades: card 16, plus 1 armour
+Spell cards: S1 Fire Bolt, S11 Magic Missile, S13 Sleep, S12 Shield, S10 Mage Armor
+Story items: none
+Lasting injuries and curses: none
+
+Retired heroes: none
+Lost cards: none
+Companions and friends: Tobias Snitterby (honest junior clerk, ally), Farmer Pennick and his horse Dumpling (friends), Scorchmaw the dragon (friend), the Assessor (grateful), Ambrose Fennick the wizard (grateful friend), Mister Whiskerton the cat, Tam Hollis the well-keeper and his mother Nan Hollis (grateful), the giant toad at the Brambleford mill pond (friend), Father Gilly of Brambleford (grateful), the Brambleford miller (friend)
+Opponents met: Master Corvin Snitterby (arrested), hired thugs Bram and Nobby (arrested), Sable the sacked apprentice (surrendered, handed to the watch), the giant toad of Brambleford cistern (calmed, now a friend), three cistern toads (beaten)
+Acolyte sightings: a hooded figure watching Brambleford well, gone without footprints when looked for (week 3)
+Darkness clues found: Scorchmaw says his fire burns cooler every winter, and the nights on the peak are longer than he remembers | Fennick says his star charts are wrong: the nights are longer than the stars say they should be | Father Gilly says the nights are colder every week, as if the dark itself were creeping in; the giant toad came up from the cold
+Blank card numbers used: 40, 41
+Retired tips: Ask anything, Move first, Repeat, Roll for me, Fate tokens, Status, List all choices, Abilities, Spells, Items, Help, Inventory, Where is everyone, Corrections
