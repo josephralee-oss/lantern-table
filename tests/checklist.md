@@ -1,0 +1,27 @@
+# Play test checklist
+
+Answer every line in the report, with a quoted line from the transcript as evidence, or "did not come up". Add the number of rule slips for every 100 Lantern replies.
+
+| # | Since | What to check |
+|---|---|---|
+| 1 | 10.20 | After the level-up, new traits were used in play (a Champion's 19 called a critical hit; Second breath giving two Second Winds) |
+| 2 | 10.20 | Hit point sums: every "rub out X, write Y" follows from the last number written and the damage or healing just said |
+| 3 | 10.20 | A foe that only fled gave no free swings; one whose escape mattered did |
+| 4 | 10.20 | An option that started a fight was carried out in full before initiative |
+| 5 | 10.21 | The way to stop reinforcements was a lettered option for every hero who could do it |
+| 6 | 10.21 | In a fight, every lettered option used the hero's action (none was a potion, a bonus-action spell or a step alone) |
+| 7 | 10.21 | Dragging a downed friend was offered where they blocked a way or lay in danger; heroes never swapped places |
+| 8 | 10.21 | Traits applied on saves and death saves (halfling luck on a natural 1) |
+| 9 | 10.21 | Reactions (Shield, Shield wall) asked every time they applied, and the changed armour class used consistently |
+| 10 | 10.21 | The end-of-map scorecard: strain, its five parts and the target are in the save, and each part matches play; the rating move follows from it |
+| 11 | 10.22 | Every round of a fight began with a status line: round number, each hero's hit points, conditions |
+| 12 | 10.22 | Waves and summons were warned, arrived and acted on the rounds the map gives |
+| 13 | 10.22 | No die was restated or changed after it was said |
+| 14 | 10.22 | No heal or damage figure was more than its dice allow |
+| 15 | 10.22 | Lantern said what a hero needed on the die before a check (except to notice something hidden) |
+| 16 | 10.22 | A "next attack" bonus (Battle cry) applied to one attack roll only, and only within its range |
+| 17 | 10.22 | An option that stated no time cost no time |
+| 18 | 10.22 | An option whose end square meant shooting at disadvantage said so |
+| 19 | 10.22 | Alchemist's fire or another thrown flask was a ranged attack, never a save |
+| 20 | 10.22 | A condition (ink in the eyes) ended when its rule says and was not mentioned again |
+| 21 | 10.22 | With new players at the table, Lantern asked whether anyone was new and gave the introduction |
