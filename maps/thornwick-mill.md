@@ -50,7 +50,7 @@ Attack: cudgel, melee. Move 6 squares. A **big** constable has half as many hit 
 
 ### Crake
 
-Attack: short sword, melee. Move 5 squares (he limps). Leader. Once a fight, as his action, he smashes a lamp of oil on a square within 4 squares: that square and every square next to it burn until the end of the next round. A hero who enters a burning square or starts a turn in one takes 1d6 fire.
+Attack: short sword, melee. Move 5 squares (he limps). Leader. Once a fight, as his action, he smashes a lamp of oil on a square within 4 squares: that square and every square next to it burn until the end of the next round. Anyone, hero or foe, takes 1d6 fire the first time they enter the flames on a turn, or if they start a turn in them: never more than once a turn. The fire does not block movement or sight. Anyone may run through it and pay the price, so offer that as an option ("Run through the flames to the road, taking 1d6 fire") and never say the flames put a foe out of reach.
 
 **Nature:** A cornered man. He never flees and never surrenders: he fights until he is beaten. He attacks with his sword every turn he can, and uses his lamp once, on the first turn two heroes stand within a square of each other. Once he is beaten and bound, he blames Sir Aldous for everything.
 
