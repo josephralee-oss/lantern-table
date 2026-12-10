@@ -28,3 +28,4 @@ Answer every line in the report, with a quoted line from the transcript as evide
 | 22 | 10.24 | No foe fled before the end of round 2, and only a foe at a quarter of its hit points or less fled |
 | 23 | 10.24 | The two strongest foes in each fight never fled, and no more than half the starting foes fled |
 | 24 | 10.24 | Every check and saving throw had its number needed worked out before the roll, and no effect that allows a save landed without one |
+| 25 | 10.25 | "Lantern, defaults" (or a request to choose the picks) gave option A of every pick with its instructions, and no hero was left without a pick |

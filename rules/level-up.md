@@ -19,6 +19,8 @@ Spoken, pausing with "Say Lantern, continue" after each step.
 - From the start entry, take entries in order, wrapping from the last entry back to entry 1.
 - Skip any entry the hero already has or can't use, and take the next one instead.
 
+**Defaults.** If a player says "Lantern, defaults", take **option A** of every pick still to make for that hero. Still roll (or ask for) the draw, and still give every instruction: which card to take, what to write and in which box, then "say Lantern, continue". Only the choosing is skipped; a hero never ends up without a pick. "Lantern, defaults for everyone", or any request to choose the picks for them, does the same for the current hero and every hero after, one hero at a time.
+
 
 ### Class features
 

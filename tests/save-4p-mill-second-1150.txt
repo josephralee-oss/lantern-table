@@ -1,0 +1,86 @@
+LANTERN TABLE SAVE
+Kit: 10 | DM file: version 10.25
+Difficulty: Normal
+Group: Grown-ups
+Next campaign step: 1.2 | Week: 2
+Missions played:
+  1. (1.1) The Dragon's Tax Bill - maps/dragons-tax-bill.md - WIN
+Shards home: 0 | Lantern held: yes (at the Lantern Tavern) | Half clue: none
+Raids done: 0
+Party rating: 1150 | Starting rating: 900
+Last map scores: none
+Lantern Tavern introduced: yes
+Level-up still to apply: no
+
+HEROES
+
+Hilda Stonebrow (Dwarf Fighter) - level 1
+  HP 12 / max 12 | AC 18 | Move 5 | Carry limit 13
+  Gold 55 | Fate tokens 3
+  Loadout: Hammer and shield
+  Picks: kit - A (card 24 Smoke pellet and 15 gold); Choice 2 - Skilled; Choice 3 - Tinker
+  Traits: Dwarf - sees in the dark, shrugs off poison
+          Skilled. Always on. Plus 2 to Perception and Survival.
+  Abilities: Second Wind. Once a mission, bonus action: heal 1d10 plus your level. Say: Lantern, Second Wind.
+             Tinker. Outside a fight, ten minutes. Say: Lantern, Tinker, and what you fix or rig.
+  Spell slots: none
+  Equipment: 6 Warhammer (main hand); 7 Shield (off hand); 8 Chain mail (armour); 9 Handaxe x2 (carried); 24 Smoke pellet (carried); 36 Mending salve (carried)
+  Blank cards: none | Spell cards: none
+  Story items: the Assessor's map
+  Lasting injuries and curses: none
+
+Pip Willowmere (Halfling Cleric) - level 1
+  HP 10 / max 10 | AC 17 | Move 5 | Carry limit 11
+  Gold 63 | Fate tokens 3
+  Loadout: fixed (no choice)
+  Picks: kit - A (card 14 Healing potion and 15 gold); Choice 2 - Healer; Choice 3 - Linguist
+  Traits: Halfling luck - roll a natural 1? Roll again.
+  Abilities: Healer. Your action, with a healer's kit, once per friend per mission. Say: Lantern, Healer on, and the friend.
+             Linguist. When you find old writing or hear a strange language. Say: Lantern, Linguist.
+  Spell slots: 2 level 1
+  Equipment: 10 Mace (main hand); 7 Shield (off hand); 11 Scale mail (armour); 12 Holy symbol (worn); 13 Healer's kit (carried); 14 Healing potion x2 (carried)
+  Blank cards: none
+  Spell cards: S5 Sacred Flame, S6 Bless, S8 Cure Wounds, S9 Healing Word
+  Story items: Silas's note
+  Lasting injuries and curses: none
+
+Tamsin Greaves (Human Ranger) - level 1
+  HP 15 / max 15 | AC 15 | Move 6 | Carry limit 11
+  Gold 40 | Fate tokens 3
+  Loadout: Bow
+  Picks: kit - D (Studded leather, blank card 40, replaces card 3); Choice 2 - Tough; Choice 3 - Alchemist's nose
+  Traits: Natural explorer - never lost outdoors, always finds and follows a trail.
+          Tough. Always on. Plus 3 max hit points, plus 1 each level.
+  Abilities: Favoured enemy. Twice a mission, Hunter's Mark with no slot. Say: Lantern, Hunter's Mark on, and the foe.
+             Alchemist's nose. Any potion or strange liquid. Say: Lantern, Alchemist's nose.
+  Spell slots: 2 level 1
+  Equipment: 32 Longbow (both hands); 40 Studded leather (armour); 1 Shortsword x2 (carried); 22 Flask of oil (carried)
+  Blank cards: 40 - "Studded leather. Armour. Armour class 12 plus dexterity." Value 25.
+  Spell cards: S18 Hunter's Mark, S46 Ensnaring Strike
+  Story items: none
+  Lasting injuries and curses: none
+
+Sereth Vael (Elf Wizard) - level 1
+  HP 10 / max 10 | AC 12 | Move 6 | Carry limit 9
+  Gold 46 | Fate tokens 3
+  Loadout: fixed (no choice)
+  Picks: kit - B (card 26 Potion of resistance and card 14 Healing potion); Choice 2 - Tough; Choice 3 - Tinker
+  Traits: Elf - sees in the dark.
+          Tough. Always on. Plus 3 max hit points, plus 1 each level.
+  Abilities: Tinker. Outside a fight, ten minutes. Say: Lantern, Tinker, and what you fix or rig.
+  Spell slots: 2 level 1
+  Equipment: 15 Wand (main hand); 2 Dagger (off hand); 16 Robes (worn); armour space empty;
+             carried: 26 Potion of resistance x2, 14 Healing potion, 22 Flask of oil
+  Blank cards: none
+  Spell cards: S1 Fire Bolt, S10 Mage Armor, S11 Magic Missile, S12 Shield, S13 Sleep
+  Story items: none
+  Lasting injuries and curses: none
+
+Retired heroes: none
+Lost cards: none
+Companions and friends: Scorchmaw the dragon (owes the party a favour); Pim, the junior clerk; Farmer Pennick
+Opponents met: Master Corvin Snitterby (arrested for forging the dragon's tax bill); his two hired thugs (caught)
+Acolyte sightings: none
+Darkness clues: Scorchmaw says his fire burns cooler every winter, and the nights on the peak are longer than he remembers
+Blank card numbers used: 40
+Retired tips: 1 Move first, 2 Ask anything, 3 Repeat, 5 Fate tokens, 6 Status, 7 All choices, 8 Abilities, 9 Spells, 11 Help, 12 Inventory, 13 Where is everyone, 14 Corrections
