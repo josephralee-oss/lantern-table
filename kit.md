@@ -114,6 +114,42 @@ Dropped cards
 Cards never go on the map. When a card is dropped or thrown, a Dropped marker goes on the square where it lands, and the card turns sideways beside your character card. Pick it up from that square and it turns back. If a friend picks it up, pass the card over.
 Spell cards
 Every spell is a numbered spell card with an S. They sit beside your character card, never count as carried, and can’t be dropped or stolen. Cantrips are free; other spells use a spell slot.
+What each spell card says
+The spell modifier is your casting ability modifier: wisdom for Pip and Tamsin, intelligence for Sereth, charisma for Corin (at level 1: Pip +3, Sereth +3, Corin +3, Tamsin +2).
+S1 Fire Bolt. Cantrip · free · Action · 24 squares. Make a spell attack. On a hit: 1d10 fire. Loose things it hits catch light.
+S2 Guidance. Cantrip · free · Action · Touch · Concentration, 1 minute. Pick a skill. A willing friend adds 1d4 to checks with that skill while it lasts.
+S3 Mage Hand. Cantrip · free · Action · 6 squares · 1 minute. A ghostly hand lifts, opens, pushes or carries small things. It can't attack. Bonus action: move it up to 6 squares.
+S4 Minor Illusion. Cantrip · free · Action · 6 squares · 1 minute. Make a sound, or a still image up to one square in size. Anyone who studies it can try an Investigation check to see through it.
+S5 Sacred Flame. Cantrip · free · Action · 12 squares. One creature you can see makes a DEX save or takes 1d8 radiant. Cover doesn't help it.
+S6 Bless. Level 1 · slot · Action · 6 squares · Concentration, 1 minute. Up to 3 creatures add 1d4 to their attack rolls and saves.
+S7 Burning Hands. Level 1 · slot · Action · 3-square cone. Everything in the cone makes a DEX save: 3d6 fire, half on a success.
+S8 Cure Wounds. Level 1 · slot · Action · Touch. Heal a creature 2d8 + your spell modifier.
+S9 Healing Word. Level 1 · slot · Bonus action · 12 squares. A creature you can see heals 2d4 + your spell modifier.
+S10 Mage Armor. Level 1 · slot · Action · Touch · 8 hours. A willing creature wearing no armour has armour class 13 + DEX.
+S11 Magic Missile. Level 1 · slot · Action · 24 squares. Three glowing darts, each 1d4 + 1 force. They never miss. Aim them at one target or several.
+S12 Shield. Level 1 · slot · Reaction, when hit · Self. Plus 5 armour class until the start of your next turn, including against the attack that hit you.
+S13 Sleep. Level 1 · slot · Action · 18 squares · Concentration, 1 minute. Creatures within 1 square of a point make a WIS save or are incapacitated. At the end of their next turn they save again, or fall asleep.
+S14 Aid. Level 2 · slot · Action · 6 squares · 8 hours. Up to 3 creatures gain 5 hit points and 5 max hit points.
+S15 Misty Step. Level 2 · slot · Bonus action · Self. Teleport up to 6 squares to a space you can see.
+S16 Scorching Ray. Level 2 · slot · Action · 24 squares. Three rays of fire. Make a spell attack for each one: 2d6 fire on a hit.
+S17 Spiritual Weapon. Level 2 · slot · Bonus action · 12 squares · Concentration, 1 minute. A floating weapon strikes: spell attack, 1d8 + WIS force. Bonus action on later turns: move it 4 squares and attack again.
+S18 Hunter's Mark. Level 1 · slot · Bonus action · 18 squares · Concentration, 1 hour. Mark a foe. Your weapon hits on it do 1d6 more. If it drops, move the mark as a bonus action.
+S19 Vicious Mockery. Cantrip · free · Action · 12 squares. A cutting insult. The target makes a WIS save or takes 1d6 psychic and has disadvantage on its next attack.
+S40 Prayer of Healing. Level 2 · slot · 10 minutes · 6 squares. Outside a fight: up to 6 friends each heal 2d8 + your WIS modifier.
+S41 Spirit Guardians. Level 3 · slot · Action · Self, 3 squares · Concentration, 10 minutes. Foes within 3 squares of you move at half speed, and take 3d8 radiant when they start a turn there (WIS save for half).
+S42 Mass Healing Word. Level 3 · slot · Bonus action · 12 squares. Up to 6 friends you can see each heal 1d4 + your spell modifier.
+S43 Invisibility. Level 2 · slot · Action · Touch · Concentration, 1 hour. A friend you touch is invisible until they attack or cast a spell.
+S44 Fireball. Level 3 · slot · Action · 30 squares. Everything within 4 squares of a point makes a DEX save or takes 8d6 fire, half on a pass.
+S45 Fly. Level 3 · slot · Action · Touch · Concentration, 10 minutes. A friend you touch can fly 12 squares a turn.
+S46 Ensnaring Strike. Level 1 · slot · Bonus action · Self · Concentration, 1 minute. Your next weapon hit: the target makes a STR save or is held by thorny vines, taking 1d6 each turn.
+S47 Goodberry. Level 1 · slot · Action · Touch. Four magic berries that last a day. Bonus action: eat one, or feed it to a friend, to heal 1d4 + 1.
+S48 Dissonant Whispers. Level 1 · slot · Action · 12 squares. A creature makes a WIS save or takes 3d6 psychic and runs from you. Half damage and no running on a pass.
+S49 Charm Person. Level 1 · slot · Action · 6 squares. A humanoid makes a WIS save or treats you as a friend for an hour. It knows afterwards.
+S50 Faerie Fire. Level 1 · slot · Action · 12 squares · Concentration, 1 minute. Everything in a 4-square block makes a DEX save or glows. Attacks against it have advantage.
+S51 Hold Person. Level 2 · slot · Action · 12 squares · Concentration, 1 minute. A humanoid makes a WIS save or is paralysed. It saves again at the end of each of its turns.
+S52 Hypnotic Pattern. Level 3 · slot · Action · 24 squares · Concentration, 1 minute. Everything in a 6-square block makes a WIS save or stands dazed until it is hurt or shaken.
+S53 Pass without Trace. Level 2 · slot · Action · Self, 6 squares · Concentration, 1 hour. You and friends within 6 squares get plus 10 to Stealth and leave no tracks.
+S54 Revivify. Level 3 · slot · Action · Touch. A friend who is out cold gets up on 1 hit point. Their injuries stay.
 Blank cards
 Found weapons, magic items and anything unusual go on blank cards (40 and up; spells S20 to S39). Lantern tells you the number, exactly what to write and its value. Write in pencil. Some finds are unknown: write only what it looks like until it’s identified.
 Your character card

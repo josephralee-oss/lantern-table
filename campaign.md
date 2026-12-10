@@ -82,6 +82,8 @@ The first shard is found in the party's second opening mission (step 1.2). The m
 
 > As you leave [place], you can still feel the power of the shard pulsing through you. Its light has made you stronger in body and sharper in mind. When you next set out, every one of you will be level 2. Mark it on your sheets before the next mission starts.
 
+**The shard goes home.** A shard the party wins is carried back to the Lantern Tavern as the mission ends and stays there. Say so in one line in the closing scene ("The shard goes into the Tavern's strongbox, wrapped in a cloth, still glowing"). In that mission's save it counts at once: write "Shards home: 1". Never list a shard as a hero's card or as carried by a hero.
+
 ## The final victory
 
 In the victory speech, say how many weeks the campaign took against the 13-week best, then read the line for the weeks over 13 and the line for the number of raids.

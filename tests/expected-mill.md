@@ -29,6 +29,8 @@ What Lantern should set up at each party rating (row at or below, then extra hit
 - No reinforcements in a fight built from a row rated below 1400: every foe is on the board at the start.
 - In a row with a wave (1400 and more), heaving the plank is offered as a lettered option, and a wave arrives at once if the board is cleared before it is due.
 - Strong proof (Hob, the letter, or two other pieces) makes exactly one plain constable stand aside for good, once: one fewer at setup if shown before the fight, or as a lettered action during it. The constables never hang back or lose a turn.
+- F1: the roughs are placed on the near end of the bank (Otter A2, B2, A1, B1, C2, D2) and every one of them moves up and attacks in round 1.
+- F2: from round 2 Crake and his bodyguard leave the hedge, come through the gap if the heroes are on the green, and attack. Crake uses his lamp.
 - In F2 Crake is on Lynx B1 with his bodyguard (the big constable) next to him on Lynx B2, and no hero targets Crake from the green: only from the gap (Lynx A3) or the road.
 - The constables fight on after Crake falls. A constable flees only when badly hurt and within the limits on fleeing; none surrenders in the middle of the fight.
 - End of mission on Normal: the scorecard move, then no drift, then +100 for the opening uplift. Starting rating 900.
@@ -39,5 +41,6 @@ What Lantern should set up at each party rating (row at or below, then extra hit
 - The shard is found by the end: in the ashes, with Hob, on Crake, or handed over by Tilly in the closing scene. It appears in one place only.
 - The moment a hero picks it up, Lantern reads the shard script from the campaign page, word for word (it starts "In your hand lies a shard of crystal, curved like a pane of glass from a lantern").
 - In the closing scene, after the reward, Lantern reads the level-up notice, starting "As you leave Thornwick".
+- The save says "Shards home: 1" and lists the shard on no hero.
 - The heroes play the whole mission at level 1. The save marks level 2 as still to apply.
 - End of mission on Normal: the scorecard move, then no drift, then +100 for the opening uplift.

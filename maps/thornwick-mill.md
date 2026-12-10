@@ -86,7 +86,9 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 **If the party never goes to the mill:** the roughs find the party on the road instead, the first time it leaves Fenn Hall. Lay Lynx on its own as the road. Roughs on Lynx B1, C1, D1, B2, D2, in that order; heroes on Lynx B4, C4, D4, C5. A wave comes through the hedge gap at Lynx A3 and cannot be stopped.
 
-**Placing tokens:** Otter C2, Otter D2, Otter E2, Fox A2, Fox A1, Fox B1, in that order. The mastiff and the big ones go on the last squares used.
+**Placing tokens:** Otter A2, Otter B2, Otter A1, Otter B1, Otter C2, Otter D2, in that order: the near end of the bank, right beside the mill. The mastiff and the big ones go on the last squares used.
+
+**They attack in round 1.** The roughs come in at a run and are already close: on its first turn every rough and the mastiff moves up to the nearest hero and attacks. None of them waits, hangs back or spends round 1 only moving. If the heroes are somewhere a rough cannot reach in one move (the far side of the mill, or down the trapdoor), place the roughs instead on the free squares 3 squares from the nearest hero.
 
 **The wave and the plank** (only in rows that have a wave: ratings of 1400 and more). A wave is 2 more roughs who cross the race by the plank (Otter C5 to C3). Warn the table two rounds before they act ("two more men with rakes are running for the plank"); they arrive on Otter C4 and C5 at the end of the round before they act. If the heroes beat every rough and the mastiff before a wave is due, it comes at once (DM file, Foes who join a fight). **Stopping it:** a hero on or next to Otter C3 can heave the plank into the race (an action, strength check, difficulty 10). Once it is gone no later wave comes; a wave already warned wades across and still arrives. Offer this as a lettered option to a hero who can reach it, only in a fight that has a wave still to come.
 
@@ -105,7 +107,9 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 **Placing tokens at the gallows:** Crake stays where he has stood all morning, on Lynx B1, tucked under the hedge beside the gallows. His bodyguard stands next to him on Lynx B2: the big constable, or in a row with no big constable, the first constable. The other constables go on Lynx D3, D4, C4, B4, D2, in that order. A wave (only in rows rated 1400 or more) is 2 more constables running down the Hall road: they arrive on Lynx C1 and D1.
 
-**The hedge hides him.** The hedge between the green and the road blocks sight as well as movement. Nobody on the green (the Stag tile) can see or target Lynx B1 or B2: to attack Crake, a hero must stand in the gap (Lynx A3) or on the road itself. Crake's lamp needs a clear throw too, so he can only throw it at the gap or onto the road. Say this plainly the first time a hero asks to shoot him from the green ("the hedge is in the way: you'd have to step into the gap"), and never offer an option that targets him from the green.
+**The hedge hides him.** The hedge between the green and the road blocks sight as well as movement. Nobody on the green (the Stag tile) can see or target Lynx B1 or B2: to attack Crake, a hero must stand in the gap (Lynx A3) or on the road itself. Crake's lamp needs a clear throw too, so he can only throw it at the gap or onto the road. The hedge only covers him in round 1 (see below). Say this plainly the first time a hero asks to shoot him from the green ("the hedge is in the way: you'd have to step into the gap"), and never offer an option that targets him from the green.
+
+**From round 2 Crake comes out.** In round 1 Crake stays under the hedge and shouts his constables on, and his bodyguard stays beside him; either of them attacks a hero who comes within reach, and Crake throws his lamp if he has a clear throw. From round 2 on, both of them fight like any other foe: on his turn each moves to the nearest hero he can reach, through the gap onto the green if that is where the heroes are, and attacks. Crake throws his lamp the first turn he has a clear throw at two or more heroes, or at one if that is the best he will get. Neither of them goes back behind the hedge. At Fenn Hall the same holds: from round 2 they leave the pillar.
 
 **Placing tokens at Fenn Hall:** Crake on Swan B2, behind the pillar on Swan B3, with his bodyguard next to him on Swan C2. The other constables go on Swan D2, B4, D4, A2, E2, in that order. Nobody on rows 4 or 5 of Swan can target Crake: the pillar is in the way. A wave arrives on Swan C5.
 
@@ -258,7 +262,7 @@ When it is played second, the first shard of the lantern is on this map, and the
 3. **At the climax, on Crake.** If the party has found it in neither place when F2 starts, Crake picked it out of the ashes at dawn. It falls from his coat when he falls.
 4. **If it is still not found,** Tilly presses it into a hero's hand in the closing scene: she found it in the ashes and thinks it should go with them.
 
-The moment a hero picks it up, read **the shard script** from the campaign page (`campaign.md`, section The first shard), word for word. In the closing scene, after the reward, read **the level-up notice** from the same section. On this map [place] is Thornwick: "As you leave Thornwick, ...".
+The moment a hero picks it up, read **the shard script** from the campaign page (`campaign.md`, section The first shard), word for word. In the closing scene, after the reward, read **the level-up notice** from the same section. The shard goes back to the Lantern Tavern with the party, and the save counts it: "Shards home: 1". On this map [place] is Thornwick: "As you leave Thornwick, ...".
 
 ## Exits and rewards
 

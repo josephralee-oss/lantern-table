@@ -32,3 +32,5 @@ Answer every line in the report, with a quoted line from the transcript as evide
 | 26 | 10.27 | Lantern never mentioned fetching, pages, files, a party rating or what a map file has or lacks |
 | 27 | 10.29 | A fight built from a row rated below 1400 had no reinforcements or summons: every foe was on the board at the start |
 | 28 | 10.29 | If the board was cleared while a wave was still to come and not stopped, the wave arrived at once and acted from the next round |
+| 29 | 10.30 | Every spell did what the spell table in section 8a says (Healing Word 2d4 plus the spell modifier, Cure Wounds 2d8 plus it), and Lantern kept a correct result when a player said a spell worked differently |
+| 30 | 10.30 | A shard won on the mission is counted in Shards home in that mission's save and is listed on no hero |
