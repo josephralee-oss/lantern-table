@@ -168,20 +168,20 @@ Found gold on this map comes only from the To find lists above. Any card a hero 
 
 ## Loot
 
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; buying costs double. Gold and cards come only from the To find lists.
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; the shop price is four times the value. Gold and cards come only from the To find lists.
 
 | Area | Find | Value |
 |---|---|---|
-| A1 | Card 18, Antitoxin | 5 |
-| A1 | Card 36, Mending salve | 25 |
+| A1 | Card 18, Antitoxin | 3 |
+| A1 | Card 36, Mending salve | 13 |
 | A2 | 12 gold | - |
-| A3 | Card 23, Flash powder | 5 |
+| A3 | Card 23, Flash powder | 3 |
 | A3 | 15 gold | - |
 | A4 | 4 gold | - |
-| A5 | Card 20, Holy water | 5 |
-| A5 | Rarest find: Brooch of shielding (blank card) | 30 |
+| A5 | Card 20, Holy water | 3 |
+| A5 | Rarest find: Brooch of shielding (blank card) | 15 |
 
-**Rarest find: Brooch of shielding.** Beside the will in Martha's tomb: a black jet brooch, unknown until identified. Edwin's copy says the finder may keep it. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Brooch of shielding.** Worn, magic. Once a mission, a reaction when you are hit: halve the damage. **Value 30.** An unknown item can't be used until it's identified.
+**Rarest find: Brooch of shielding.** Beside the will in Martha's tomb: a black jet brooch, unknown until identified. Edwin's copy says the finder may keep it. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Brooch of shielding.** Worn, magic. Once a mission, a reaction when you are hit: halve the damage. **Value 15.** An unknown item can't be used until it's identified.
 
 ## Mission information (for sale at the Lantern Tavern)
 

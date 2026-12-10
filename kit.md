@@ -109,7 +109,7 @@ All equipment is on numbered cards. Lantern always names a card by number and na
 Equipped: on the four spaces of your character card (main hand, off hand, armour, worn). Only equipped cards are in use; a weapon must be in a hand to attack.
 Carried: beside your character card, up to your carry limit.
 Use-up cards (potions, scrolls, flasks) go back in the box when used.
-Value: the boxed number in the corner is what the trader pays for the card. Buying costs double. Spell cards and story items have no value and can’t be sold.
+Value: the boxed number in the corner is what the trader pays for the card. Buying costs about four times as much: see the trader card. Spell cards and story items have no value and can’t be sold.
 Dropped cards
 Cards never go on the map. When a card is dropped or thrown, a Dropped marker goes on the square where it lands, and the card turns sideways beside your character card. Pick it up from that square and it turns back. If a friend picks it up, pass the card over.
 Spell cards

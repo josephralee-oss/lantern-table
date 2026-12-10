@@ -156,18 +156,18 @@ Found gold on this map comes only from the To find lists above. Any card a hero 
 
 ## Loot
 
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; buying costs double. Gold and cards come only from the To find lists.
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; the shop price is four times the value. Gold and cards come only from the To find lists.
 
 | Area | Find | Value |
 |---|---|---|
-| A1 | Card 14, Healing potion | 10 |
+| A1 | Card 14, Healing potion | 5 |
 | A2 | 6 gold | - |
-| A4 | Card 19, Alchemist's fire | 5 |
-| A4 | Card 24, Smoke pellet | 3 |
-| A4 | Card 35, Scroll of Revival | 25 |
-| A3 | Rarest find: Wand of magic missiles (blank card) | 50 |
+| A4 | Card 19, Alchemist's fire | 3 |
+| A4 | Card 24, Smoke pellet | 2 |
+| A4 | Card 35, Scroll of Revival | 13 |
+| A3 | Rarest find: Wand of magic missiles (blank card) | 25 |
 
-**Rarest find: Wand of magic missiles.** Fennick's desk drawer: a short ash wand with three notches, unknown until identified. Fennick lets a hero keep it if the tower is saved. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Wand of magic missiles.** Main hand, magic. Three charges, back each mission. Action: one charge fires Magic Missile (3 darts, 1d4 + 1 each, never miss). **Value 50.** An unknown item can't be used until it's identified.
+**Rarest find: Wand of magic missiles.** Fennick's desk drawer: a short ash wand with three notches, unknown until identified. Fennick lets a hero keep it if the tower is saved. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Wand of magic missiles.** Main hand, magic. Three charges, back each mission. Action: one charge fires Magic Missile (3 darts, 1d4 + 1 each, never miss). **Value 25.** An unknown item can't be used until it's identified.
 
 ## Mission information (for sale at the Lantern Tavern)
 

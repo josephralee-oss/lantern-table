@@ -357,19 +357,19 @@ Found gold on this map comes only from the To find lists above. Any card a hero 
 
 ## Loot
 
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; buying costs double. Gold and cards come only from the To find lists.
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; the shop price is four times the value. Gold and cards come only from the To find lists.
 
 | Area | Find | Value |
 |---|---|---|
-| A2 | Card 31, Scroll: Invisibility | 10 |
-| A3 | Card 14, Healing potion | 10 |
+| A2 | Card 31, Scroll: Invisibility | 5 |
+| A3 | Card 14, Healing potion | 5 |
 | A3 | 4 gold | - |
-| A4 | Card 22, Flask of oil | 2 |
+| A4 | Card 22, Flask of oil | 1 |
 | A5 | 6 gold | - |
-| A5 | Card 36, Mending salve | 25 |
-| A5 | Rarest find: Boots of striding (blank card) | 30 |
+| A5 | Card 36, Mending salve | 13 |
+| A5 | Rarest find: Boots of striding (blank card) | 15 |
 
-**Rarest find: Boots of striding.** In a hatbox labelled Unclaimed: a pair of soft grey boots, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Boots of striding.** Worn, magic. Move 1 more square, and climbing or jumping costs no extra movement. **Value 30.** An unknown item can't be used until it's identified.
+**Rarest find: Boots of striding.** In a hatbox labelled Unclaimed: a pair of soft grey boots, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Boots of striding.** Worn, magic. Move 1 more square, and climbing or jumping costs no extra movement. **Value 15.** An unknown item can't be used until it's identified.
 
 ## Mission information (for sale at the Lantern Tavern)
 

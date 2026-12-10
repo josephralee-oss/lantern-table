@@ -177,17 +177,17 @@ Found gold on this map comes only from the To find lists above. Any card a hero 
 
 ## Loot
 
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; buying costs double. Gold and cards come only from the To find lists.
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; the shop price is four times the value. Gold and cards come only from the To find lists.
 
 | Area | Find | Value |
 |---|---|---|
-| A1 | Card 22, Flask of oil | 2 |
+| A1 | Card 22, Flask of oil | 1 |
 | A3 | 9 gold | - |
 | A3 | 3 gold | - |
-| A4 | Card 21, Caltrops | 2 |
-| A3 | Rarest find: Captain's compass (blank card) | 25 |
+| A4 | Card 21, Caltrops | 1 |
+| A3 | Rarest find: Captain's compass (blank card) | 13 |
 
-**Rarest find: Captain's compass.** In the pirates' treasure chest, under the buttons: a tiny brass compass, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Captain's compass.** Carried, magic. You never get lost. Once a mission, ask which way to the thing you seek, and get a true answer. **Value 25.** An unknown item can't be used until it's identified.
+**Rarest find: Captain's compass.** In the pirates' treasure chest, under the buttons: a tiny brass compass, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Captain's compass.** Carried, magic. You never get lost. Once a mission, ask which way to the thing you seek, and get a true answer. **Value 13.** An unknown item can't be used until it's identified.
 
 ## Mission information (for sale at the Lantern Tavern)
 

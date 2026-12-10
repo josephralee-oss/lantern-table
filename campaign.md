@@ -84,6 +84,77 @@ The first shard is found in the party's second opening mission (step 1.2). The m
 
 **The shard goes home.** A shard the party wins is carried back to the Lantern Tavern as the mission ends and stays there. Say so in one line in the closing scene ("The shard goes into the Tavern's strongbox, wrapped in a cloth, still glowing"). In that mission's save it counts at once: write "Shards home: 1". Never list a shard as a hero's card or as carried by a hero.
 
+## Kit finds
+
+Kit finds are lasting equipment the heroes find on missions, on top of gold and one-use cards. Lantern picks them **once, at the new game**, for every step of the campaign, and records them in the save (DM file, section 7a). The trader's specials are picked at the same time, from the same list.
+
+**How many, by the heroes' level on the mission** (the Level column of the campaign table):
+
+| Heroes' level | Kit finds on the mission | Picked from | Trader's specials before the mission |
+|---|---|---|---|
+| 1 | 2 | 2 plain | Fine |
+| 2 | 2 | 1 plain, 1 fine | Fine |
+| 3 | 3 | 2 fine, 1 rare | Rare |
+| 4 | 2 | 1 fine, 1 rare | Rare |
+| 5 or 6 | 2 | 1 rare, 1 great | Great, or one great and one rare |
+
+**Rules for picking.**
+
+- Pick only items a hero at the table can use (the Who column), and spread them: over each pair of missions, every hero should be able to use at least one find.
+- Never pick the same item twice in a campaign. The exceptions are plain kit, a masterwork weapon and a plus 1 weapon, which may be picked once for each hero, and a second time for a hero's second weapon.
+- Never pick a starting upgrade the hero already chose at the new game.
+- If a map names a find of its own (its rarest find), it takes the place of the first pick for that step.
+- Two specials for each Tavern visit (one on Easy), never an item among the finds and never the same two as the visit before.
+- Everything sells for the value shown: a quarter of its shop price, rounded up.
+
+**Plain kit**
+
+| Item | Who | What to write | Shop price | Value |
+|---|---|---|---|---|
+| Rapier | Brannoc | Main hand. 1d8 + DEX | 30 | 8 |
+| Light crossbow | Brannoc, Sereth, Tamsin, Corin | Two hands. 1d8 + DEX. Range 16 squares | 30 | 8 |
+| Longbow | Hilda | Two hands. 1d8 + DEX. Range 30 squares | 40 | 10 |
+| Greataxe | Hilda | Two hands. 1d12 + STR | 40 | 10 |
+| Studded leather | Brannoc, Tamsin, Corin | Armour. Armour class 12 + DEX | 50 | 13 |
+| Breastplate | Pip | Armour. Armour class 14 + DEX, max 2. No Stealth penalty | 80 | 20 |
+| Fine thieves' tools | Brannoc | Plus 2 to pick locks and disarm traps | 30 | 8 |
+| Spell scroll, level 1 | Sereth | A level 1 spell of your choosing for him: cast once, or copy | 20 | 5 |
+
+**Fine kit**
+
+| Item | Who | What to write | Shop price | Value |
+|---|---|---|---|---|
+| Masterwork weapon | Anyone | "Plus 1 to hit" on one weapon card the hero uses | 80 | 20 more than the plain weapon |
+| Fine robes | Sereth | "Plus 1 armour" on card 16 | 80 | 20 |
+| Focusing wand | Sereth | "Fire Bolt plus 1 damage" on card 15 | 60 | 15 |
+| Blessed holy symbol | Pip | "Sacred Flame plus 1 damage, range 18" on card 12 | 60 | 15 |
+| Fine lute | Corin | "Vicious Mockery plus 1 damage" on card 33 | 60 | 15 |
+| Barbed arrows | Tamsin | "Plus 1 damage" on card 32 | 60 | 15 |
+| Cloak of Elvenkind | Anyone | Worn, magic. Advantage on Stealth | 80 | 20 |
+| Bag of Holding | Anyone | Worn, magic. Carried cards kept in it do not count towards the carry limit | 80 | 20 |
+| Boots of striding | Anyone | Worn, magic. Move 1 more square | 80 | 20 |
+| Spell scroll, level 2 | Sereth | A level 2 spell of your choosing for him: cast once, or copy | 40 | 10 |
+
+**Rare kit**
+
+| Item | Who | What to write | Shop price | Value |
+|---|---|---|---|---|
+| Plus 1 weapon | Anyone | A weapon the hero uses, "plus 1 to hit and damage, magic" | 80 | 20 |
+| Plus 1 shield | Hilda, Pip | Shield, magic. 1 more armour class than a shield | 80 | 20 |
+| Ring of Protection | Anyone | Worn, magic. Plus 1 armour class and plus 1 to every save | 80 | 20 |
+| Plate armour | Hilda | Armour. Armour class 18 | 100 | 25 |
+| Wand of magic missiles | Sereth | Magic. Three charges, back each mission: Magic Missile without a slot | 100 | 25 |
+
+**Great kit**
+
+| Item | Who | What to write | Shop price | Value |
+|---|---|---|---|---|
+| Plus 1 armour | Brannoc, Tamsin, Corin (studded leather), Hilda (chain mail) | Armour, magic. 1 more armour class than the plain armour | 120 | 30 |
+| Gauntlets of Ogre Power | Hilda, Pip | Worn, magic. Strength 19 | 160 | 40 |
+| Headband of Intellect | Sereth | Worn, magic. Intelligence 19 | 160 | 40 |
+| Amulet of Health | Anyone | Worn, magic. Constitution 19 | 160 | 40 |
+| Spell focus plus 1 | Pip, Sereth, Tamsin, Corin | Worn, magic. Plus 1 to spell attacks and to the difficulty of the hero's spells | 120 | 30 |
+
 ## The final victory
 
 In the victory speech, say how many weeks the campaign took against the 13-week best, then read the line for the weeks over 13 and the line for the number of raids.
@@ -167,4 +238,5 @@ The save at the end of each mission carries everything the next chat needs:
 - Every mission played, in order, so none repeats and the loop starts from the oldest
 - Shards home, whether the lantern is held, and any half clue
 - Raids done (0 to 3)
+- The kit finds and trader's specials picked at the new game, step by step, with the ones already found
 - Heroes, levels, gold, cards and story items, as before

@@ -1,6 +1,6 @@
 # Ashes at Thornwick Mill
 
-Map file: `thornwick-mill` · Slot: Opening (step 1.1 or 1.2) · Level 1 only · Audience: Grown-up · Dark mystery, about 75 minutes · Map version 5 · Status: Ready · Built on map guide v5
+Map file: `thornwick-mill` · Slot: Opening (step 1.1 or 1.2) · Level 1 only · Audience: Grown-up · Dark mystery, about 75 minutes · DRAFT for Joe, 10 December 2026 · Built on map guide v7
 
 ## Synopsis
 
@@ -140,7 +140,7 @@ Proof never makes the constables hang back or miss a turn, and it never ends the
 
 When the save has a **party rating** and there are 3 or 4 heroes, build both fights from the party rating instead of the Easy, Normal and Hard columns (DM file section 9c). The rating played is the party rating.
 
-**Expected loot** (for the end-of-map scorecard, DM file section 9c): 20 gold for each hero, plus 57 for what there is to find (28 gold and one-use cards worth 29). That is 137 for 4 heroes and 117 for 3.
+**Expected loot** (for the end-of-map scorecard, DM file section 9c): 20 gold for each hero, plus 57 for what a typical party finds: two thirds of the 40 gold placed (27) and a third of the 88 shop price of the one-use cards (30). That is 137 for 4 heroes and 117 for 3. Kit finds are not counted.
 
 1. **Fetch the rating tables** for the number of heroes, once, when the mission starts, at exactly the address below. Each row is a complete fight, numbers already worked out, and the rows climb in small steps, so any rating lands almost exactly.
 
@@ -190,7 +190,7 @@ Half the village has come to see a hanging: a gallows on the road, the tinker in
 - Ned Sallow, the tinker: he slept in the mill barn for a dry night and ran when the fire started. Lamp oil? He sells it. That is all the evidence there is.
 - Tilly, the apprentice: she got out through a window, and swears she heard Hob calling after the roof fell in. Nobody believes her. She will come to the mill if asked.
 - The crowd: three people saw three different strangers on the mill lane, but one of them mentions a man with a limp. Crake limps.
-- The tinker's cart (Stag E5): card 22, Flask of oil, and card 21, Caltrops.
+- The tinker's cart (Stag E5): card 22, Flask of oil, card 21, Caltrops, and card 23, Flash powder. Under the seat, a tin with 6 gold: Ned's, and he tells the party to keep it if they save his neck.
 
 ### A2. The burned mill (Heron, Otter, Fox; Ground)
 
@@ -207,7 +207,7 @@ Blackened beams and ash still warm underfoot (Rubble tokens on Heron A3 and D2).
 
 - The door frame: the mill door was barred from the outside. The bar is still there, charred. (Proof.)
 - In the long grass of the meadow (Fox B2): three empty lamp-oil jars stamped with the Fenn Hall crest. (Proof.)
-- The miller's strongbox in the ashes: melted shut with 9 gold fused inside. A strength check (difficulty 13) prises it open.
+- The miller's strongbox in the ashes: melted shut with 15 gold fused inside and card 19, Alchemist's fire, which by some miracle did not go up. A strength check (difficulty 13) prises it open.
 
 ### A3. Under the mill (Mole, Toad; Cellar)
 
@@ -223,7 +223,8 @@ A low grain cellar and the stone race where the millwheel turns. Hob Thornwick i
 **To find** (offer these as search options, mixed with red herrings of your own):
 
 - Hob: he woke to the smell of lamp oil and saw Crake's face in the smoke. He will only speak to people he believes aren't the magistrate's men (Persuasion difficulty 13, or with Tilly beside them). He can walk, slowly, with help. Hob alive at the gallows is the strongest proof there is.
-- Behind a loose stone: Hob's savings, 6 gold, and card 14, Healing potion, which he badly needs himself.
+- Behind a loose stone: Hob's savings, 6 gold, card 14, Healing potion, which he badly needs himself, and card 18, Antitoxin.
+- On a peg behind the cellar steps, wrapped in oilcloth: **Kit find 2** (the second kit find for this step, from the save).
 
 ### A4. Fenn Hall (Swan, Owl; Ground)
 
@@ -278,21 +279,26 @@ Found gold on this map comes only from the To find lists and the rough's purse. 
 
 ## Loot
 
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; buying costs double. Gold and cards come only from the To find lists and the rough's purse.
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; the shop price is four times the value. Gold and cards come only from the To find lists and the rough's purse.
 
 | Area | Find | Value |
 |---|---|---|
-| A1 | Card 22, Flask of oil | 2 |
-| A1 | Card 21, Caltrops | 2 |
-| A2 | 9 gold | - |
+| A1 | Card 22, Flask of oil | 1 |
+| A1 | Card 21, Caltrops | 1 |
+| A1 | Card 23, Flash powder | 3 |
+| A1 | 6 gold | - |
+| A2 | 15 gold | - |
+| A2 | Card 19, Alchemist's fire | 3 |
 | A2 | 5 gold, the rough's purse (after F1) | - |
-| A3 | Card 14, Healing potion | 10 |
+| A3 | Card 14, Healing potion | 5 |
 | A3 | 6 gold | - |
-| A4 | Card 27, Potion of heroism | 15 |
+| A3 | Card 18, Antitoxin | 3 |
+| A3 | Kit find 2 (from the save) | - |
+| A4 | Card 27, Potion of heroism | 8 |
 | A4 | 8 gold | - |
-| A4 | Rarest find: Mirror of true faces (blank card) | 35 |
+| A4 | Kit find 1, the map's own rarest find: Mirror of true faces (blank card) | 18 |
 
-**Rarest find: Mirror of true faces.** Behind the magistrate's portrait in the study: a slim silver hand mirror, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver mirror"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Mirror of true faces.** Carried, magic. Once a mission, an action: look at someone in it to see their true face through any disguise or illusion, and whether they have just lied to you. **Value 35.** An unknown item can't be used until it's identified.
+**Rarest find: Mirror of true faces.** Behind the magistrate's portrait in the study: a slim silver hand mirror, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver mirror"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Mirror of true faces.** Carried, magic. Once a mission, an action: look at someone in it to see their true face through any disguise or illusion, and whether they have just lied to you. **Value 18.** An unknown item can't be used until it's identified.
 
 The Scroll of Revival that used to be in the medicine chest has been taken out: it was too much for a level 1 map.
 

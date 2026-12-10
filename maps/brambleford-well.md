@@ -201,19 +201,19 @@ Found gold on this map comes only from the To find lists above. Any card a hero 
 
 ## Loot
 
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; buying costs double. Gold and cards come only from the To find lists.
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; the shop price is four times the value. Gold and cards come only from the To find lists.
 
 | Area | Find | Value |
 |---|---|---|
 | A2 | 7 gold | - |
-| A3 | Card 14, Healing potion | 10 |
+| A3 | Card 14, Healing potion | 5 |
 | A3 | 5 gold | - |
-| A4 | Card 21, Caltrops | 2 |
-| A5 | Card 20, Holy water | 5 |
-| A5 | Card 36, Mending salve | 25 |
-| A2 | Rarest find: Ring of warmth (blank card) | 30 |
+| A4 | Card 21, Caltrops | 1 |
+| A5 | Card 20, Holy water | 3 |
+| A5 | Card 36, Mending salve | 13 |
+| A2 | Rarest find: Ring of warmth (blank card) | 15 |
 
-**Rarest find: Ring of warmth.** Among the coins Gulp coughs up: a copper ring, warm to the touch, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Ring of warmth.** Worn, magic. Cold never harms you. Once a mission, bonus action: a friend next to you gains 1d4 + 1 temporary hit points. **Value 30.** An unknown item can't be used until it's identified.
+**Rarest find: Ring of warmth.** Among the coins Gulp coughs up: a copper ring, warm to the touch, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Ring of warmth.** Worn, magic. Cold never harms you. Once a mission, bonus action: a friend next to you gains 1d4 + 1 temporary hit points. **Value 15.** An unknown item can't be used until it's identified.
 
 ## Mission information (for sale at the Lantern Tavern)
 

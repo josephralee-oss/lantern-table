@@ -170,18 +170,18 @@ Found gold on this map comes only from the To find lists above. Any card a hero 
 
 ## Loot
 
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; buying costs double. Gold and cards come only from the To find lists.
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; the shop price is four times the value. Gold and cards come only from the To find lists.
 
 | Area | Find | Value |
 |---|---|---|
-| A1 | Card 23, Flash powder | 5 |
+| A1 | Card 23, Flash powder | 3 |
 | A2 | 6 gold | - |
-| A3 | Card 20, Holy water | 5 |
-| A4 | Card 28, Potion of water breathing | 6 |
+| A3 | Card 20, Holy water | 3 |
+| A4 | Card 28, Potion of water breathing | 3 |
 | A5 | 4 gold | - |
-| A2 | Rarest find: Silver cake knife (blank card) | 30 |
+| A2 | Rarest find: Silver cake knife (blank card) | 15 |
 
-**Rarest find: Silver cake knife.** Crumbwell's locked counter drawer: a silver cake knife, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Silver cake knife.** Main or off hand, magic. A dagger: 1d4 + DEX, plus 1 to hit and damage, throw 4 squares. Glows near a curse. **Value 30.** An unknown item can't be used until it's identified.
+**Rarest find: Silver cake knife.** Crumbwell's locked counter drawer: a silver cake knife, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Silver cake knife.** Main or off hand, magic. A dagger: 1d4 + DEX, plus 1 to hit and damage, throw 4 squares. Glows near a curse. **Value 15.** An unknown item can't be used until it's identified.
 
 ## Mission information (for sale at the Lantern Tavern)
 

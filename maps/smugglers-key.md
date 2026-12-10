@@ -151,17 +151,17 @@ Found gold on this map comes only from the To find lists above. Any card a hero 
 
 ## Loot
 
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; buying costs double. Gold and cards come only from the To find lists.
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; the shop price is four times the value. Gold and cards come only from the To find lists.
 
 | Area | Find | Value |
 |---|---|---|
-| A1 | Card 22, Flask of oil | 2 |
+| A1 | Card 22, Flask of oil | 1 |
 | A2 | 5 gold | - |
-| A3 | Card 24, Smoke pellet | 3 |
-| A4 | Card 35, Scroll of Revival | 25 |
-| A4 | Rarest find: Bag of Holding (blank card) | 40 |
+| A3 | Card 24, Smoke pellet | 2 |
+| A4 | Card 35, Scroll of Revival | 13 |
+| A4 | Rarest find: Bag of Holding (blank card) | 20 |
 
-**Rarest find: Bag of Holding.** In the strongbox, beside the silver: a soft leather bag that seems empty, unknown until identified. The will leaves it to the heroes. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Bag of Holding.** Carried, magic. Counts as one carried card; up to 6 more cards tucked under it don't count. **Value 40.** An unknown item can't be used until it's identified.
+**Rarest find: Bag of Holding.** In the strongbox, beside the silver: a soft leather bag that seems empty, unknown until identified. The will leaves it to the heroes. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Bag of Holding.** Carried, magic. Counts as one carried card; up to 6 more cards tucked under it don't count. **Value 20.** An unknown item can't be used until it's identified.
 
 ## Mission information (for sale at the Lantern Tavern)
 

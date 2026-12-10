@@ -176,17 +176,17 @@ Found gold on this map comes only from the To find lists above. Any card a hero 
 
 ## Loot
 
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; buying costs double. Gold and cards come only from the To find lists.
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; the shop price is four times the value. Gold and cards come only from the To find lists.
 
 | Area | Find | Value |
 |---|---|---|
 | A1 | 7 gold | - |
-| A2 | Card 23, Flash powder | 5 |
-| A3 | Card 21, Caltrops | 2 |
-| A5 | Card 14, Healing potion | 10 |
-| A4 | Rarest find: Cloak of Elvenkind (blank card) | 40 |
+| A2 | Card 23, Flash powder | 3 |
+| A3 | Card 21, Caltrops | 1 |
+| A5 | Card 14, Healing potion | 5 |
+| A4 | Rarest find: Cloak of Elvenkind (blank card) | 20 |
 
-**Rarest find: Cloak of Elvenkind.** Behind the throne: Queen Nettlequick's grey cloak, unknown until identified. She'll trade it for a good memory, or it can be taken if she flees. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Cloak of Elvenkind.** Worn, magic. Advantage on Stealth, and foes have disadvantage to spot you. **Value 40.** An unknown item can't be used until it's identified.
+**Rarest find: Cloak of Elvenkind.** Behind the throne: Queen Nettlequick's grey cloak, unknown until identified. She'll trade it for a good memory, or it can be taken if she flees. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Cloak of Elvenkind.** Worn, magic. Advantage on Stealth, and foes have disadvantage to spot you. **Value 20.** An unknown item can't be used until it's identified.
 
 ## Mission information (for sale at the Lantern Tavern)
 
