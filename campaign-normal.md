@@ -15,9 +15,8 @@ On Normal the Lantern Tavern offers a choice at every step, shown in the Mission
 | 2.5 | Get shard 3: choose from 3 get missions | Shard 3, full gold; go to 2.6 | Shard 3, half gold; go to 2.6 | No gold; go to 2.5 (new map) | 5 |  |
 | 2.6 | Locate shard 4: choose from 2 locate missions or a raid | Location, full gold; go to 2.7 | Half the clue, half gold; go to 2.6 (new map) | No gold; go to 2.6 (new map) | 5 |  |
 | 2.7 | Get shard 4: choose from 3 get missions | Shard 4, full gold; go to 2.8 | Shard 4, half gold; go to 2.8 | No gold; go to 2.7 (new map) | 6 |  |
-| 2.8 | Chase: the lantern is stolen | Lantern back, full gold; go to 3.1 | Half gold; go to 2.10 | No gold; go to 2.9 | 6 | Never repeated |
-| 2.9 | Locate the lantern: choose from 3 locate missions | Location, full gold; go to 2.10 | Half the clue, half gold; go to 2.9 (new map) | No gold; go to 2.9 (new map) | 6 | Only after losing 2.8 |
-| 2.10 | Get the lantern: choose from 3 get missions | Lantern back, full gold; go to 3.1 | Lantern back, half gold; go to 3.1 | No gold; go to 2.10 (new map) | 6 |  |
+| 2.8 | Chase: the lantern is stolen | Lantern back, full gold; go to 3.1 | Lantern back, half gold; go to 3.1 | No gold; go to 2.9 | 6 | Never repeated |
+| 2.9 | Get the lantern: choose from 3 get missions (after the chase) | Lantern back, full gold; go to 3.1 | Lantern back, half gold; go to 3.1 | No gold; go to 2.9 (new map) | 6 | Only after losing 2.8 |
 | 3.1 | Final mission 1 | Full gold and an item; go to 3.2 | Half gold; go to 3.2 | Lose half your gold; go to 3.1 again. A second loss is defeat | 6 | Campsite with a passing trader |
 | 3.2 | Final mission 2 | Full gold and an item; go to 3.3 | Half gold; go to 3.3 | Lose half your gold; go to 3.2 again. A second loss is defeat | 6 | Campsite with a passing trader |
 | 3.3 | Final mission 3: rebuild the lantern | Victory, full gold | Victory, half gold | Lose half your gold; go to 3.3 again. A second loss is defeat | 6 |  |
