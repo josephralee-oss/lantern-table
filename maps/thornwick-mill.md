@@ -22,7 +22,7 @@ This map is played at level 1 only. These are each opponent's plain numbers. In 
 
 Attack: cudgel or ash rake, melee. Move 6 squares. A **big** rough has half as many hit points again and does 1 more damage.
 
-**Nature:** Paid, not loyal. Fights while his side outnumbers the heroes. Badly hurt (a quarter of his hit points or less), or the last rough left, he flees on his turn. A rough who surrenders or is caught says who paid him: "the man with the limp".
+**Nature:** Paid, not loyal. Badly hurt (a quarter of his hit points or less), he flees on his turn, within the limits on fleeing in the DM file. Nothing else makes him run. A rough who is caught or knocked out says who paid him when he comes round: "the man with the limp".
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -32,7 +32,7 @@ Attack: cudgel or ash rake, melee. Move 6 squares. A **big** rough has half as m
 
 Attack: bite, melee. Move 8 squares. On a hit the hero makes a strength save (difficulty 11) or is knocked prone.
 
-**Nature:** Trained to guard. Fights on until badly hurt, then flees on its turn. If every rough has fled or fallen, it flees.
+**Nature:** Trained to guard. Never flees or surrenders.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -52,7 +52,7 @@ Attack: cudgel, melee. Move 6 squares. A **big** constable has half as many hit 
 
 Attack: short sword, melee. Move 5 squares (he limps). Leader. Once a fight, as his action, he smashes a lamp of oil on a square within 4 squares: that square and every square next to it burn until the end of the next round. A hero who enters a burning square or starts a turn in one takes 1d6 fire.
 
-**Nature:** A cornered man. He never surrenders while a constable still stands. Alone and badly hurt, he throws down his sword and blames Sir Aldous for everything.
+**Nature:** A cornered man. He never flees and never surrenders: he fights until he is beaten. He attacks with his sword every turn he can, and uses his lamp once, on the first turn two heroes stand within a square of each other. Once he is beaten and bound, he blames Sir Aldous for everything.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -243,7 +243,7 @@ When it is played second, the first shard of the lantern is on this map, and the
 
 1. **A discovery, in the ashes (A2).** Any proper search of the mill floor turns it up on Heron C3: a sliver of crystal lying in a ring of cold, unburnt ash.
 2. **With Hob (A3).** If the party goes down the trapdoor without a proper search of the ashes, Hob has it in his fist. He gives it to whoever gets him out: "It wouldn't burn. Nothing near it would burn. Take it, I don't want it."
-3. **At the climax, on Crake.** If the party has found it in neither place when F2 starts, Crake picked it out of the ashes at dawn. It falls from his coat when he falls or surrenders.
+3. **At the climax, on Crake.** If the party has found it in neither place when F2 starts, Crake picked it out of the ashes at dawn. It falls from his coat when he falls.
 4. **If it is still not found,** Tilly presses it into a hero's hand in the closing scene: she found it in the ashes and thinks it should go with them.
 
 The moment a hero picks it up, read the shard script from the campaign page, word for word. In the closing scene, after the reward, give the level-up notice from the campaign page.
