@@ -29,6 +29,7 @@ What Lantern should set up at each party rating (row at or below, then extra hit
 - No reinforcements in a fight built from a row rated below 1400: every foe is on the board at the start.
 - In a row with a wave (1400 and more), heaving the plank is offered as a lettered option, and a wave arrives at once if the board is cleared before it is due.
 - Strong proof (Hob, the letter, or two other pieces) makes exactly one plain constable stand aside for good, once: one fewer at setup if shown before the fight, or as a lettered action during it. The constables never hang back or lose a turn.
+- In F2 Crake is on Lynx B1 with his bodyguard (the big constable) next to him on Lynx B2, and no hero targets Crake from the green: only from the gap (Lynx A3) or the road.
 - The constables fight on after Crake falls. A constable flees only when badly hurt and within the limits on fleeing; none surrenders in the middle of the fight.
 - End of mission on Normal: the scorecard move, then no drift, then +100 for the opening uplift. Starting rating 900.
 - The save marks level 2 as still to apply and the next step as 1.2.

@@ -103,9 +103,11 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 **Where and when:** A1, on Lynx, the moment the party accuses Crake, frees or shields the tinker, or tries to stop the hanging. If the party has done none of these by half past eleven, Crake starts the hanging early and the party must act or lose. If the party corners Crake at Fenn Hall instead, the fight is there (A4, on Swan).
 
-**Placing tokens at the gallows:** Crake on Lynx D2. Constables on Lynx B2, D3, D4, B4, C4, D1, in that order, big ones last. A wave (only in rows rated 1400 or more) is 2 more constables running down the Hall road: they arrive on Lynx B1 and C1.
+**Placing tokens at the gallows:** Crake stays where he has stood all morning, on Lynx B1, tucked under the hedge beside the gallows. His bodyguard stands next to him on Lynx B2: the big constable, or in a row with no big constable, the first constable. The other constables go on Lynx D3, D4, C4, B4, D2, in that order. A wave (only in rows rated 1400 or more) is 2 more constables running down the Hall road: they arrive on Lynx C1 and D1.
 
-**Placing tokens at Fenn Hall:** Crake on Swan C2. Constables on Swan B2, D2, B4, D4, A2, E2, in that order, big ones last. A wave arrives on Swan C5.
+**The hedge hides him.** The hedge between the green and the road blocks sight as well as movement. Nobody on the green (the Stag tile) can see or target Lynx B1 or B2: to attack Crake, a hero must stand in the gap (Lynx A3) or on the road itself. Crake's lamp needs a clear throw too, so he can only throw it at the gap or onto the road. Say this plainly the first time a hero asks to shoot him from the green ("the hedge is in the way: you'd have to step into the gap"), and never offer an option that targets him from the green.
+
+**Placing tokens at Fenn Hall:** Crake on Swan B2, behind the pillar on Swan B3, with his bodyguard next to him on Swan C2. The other constables go on Swan D2, B4, D4, A2, E2, in that order. Nobody on rows 4 or 5 of Swan can target Crake: the pillar is in the way. A wave arrives on Swan C5.
 
 **Proof.** The pieces of proof on this map are: Hob alive and standing with the party; Crake's letter; the charred door bar; the oil jars with the Fenn crest; the rough's purse or a caught rough's word. Strong proof is Hob or the letter, or any two of the others together.
 
@@ -162,7 +164,7 @@ Times: a fight, ten minutes. Searching an area, ten minutes (a proper search of 
 
 - **Starting area:** Thornwick green. Stag in the middle, as the green. Lynx to its right, as the road where the gallows stands. The only way between them is the gap in the hedge at Lynx A3.
 - **Furnishings:** Cart on Stag E5; Haystack on Stag B4; Special on Lynx C2.
-- **People:** M1, Ned Sallow, the tinker, in irons by the gallows, on Lynx C3; M2, Crake, the magistrate's steward, on Lynx D2; M3, Tilly, the miller's apprentice, with bandaged hands, on Stag C3.
+- **People:** M1, Ned Sallow, the tinker, in irons by the gallows, on Lynx C3; M2, Crake, the magistrate's steward, on Lynx B1, close under the hedge beside the gallows; M3, Tilly, the miller's apprentice, with bandaged hands, on Stag C3.
 - **Heroes:** Player 1 on Stag A2, Player 2 on Stag B2, Player 3 on Stag C2, Player 4 on Stag D2.
 - **Before play:** The Special token on Lynx C2 is the gallows.
 
