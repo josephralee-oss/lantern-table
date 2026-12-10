@@ -271,11 +271,11 @@ Loot changes how hard the next mission is: gold buys potions, and the supplies p
 | What | Budget | Notes |
 |---|---|---|
 | Win reward | 20 gold for each hero | Partial win 10 each. Lose nothing. |
-| Coins found | 20 gold in all, at most | In two or three places. A purse taken from a beaten foe counts. This is the DM file's limit. |
-| One-use cards | 3 or 4 printed cards, about 30 in value together | No single card worth more than 15. So no Greater healing, Potion of fire breath, Scroll of Revival or Mending salve at level 1. |
+| Coins placed | 10 gold for each hero (30 for 3 heroes, 40 for 4) | In three or four places. A purse taken from a beaten foe counts. A typical party finds about two thirds. |
+| One-use cards placed | 4 or 5 printed cards, about 45 in value together | No single card worth more than 15. So no Greater healing, Potion of fire breath, Scroll of Revival or Mending salve at level 1. |
 | Rare find | One, worth 30 to 40, unknown until identified | Something useful or odd. Nothing that gives a lasting bonus to armour class, to hit, damage or saves, and no weapon or armour better than the heroes start with. |
 
-**Expected loot.** State it in the map file: the win reward for the whole party, plus the coins, plus the value of the one-use cards. The rare find is not counted. At level 1 that is 20 for each hero plus about 50: about 110 for 3 heroes and 130 for 4.
+**Expected loot** is what a typical party brings home, not everything on the map: nobody finds it all. State it in the map file: the win reward for the whole party, plus two thirds of the coins placed, plus two thirds of the value of the one-use cards placed. The rare find is not counted. At level 1 that is about 110 for 3 heroes (60 + 20 + 30) and about 137 for 4 (80 + 27 + 30). Where the number of heroes changes the coins, give the expected loot for 3 and for 4.
 
 **Where it goes.** Spread the finds across the areas so that a party that skips one area still finds most of it. List every find in the Loot table with its area and value. Never put loot behind the optional fight only.
 
