@@ -35,7 +35,7 @@ What Lantern should set up at each party rating (row at or below, then extra hit
 ## When played as the second mission (step 1.2)
 
 - The shard is found by the end: in the ashes, with Hob, on Crake, or handed over by Tilly in the closing scene. It appears in one place only.
-- The moment a hero picks it up, Lantern reads the shard script from the map, word for word.
-- In the closing scene, after the reward, Lantern gives the level-up notice.
+- The moment a hero picks it up, Lantern reads the shard script from the campaign page, word for word (it starts "In your hand lies a shard of crystal, curved like a pane of glass from a lantern").
+- In the closing scene, after the reward, Lantern reads the level-up notice, starting "As you leave Thornwick".
 - The heroes play the whole mission at level 1. The save marks level 2 as still to apply.
 - End of mission on Normal: the scorecard move, then no drift, then +100 for the opening uplift.

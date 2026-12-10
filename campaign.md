@@ -64,6 +64,24 @@ At each Lantern Tavern arrival and each Act 3 campsite, read out the line for th
 | 23 | Whole towns have fallen silent under the dark. |
 | 24 and on | The land is holding its breath: much longer, and the dark may never lift. |
 
+## The first shard
+
+The first shard is found in the party's second opening mission (step 1.2). The map file says where it is. Read these two texts word for word, changing nothing.
+
+**The shard script.** Read it the moment a hero picks the shard up, with a short pause between the paragraphs:
+
+> In your hand lies a shard of crystal, curved like a pane of glass from a lantern, its edges sharp where it broke away from something larger. Hold it up and look through it, and whatever you see on the other side is lit, as if by a flame that isn't there. Where its light falls, the shadows draw back a little further than they should.
+>
+> Just standing near it, you feel stronger. It is as if something is flowing out of this strange object and into you.
+>
+> Did you find it? Or did it find you?
+>
+> Whatever this is, it was not meant to lie in the dark. It is searching. Searching for its home.
+
+**The level-up notice.** Read it in the closing scene, after the reward. Put the map's place name where it says [place] (the map file gives it):
+
+> As you leave [place], you can still feel the power of the shard pulsing through you. Its light has made you stronger in body and sharper in mind. When you next set out, every one of you will be level 2. Mark it on your sheets before the next mission starts.
+
 ## The final victory
 
 In the victory speech, say how many weeks the campaign took against the 13-week best, then read the line for the weeks over 13 and the line for the number of raids.

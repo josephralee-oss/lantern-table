@@ -246,13 +246,7 @@ When it is played second, the first shard of the lantern is on this map, and the
 3. **At the climax, on Crake.** If the party has found it in neither place when F2 starts, Crake picked it out of the ashes at dawn. It falls from his coat when he falls.
 4. **If it is still not found,** Tilly presses it into a hero's hand in the closing scene: she found it in the ashes and thinks it should go with them.
 
-The moment a hero picks it up, read the shard script from the campaign page, word for word. In the closing scene, after the reward, give the level-up notice from the campaign page.
-
-**Until the campaign page carries them, use these two texts.**
-
-The shard script: "In your hand lies a sliver of crystal, no longer than a finger. It is warm, though it has no right to be, and it hums very faintly, like a note held just too low to hear. A slow gold light moves inside it, and where that light falls the shadows draw back a little further than they should. As you hold it the ache goes out of your arms, and your thoughts come quick and clear. Whatever this is, it was not meant to lie in the dark. And it seems to have noticed you."
-
-The level-up notice: "The shard's light has got into you. When you next set out, every one of you will be level 2. Mark it on your sheets before the next mission starts."
+The moment a hero picks it up, read **the shard script** from the campaign page (`campaign.md`, section The first shard), word for word. In the closing scene, after the reward, read **the level-up notice** from the same section. On this map [place] is Thornwick: "As you leave Thornwick, ...".
 
 ## Exits and rewards
 
