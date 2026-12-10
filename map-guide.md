@@ -1,6 +1,6 @@
 # Lantern Table: making a map
 
-Version 4, 9 December 2026. For anyone building a map file, and for a Lantern who has to build a mission on the spot because the table wants one that has no map yet. A finished map file follows the shape of the ready map files (fetch one, such as `maps/library-lost-things.md`, to see a complete example).
+Version 5, 10 December 2026. For anyone building a map file, and for a Lantern who has to build a mission on the spot because the table wants one that has no map yet. A finished map file follows the shape of the ready map files (fetch one, such as `maps/library-lost-things.md`, to see a complete example).
 
 ## 1. If you are a Lantern building a map in the middle of a game
 
@@ -166,6 +166,8 @@ Adjusted XP per hero (multiply by the number of heroes):
 
 1. **Big changes** set the shape of the fight. Each map lists, for each fight, the big changes that suit its story, in the order to use them: adding or removing a foe, making minions big or plain, the leader a level up or down, a wave or summons that can be stopped, the Lantern's blessing, a hazard (section 8). Start from the plainest lineup and apply big changes, in the map's order, while the fight is still more than about 10% below its size. Stop at the lineup nearest the size.
 2. **Small changes** close the rest exactly: raise or lower every foe's hit points and damage together by the same share, until the fight's adjusted XP equals its size. Damage moves by its flat bonus (round to the nearest whole number); hit points to the nearest whole number. Both move together so a harder fight hits harder rather than just lasting longer.
+A wave or summons is a big change only in rows rated 1400 or more (section 7).
+
 3. **Easier works the same way in reverse:** take big changes away first (the last added goes first), then lower hit points and damage.
 
 There is no top or bottom: a party rating of any size is the same two steps. Keep the Normal lineup plain (no more than 5 foes on the board for 4 heroes, no tool at its limit), so there is room both ways.
@@ -176,7 +178,11 @@ The numbers are a guide, not a promise: the same fight played three times has co
 
 ## 7. Reinforcements, summons and clocks
 
-**Reinforcements** come on a timetable of rounds, never because foes were beaten. For a wave that acts from round N: warn the table at the end of round N minus 2, in one sentence at the place they come from; they arrive at the end of round N minus 1 at that place, never next to a hero if another square is free; they act from round N. Waves are at least two rounds apart, only one at a time. Write the round for each wave in the fight table ("then 2 waves of 2 ink imps, acting from rounds 3 and 5").
+**Reinforcements** come on a timetable of rounds. Beating foes never brings a wave early, with one exception: a cleared board (below). For a wave that acts from round N: warn the table at the end of round N minus 2, in one sentence at the place they come from; they arrive at the end of round N minus 1 at that place, never next to a hero if another square is free; they act from round N. Waves are at least two rounds apart, only one at a time. Write the round for each wave in the fight table ("then 2 waves of 2 ink imps, acting from rounds 3 and 5").
+
+**Only from a rating of 1400.** A fight row rated below 1400 never has reinforcements or summons: every foe is on the board when the fight starts. Below 1400, extra rating is spent on more foes (up to the most on the board at once), big ones, a foe a level up, and then hit points and damage. At levels 1 and 2, where a hero's hit kills most foes outright, prefer tougher foes to more foes. Rows rated 1400 or more may add waves and summons. So the Easy and Normal columns never have them, and the Hard column may. At levels 1 and 2 the first wave acts from round 3, because fights there are short. (Play tests 15 and 17: at ratings of 900 and 1150 the fights lasted 2 to 5 rounds and waves set for round 5 never arrived, though the sums had counted them.)
+
+**If the board is cleared early.** Waves keep their rounds. But if every foe on the board is beaten while a wave is still to come and has not been stopped, the next wave arrives at once and acts from the next round, so the fight carries on and no wave is ever missed. Any later wave keeps its own round, or comes the same way if the board is cleared again.
 
 **A way to stop them** (optional but good): something on the map the heroes can do, such as topple the shelves they pour from (an action, strength check difficulty 12), bar the door, or fell the one who calls them. Once done, no later wave is warned; a wave already warned still comes. If the heroes never stop them, every wave comes, and a fight can be lost that way. That is fine.
 

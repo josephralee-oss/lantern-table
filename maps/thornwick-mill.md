@@ -1,6 +1,6 @@
 # Ashes at Thornwick Mill
 
-Map file: `thornwick-mill` · Slot: Opening (step 1.1 or 1.2) · Level 1 only · Audience: Grown-up · Dark mystery, about 75 minutes · Map version 4 · Status: Ready · Built on map guide v4
+Map file: `thornwick-mill` · Slot: Opening (step 1.1 or 1.2) · Level 1 only · Audience: Grown-up · Dark mystery, about 75 minutes · Map version 5 · Status: Ready · Built on map guide v5
 
 ## Synopsis
 
@@ -42,7 +42,7 @@ Attack: bite, melee. Move 8 squares. On a hit the hero makes a strength save (di
 
 Attack: cudgel, melee. Move 6 squares. A **big** constable has half as many hit points again and does 1 more damage.
 
-**Nature:** Follows orders, not Crake. Shown proof (see F2), every constable falters for one round. When Crake falls or is taken, every constable surrenders at once.
+**Nature:** Follows orders, not Crake. Shown proof (see F2), one constable stands aside for good. When Crake falls or is taken, every constable surrenders at once.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -66,7 +66,7 @@ Anyone else who fights (a bystander, a guard dog nobody mentioned): use the hire
 
 ## Combat difficulty
 
-Sized by the map guide (version 4, section 6) for level 1 heroes: each fight's adjusted XP matches the anchor for the number of heroes and the setting, big changes first and then hit points and damage. No simulation is used. Both fights are on every route: there is no optional fight. The tables are balanced for **3 or 4 heroes**; the rows for 1 and 2 heroes are a rough guide.
+Sized by the map guide (version 4, section 6) for level 1 heroes: each fight's adjusted XP matches the anchor for the number of heroes and the setting, big changes first and then hit points and damage. No simulation is used. Both fights are on every route: there is no optional fight. Rows rated below 1400 have every foe on the board at the start; reinforcements appear only from 1400 (map guide version 5). The tables are balanced for **3 or 4 heroes**; the rows for 1 and 2 heroes are a rough guide.
 
 | Setting | Rank |
 |---|---|
@@ -88,7 +88,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 **Placing tokens:** Otter C2, Otter D2, Otter E2, Fox A2, Fox A1, Fox B1, in that order. The mastiff and the big ones go on the last squares used.
 
-**The wave and the plank.** A wave is 2 more roughs who cross the race by the plank (Otter C5 to C3). Warn the table two rounds before they act ("two more men with rakes are running for the plank"); they arrive on Otter C4 and C5 at the end of the round before they act. **Stopping it:** a hero on or next to Otter C3 can heave the plank into the race (an action, strength check, difficulty 10). Once it is gone no later wave comes; a wave already warned wades across and still arrives. Always offer this as a lettered option to a hero who can reach it.
+**The wave and the plank** (only in rows that have a wave: ratings of 1400 and more). A wave is 2 more roughs who cross the race by the plank (Otter C5 to C3). Warn the table two rounds before they act ("two more men with rakes are running for the plank"); they arrive on Otter C4 and C5 at the end of the round before they act. If the heroes beat every rough and the mastiff before a wave is due, it comes at once (DM file, Foes who join a fight). **Stopping it:** a hero on or next to Otter C3 can heave the plank into the race (an action, strength check, difficulty 10). Once it is gone no later wave comes; a wave already warned wades across and still arrives. Offer this as a lettered option to a hero who can reach it, only in a fight that has a wave still to come.
 
 **After the fight.** One rough carries a purse of 5 gold in new coins stamped with the Fenn crest. That purse, or a caught rough's word, is a piece of proof.
 
@@ -96,18 +96,26 @@ Use the row for the number of heroes and the column for your difficulty: that is
 |---|---|---|---|
 | 1 (rough guide) | 1 rough: 7 hit points, armour class 12, +4 to hit, 1d6+2 | 2 roughs: 5 hit points, armour class 12, +4 to hit, 1d6 | 2 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+1 |
 | 2 (rough guide) | 2 roughs: 5 hit points, armour class 12, +4 to hit, 1d6+1 | 2 roughs: 5 hit points, armour class 12, +4 to hit, 1d6; 1 mastiff: 6 hit points, armour class 12, +4 to hit, 1d6 | 2 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2 |
-| 3 | 2 roughs: 6 hit points, armour class 12, +4 to hit, 1d6; 1 mastiff: 5 hit points, armour class 12, +4 to hit, 1d6+1 | 3 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2 | 2 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2; a wave of 2 roughs (numbers as the ones that are not big) acting from round 5 |
+| 3 | 2 roughs: 6 hit points, armour class 12, +4 to hit, 1d6; 1 mastiff: 5 hit points, armour class 12, +4 to hit, 1d6+1 | 3 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2 | 4 big roughs: 13 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+1 |
 | 4 | 2 roughs: 7 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 6 hit points, armour class 12, +4 to hit, 1d6+1 | 2 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 8 hit points, armour class 12, +4 to hit, 1d6+1 | 2 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 2 mastiffs: 7 hit points, armour class 12, +4 to hit, 1d6+1; waves of 2 roughs (numbers as the ones that are not big) acting from rounds 3 and 5 |
 
 ### F2. Crake at the gallows (on every route)
 
 **Where and when:** A1, on Lynx, the moment the party accuses Crake, frees or shields the tinker, or tries to stop the hanging. If the party has done none of these by half past eleven, Crake starts the hanging early and the party must act or lose. If the party corners Crake at Fenn Hall instead, the fight is there (A4, on Swan).
 
-**Placing tokens at the gallows:** Crake on Lynx D2. Constables on Lynx B2, D3, D4, B4, C4, D1, in that order, big ones last. A wave is 2 more constables running down the Hall road: they arrive on Lynx B1 and C1.
+**Placing tokens at the gallows:** Crake on Lynx D2. Constables on Lynx B2, D3, D4, B4, C4, D1, in that order, big ones last. A wave (only in rows rated 1400 or more) is 2 more constables running down the Hall road: they arrive on Lynx B1 and C1.
 
 **Placing tokens at Fenn Hall:** Crake on Swan C2. Constables on Swan B2, D2, B4, D4, A2, E2, in that order, big ones last. A wave arrives on Swan C5.
 
-**Proof.** The pieces of proof on this map are: Hob alive and standing with the party; Crake's letter; the charred door bar; the oil jars with the Fenn crest; the rough's purse or a caught rough's word. A hero holding proof can hold it up and shout it to the constables and the crowd (an action). The first time this is done with Hob or the letter, or with any two other pieces, every constable on the board falters for one round, and no later wave comes (a wave already warned still arrives). Always offer this as a lettered option to a hero who holds proof. Without proof the waves cannot be stopped.
+**Proof.** The pieces of proof on this map are: Hob alive and standing with the party; Crake's letter; the charred door bar; the oil jars with the Fenn crest; the rough's purse or a caught rough's word. Strong proof is Hob or the letter, or any two of the others together.
+
+The first time the party shows strong proof to the constables, **one constable believes it and stands aside for good**: he lowers his cudgel, steps back into the crowd and takes no more part. Take one constable token off the board (a plain one, never a big one, and never the last constable standing). This happens once only.
+
+- **Shown before the fight starts** (walking Hob onto the green, reading the letter to the crowd): set the fight up with one plain constable fewer than the row says.
+- **Shown during the fight:** it is a hero's action to hold it up and shout it. Always offer this as a lettered option to a hero who holds strong proof, until it has been done.
+- In a row that has a wave (ratings of 1400 and more), strong proof also stops any wave that has not yet been warned. Without it the waves cannot be stopped.
+
+Proof never makes the constables hang back or miss a turn, and it never ends the fight: Crake still has to be beaten.
 
 **Crake desperate.** In the rows where Crake has more hit points, he is fighting for his neck. Use the numbers in the row.
 
@@ -117,7 +125,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 |---|---|---|---|
 | 1 (rough guide) | Crake: 10 hit points, armour class 13, +4 to hit, 1d8 | Crake: 15 hit points, armour class 13, +4 to hit, 1d8+3 | Crake: 11 hit points, armour class 13, +4 to hit, 1d8; 1 constable: 7 hit points, armour class 13, +3 to hit, 1d6 |
 | 2 (rough guide) | Crake: 19 hit points, armour class 13, +4 to hit, 1d8+4 | Crake: 15 hit points, armour class 13, +4 to hit, 1d8+2; 1 constable: 9 hit points, armour class 13, +3 to hit, 1d6+2 | Crake: 14 hit points, armour class 13, +4 to hit, 1d8+1; 2 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 |
-| 3 | Crake: 10 hit points, armour class 13, +4 to hit, 1d8; 2 constables: 6 hit points, armour class 13, +3 to hit, 1d6 | Crake: 18 hit points, armour class 13, +4 to hit, 1d8+1; 3 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 | Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 3 constables: 10 hit points, armour class 13, +3 to hit, 1d6+2; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2 |
+| 3 | Crake: 10 hit points, armour class 13, +4 to hit, 1d8; 2 constables: 6 hit points, armour class 13, +3 to hit, 1d6 | Crake: 18 hit points, armour class 13, +4 to hit, 1d8+1; 3 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 | Crake: 32 hit points, armour class 13, +4 to hit, 1d8+3; 2 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+2 |
 | 4 | Crake: 18 hit points, armour class 13, +4 to hit, 1d8+1; 2 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 | Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 1 big constable: 15 hit points, armour class 13, +3 to hit, 1d6+2 | Crake: 32 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2; 1 big constable: 15 hit points, armour class 13, +3 to hit, 1d6+2; waves of 2 constables (numbers as the ones that are not big) acting from rounds 3 and 5 |
 
 ## Party rating (3 or 4 heroes)
@@ -136,7 +144,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build both fig
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
 5. With **1 or 2 heroes**, use the Fights tables instead: the Easy column below a rating of 800, Normal from 800 to 1224, Hard from 1225.
 
-Example: 4 heroes, rating played 1000, F2. On the 4 heroes page, the row at or below 1000 is rated 978: Crake: 19 hit points, armour class 13, +4 to hit, 1d8+2; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 1 big constable: 13 hit points, armour class 13, +3 to hit, 1d6+2. Extra hit points = (1000 - 978) / 4.1 = 5, added to Crake.
+Example: 4 heroes, rating played 1000, F2. On the 4 heroes page, the row at or below 1000 is rated 985: Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2. Extra hit points = (1000 - 985) / 4.2 = 4, added to Crake.
 
 ## Clock
 
@@ -286,7 +294,7 @@ Four pieces of information about this mission, sold by the trader for 10 gold ea
 
 1. **The opponent.** The magistrate's steward, a man called Crake, with the village constables behind him and hired roughs on his payroll. The magistrate himself never lifts a finger.
 2. **The challenge.** A race against the gallows: a tinker hangs at noon, and the witnesses are scared, lying or hiding. Expect two fights.
-3. **A hint.** Listen to the apprentice. The miller may not be as dead as everyone thinks. And the constables will listen to proof, if you have it in your hand.
+3. **A hint.** Listen to the apprentice. The miller may not be as dead as everyone thinks. And a constable or two will listen to proof, if you have it in your hand.
 4. **The rarest find.** The magistrate keeps a silver mirror in his study that, folk say, shows a liar's true face.
 
 ## The longer nights
@@ -297,6 +305,6 @@ Tilly says the fire burned strangely low and blue, "like even the flames were co
 
 Tiles used: Stag (tile 3), Lynx (tile 6), Heron (tile 5), Otter (tile 11), Fox (tile 1), Mole (tile 7), Toad (tile 9), Swan (tile 4), Owl (tile 2). 9 faces, each from a different tile.
 
-Most foes on the board at once: 6 (4 heroes, Hard). Tokens needed: M1 to M3 for the people, then up to 6 foe tokens and 2 for a wave.
+Most foes on the board at once: 6 (4 heroes). Tokens needed: M1 to M3 for the people, then up to 6 foe tokens, and 2 for each wave at ratings of 1400 and more.
 
 Every square named for a token, a find or a fight has been checked against the printed tiles by the build script.

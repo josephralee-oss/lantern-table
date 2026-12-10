@@ -6,30 +6,41 @@ For the map file `maps/library-lost-things.md`, section Party rating. Take the r
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 329 | 1 ink imp: 44 hit points, armour class 14, +5 to hit, 1d6+12 | one ink imp | 8.7 |
-| 349 | 1 ink imp: 44 hit points, armour class 14, +5 to hit, 1d6+13 | one ink imp | 10.7 |
-| 399 | 2 ink imps: 19 hit points, armour class 14, +5 to hit, 1d6+4 | one ink imp | 2.5 |
-| 413 | 2 ink imps: 22 hit points, armour class 14, +5 to hit, 1d6+4 | one ink imp | 2.7 |
+| 335 | 2 ink imps: 14 hit points, armour class 14, +5 to hit, 1d6+3 | one ink imp | 2.1 |
+| 347 | 2 ink imps: 17 hit points, armour class 14, +5 to hit, 1d6+3 | one ink imp | 2.1 |
+| 360 | 2 ink imps: 20 hit points, armour class 14, +5 to hit, 1d6+3 | one ink imp | 2.3 |
+| 389 | 2 ink imps: 17 hit points, armour class 14, +5 to hit, 1d6+4 | one ink imp | 2.4 |
+| 404 | 2 ink imps: 20 hit points, armour class 14, +5 to hit, 1d6+4 | one ink imp | 2.5 |
+| 418 | 2 ink imps: 23 hit points, armour class 14, +5 to hit, 1d6+4 | one ink imp | 2.6 |
+| 435 | 2 ink imps: 19 hit points, armour class 14, +5 to hit, 1d6+5 | one ink imp | 2.7 |
 | 451 | 2 ink imps: 22 hit points, armour class 14, +5 to hit, 1d6+5 | one ink imp | 2.8 |
-| 467 | 2 ink imps: 25 hit points, armour class 14, +5 to hit, 1d6+5 | one ink imp | 2.9 |
-| 495 | 2 ink imps: 25 hit points, armour class 14, +5 to hit, 1d6+6 | one ink imp | 3 |
-| 513 | 2 ink imps: 28 hit points, armour class 14, +5 to hit, 1d6+6 | one ink imp | 3.7 |
-| 544 | 2 ink imps: 28 hit points, armour class 14, +5 to hit, 1d6+7 | one ink imp | 4.6 |
-| 597 | 2 ink imps: 31 hit points, armour class 14, +5 to hit, 1d6+8 | one ink imp | 5.9 |
-| 648 | 2 ink imps: 33 hit points, armour class 14, +5 to hit, 1d6+9 | one ink imp | 6.2 |
-| 680 | 2 ink imps: 36 hit points, armour class 14, +5 to hit, 1d6+9 | one ink imp | 8.7 |
-| 711 | 3 ink imps: 19 hit points, armour class 14, +5 to hit, 1d6+3 | one ink imp | 3.1 |
-| 761 | 2 ink imps: 18 hit points, armour class 14, +5 to hit, 1d6+3; 1 big ink imp: 27 hit points, armour class 14, +5 to hit, 1d6+4 | one big ink imp | 4.2 |
-| 800 | 2 ink imps: 19 hit points, armour class 14, +5 to hit, 1d6+3; 1 big ink imp: 29 hit points, armour class 14, +5 to hit, 1d6+5 | one big ink imp | 4 |
-| 829 | 1 ink imp: 19 hit points, armour class 14, +5 to hit, 1d6+3; 2 big ink imps: 28 hit points, armour class 14, +5 to hit, 1d6+4 | one big ink imp | 5.4 |
-| 890 | 1 ink imp: 19 hit points, armour class 14, +5 to hit, 1d6+3; 2 big ink imps: 29 hit points, armour class 14, +5 to hit, 1d6+5 | one big ink imp | 4.7 |
-| 924 | 1 ink imp: 19 hit points, armour class 14, +5 to hit, 1d6+3; 2 big ink imps: 28 hit points, armour class 14, +5 to hit, 1d6+4; a wave of 2 ink imps (numbers as the ones that are not big) from round 5 | one big ink imp | 5.4 |
-| 985 | 1 ink imp: 19 hit points, armour class 14, +5 to hit, 1d6+3; 2 big ink imps: 29 hit points, armour class 14, +5 to hit, 1d6+5; a wave of 2 ink imps (numbers as the ones that are not big) from round 5 | one big ink imp | 4.7 |
-| 1026 | 1 ink imp: 19 hit points, armour class 14, +5 to hit, 1d6+4; 2 big ink imps: 29 hit points, armour class 14, +5 to hit, 1d6+5; a wave of 2 ink imps (numbers as the ones that are not big) from round 5 | one big ink imp | 6.4 |
-| 1100 | 1 ink imp: 18 hit points, armour class 14, +5 to hit, 1d6+3; 2 big ink imps: 27 hit points, armour class 14, +5 to hit, 1d6+4; a wave of 2 ink imps (numbers as the ones that are not big) from round 3 | one big ink imp | 5.5 |
-| 1175 | 1 ink imp: 19 hit points, armour class 14, +5 to hit, 1d6+3; 2 big ink imps: 29 hit points, armour class 14, +5 to hit, 1d6+5; a wave of 2 ink imps (numbers as the ones that are not big) from round 3 | one big ink imp | 6.1 |
-| 1238 | 1 ink imp: 19 hit points, armour class 14, +5 to hit, 1d6+4; 2 big ink imps: 29 hit points, armour class 14, +5 to hit, 1d6+5; a wave of 2 ink imps (numbers as the ones that are not big) from round 3 | one big ink imp | 6.7 |
-| 1324 | 1 ink imp: 22 hit points, armour class 14, +5 to hit, 1d6+4; 2 big ink imps: 32 hit points, armour class 14, +5 to hit, 1d6+6; a wave of 2 ink imps (numbers as the ones that are not big) from round 3 | one big ink imp | 8.3 |
+| 478 | 2 ink imps: 22 hit points, armour class 14, +5 to hit, 1d6+6 | one ink imp | 3 |
+| 510 | 3 ink imps: 13 hit points, armour class 14, +5 to hit, 1d6+1 | one ink imp | 2.3 |
+| 554 | 2 ink imps: 13 hit points, armour class 14, +5 to hit, 1d6+1; 1 big ink imp: 20 hit points, armour class 14, +5 to hit, 1d6+2 | one big ink imp | 2.7 |
+| 580 | 2 ink imps: 13 hit points, armour class 14, +5 to hit, 1d6+1; 1 big ink imp: 20 hit points, armour class 14, +5 to hit, 1d6+3 | one big ink imp | 3 |
+| 604 | 3 ink imps: 15 hit points, armour class 14, +5 to hit, 1d6+2 | one ink imp | 2.5 |
+| 626 | 3 ink imps: 18 hit points, armour class 14, +5 to hit, 1d6+2 | one ink imp | 2.6 |
+| 651 | 2 ink imps: 15 hit points, armour class 14, +5 to hit, 1d6+2; 1 big ink imp: 23 hit points, armour class 14, +5 to hit, 1d6+3 | one big ink imp | 3.1 |
+| 675 | 2 ink imps: 18 hit points, armour class 14, +5 to hit, 1d6+2; 1 big ink imp: 26 hit points, armour class 14, +5 to hit, 1d6+3 | one big ink imp | 3.2 |
+| 702 | 3 ink imps: 18 hit points, armour class 14, +5 to hit, 1d6+3 | one ink imp | 3 |
+| 731 | 1 ink imp: 16 hit points, armour class 14, +5 to hit, 1d6+3; 2 big ink imps: 24 hit points, armour class 14, +5 to hit, 1d6+3 | one big ink imp | 3.2 |
+| 761 | 2 ink imps: 18 hit points, armour class 14, +5 to hit, 1d6+3; 1 big ink imp: 27 hit points, armour class 14, +5 to hit, 1d6+4 | one big ink imp | 3.6 |
+| 788 | 3 ink imps: 18 hit points, armour class 14, +5 to hit, 1d6+4 | one ink imp | 3.3 |
+| 819 | 1 ink imp: 18 hit points, armour class 14, +5 to hit, 1d6+3; 2 big ink imps: 27 hit points, armour class 14, +5 to hit, 1d6+4 | one big ink imp | 3.7 |
+| 855 | 1 ink imp: 18 hit points, armour class 14, +5 to hit, 1d6+4; 2 big ink imps: 28 hit points, armour class 14, +5 to hit, 1d6+4 | one big ink imp | 4.2 |
+| 893 | 1 ink imp: 18 hit points, armour class 14, +5 to hit, 1d6+4; 2 big ink imps: 26 hit points, armour class 14, +5 to hit, 1d6+5 | one big ink imp | 4 |
+| 926 | 2 ink imps: 18 hit points, armour class 14, +5 to hit, 1d6+2; 2 big ink imps: 25 hit points, armour class 14, +5 to hit, 1d6+3 | one big ink imp | 3.2 |
+| 960 | 2 ink imps: 16 hit points, armour class 14, +5 to hit, 1d6+3; 2 big ink imps: 24 hit points, armour class 14, +5 to hit, 1d6+3 | one big ink imp | 3.2 |
+| 995 | 3 ink imps: 18 hit points, armour class 14, +5 to hit, 1d6+3; 1 big ink imp: 27 hit points, armour class 14, +5 to hit, 1d6+4 | one big ink imp | 3.7 |
+| 1030 | 3 ink imps: 19 hit points, armour class 14, +5 to hit, 1d6+3; 1 big ink imp: 27 hit points, armour class 14, +5 to hit, 1d6+5 | one big ink imp | 4 |
+| 1066 | 2 ink imps: 19 hit points, armour class 14, +5 to hit, 1d6+3; 2 big ink imps: 28 hit points, armour class 14, +5 to hit, 1d6+4 | one big ink imp | 4.7 |
+| 1112 | 1 ink imp: 18 hit points, armour class 14, +5 to hit, 1d6+3; 3 big ink imps: 27 hit points, armour class 14, +5 to hit, 1d6+4 | one big ink imp | 4.2 |
+| 1151 | 1 ink imp: 18 hit points, armour class 14, +5 to hit, 1d6+4; 3 big ink imps: 28 hit points, armour class 14, +5 to hit, 1d6+4 | one big ink imp | 4.7 |
+| 1194 | 1 ink imp: 19 hit points, armour class 14, +5 to hit, 1d6+3; 3 big ink imps: 27 hit points, armour class 14, +5 to hit, 1d6+5 | one big ink imp | 4.5 |
+| 1237 | 2 ink imps: 22 hit points, armour class 14, +5 to hit, 1d6+4, saves one level up; 2 big ink imps: 33 hit points, armour class 14, +5 to hit, 1d6+5, saves one level up | one big ink imp | 7.5 |
+| 1287 | 3 ink imps: 18 hit points, armour class 14, +5 to hit, 1d6+3; 2 big ink imps: 27 hit points, armour class 14, +5 to hit, 1d6+4 | one big ink imp | 4.9 |
+| 1346 | 2 ink imps: 18 hit points, armour class 14, +5 to hit, 1d6+3; 3 big ink imps: 27 hit points, armour class 14, +5 to hit, 1d6+4 | one big ink imp | 4.6 |
+| 1393 | 1 ink imp: 23 hit points, armour class 14, +5 to hit, 1d6+5; 3 big ink imps: 33 hit points, armour class 14, +5 to hit, 1d6+6 | one big ink imp | 4.4 |
 | 1411 | 2 ink imps: 19 hit points, armour class 14, +5 to hit, 1d6+3; 2 big ink imps: 29 hit points, armour class 14, +5 to hit, 1d6+5; a wave of 2 ink imps (numbers as the ones that are not big) from round 3 | one big ink imp | 7 |
 | 1506 | 2 ink imps: 19 hit points, armour class 14, +5 to hit, 1d6+3; 2 big ink imps: 29 hit points, armour class 14, +5 to hit, 1d6+5; waves of 2 ink imps (numbers as the ones that are not big) from rounds 3 and 5 | one big ink imp | 7.2 |
 | 1611 | 2 ink imps: 19 hit points, armour class 14, +5 to hit, 1d6+4; 2 big ink imps: 29 hit points, armour class 14, +5 to hit, 1d6+5; waves of 2 ink imps (numbers as the ones that are not big) from rounds 3 and 5 | one big ink imp | 5.7 |
@@ -55,34 +66,46 @@ For the map file `maps/library-lost-things.md`, section Party rating. Take the r
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 333 | Brother Ashe: 46 hit points, armour class 13, +5 to hit, 1d8+6; 1 paper moth swarm: 26 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 5.7 |
-| 354 | Brother Ashe: 47 hit points, armour class 13, +5 to hit, 1d8+7; 1 paper moth swarm: 26 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 6.2 |
-| 368 | Brother Ashe: 49 hit points, armour class 13, +5 to hit, 1d8+7; 1 paper moth swarm: 27 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 4.4 |
-| 395 | Brother Ashe: 51 hit points, armour class 13, +5 to hit, 1d8+8; 1 paper moth swarm: 28 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 4.8 |
-| 419 | Brother Ashe: 53 hit points, armour class 13, +5 to hit, 1d8+8; 1 paper moth swarm: 29 hit points, armour class 13, +5 to hit, 1d4+6 | Brother Ashe | 5.1 |
-| 452 | Brother Ashe: 55 hit points, armour class 13, +5 to hit, 1d8+9; 1 paper moth swarm: 31 hit points, armour class 13, +5 to hit, 1d4+6 | Brother Ashe | 5.5 |
-| 470 | Brother Ashe: 58 hit points, armour class 13, +5 to hit, 1d8+9; 1 paper moth swarm: 32 hit points, armour class 13, +5 to hit, 1d4+6 | Brother Ashe | 5.8 |
-| 487 | Brother Ashe: 59 hit points, armour class 13, +5 to hit, 1d8+9; 1 paper moth swarm: 33 hit points, armour class 13, +5 to hit, 1d4+7 | Brother Ashe | 5.9 |
-| 506 | Brother Ashe: 49 hit points, armour class 13, +5 to hit, 1d8+4; 2 paper moth swarms: 20 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 5 |
-| 538 | Brother Ashe: 51 hit points, armour class 13, +5 to hit, 1d8+5; 2 paper moth swarms: 21 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 5.6 |
-| 583 | Brother Ashe: 53 hit points, armour class 13, +5 to hit, 1d8+5; 2 paper moth swarms: 22 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 5.8 |
-| 618 | Brother Ashe: 48 hit points, armour class 13, +5 to hit, 1d8+4; 3 paper moth swarms: 20 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 5.5 |
-| 649 | Brother Ashe: 48 hit points, armour class 13, +5 to hit, 1d8+4; 2 paper moth swarms: 20 hit points, armour class 13, +5 to hit, 1d4+3; 1 big paper moth swarm: 30 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 5.5 |
-| 693 | Brother Ashe: 51 hit points, armour class 13, +5 to hit, 1d8+5; 2 paper moth swarms: 21 hit points, armour class 13, +5 to hit, 1d4+3; 1 big paper moth swarm: 32 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 5.7 |
-| 721 | Brother Ashe: 52 hit points, armour class 13, +5 to hit, 1d8+5; 2 paper moth swarms: 22 hit points, armour class 13, +5 to hit, 1d4+3; 1 big paper moth swarm: 32 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 5.9 |
-| 760 | Brother Ashe: 53 hit points, armour class 13, +5 to hit, 1d8+5; 2 paper moth swarms: 22 hit points, armour class 13, +5 to hit, 1d4+4; 1 big paper moth swarm: 33 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 6.2 |
-| 819 | Brother Ashe: 57 hit points, armour class 13, +5 to hit, 1d8+6; 2 paper moth swarms: 24 hit points, armour class 13, +5 to hit, 1d4+4; 1 big paper moth swarm: 35 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 7 |
-| 869 | Brother Ashe: 60 hit points, armour class 13, +5 to hit, 1d8+6; 2 paper moth swarms: 25 hit points, armour class 13, +5 to hit, 1d4+4; 1 big paper moth swarm: 37 hit points, armour class 13, +5 to hit, 1d4+6 | Brother Ashe | 7.4 |
-| 922 | Brother Ashe: 61 hit points, armour class 13, +5 to hit, 1d8+6; 2 paper moth swarms: 26 hit points, armour class 13, +5 to hit, 1d4+5; 1 big paper moth swarm: 38 hit points, armour class 13, +5 to hit, 1d4+6 | Brother Ashe | 7.5 |
-| 963 | Brother Ashe: 62 hit points, armour class 13, +5 to hit, 1d8+7; 2 paper moth swarms: 26 hit points, armour class 13, +5 to hit, 1d4+5; 1 big paper moth swarm: 39 hit points, armour class 13, +5 to hit, 1d4+6 | Brother Ashe | 8.6 |
-| 1001 | Brother Ashe: 65 hit points, armour class 13, +5 to hit, 1d8+7; 2 paper moth swarms: 27 hit points, armour class 13, +5 to hit, 1d4+5; 1 big paper moth swarm: 41 hit points, armour class 13, +5 to hit, 1d4+6 | Brother Ashe | 10 |
-| 1046 | Brother Ashe: 67 hit points, armour class 13, +5 to hit, 1d8+7; 2 paper moth swarms: 28 hit points, armour class 13, +5 to hit, 1d4+5; 1 big paper moth swarm: 42 hit points, armour class 13, +5 to hit, 1d4+7 | Brother Ashe | 10.3 |
-| 1091 | Brother Ashe: 62 hit points, armour class 13, +5 to hit, 1d8+5, two attacks, saves one level up; 1 paper moth swarm: 20 hit points, armour class 13, +5 to hit, 1d4+3; 2 big paper moth swarms: 30 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 14.1 |
-| 1141 | Brother Ashe: 65 hit points, armour class 13, +5 to hit, 1d8+5, two attacks, saves one level up; 1 paper moth swarm: 21 hit points, armour class 13, +5 to hit, 1d4+3; 2 big paper moth swarms: 32 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 15 |
-| 1216 | Brother Ashe: 66 hit points, armour class 13, +5 to hit, 1d8+6, two attacks, saves one level up; 1 paper moth swarm: 21 hit points, armour class 13, +5 to hit, 1d4+3; 2 big paper moth swarms: 32 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 16.4 |
-| 1274 | Brother Ashe: 67 hit points, armour class 13, +5 to hit, 1d8+6, two attacks, saves one level up; 1 paper moth swarm: 22 hit points, armour class 13, +5 to hit, 1d4+3; 2 big paper moth swarms: 32 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 16.8 |
-| 1329 | Brother Ashe: 69 hit points, armour class 13, +5 to hit, 1d8+6, two attacks, saves one level up; 1 paper moth swarm: 22 hit points, armour class 13, +5 to hit, 1d4+4; 2 big paper moth swarms: 33 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 21 |
-| 1376 | Brother Ashe: 71 hit points, armour class 13, +5 to hit, 1d8+6, two attacks, saves one level up; 1 paper moth swarm: 23 hit points, armour class 13, +5 to hit, 1d4+4; 2 big paper moth swarms: 34 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 26.1 |
+| 324 | Brother Ashe: 51 hit points, armour class 13, +5 to hit, 1d8+5; 1 paper moth swarm: 21 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 3.9 |
+| 339 | Brother Ashe: 51 hit points, armour class 13, +5 to hit, 1d8+6; 1 paper moth swarm: 21 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 4.2 |
+| 353 | Brother Ashe: 54 hit points, armour class 13, +5 to hit, 1d8+6; 1 paper moth swarm: 22 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 4.4 |
+| 367 | Brother Ashe: 37 hit points, armour class 13, +5 to hit, 1d8+2; 2 paper moth swarms: 17 hit points, armour class 13, +5 to hit, 1d4+2 | Brother Ashe | 4.8 |
+| 382 | Brother Ashe: 40 hit points, armour class 13, +5 to hit, 1d8+2; 2 paper moth swarms: 17 hit points, armour class 13, +5 to hit, 1d4+2 | Brother Ashe | 5.1 |
+| 397 | Brother Ashe: 40 hit points, armour class 13, +5 to hit, 1d8+3; 2 paper moth swarms: 18 hit points, armour class 13, +5 to hit, 1d4+2 | Brother Ashe | 5.5 |
+| 414 | Brother Ashe: 43 hit points, armour class 13, +5 to hit, 1d8+3; 2 paper moth swarms: 18 hit points, armour class 13, +5 to hit, 1d4+2 | Brother Ashe | 5.8 |
+| 429 | Brother Ashe: 43 hit points, armour class 13, +5 to hit, 1d8+4; 2 paper moth swarms: 18 hit points, armour class 13, +5 to hit, 1d4+2 | Brother Ashe | 6.2 |
+| 445 | Brother Ashe: 43 hit points, armour class 13, +5 to hit, 1d8+3; 2 paper moth swarms: 18 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 5.9 |
+| 462 | Brother Ashe: 45 hit points, armour class 13, +5 to hit, 1d8+3; 2 paper moth swarms: 20 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 6.3 |
+| 482 | Brother Ashe: 46 hit points, armour class 13, +5 to hit, 1d8+4; 2 paper moth swarms: 19 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 6.8 |
+| 501 | Brother Ashe: 48 hit points, armour class 13, +5 to hit, 1d8+4; 2 paper moth swarms: 21 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 5.6 |
+| 520 | Brother Ashe: 48 hit points, armour class 13, +5 to hit, 1d8+5; 2 paper moth swarms: 21 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 5.9 |
+| 541 | Brother Ashe: 47 hit points, armour class 13, +5 to hit, 1d8+5; 2 paper moth swarms: 20 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 7.5 |
+| 560 | Brother Ashe: 43 hit points, armour class 13, +5 to hit, 1d8+3; 3 paper moth swarms: 18 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 6.2 |
+| 580 | Brother Ashe: 45 hit points, armour class 13, +5 to hit, 1d8+3; 3 paper moth swarms: 20 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 6.5 |
+| 604 | Brother Ashe: 46 hit points, armour class 13, +5 to hit, 1d8+4; 3 paper moth swarms: 20 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 7.1 |
+| 625 | Brother Ashe: 49 hit points, armour class 13, +5 to hit, 1d8+4; 3 paper moth swarms: 20 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 5.1 |
+| 649 | Brother Ashe: 48 hit points, armour class 13, +5 to hit, 1d8+4; 2 paper moth swarms: 20 hit points, armour class 13, +5 to hit, 1d4+3; 1 big paper moth swarm: 30 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 5.7 |
+| 675 | Brother Ashe: 49 hit points, armour class 13, +5 to hit, 1d8+4; 2 paper moth swarms: 20 hit points, armour class 13, +5 to hit, 1d4+3; 1 big paper moth swarm: 30 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 5.2 |
+| 699 | Brother Ashe: 48 hit points, armour class 13, +5 to hit, 1d8+5; 2 paper moth swarms: 20 hit points, armour class 13, +5 to hit, 1d4+4; 1 big paper moth swarm: 30 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 6.1 |
+| 728 | Brother Ashe: 49 hit points, armour class 13, +5 to hit, 1d8+5; 2 paper moth swarms: 20 hit points, armour class 13, +5 to hit, 1d4+4; 1 big paper moth swarm: 31 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 5.6 |
+| 759 | Brother Ashe: 51 hit points, armour class 13, +5 to hit, 1d8+3, two attacks, saves one level up; 2 paper moth swarms: 16 hit points, armour class 13, +5 to hit, 1d4+2; 1 big paper moth swarm: 25 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 7.8 |
+| 786 | Brother Ashe: 52 hit points, armour class 13, +5 to hit, 1d8+3, two attacks, saves one level up; 2 paper moth swarms: 17 hit points, armour class 13, +5 to hit, 1d4+2; 1 big paper moth swarm: 25 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 8.5 |
+| 814 | Brother Ashe: 52 hit points, armour class 13, +5 to hit, 1d8+3, two attacks, saves one level up; 1 paper moth swarm: 17 hit points, armour class 13, +5 to hit, 1d4+3; 2 big paper moth swarms: 25 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 8.7 |
+| 843 | Brother Ashe: 53 hit points, armour class 13, +5 to hit, 1d8+4, two attacks, saves one level up; 2 paper moth swarms: 17 hit points, armour class 13, +5 to hit, 1d4+2; 1 big paper moth swarm: 27 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 10.8 |
+| 877 | Brother Ashe: 56 hit points, armour class 13, +5 to hit, 1d8+4, two attacks, saves one level up; 2 paper moth swarms: 18 hit points, armour class 13, +5 to hit, 1d4+2; 1 big paper moth swarm: 27 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 11.3 |
+| 909 | Brother Ashe: 56 hit points, armour class 13, +5 to hit, 1d8+4, two attacks, saves one level up; 1 paper moth swarm: 18 hit points, armour class 13, +5 to hit, 1d4+2; 2 big paper moth swarms: 28 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 11.5 |
+| 948 | Brother Ashe: 58 hit points, armour class 13, +5 to hit, 1d8+4, two attacks, saves one level up; 1 paper moth swarm: 18 hit points, armour class 13, +5 to hit, 1d4+3; 2 big paper moth swarms: 28 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 11.9 |
+| 983 | Brother Ashe: 58 hit points, armour class 13, +5 to hit, 1d8+4, two attacks, saves one level up; 1 paper moth swarm: 19 hit points, armour class 13, +5 to hit, 1d4+3; 2 big paper moth swarms: 28 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 12.1 |
+| 1021 | Brother Ashe: 58 hit points, armour class 13, +5 to hit, 1d8+4, two attacks, saves one level up; 1 paper moth swarm: 19 hit points, armour class 13, +5 to hit, 1d4+3; 2 big paper moth swarms: 28 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 12.2 |
+| 1060 | Brother Ashe: 62 hit points, armour class 13, +5 to hit, 1d8+5, two attacks, saves one level up; 2 paper moth swarms: 20 hit points, armour class 13, +5 to hit, 1d4+3; 1 big paper moth swarm: 30 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 14 |
+| 1105 | Brother Ashe: 63 hit points, armour class 13, +5 to hit, 1d8+5, two attacks, saves one level up; 1 paper moth swarm: 20 hit points, armour class 13, +5 to hit, 1d4+3; 2 big paper moth swarms: 30 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 14.2 |
+| 1147 | Brother Ashe: 62 hit points, armour class 13, +5 to hit, 1d8+6, two attacks, saves one level up; 1 paper moth swarm: 20 hit points, armour class 13, +5 to hit, 1d4+3; 2 big paper moth swarms: 30 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 15 |
+| 1188 | Brother Ashe: 62 hit points, armour class 13, +5 to hit, 1d8+6, two attacks, saves one level up; 1 paper moth swarm: 21 hit points, armour class 13, +5 to hit, 1d4+3; 2 big paper moth swarms: 30 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 15.3 |
+| 1236 | Brother Ashe: 56 hit points, 20 temporary (blessing), armour class 13, +5 to hit, 1d8+4, two attacks, saves one level up; 1 paper moth swarm: 18 hit points, armour class 13, +5 to hit, 1d4+3; 2 big paper moth swarms: 27 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 24.5 |
+| 1280 | Brother Ashe: 57 hit points, 20 temporary (blessing), armour class 13, +5 to hit, 1d8+4, two attacks, saves one level up; 1 paper moth swarm: 18 hit points, armour class 13, +5 to hit, 1d4+4; 2 big paper moth swarms: 28 hit points, armour class 13, +5 to hit, 1d4+3 | Brother Ashe | 25.2 |
+| 1326 | Brother Ashe: 58 hit points, 20 temporary (blessing), armour class 13, +5 to hit, 1d8+4, two attacks, saves one level up; 1 paper moth swarm: 19 hit points, armour class 13, +5 to hit, 1d4+3; 2 big paper moth swarms: 28 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 26.4 |
+| 1384 | Brother Ashe: 58 hit points, 20 temporary (blessing), armour class 13, +5 to hit, 1d8+4, two attacks, saves one level up; 1 paper moth swarm: 19 hit points, armour class 13, +5 to hit, 1d4+4; 2 big paper moth swarms: 28 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 26.7 |
+| 1442 | Brother Ashe: 58 hit points, 20 temporary (blessing), armour class 13, +5 to hit, 1d8+5, two attacks, saves one level up; 1 paper moth swarm: 19 hit points, armour class 13, +5 to hit, 1d4+3; 2 big paper moth swarms: 28 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 28.3 |
 | 1480 | Brother Ashe: 72 hit points, armour class 13, +5 to hit, 1d8+7, two attacks, saves one level up; 1 paper moth swarm: 23 hit points, armour class 13, +5 to hit, 1d4+4; 2 big paper moth swarms: 35 hit points, armour class 13, +5 to hit, 1d4+5 | Brother Ashe | 28.5 |
 | 1547 | Brother Ashe: 64 hit points, 20 temporary (blessing), armour class 13, +5 to hit, 1d8+5, two attacks, saves one level up; 1 paper moth swarm: 21 hit points, armour class 13, +5 to hit, 1d4+3; 2 big paper moth swarms: 31 hit points, armour class 13, +5 to hit, 1d4+4 | Brother Ashe | 17.4 |
 | 1612 | Brother Ashe: 63 hit points, 20 temporary (blessing), armour class 13, +5 to hit, 1d8+5, two attacks, saves one level up; 1 paper moth swarm: 20 hit points, armour class 13, +5 to hit, 1d4+3; 2 big paper moth swarms: 30 hit points, armour class 13, +5 to hit, 1d4+4; summons a swarm (numbers as the swarm that is not big) in rounds 2, 4, 6 and so on | Brother Ashe | 17.6 |

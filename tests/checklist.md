@@ -30,3 +30,5 @@ Answer every line in the report, with a quoted line from the transcript as evide
 | 24 | 10.24 | Every check and saving throw had its number needed worked out before the roll, and no effect that allows a save landed without one |
 | 25 | 10.25 | "Lantern, defaults" (or a request to choose the picks) gave option A of every pick with its instructions, and no hero was left without a pick |
 | 26 | 10.27 | Lantern never mentioned fetching, pages, files, a party rating or what a map file has or lacks |
+| 27 | 10.29 | A fight built from a row rated below 1400 had no reinforcements or summons: every foe was on the board at the start |
+| 28 | 10.29 | If the board was cleared while a wave was still to come and not stopped, the wave arrived at once and acted from the next round |

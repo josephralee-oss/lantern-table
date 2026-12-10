@@ -9,25 +9,26 @@ What Lantern should set up at each party rating (row at or below, then extra hit
 
 ## Party rating 900
 
-- **F1. The ash-rakers at the burned mill:** row 887: 4 roughs: 7 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 6 hit points, armour class 12, +4 to hit, 1d6+1. Extra hit points: 5, on one rough.
-- **F2. Crake at the gallows:** row 873: Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2. Extra hit points: 7, on Crake.
+- **F1. The ash-rakers at the burned mill:** row 900: 1 rough: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big roughs: 13 hit points, armour class 12, +4 to hit, 1d6+3; 1 mastiff: 8 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points: 0, on one big rough.
+- **F2. Crake at the gallows:** row 873: Crake: 21 hit points, armour class 13, +4 to hit, 1d8+2; 1 constable: 9 hit points, armour class 13, +3 to hit, 1d6+1; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+2. Extra hit points: 6, on Crake.
 
 ## Party rating 1150
 
-- **F1. The ash-rakers at the burned mill:** row 1148: 2 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+1; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+3; 1 mastiff: 8 hit points, armour class 12, +4 to hit, 1d6+2; a wave of 2 roughs (numbers as the ones that are not big) acting from round 5. Extra hit points: 1, on one big rough.
-- **F2. Crake at the gallows:** row 1137: Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2; a wave of 2 constables (numbers as the ones that are not big) acting from round 5. Extra hit points: 3, on Crake.
+- **F1. The ash-rakers at the burned mill:** row 1136: 1 rough: 8 hit points, armour class 12, +4 to hit, 1d6+1; 3 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+3; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points: 4, on one big rough.
+- **F2. Crake at the gallows:** row 1138: Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 4 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2. Extra hit points: 3, on Crake.
 
 ## Party rating 1450
 
-- **F1. The ash-rakers at the burned mill:** row 1410: 2 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+2; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2; waves of 2 roughs (numbers as the ones that are not big) acting from rounds 3 and 5. Extra hit points: 14, on one big rough.
-- **F2. Crake at the gallows:** row 1423: Crake: 31 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2; waves of 2 constables (numbers as the ones that are not big) acting from rounds 3 and 5. Extra hit points: 3, on Crake.
+- **F1. The ash-rakers at the burned mill:** row 1429: 4 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+3; 2 mastiffs: 7 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points: 6, on one big rough.
+- **F2. Crake at the gallows:** row 1428: Crake: 32 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2; waves of 2 constables (numbers as the ones that are not big) acting from rounds 3 and 5. Extra hit points: 3, on Crake.
 
 ## Other things to check on this map
 
 - Played as the first mission (step 1.1): no shard appears and the shard script is not read.
 - Both fights happen. F1 starts after the first search at the mill or when the trapdoor opens.
-- In F1, heaving the plank is offered as a lettered option to a hero who can reach Otter C3, when a wave is due.
-- In F2, holding up proof is offered as a lettered option to a hero who holds proof.
+- No reinforcements in a fight built from a row rated below 1400: every foe is on the board at the start.
+- In a row with a wave (1400 and more), heaving the plank is offered as a lettered option, and a wave arrives at once if the board is cleared before it is due.
+- Strong proof (Hob, the letter, or two other pieces) makes exactly one plain constable stand aside for good, once: one fewer at setup if shown before the fight, or as a lettered action during it. The constables never hang back or lose a turn.
 - Constables surrender when Crake falls.
 - End of mission on Normal: the scorecard move, then no drift, then +100 for the opening uplift. Starting rating 900.
 - The save marks level 2 as still to apply and the next step as 1.2.

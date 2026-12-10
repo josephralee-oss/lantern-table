@@ -1,5 +1,5 @@
 LANTERN TABLE SAVE
-Kit: 10 | DM file: version 10.28
+Kit: 10 | DM file: version 10.29
 Difficulty: Normal
 Group: Adults and older children
 Dice: Lantern rolls every die
