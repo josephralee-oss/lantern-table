@@ -279,7 +279,7 @@ Loot changes how hard the next mission is: gold buys potions, and the supplies p
 
 **Values.** The Value column of a map's Loot table is what the trader pays: a quarter of the shop price, rounded up. Buying costs the shop price.
 
-**Kit finds.** Lantern picks every mission's kit finds at the new game and keeps them in the save: 2 a mission, and 3 at level 3 (the table on the campaign page). Lantern also chooses where they are, by the rules in the DM file (section 8): obvious loot, guarded by a must-do fight, on the tile, in a furnishing, or hidden behind a check, no two in the same kind of place. **Most maps need say nothing about them.**
+**Kit finds.** Lantern picks every mission's kit finds at the new game and keeps them in the save: 2 a mission, and 3 at level 3 (the table on the campaign page). Lantern also chooses where they are, by the rules in the DM file (section 8c): obvious loot, guarded by a must-do fight, on the tile, in a furnishing, or hidden behind a check, no two in the same kind of place. **Most maps need say nothing about them.**
 
 A map file may name a spot or an item where the story wants one:
 
