@@ -56,7 +56,7 @@ Tamsin Greaves (Human Ranger) - level 1
              Alchemist's nose. Any potion or strange liquid. Say: Lantern, Alchemist's nose.
   Spell slots: 2 level 1
   Equipment: 32 Longbow (both hands); 40 Studded leather (armour); 1 Shortsword x2 (carried); 22 Flask of oil (carried)
-  Blank cards: 40 - "Studded leather. Armour. Armour class 12 plus dexterity." Value 25.
+  Blank cards: 40 - "Studded leather. Armour. Armour class 12 plus dexterity." Value 13.
   Spell cards: S18 Hunter's Mark, S46 Ensnaring Strike
   Story items: none
   Lasting injuries and curses: none
