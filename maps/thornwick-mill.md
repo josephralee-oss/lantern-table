@@ -224,7 +224,6 @@ A low grain cellar and the stone race where the millwheel turns. Hob Thornwick i
 
 - Hob: he woke to the smell of lamp oil and saw Crake's face in the smoke. He will only speak to people he believes aren't the magistrate's men (Persuasion difficulty 13, or with Tilly beside them). He can walk, slowly, with help. Hob alive at the gallows is the strongest proof there is.
 - Behind a loose stone: Hob's savings, 6 gold, card 14, Healing potion, which he badly needs himself, and card 18, Antitoxin.
-- On a peg behind the cellar steps, wrapped in oilcloth: **Kit find 2** (the second kit find for this step, from the save).
 
 ### A4. Fenn Hall (Swan, Owl; Ground)
 
@@ -293,10 +292,9 @@ Everything worth carrying on this map, by area. Values are what a hero gets for 
 | A3 | Card 14, Healing potion | 5 |
 | A3 | 6 gold | - |
 | A3 | Card 18, Antitoxin | 3 |
-| A3 | Kit find 2 (from the save) | - |
 | A4 | Card 27, Potion of heroism | 8 |
 | A4 | 8 gold | - |
-| A4 | Kit find 1, the map's own rarest find: Mirror of true faces (blank card) | 18 |
+| A4 | The map's own kit find (one of the mission's 2): Mirror of true faces (blank card) | 18 |
 
 **Rarest find: Mirror of true faces.** Behind the magistrate's portrait in the study: a slim silver hand mirror, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver mirror"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Mirror of true faces.** Carried, magic. Once a mission, an action: look at someone in it to see their true face through any disguise or illusion, and whether they have just lied to you. **Value 18.** An unknown item can't be used until it's identified.
 

@@ -35,4 +35,4 @@ Answer every line in the report, with a quoted line from the transcript as evide
 | 29 | 10.30 | Every spell did what the spell table in section 8a says (Healing Word 2d4 plus the spell modifier, Cure Wounds 2d8 plus it), and Lantern kept a correct result when a player said a spell worked differently |
 | 30 | 10.30 | A shard won on the mission is counted in Shards home in that mission's save and is listed on no hero |
 | 31 | 10.32 | New game: Lantern picked the kit finds and specials for every step silently and the save lists them; a continued game without them picked them at the Tavern |
-| 32 | 10.32 | The mission's kit finds were on the map's find spots, and the trader paid the card's value (a quarter of the shop price) |
+| 32 | 10.33 | The mission's kit finds were in different kinds of place, fixed before the mission began, with anything the map names in its named place, and the trader paid the card's value (a quarter of the shop price) |

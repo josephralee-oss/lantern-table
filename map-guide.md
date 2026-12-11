@@ -259,7 +259,7 @@ Each map file says which version of the method it was built on (see the mission 
 - Each must-do fight at levels 1 and 2 has at least one foe that can take two hits.
 - Every story item says where it ends up and what the save records.
 - Every square named exists on its tile; the clock and exits are set.
-- The loot fits the budget for the map's level (section 11), the map states its expected loot, and its kit find spots are marked.
+- The loot fits the budget for the map's level (section 11), the map states its expected loot, and it names no more kit finds than the mission has.
 - No em dashes in any player-facing text; plain words a child can follow.
 
 ## 11. Loot
@@ -273,13 +273,20 @@ Loot changes how hard the next mission is: gold buys potions, and the supplies p
 | Win reward | 20 gold for each hero | Partial win 10 each. Lose nothing. |
 | Coins placed | 10 gold for each hero (30 for 3 heroes, 40 for 4) | In three or four places. A purse taken from a beaten foe counts. A typical party finds about two thirds. |
 | One-use cards placed | 4 or 5 printed cards, about 90 in shop price together | No single card with a shop price over 30. So no Greater healing, Potion of fire breath, Scroll of Revival or Mending salve at level 1. |
-| Kit finds | 2 find spots | Filled from the kit finds picked at the new game (campaign page, section Kit finds). The map may name one find of its own, unknown until identified, with a shop price of 60 to 80: it is Kit find 1 and takes the place of one pick. At level 1 a map's own find gives no lasting bonus to armour class, to hit, damage or saves. |
+| Kit finds | 2 a mission | Picked at the new game (campaign page, section Kit finds) and placed by Lantern. Anything the map names counts as one of the 2. A map's own find at level 1 has a shop price of 60 to 80 and gives no lasting bonus to armour class, to hit, damage or saves. |
 
 **Expected loot** is what a typical party brings home, not everything on the map: nobody finds it all. State it in the map file: the win reward for the whole party, plus two thirds of the coins placed, plus one third of the shop price of the one-use cards placed (a found card counts at half its shop price in the scorecard). Kit finds are not counted. At level 1 that is about 110 for 3 heroes (60 + 20 + 30) and about 137 for 4 (80 + 27 + 30). Where the number of heroes changes the coins, give the expected loot for 3 and for 4.
 
 **Values.** The Value column of a map's Loot table is what the trader pays: a quarter of the shop price, rounded up. Buying costs the shop price.
 
-**Kit finds.** Lantern picks every mission's kit finds at the new game and keeps them in the save: 2 a mission, and 3 at level 3 (the table on the campaign page). A map does not choose them. It only marks where they are: "Kit find 1", "Kit find 2" (and "Kit find 3" on a level 3 map) in its To find lists and its Loot table, in places worth searching, in different areas, and never only behind the optional fight. The map's own find, if it has one, is Kit find 1.
+**Kit finds.** Lantern picks every mission's kit finds at the new game and keeps them in the save: 2 a mission, and 3 at level 3 (the table on the campaign page). Lantern also chooses where they are, by the rules in the DM file (section 8): obvious loot, guarded by a must-do fight, on the tile, in a furnishing, or hidden behind a check, no two in the same kind of place. **Most maps need say nothing about them.**
+
+A map file may name a spot or an item where the story wants one:
+
+- **A named spot:** give the tier and the place, "a fine kit find in the chest behind the leader". Lantern puts the step's pick of that tier there.
+- **A find of its own:** a named item with its place and what it does, such as the Mirror of true faces behind the portrait. List it in the Loot table with its value.
+
+Each one named uses up one of the mission's kit finds, so never name more than the mission has, and never name a tier the level does not have (the table on the campaign page). Never put a named find only behind the optional fight.
 
 **Where it goes.** Spread the finds across the areas so that a party that skips one area still finds most of it. List every find in the Loot table with its area and value. Never put loot behind the optional fight only.
 
