@@ -78,7 +78,7 @@ The result stands. No rerolls unless a rule allows one.
 “Lantern, roll for me” for one roll, or “Lantern, roll all dice for me” for the rest of the session.
 Time and the clock
 Every adventure has an opponent working against you and a deadline: the tide turns at midnight, the guard march at dawn. Lantern says both at the start.
-Quick actions and fights take no time worth counting. Slow options say how long they take (“tie up the thug, ten minutes”), and afterwards Lantern says how much time is left. It says the time again at every new area.
+Quick actions take no time worth counting. A fight takes ten minutes. Slow options say how long they take (“tie up the thug, ten minutes”), and afterwards Lantern says how much time is left. It says the time again at every new area.
 Going down
 Nobody ever dies. At 0 hit points, lay your token on its side.
 Easy: you’re knocked down. Any healing, or a friend’s help, gets you up on 1 hit point.
@@ -88,7 +88,7 @@ Fights
 A fight starts when something attacks, or you do. Everyone rolls for initiative.
 Areas are usually two tiles or more, so use the space: cover, raised ground, flanking and range all matter.
 Monsters take turns too. Lantern rolls for them honestly and says what each needs and what it rolled: “The orc needs a 6 to hit. He rolls a 9.”
-Moving away from a foe next to you gives it a free swing. Lantern always warns you first.
+Moving out of a foe’s reach gives it a free swing, unless you back off carefully as your action. Moving around it without leaving its reach is safe. It works both ways: you get a free swing at a foe that leaves yours. Lantern always warns you first.
 Endings and saving
 Every adventure ends in a win, a partial win or a loss, and Lantern says which. A loss never ends the campaign; the story just gets harder.
 At the end, Lantern puts a save on the screen. Copy it, and paste it into a new chat for your next adventure.
@@ -109,7 +109,7 @@ All equipment is on numbered cards. Lantern always names a card by number and na
 Equipped: on the four spaces of your character card (main hand, off hand, armour, worn). Only equipped cards are in use; a weapon must be in a hand to attack.
 Carried: beside your character card, up to your carry limit.
 Use-up cards (potions, scrolls, flasks) go back in the box when used.
-Value: the boxed number in the corner is what the trader pays for the card. Buying costs about four times as much: see the trader card. Spell cards and story items have no value and can’t be sold.
+Value: the boxed number in the corner is what the trader pays for the card. Prices to buy are on the trader card, or Lantern reads them out. Spell cards and story items have no value and can’t be sold.
 Dropped cards
 Cards never go on the map. When a card is dropped or thrown, a Dropped marker goes on the square where it lands, and the card turns sideways beside your character card. Pick it up from that square and it turns back. If a friend picks it up, pass the card over.
 Spell cards

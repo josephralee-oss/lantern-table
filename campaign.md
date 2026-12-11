@@ -105,7 +105,7 @@ Kit finds are lasting equipment the heroes find on missions, on top of gold and 
 - Never pick a starting upgrade the hero already chose at the new game.
 - Anything a map file names uses up one of the step's kit finds: a named spot ("a fine kit find in the chest behind the leader") takes the pick of that tier, and a map's own item (its rarest find) takes the place of one pick. Lantern chooses where all the others are (DM file, section 8c).
 - Two specials for each Tavern visit (one on Easy), never an item among the finds and never the same two as the visit before.
-- Everything sells for the value shown: a quarter of its shop price, rounded up.
+- The shop price is what it costs to buy, and Lantern reads it out. The value is what the trader pays if the card is sold.
 
 **Plain kit**
 

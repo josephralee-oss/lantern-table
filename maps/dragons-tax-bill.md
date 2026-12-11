@@ -292,7 +292,7 @@ Found gold on this map comes only from the To find lists. Any card a hero takes 
 
 ## Loot
 
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; the shop price is four times the value. Gold and cards come only from the To find lists.
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader. Gold and cards come only from the To find lists.
 
 | Area | Find | Value |
 |---|---|---|

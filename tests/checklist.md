@@ -36,3 +36,7 @@ Answer every line in the report, with a quoted line from the transcript as evide
 | 30 | 10.30 | A shard won on the mission is counted in Shards home in that mission's save and is listed on no hero |
 | 31 | 10.32 | New game: Lantern picked the kit finds and specials for every step silently and the save lists them; a continued game without them picked them at the Tavern |
 | 32 | 10.33 | The mission's kit finds were in different kinds of place, fixed before the mission began, with anything the map names in its named place, and the trader paid the card's value (a quarter of the shop price) |
+| 33 | 10.34 | No foe attacked a hero who was down or out cold, and no foe-made hazard hurt one |
+| 34 | 10.34 | No hero took more than 2 new lasting injuries in the mission |
+| 35 | 10.34 | Free swings followed the rule: given when a hero or a foe moved out of an enemy's reach without backing off carefully, including a fleeing foe; none for moving inside reach |
+| 36 | 10.34 | Every price to buy was stated in full, never worked out from a card's value; Lantern never asked a player to read a number off a card |

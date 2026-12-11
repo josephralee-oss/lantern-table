@@ -278,7 +278,7 @@ Found gold on this map comes only from the To find lists and the rough's purse. 
 
 ## Loot
 
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader; the shop price is four times the value. Gold and cards come only from the To find lists and the rough's purse.
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader. Gold and cards come only from the To find lists and the rough's purse.
 
 | Area | Find | Value |
 |---|---|---|

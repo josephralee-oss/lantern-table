@@ -1,5 +1,5 @@
 LANTERN TABLE SAVE
-Kit: 10 | DM file: version 10.33
+Kit: 10 | DM file: version 10.34
 Difficulty: Hard
 Group: Adults and older children
 Dice: Lantern rolls every die
@@ -16,6 +16,7 @@ HEROES
 
 Hilda Stonebrow (Dwarf Fighter) - level 1
   HP 12 / max 12 | AC 18 | Move 5 | Carry limit 13
+  Numbers: attack with strength +5, with dexterity +3; saves STR +5, DEX +1, CON +4, INT -1, WIS +1, CHA +0; skills Athletics +5, Intimidation +2, Perception +3, Survival +3
   Gold 25 | Fate tokens 2
   Loadout: Hammer and shield
   Picks: kit - A (card 24 Smoke pellet and 15 gold); Choice 2 - Skilled; Choice 3 - Tinker
@@ -31,6 +32,7 @@ Hilda Stonebrow (Dwarf Fighter) - level 1
 
 Pip Willowmere (Halfling Cleric) - level 1
   HP 10 / max 10 | AC 17 | Move 5 | Carry limit 11
+  Numbers: attack with strength +3, with dexterity +3; spell attack +5, difficulty 13; saves STR +1, DEX +1, CON +2, INT -1, WIS +5, CHA +2; skills Medicine +5, Insight +5
   Gold 27 | Fate tokens 2
   Loadout: fixed (no choice)
   Picks: kit - A (card 14 Healing potion and 15 gold); Choice 2 - Healer; Choice 3 - Linguist
@@ -46,6 +48,7 @@ Pip Willowmere (Halfling Cleric) - level 1
 
 Tamsin Greaves (Human Ranger) - level 1
   HP 15 / max 15 | AC 15 | Move 6 | Carry limit 11
+  Numbers: attack with strength +3, with dexterity +5; spell attack +4, difficulty 12; saves STR +3, DEX +5, CON +2, INT +0, WIS +2, CHA -1; skills Survival +4, Perception +4, Stealth +5, Nature +2
   Gold 10 | Fate tokens 2
   Loadout: Bow
   Picks: kit - D (Studded leather, blank card 40, replaces card 3); Choice 2 - Tough; Choice 3 - Alchemist's nose
@@ -62,6 +65,7 @@ Tamsin Greaves (Human Ranger) - level 1
 
 Sereth Vael (Elf Wizard) - level 1
   HP 10 / max 10 | AC 12 | Move 6 | Carry limit 9
+  Numbers: attack with strength +1, with dexterity +4; spell attack +5, difficulty 13; saves STR -1, DEX +2, CON +1, INT +5, WIS +3, CHA +0; skills Arcana +5, History +5
   Gold 8 | Fate tokens 2
   Loadout: fixed (no choice)
   Picks: kit - B (card 26 Potion of resistance and card 14 Healing potion); Choice 2 - Tough; Choice 3 - Tinker
