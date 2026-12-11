@@ -16,7 +16,7 @@ HEROES
 
 Hilda Stonebrow (Dwarf Fighter) - level 1
   HP 12 / max 12 | AC 18 | Move 5 | Carry limit 13
-  Gold 25 | Fate tokens 3
+  Gold 25 | Fate tokens 2
   Loadout: Hammer and shield
   Picks: kit - A (card 24 Smoke pellet and 15 gold); Choice 2 - Skilled; Choice 3 - Tinker
   Traits: Dwarf - sees in the dark, shrugs off poison
@@ -31,7 +31,7 @@ Hilda Stonebrow (Dwarf Fighter) - level 1
 
 Pip Willowmere (Halfling Cleric) - level 1
   HP 10 / max 10 | AC 17 | Move 5 | Carry limit 11
-  Gold 27 | Fate tokens 3
+  Gold 27 | Fate tokens 2
   Loadout: fixed (no choice)
   Picks: kit - A (card 14 Healing potion and 15 gold); Choice 2 - Healer; Choice 3 - Linguist
   Traits: Halfling luck - roll a natural 1? Roll again.
@@ -46,7 +46,7 @@ Pip Willowmere (Halfling Cleric) - level 1
 
 Tamsin Greaves (Human Ranger) - level 1
   HP 15 / max 15 | AC 15 | Move 6 | Carry limit 11
-  Gold 10 | Fate tokens 3
+  Gold 10 | Fate tokens 2
   Loadout: Bow
   Picks: kit - D (Studded leather, blank card 40, replaces card 3); Choice 2 - Tough; Choice 3 - Alchemist's nose
   Traits: Natural explorer - never lost outdoors, always finds and follows a trail.
@@ -62,7 +62,7 @@ Tamsin Greaves (Human Ranger) - level 1
 
 Sereth Vael (Elf Wizard) - level 1
   HP 10 / max 10 | AC 12 | Move 6 | Carry limit 9
-  Gold 8 | Fate tokens 3
+  Gold 8 | Fate tokens 2
   Loadout: fixed (no choice)
   Picks: kit - B (card 26 Potion of resistance and card 14 Healing potion); Choice 2 - Tough; Choice 3 - Tinker
   Traits: Elf - sees in the dark.
