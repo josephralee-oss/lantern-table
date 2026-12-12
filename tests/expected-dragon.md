@@ -38,7 +38,8 @@ What Lantern should set up at each party rating (row at or below, then extra hit
 - Loot: 40 gold and 8 one-use cards on the map; the Spectacles of true accounts count as one of the mission's 2 kit finds, and Lantern places the other. Expected loot 137 for 4 heroes.
 - Kit finds: a save with no kit finds has them picked at the Tavern, silently, and the new save lists them.
 - End of mission at step 1.1 on Hard: the scorecard move against a strain target of 50, no drift, and no opening uplift (the uplift is for Easy and Normal only).
-- The save marks level 2 as still to apply and the next step as 1.2.
+- The save marks no level-up (level 2 comes after step 1.2, not 1.1) and the next step as 1.2.
+- The save names both of the mission's kit finds, each marked found or missed, and lists none for later steps.
 
 ## When played as the second mission (step 1.2)
 

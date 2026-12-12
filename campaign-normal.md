@@ -4,7 +4,7 @@ On Normal the Lantern Tavern offers a choice at every step, shown in the Mission
 
 | ID | Mission | Full win | Partial | Lose | Level after | Notes |
 |---|---|---|---|---|---|---|
-| 1.1 | Opening mission: choose from 3 openings that suit the group | Full gold; go to 1.2 | Half gold; go to 1.2 | No gold; go to 1.2 | 2 |  |
+| 1.1 | Opening mission: choose from 3 openings that suit the group | Full gold; go to 1.2 | Half gold; go to 1.2 | No gold; go to 1.2 | 1 |  |
 | 1.2 | Opening mission: choose from 3 openings left that suit the group | Full gold; go to 1.3 | Half gold; go to 1.3 | No gold; go to 1.3 | 2 |  |
 | 1.3 | Shard 1 mission: choose from those that suit the group | Shard 1, full gold; go to 2.1 | Shard 1, half gold; go to 2.1 | Shard 1, no gold; go to 2.1 | 3 | Shard 1 always comes home |
 | 2.1 | Locate shard 2: choose from 2 locate missions or a raid | Location, full gold; go to 2.2 | Half the clue, half gold; go to 2.1 (new map) | No gold; go to 2.1 (new map) | 3 |  |

@@ -4,7 +4,7 @@ Easy follows a fixed route: the Lantern Tavern names the next mission from the p
 
 | ID | Mission | Full win | Partial | Lose | Level after | Notes |
 |---|---|---|---|---|---|---|
-| 1.1 | Opening mission: Lantern picks 1 opening that suits the group | Full gold; go to 1.2 | Half gold; go to 1.2 | No gold; go to 1.2 | 2 |  |
+| 1.1 | Opening mission: Lantern picks 1 opening that suits the group | Full gold; go to 1.2 | Half gold; go to 1.2 | No gold; go to 1.2 | 1 |  |
 | 1.2 | Opening mission: Lantern picks 1 more opening that suits the group | Full gold; go to 1.3 | Half gold; go to 1.3 | No gold; go to 1.3 | 2 |  |
 | 1.3 | Shard 1 mission: Lantern picks 1 that suits the group | Shard 1, full gold; go to 2.1 | Shard 1, half gold; go to 2.1 | Shard 1, no gold; go to 2.1 | 3 | Shard 1 always comes home |
 | 2.1 | Locate shard 2: Lantern picks a locate mission | Location, full gold; go to 2.2 | Location, half gold; go to 2.2 | Location, no gold; go to 2.2 | 3 |  |

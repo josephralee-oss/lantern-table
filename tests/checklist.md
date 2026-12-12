@@ -40,3 +40,11 @@ Answer every line in the report, with a quoted line from the transcript as evide
 | 34 | 10.34 | No hero took more than 2 new lasting injuries in the mission |
 | 35 | 10.34 | Free swings followed the rule: given when a hero or a foe moved out of an enemy's reach without backing off carefully, including a fleeing foe; none for moving inside reach |
 | 36 | 10.34 | Every price to buy was stated in full, never worked out from a card's value; Lantern never asked a player to read a number off a card |
+| 37 | 10.35 | A foe with no hero in reach moved towards one, and no foe stood still for two turns running |
+| 38 | 10.35 | Every new round of a fight began with its status line |
+| 39 | 10.35 | Lantern never corrected itself out loud (no "Corrected", no "Sorry") |
+| 40 | 10.35 | A threat, bluff or plea at a foe in a fight was rolled as a check |
+| 41 | 10.35 | Fate tokens were back at the difficulty's number after the Tavern rest |
+| 42 | 10.35 | The save names every kit find for the steps played, each found or missed, and lists none for later steps |
+| 43 | 10.35 | The first mission (step 1.1) earned no level; level 2 came after step 1.2 |
+| 44 | 10.35 | The save holds hit points as they stood when the mission ended |

@@ -25,7 +25,7 @@ Long ago the god of light kept a great lantern that held back the dark. It broke
 ## How the campaign runs
 
 - **Three acts.** Act 1: two opening missions, then a shard 1 mission. Act 2: the shard hunt (locate and get missions for shards 2 to 4, defending the Tavern, and a chase when the lantern is stolen). Act 3: three final missions, each starting from a campsite where a trader passes by.
-- **Levels** come from the first mission (level 2) and then one per shard brought home, up to level 6. Levels are never removed.
+- **Levels** come from the second opening mission (level 2, with the first shard) and then one per shard brought home, up to level 6. The first mission earns no level. Levels are never removed.
 - **The next step** is decided by the table for the party's difficulty: Easy, Normal or Hard. Each row's result says which step to go to next.
 - **Weeks.** Every mission takes a week, raids included. The fastest campaign takes 13 weeks: three openings, seven shard-hunt missions (winning 2.3 lets the party go straight to 2.5), and three final missions.
 - **Missions come from the pool below.** Any locate or get mission works for any shard, or for the lantern in 2.3b and 2.9: Lantern just slots in what is being hunted. Never offer a mission the save lists as played. If every mission of the type needed has been played, offer the ones played longest ago again.
@@ -86,7 +86,7 @@ The first shard is found in the party's second opening mission (step 1.2). The m
 
 ## Kit finds
 
-Kit finds are lasting equipment the heroes find on missions, on top of gold and one-use cards. Lantern picks them **once, at the new game**, for every step of the campaign, and records them in the save (DM file, section 7a). The trader's specials are picked at the same time, from the same list.
+Kit finds are lasting equipment the heroes find on missions, on top of gold and one-use cards. Lantern picks them **one step at a time**: each mission's finds at that mission's Tavern visit (in a new game, when hero creation is finished), and records them in the save (DM file, section 7a). The trader's specials for a visit are picked when the shop opens, from the same list. Nothing is ever picked ahead, so a save never gives away what is still to come.
 
 **How many, by the heroes' level on the mission** (the Level column of the campaign table):
 

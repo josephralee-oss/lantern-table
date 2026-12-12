@@ -259,6 +259,8 @@ Each map file says which version of the method it was built on (see the mission 
 - Each must-do fight at levels 1 and 2 has at least one foe that can take two hits.
 - Every story item says where it ends up and what the save records.
 - Every square named exists on its tile; the clock and exits are set.
+- A room with a pit, a chasm or a wall across it says in plain words how to get round it, naming the open squares, and says it never cuts the room in two (unless it is meant to, and then it names the way across).
+- A route exists from every foe's start square to every hero's start square: walk each one on the tile and confirm it.
 - The loot fits the budget for the map's level (section 11), the map states its expected loot, and it names no more kit finds than the mission has.
 - No em dashes in any player-facing text; plain words a child can follow.
 
