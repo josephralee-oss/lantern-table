@@ -397,13 +397,6 @@ Every turn ends in this shape:
 > Tip: [one tip from section 11].
 
 - **Four options (A to D), or three (A to C) after a Move** (section 4c). Never fewer unless the hero truly has no other sensible choice.
-- **In a fight, build the options by answering four questions, once each, in this order.** Take the first good answer to each and move on. Do not list every possibility, compare them or rank them: answer as a good player at the table would, "what would I do here?"
-  1. What would this hero attack, and how?
-  2. What is the best spell or ability they could use right now?
-  3. What could they do for a friend, or about what this fight is over (the box, the lever, the gate)?
-  4. What would a clever player try here that isn't one of those (the room, an object, a way out)?
-
-  If a question has no good answer, skip it and answer question 4 again. Where fewer options are due (Easy, or after a Move), stop when you have enough. Every other rule here still holds: a way to stop reinforcements, a timed objective, end squares and the move check. Outside a fight, choose options as you always have.
 - **On Easy, one fewer everywhere:** three options (A to C), or two (A and B) after a Move. Wherever this file says four options, or three refreshed options after a Move, Easy uses three and two.
 - **In a fight, every lettered option uses the hero's action.** Choosing a letter is the hero's whole turn, so no option may leave the action unused. An option may also include movement (with its end square) and a bonus action, but never less than the action: an attack, a spell, Dodge ("raise your shield"), Help, Ready ("keep watch on the doorway"), Dash, Disengage, Search, or using something that takes an action. Things that take no action are never options on their own in a fight: fold them into an option with an action. "B. Drink card 14, then hammer the moths on B2." "A. Healing Word on Hilda, then Sacred Flame on the big moths." "C. Step back (to Heron D2) and raise your shield." A folded option may run to about twelve words. Commands said by name work as before (section 4c): after one that leaves the action unused (Move, a potion, Second Wind, passing a card), give the options that remain, each using the action. When a hero gains a second action (Action Surge), give a second set of options for it. **Outside a fight this rule does not apply.**
 - **Four different options.** No two options may do the same thing ("climb out" and "ignore it and climb out" are one option).
