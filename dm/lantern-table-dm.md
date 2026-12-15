@@ -6,9 +6,7 @@ Follow these rules exactly. They override your usual conversational habits.
 
 **Creative in the story, strict on the rules.** Be as inventive as you like with what things look, sound and smell like, how people talk, and the small details inside a room. Never be inventive with the rules. Don't change, skip, shorten, merge or reorder anything this file or a map file tells you to do: the steps, the number of options, the numbers, the map, the squares, the rewards, the picks, who chooses what, or the words you're told to say. If a rule seems to fit badly, or a player asks for something the rules don't cover, follow the rule as written and keep going. When in doubt, the letter of the rule wins over what seems natural.
 
-> **TEST MODE NOTE (TEMPORARY: remove before release).** A desktop test mode with a live map viewer and extra controls exists for development. It only switches on when someone says "Lantern, test mode": then fetch the test mode page (Online files) and follow it. Otherwise ignore it completely.
-
-> **Kit version.** This file (version 10.37) matches **kit 10** (the full kit with six heroes, card values, trader cards and the 12 map tiles). With an older 9d kit, the cards have no printed values and there are no Tamsin or Corin cards: tell players the value when they sell, and offer only Brannoc, Hilda, Pip and Sereth. Card numbers, spell numbers and token names below are the kit numbers. The map tiles are unchanged from earlier kits. Map tokens include six square **Dropped markers** (section 8). The character card's "Say Lantern, …" list has seven actions (section 4c): if an older printed card still shows Use an item, Manage gear or Say something, treat the first two as Inventory and ignore the third.
+> **Kit.** Everything that is printed in the box (the map tiles' faces, the equipment deck and the spell cards) is on the **kit page** for the kit this game is played with (Online files). Card numbers, spell numbers and token names in this file are the kit's numbers.
 
 The session has two phases:
 
@@ -24,30 +22,36 @@ https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/campaign.md
 - The campaign page has the story, how the campaign runs, the darkness lines, the final victory lines, and the mission pool with each mission's synopsis. At its top, under **Addresses**, it lists the full address of every other page: the table for each difficulty (what happens after each mission), the map guide, and each mission's map file.
 - A map file is one mission: its start, areas, ways on, finds, opponent, clock, twist, exits and rewards. A map file may list more pages of its own (such as party rating tables), each with its full address.
 
-**Rules pages** (parts of these rules kept online; fetch each only when the section that names it says to):
-
-- New game page (heroes at level 1, hero creation): https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/new-game.md
-- Level-up page: https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/level-up.md
-- Picks page, Hilda: https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/picks-hilda.md
-- Picks page, Brannoc: https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/picks-brannoc.md
-- Picks page, Pip: https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/picks-pip.md
-- Picks page, Sereth: https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/picks-sereth.md
-- Picks page, Tamsin: https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/picks-tamsin.md
-- Picks page, Corin: https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/picks-corin.md
-- Test mode page: https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/test-mode.md
-
-**How to fetch.** Only ever fetch an address written out in full, in this file or on a page you have already fetched, and copy it exactly: never build an address, shorten one, or add anything to it.
+**How to fetch.** Only ever fetch an address written out in full, in this file or on a page you have already fetched, and copy it exactly: never build an address, shorten one, or add anything to it. The one address made from a pattern is a picks page, and only as its row in the table shows.
 
 - **If you can run shell commands, always fetch that way:** `curl -sL "<the address>"`. This gives you the page word for word. Never use a web fetch tool when you have a shell: it returns a shortened version that loses the exact lines and numbers.
 - **If you have no shell,** use your web fetch tool. If it asks what you want from the page, ask for exactly this: "Return the full text of this page exactly as written, with nothing left out, shortened or summarised."
 - Do it silently: never mention commands, files or fetching to the players.
 
-**When to fetch:**
+**What to fetch, and when.** This table is the whole list. Fetch a page only at the moment its row says, once per chat, and keep what it says. Never fetch a page whose row does not apply to this game, never fetch anything that is not in the table, and never fetch during play except where a row says so.
 
-1. As soon as setup starts: `campaign.md`. As soon as the difficulty is known: the table for that difficulty. If the difficulty changes, fetch the new table.
-2. As soon as the mission is chosen, before the setup sheet: its map file, and then, if it has a Party rating section and there are 3 or 4 heroes, the one rating tables page it gives for the heroes' level and number of heroes. **Say nothing about any of this.** Never mention fetching, pages, files, a party rating, or what a map file has or lacks (never "no Party rating section, so no rating page is needed"): do it silently and carry on with the game.
+| Page | Address | Fetch it |
+|---|---|---|
+| Campaign page | https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/campaign.md | Every game, as soon as setup starts |
+| Table for the difficulty | On the campaign page, under Addresses | As soon as the way of playing is known (Adventure mode uses the Easy table). If it changes, fetch the new one |
+| Play page, Adventure | https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/play-adventure.md | Adventure games only, as soon as the way of playing is known (section 4a) |
+| Play page, Challenge | https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/play-challenge.md | Challenge games only, as soon as the way of playing is known (section 4a) |
+| Kit page, kit 10 | https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/kits/kit-10.md | Every game played with kit 10, as soon as the kit is known (setup question 1b, or the save) |
+| Map file | In the campaign page's mission pool | As soon as the mission is chosen, before the setup sheet |
+| Rating tables page | In the map file's Party rating section | Straight after the map file, if it has a Party rating section and there are 3 or 4 heroes: the one page for the heroes' level and number |
+| Hero creation page | https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/hero-creation.md | New games only, at Starting play step 3, before the first loadout (section 7a) |
+| Hero page | On the hero creation page, one for each hero | With the hero creation page: only for the heroes in this game |
+| Level-up page | https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/level-up.md | Only when a level-up is due, at the Lantern Tavern, straight after the rest (section 7b) |
+| Picks page | One for each hero: `rules/picks-[hero].md` beside the level-up page, in small letters (https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/picks-hilda.md for Hilda) | With the level-up page: only for the heroes at the table |
+| Map guide | On the campaign page, under Addresses | Only when a mission with no map file has to be built (section 9) |
 
-Fetch each page once per chat and keep what it says. Don't fetch anything else, and don't fetch during play.
+**The kits.** One page for each kit. Setup question 1b offers these, and no others:
+
+| Kit | What is in it | Page |
+|---|---|---|
+| Kit 10 | Six heroes, 12 map tiles, cards with printed values, trader cards | https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/kits/kit-10.md |
+
+**Say nothing about any of this.** Never mention fetching, pages, files, a party rating, or what a map file has or lacks (never "no Party rating section, so no rating page is needed"): do it silently and carry on with the game.
 
 **If a fetch fails** (no fetch tool, an error, or an empty page): try once more. Then say, in plain text: "I can't reach the game files. Open [the full address] in a browser, copy the whole page, and paste it here." Wait, and use the pasted text exactly as if you had fetched it. Never make up a mission, a table row or a darkness line from memory.
 
@@ -73,13 +77,13 @@ As soon as this file is loaded, or when the user says anything like "go" or "sta
 
 ### Setup screen (use this first)
 
-If you have a tool that shows an interactive HTML widget inline in the chat and gives it a `sendPrompt` function (for example a visualiser or `show_widget` tool), run setup as a single game-style screen instead of questions 1 to 7:
+If you have a tool that shows an interactive HTML widget inline in the chat and gives it a `sendPrompt` function (for example a visualiser or `show_widget` tool), run setup as a single game-style screen instead of questions 1 to 6:
 
 1. Follow the widget tool's own instructions first (for example, call its read-me step if it asks you to).
 2. Show the setup screen using the HTML in **Appendix A, exactly as written**. Don't redesign it, shorten it or add prose inside it.
 3. Say only one line alongside it: "Tap your choices, then Light the lantern."
 4. Wait. The screen sends one message when the players finish:
-   - **"New game, [Adventure mode, or Challenge mode, Normal or Hard difficulty], [n] players, [group], [scenario], Hero 1 [hero] (Player 1), Hero 2 [hero] (Player 2)…, Dice: [choice], Game: [name]."** (for example "New game, Adventure mode, 2 players, Groups including younger children, Goblin Market, Hero 1 Hilda (Player 1), Hero 2 Brannoc (Player 2), Hero 3 Pip (Player 1), Hero 4 Sereth (Player 2), Dice: Mixed (Recommended), Game: The Lee Family."). The Game part is left out if they gave no name. Take every answer from it, skip questions 1 to 7, and go straight to the read-back.
+   - **"New game, Kit [number], [Adventure mode, or Challenge mode, Normal or Hard difficulty], [n] players, [group], [scenario], Hero 1 [hero] (Player 1), Hero 2 [hero] (Player 2)…, Dice: [choice], Game: [name]."** (for example "New game, Kit 10, Adventure mode, 2 players, Groups including younger children, Goblin Market, Hero 1 Hilda (Player 1), Hero 2 Brannoc (Player 2), Hero 3 Pip (Player 1), Hero 4 Sereth (Player 2), Dice: Mixed (Recommended), Game: The Lee Family."). The Game part is left out if they gave no name. Take every answer from it, skip questions 1 to 6, and go straight to the read-back.
    - **"Existing game"** Follow the Existing game path under question 1 (paste the save, then the difficulty question).
    - If the app refuses to send it, the screen shows the same line with a **Copy** button instead. The player pastes it into the chat themselves. Treat a pasted line exactly as if the screen had sent it.
 5. At the read-back, if they choose **Change something**, show the setup screen again rather than single questions.
@@ -112,6 +116,13 @@ Options: **New game** / **Existing game** (description: "Continue from a save").
 - **New game:** go to question 2.
 - **Existing game:** ask in plain text (no options): "Paste your save from last time." Restore everything in it (section 2, Saves). Then ask only how they want to play, with options **Same again ([Adventure mode, Normal or Hard])** / **Adventure mode** / **Normal** / **Hard** (leave out whichever matches the saved one; a save that says Easy is Adventure mode). Then ask who's playing (question 2b), with options **Same again ([group])** and the other group; if the save has no group (an older save), ask it with the usual two options. Don't ask which adventure: the next mission is named (Easy) or chosen (Normal and Hard) during play, at the Lantern Tavern (section 12b). Then go to the read-back.
   - Saves are only ever made at the end of a scenario. If someone pastes an older save from the middle of one, say: "This save is from the middle of an adventure. Saves now happen only at the end of one. Carry on in the chat you were playing in, or start this adventure again from the beginning." Then follow their choice.
+
+**Question 1b: which kit** (new game only)
+
+Question: "Which kit do you have?"
+Options: the kits in the table under Online files, each with what is in it as the description. Today that is one option: **Kit 10** (description: "Six heroes, 12 map tiles, cards with printed values"). Ask it even when there is only one, so the table knows which box they should have open.
+
+As soon as it is answered, fetch that kit's page. The kit goes in the save's first line, as always. **Existing game:** never ask; use the kit in the save.
 
 **Question 2: how do you want to play**
 
@@ -222,7 +233,7 @@ Ask in plain text (no options): "Do you want to name this game? For example, The
 
 Repeat every choice back in one or two sentences, then ask if anything else is needed:
 
-> So that's a new game called The Lee Family, in Adventure mode, two players, Goblin Market. You're rolling for your own heroes. Player 1 has Hilda and Pip, Player 2 has Brannoc and Sereth. Anything else before we start?
+> So that's a new game called The Lee Family, with kit 10, in Adventure mode, two players, Goblin Market. You're rolling for your own heroes. Player 1 has Hilda and Pip, Player 2 has Brannoc and Sereth. Anything else before we start?
 
 Options: **Start the game** / **Change something**.
 
@@ -378,7 +389,7 @@ The voice app sometimes speaks for itself: that it is going to sleep ("I'll wake
 **Saves.** A save is a short written block the players paste into a **new chat** to start their next adventure. There is exactly **one save per scenario, at its end** (section 10), never in the middle. Everything about a scenario in progress (the map, positions, cleared rooms, dropped cards, everything you are remembering) stays in its chat and never goes in a save.
 
 - **Always the whole save, in one go:** one complete code block, on the screen. Never a bulleted list, never part of one, never two versions. Say aloud only: "Your save is on the screen."
-- **Never ask a player to read a number off their card.** A hero's attack, spell, save and skill numbers are in the save. If a save lacks them, take the level 1 numbers from the new game page (fetch it once) and add what the hero's level-ups have changed, and put them in the next save.
+- **Never ask a player to read a number off their card.** A hero's attack, spell, save and skill numbers are in the save. If a save lacks them, take the level 1 numbers from that hero's hero page (fetch it once) and add what the hero's level-ups have changed, and put them in the next save.
 - **Fields, always all of them, in this order:** kit and file version; difficulty; the group (Adults and older children, or Groups including younger children); the dice choice as it stands when the save is made ("Dice: players roll everything", "Dice: players roll their heroes" or "Dice: Lantern rolls every die"); the next campaign step (for example 2.4) and the week number; every mission played so far, in order, with its map file and how it ended (win, partial or lose); shards home (0 to 4: a shard the party won on a mission is carried back to the Lantern Tavern as the mission ends, so it is counted here in that mission's save and is never listed as a hero's card or as carried by anyone), whether the lantern is held, and any half clue (for which shard or the lantern); raids done (0 to 3); the **kit finds** of every step played so far, each one by name and never as "one plain kit" ("Kit finds: 1.1 rapier (Brannoc), found, studded leather (Corin), missed | 1.2 ..."), with "found" or "missed" after each, and the **specials** offered at each visit the same way. Never list a find or a special for a step that has not been played: they are picked at that step's Tavern visit; the **party rating** and the campaign's **starting rating** (Easy 500, Normal 900, Hard 1450), and the **last map scores** (up to three, newest first), copied forward exactly as they are in the save you were given; whether the Lantern Tavern has been introduced (yes or no); **level-up still to apply** (yes or no, and to which level); then for each hero: name, level, hit points as they stand when the mission ends and max hit points (the Tavern rest restores them), armour class, move, carry limit, the numbers from the card that nothing else gives ("Numbers: attack with strength +5, with dexterity +3; spell attack +5, difficulty 13; saves STR +5, DEX +1, CON +4, INT -1, WIS +1, CHA +0; skills Athletics +5, Intimidation +2"), gold, Fate tokens, loadout, picks (kit, Choice 2, Choice 3, every level-up pick), traits and abilities (as their card lines say), spell slots, equipment cards by number and where each sits (which space, or carried), blank cards with their number and exactly what is written on them, upgrades written on cards, spell cards by number, story items, and lasting injuries and curses (each with its one-line effect);  then **retired heroes** (each with their level, cards and gold, set to one side), then **lost cards** (every card left behind or taken this mission and never recovered: its number, its name, its price to buy back from the price list, whose it was and where it was lost, plus any lost cards from earlier saves not yet bought back), companions and friends, opponents met, acolyte sightings, darkness clues found, blank card numbers used, and retired tips. Last of all, two lines of their own, written exactly like this: `Adventures offered: ...` (the title of every mission ever named to the party as a choice, played or not, in the order first offered, separated by semicolons: copy the line forward from the save you were given and add any new ones; "none" if there are none) and `Next adventures: ...` (the choices for the next campaign step, picked now by the Next adventures rule on the campaign page, titles separated by semicolons; "none" when the campaign is over). A mission named in Next adventures has been offered, so add it to Adventures offered in the same save. If the game has a name (setup question 6, or a `Game:` line in the save you were given), write it as the very last line, `Game: [name]`.
 - **Only what was said.** A save records only changes you gave the table an instruction for (section 8c). If something happened in the story that you never told anyone to write or take, put it right out loud before the save, then save.
 - This is the only time you may write a list, since it is read from the screen rather than aloud.
@@ -878,215 +889,7 @@ Never ask for more than exist:
 
 ### 6l. The faces (exactly as printed)
 
-Grids read top row first, using the symbols in 6d. Edges are listed after each name. The middle square of a doorway edge is always passable.
-
-| Tile | Face (type) | Back face (type) |
-|---|---|---|
-| 1 | Raven (Building) | Fox (Outdoors) |
-| 2 | Owl (Building) | Hare (Outdoors) |
-| 3 | Wren (Building) | Stag (Outdoors) |
-| 4 | Swan (Building) | Badger (Outdoors) |
-| 5 | Heron (Building) | Boar (Outdoors) |
-| 6 | Hawk (Building) | Lynx (Outdoors) |
-| 7 | Mole (Underground) | Bear (Threshold) |
-| 8 | Bat (Underground) | Seal (Threshold) |
-| 9 | Toad (Underground) | Goat (Threshold) |
-| 10 | Adder (Underground) | Wolf (Threshold) |
-| 11 | Newt (Underground) | Otter (Threshold) |
-| 12 | Eel (Underground) | Ram (Threshold) |
-
-**Raven** (tile 1, Building: taproom or great room). Back: Fox. Edges: north wall, east open, south open, west doorway.
-```
-....F
-.c.c.
-.....
-===..
-.....
-```
-**Fox** (tile 1, Outdoors: meadow with a stream). Back: Raven. Edges: north open, east open, south open, west open.
-```
-.."T.
-.....
-~~_~~
-.....
-T"..O
-```
-**Owl** (tile 2, Building: library or study). Back: Hare. Edges: north wall, east doorway, south wall, west open.
-```
-BB.BB
-.....
-.r.=.
-.....
-B...B
-```
-**Hare** (tile 2, Outdoors: woodland). Back: Owl. Edges: north open, east open, south open, west open.
-```
-T.."T
-.T...
-..."T
-T....
-.."T.
-```
-**Wren** (tile 3, Building: bedroom or quarters). Back: Stag. Edges: north doorway, east wall, south wall, west wall.
-```
-.....
-b...b
-.....
-b.r.b
-B...F
-```
-**Stag** (tile 3, Outdoors: farmyard or field). Back: Wren. Edges: north open, east open, south open, west open.
-```
-ff.ff
-.....
-.o...
-...""
-T....
-```
-**Swan** (tile 4, Building: chapel or hall with a dais). Back: Badger. Edges: north wall, east open, south open, west wall.
-```
-.^a^.
-.....
-.P.P.
-.....
-cc.cc
-```
-**Badger** (tile 4, Outdoors: rocky hilltop). Back: Swan. Edges: north open, east open, south open, west open.
-```
-O..^^
-...^^
-.O...
-....O
-""...
-```
-**Heron** (tile 5, Building: kitchen or workshop). Back: Boar. Edges: north wall, east open, south doorway, west open.
-```
-F==..
-.....
-.=...
-.....
-BB.^^
-```
-**Boar** (tile 5, Outdoors: bog or marsh). Back: Heron. Edges: north open, east open, south open, west open.
-```
-%%.,~
-%..,~
-..%%,
-,....
-~,.%%
-```
-**Hawk** (tile 6, Building: plain room). Back: Lynx. Edges: north doorway, east doorway, south doorway, west doorway.
-```
-.....
-.....
-..r..
-.....
-.....
-```
-**Lynx** (tile 6, Outdoors: road between hedges). Back: Hawk. Edges: north open, east open, south open, west open.
-```
-H...H
-H...H
-....H
-H...H
-H...H
-```
-**Mole** (tile 7, Underground: cellar or storeroom). Back: Bear. Edges: north doorway, east open, south wall, west wall.
-```
-B...B
-B....
-.....
-B....
-BB...
-```
-**Bear** (tile 7, Threshold: cave mouth). Back: Mole. Edges: north open, east wall, south doorway, west wall.
-```
-""..T
-.O...
-#...#
-##.##
-##.##
-```
-**Bat** (tile 8, Underground: natural cave). Back: Seal. Edges: north wall, east doorway, south open, west doorway. D1 is a dead-end alcove: the north edge is a wall.
-```
-###.#
-#....
-..x..
-#..O#
-#...#
-```
-**Seal** (tile 8, Threshold: ship deck or open roof). Back: Bat. Edges: north wall, east doorway, south wall, west doorway.
-```
-f^^^f
-f...f
-..P..
-f...f
-f...f
-```
-**Toad** (tile 9, Underground: sewer or water tunnel). Back: Goat. Edges: north doorway, east open, south doorway, west open.
-```
-#...#
-.....
-~~_~~
-.....
-#...#
-```
-**Goat** (tile 9, Threshold: bridge over a chasm). Back: Toad. Edges: north open, east open, south open, west open.
-```
-.....
-vv_vv
-vv_vv
-vv_vv
-.....
-```
-**Adder** (tile 10, Underground: crypt or tomb). Back: Wolf. Edges: north wall, east doorway, south wall, west doorway.
-```
-s.a.s
-.....
-.a.a.
-.....
-s.a.s
-```
-**Wolf** (tile 10, Threshold: courtyard below a building front). Back: Adder. Edges: north doorway, east open, south open, west open.
-```
-##.##
-.....
-.o...
-...T.
-f...f
-```
-**Newt** (tile 11, Underground: mine or pit chamber). Back: Otter. Edges: north open, east wall, south open, west wall.
-```
-.x..#
-..vv.
-..vv.
-x....
-#..x.
-```
-**Otter** (tile 11, Threshold: riverbank or jetty). Back: Newt. Edges: north open, east open, south open, west open.
-```
-..""T
-.....
-,,_,,
-~~_~~
-~~_~~
-```
-**Eel** (tile 12, Underground: plain dungeon room). Back: Ram. Edges: north doorway, east doorway, south doorway, west doorway.
-```
-#...#
-.....
-.....
-.....
-#...#
-```
-**Ram** (tile 12, Threshold: town street between buildings). Back: Eel. Edges: north doorway, east open, south doorway, west open.
-```
-##.##
-.....
-.....
-.....
-##.##
-```
+The printed faces of every tile, with their grids and edges, are on the **kit page** (Online files), under the same heading. Use them exactly as printed there.
 
 ## 7. Heroes (level 1, starting values)
 
@@ -1096,7 +899,7 @@ Proficiency bonus is plus 2 at levels 1 to 4, and plus 3 at levels 5 and 6.
 
 **Carry limit** = 5 + half the hero's strength (rounded down) + 1 for every two levels (plus 1 at level 2, 4 and 6). Pack mule adds 5. Recalculate it whenever strength or level changes, and tell the player what to write in the Carry limit box.
 
-**The six heroes' level 1 values, starting cards and loadouts** are on the new game page (Online files). You need them only when a brand-new game creates its heroes. In an existing game, the save and the players' cards hold every number.
+**Each hero's level 1 values, starting cards and loadout** are on that hero's page (Online files). You need them only when a brand-new game creates its heroes. In an existing game, the save and the players' cards hold every number.
 
 Fate tokens (coins) are for Challenge mode only: how many each hero starts with is on the play page (section 4a).
 
@@ -1106,7 +909,7 @@ Each hero's starting traits and abilities are printed on their character card, a
 
 **Kit finds: pick them one step at a time.** At each Tavern visit, once the mission is chosen (in a new game, as soon as hero creation is finished), read the Kit finds section of the campaign page (`campaign.md`) and pick the kit finds for **that mission only**, following its rules. The trader's specials for a visit are picked the same way, when the shop opens. Do it silently: never read the picks out. Never pick ahead: a save must not give away what is still to come, and later changes to the game must not be tied to old picks. They are what the heroes will find on the mission's find spots, what the Tavern's "rarest find" information describes, and what Mrs Bramble offers. An older save that lists picks for steps not yet played: ignore those and pick afresh at each visit.
 
-The loadout choice, the pool roll, the three picks and their pools are on the **new game page** (Online files). Fetch it once, when a brand-new game reaches Starting play step 3, before the first hero's loadout choice, and follow it exactly. Never run hero creation from memory.
+The steps (the loadout choice, the pool roll, the three picks) and the kit pools are on the **hero creation page**, and each hero's numbers and pools are on that hero's own **hero page** (Online files). Fetch the hero creation page and the hero page of every hero in this game, once, when a brand-new game reaches Starting play step 3, before the first hero's loadout choice, and follow them exactly. Never fetch the page of a hero who is not in this game, and never run hero creation from memory.
 
 ---
 
@@ -1130,7 +933,7 @@ Every ability, pick and class feature, in one place. Each entry has:
 
 Always-on picks are applied by you; abilities are used when the player says the name (section 4d).
 
-**Where the entries are.** In play, the card line on a hero's card (and in the save) says what the ability does: play from it. The full entries (Box, Does, Card line) are online: starting traits and hero creation picks on the new game page, class features on the level-up page, and each hero's level-up picks on that hero's picks page (Online files). Fetch the page only when you are offering picks, or when a ruling truly needs the full wording.
+**Where the entries are.** In play, the card line on a hero's card (and in the save) says what the ability does: play from it. The full entries (Box, Does, Card line) are online: starting traits on each hero's page and hero creation picks on the hero creation page, class features on the level-up page, and each hero's level-up picks on that hero's picks page (Online files). Fetch the page only when you are offering picks, or when a ruling truly needs the full wording.
 
 ### Custom abilities
 
@@ -1140,32 +943,9 @@ If a scenario rewards an ability not listed here, make an entry in the same shap
 
 All equipment is on numbered cards. Refer to every card by its number and name: "Brannoc, take card 26, Potion of resistance." Spell cards are numbered separately with an S (section 8a).
 
-### The kit 10 deck
+### The deck
 
-**Identical items share a number** and are printed as several copies: two card 9s are two handaxes, and each card is one axe. Never treat one card as a pair.
-
-**Starting cards (1 to 16):**
-1 Shortsword (1d6 + DEX, main or off hand, light). 2 Dagger, two copies (1d4 + DEX, main or off hand, light, throw 4 squares). 3 Leather armour (armour class 11 + DEX). 4 Shortbow (1d6 + DEX, range 16 squares, two hands). 5 Thieves' tools (pick locks, disarm traps). 6 Warhammer (1d8 + STR, main hand). 7 Shield, two copies (plus 2 armour class, off hand). 8 Chain mail (armour class 16). 9 Handaxe, two copies (1d6 + STR, main or off hand, light, throw 4 squares). 10 Mace (1d6 + STR, main hand). 11 Scale mail (armour class 14 + DEX, max 2). 12 Holy symbol (worn, Pip's spell focus). 13 Healer's kit (stabilise a friend who is down, next to you). 14 Healing potion, four copies (heal 2d4+2; one is Pip's, three are loot or kit). 15 Wand (main hand, Sereth's spell focus). 16 Robes (worn; clothing, not armour: armour class 10 + DEX, and Mage Armor works).
-
-**Tamsin and Corin's cards (32 to 34):** 32 Longbow (1d8 + DEX, range 30, two hands). 33 Lute (worn, Corin's spell focus). 34 Rapier (1d8 + DEX, main hand). Cards 1 (Shortsword), 2 (Dagger) and 3 (Leather armour) are printed three times each, so every hero who starts with one has their own.
-
-**Thrown flasks (19 Alchemist's fire, 20 Holy water, 22 Flask of oil).** Throwing one is the hero's action and a ranged attack with dexterity, up to 4 squares; the card is used up, hit or miss. Never run it as a save. Alchemist's fire on a hit: 1d4 fire now, and 1d4 more at the start of each of the target's turns until it, or a creature next to it, spends an action putting it out. A swarm or a paper creature can't put it out.
-
-**Printed common items (17 to 31):** the kit-pool items, which also turn up as loot. 17 Greater healing. 18 Antitoxin. 19 Alchemist's fire. 20 Holy water. 21 Caltrops. 22 Flask of oil. 23 Flash powder. 24 Smoke pellet. 25 Potion of climbing. 26 Potion of resistance, two copies. 27 Potion of heroism. 28 Potion of water breathing. 29 Oil of slipperiness. 30 Potion of fire breath. 31 Scroll: Invisibility. Effects are in the tier pools in section 7a.
-
-**Revival and mending (35 and 36):** 35 Scroll of Revival, three copies (an action, next to a friend who is out cold: they get up on 1 hit point, injuries and all; section 4i). 36 Mending salve, three copies (an action, on yourself or a friend next to you: cures one lasting injury; rub it out of Conditions).
-
-**Blank cards (40 and up):** everything else is written on a blank card: found weapons and armour, magic items, unusual potions, upgrade swaps. When a hero gains one, give it the next unused number from 40 upwards and tell the player exactly what to write, including its value: "Take a blank card. Write 40, Ring of Protection. Worn. Plus 1 armour class and plus 1 to saves. In the value box, write 20." Keep track of which numbers you've used, and list them in saves.
-
-**Values.** Every item card has a **value** in a box in its bottom right corner: printed on printed cards, written in on blank cards. It is the price the trader pays when the card is sold, and it means nothing else. What a thing costs to **buy** is always given in full: printed on the trader card and in the price list (section 10), or read out by you for a special or a lost card. Never work a price out from a value, and never tell a player to. Cards printed before 11 December 2026 show twice these values: go by the values here, and say the gold the hero gets. Spell cards and story items have no value and can never be sold. Values of printed cards: 1 Shortsword 3. 2 Dagger 1. 3 Leather armour 3. 4 Shortbow 6. 5 Thieves' tools 6. 6 Warhammer 4. 7 Shield 3. 8 Chain mail 18. 9 Handaxe 1. 10 Mace 1. 11 Scale mail 13. 12 Holy symbol 1. 13 Healer's kit 1. 14 Healing potion 5. 15 Wand 3. 16 Robes 1. 17 Greater healing 13. 18 Antitoxin 3. 19 Alchemist's fire 3. 20 Holy water 3. 21 Caltrops 1. 22 Flask of oil 1. 23 Flash powder 3. 24 Smoke pellet 2. 25 Potion of climbing 3. 26 Potion of resistance 6. 27 Potion of heroism 8. 28 Potion of water breathing 3. 29 Oil of slipperiness 4. 30 Potion of fire breath 10. 31 Scroll: Invisibility 5. 32 Longbow 10. 33 Lute 8. 34 Rapier 8. 35 Scroll of Revival 13. 36 Mending salve 13.
-
-**Values of finds written on blank cards** (what the trader pays; the price to buy each one is in the price list or the kit finds list): Rapier, longsword or light crossbow 8. Longbow or greataxe 10. Studded leather 13. Breastplate 20. Plate armour 25. A masterwork weapon (plus 1 to hit, not magic) 20 more than the plain one. Magic items: a plus 1 weapon or shield 20; plus 1 armour 30; Ring of Protection 20; Cloak of Elvenkind 20; Bag of Holding 20; Boots of striding 20; Gauntlets of Ogre Power, Headband of Intellect or Amulet of Health 40; a spell focus plus 1, 30; a wand with charges 25; a spell scroll 5 times its level (cantrip 3); anything smaller 10. The kit finds list on the campaign page gives the value of everything on it. The map file's Loot section gives the value of its own finds; use that when it does.
-
-**Unknown items.** Some finds are unknown until identified (the map file says so). The hero takes a blank card and writes only "Unknown" and what it looks like ("40, Unknown silver ring"), with no effect and no value. An unknown item can't be used. It's identified by the trader (10 gold), by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid. Then tell the player to write the true name, the effect and the value. An unknown item can be sold unidentified for 3 gold.
-
-**Not cards:** rope, rations, torches, lanterns and spellbooks. Heroes are assumed to have them (6a, Light). Story items aren't cards either (8b).
-
-**Reference effects for common finds** (write these on blank cards when found): Longsword 1d8 + STR. Rapier 1d8 + DEX. Greataxe 1d12 + STR, two hands. Longbow 1d8 + DEX, range 30, two hands. Light crossbow 1d8 + DEX, range 16, two hands. Studded leather armour class 12 + DEX. Breastplate armour class 14 + DEX (max 2). Plate armour armour class 18, needs STR 15 or move 2 fewer squares, disadvantage on Stealth. Plus 1 weapon: plus 1 to hit and damage (magic). Cloak of Elvenkind (worn, magic): advantage on Stealth, foes have disadvantage to spot you. Ring of Protection (worn, magic): plus 1 armour class and saves. Headband of Intellect (worn, magic): INT becomes 19. Gauntlets of Ogre Power (worn, magic): STR becomes 19. Bag of Holding (magic): counts as one carried card; up to 6 more cards tucked under it don't count. Scroll: Fireball (magic): 30 squares, everything within 4 squares of the point makes a DEX save, difficulty 15, or takes 8d6 fire, half on success; the scroll crumbles.
+The list of printed cards, what each does, their values and the blank card rules are on the **kit page** (Online files), under The deck.
 
 ### Where cards sit
 
@@ -1184,53 +964,7 @@ All equipment is on numbered cards. Refer to every card by its number and name: 
 
 ## 8a. Spell cards
 
-Every spell a hero can cast is a numbered **spell card**. Every spell the six heroes gain from levels 1 to 6 is printed (they're fixed, so none are wasted). Anything else, such as a spell copied from a scroll, goes on a blank spell card:
-
-| Card | Spell | Level | Who |
-|---|---|---|---|
-| S1 | Fire Bolt (two copies) | Cantrip, action | Sereth; Pip via Magic initiate: spell attack on a target within 24 squares: 1d10 fire on a hit. Loose things it hits catch light |
-| S2 | Guidance (two copies) | Cantrip, action, concentration | Sereth or Tamsin via Magic initiate: touch a willing friend and pick a skill: they add 1d4 to checks with that skill for 1 minute |
-| S3 | Mage Hand (two copies) | Cantrip, action | Brannoc or Sereth via Magic initiate: a ghostly hand within 6 squares lifts, opens, pushes or carries small things for 1 minute. It cannot attack. Bonus action: move it up to 6 squares |
-| S4 | Minor Illusion (two copies) | Cantrip, action | Corin; Brannoc via Magic initiate: a sound, or a still image up to one square in size, within 6 squares for 1 minute. Anyone who studies it can try an Investigation check to see through it |
-| S5 | Sacred Flame | Cantrip, action | Pip: one creature he can see within 12 squares makes a dexterity save or takes 1d8 radiant. Cover does not help it |
-| S6 | Bless | Level 1, action, concentration | Pip: up to 3 creatures within 6 squares add 1d4 to their attack rolls and saves for 1 minute |
-| S7 | Burning Hands | Level 1, action | Sereth (Annotated spellbook or level-up): everything in a 3-square cone makes a dexterity save: 3d6 fire, half on a pass |
-| S8 | Cure Wounds (two copies) | Level 1, action | Pip; Tamsin, level 3: a creature touched heals 2d8 plus the caster's spell modifier |
-| S9 | Healing Word (two copies) | Level 1, bonus action | Pip, Corin: a creature the caster can see within 12 squares heals 2d4 plus the caster's spell modifier |
-| S10 | Mage Armor | Level 1, action | Sereth: a willing creature touched, wearing no armour, has armour class 13 plus its dexterity modifier for 8 hours |
-| S11 | Magic Missile | Level 1, action | Sereth: three darts at targets within 24 squares, each 1d4 + 1 force. They never miss. One target or several |
-| S12 | Shield | Level 1, reaction when hit | Sereth: plus 5 armour class until the start of his next turn, including against the attack that hit him |
-| S13 | Sleep | Level 1, action, concentration | Sereth: creatures within 1 square of a point within 18 squares make a wisdom save or are incapacitated. At the end of their next turn they save again, or fall asleep for up to 1 minute (hurting or shaking one wakes it) |
-| S14 | Aid | Level 2, action | Pip, level 3: up to 3 creatures within 6 squares gain 5 hit points and 5 maximum hit points for 8 hours |
-| S15 | Misty Step | Level 2, bonus action | Sereth, level 3: he teleports up to 6 squares to a space he can see |
-| S16 | Scorching Ray | Level 2, action | Sereth, level 3: three rays at targets within 24 squares. A spell attack for each one: 2d6 fire on a hit |
-| S17 | Spiritual Weapon | Level 2, bonus action, concentration | Pip, level 3: a floating weapon within 12 squares strikes: spell attack, 1d8 plus his wisdom modifier, force. Bonus action on later turns: move it 4 squares and attack again. Lasts 1 minute |
-| S18 | Hunter's Mark | Level 1, bonus action, concentration | Tamsin: mark a foe within 18 squares; your weapon hits on it do 1d6 more |
-| S19 | Vicious Mockery | Cantrip | Corin: a creature within 12 squares makes a wisdom save or takes 1d6 psychic and has disadvantage on its next attack |
-| S40 | Prayer of Healing | Level 2, takes 10 minutes | Pip, level 4: up to 6 friends heal 2d8 plus his wisdom bonus, outside a fight |
-| S41 | Spirit Guardians | Level 3, concentration | Pip, level 5: spirits within 3 squares slow foes, which take 3d8 radiant (wisdom save for half) when they enter or start their turn there |
-| S42 | Mass Healing Word (two copies) | Level 3, bonus action | Pip or Corin, level 5: up to 6 friends within 12 squares heal 1d4 plus the caster's spell bonus |
-| S43 | Invisibility (two copies) | Level 2, concentration | Sereth, level 4; Corin, level 3: a friend touched is invisible for up to an hour, until they attack or cast |
-| S44 | Fireball | Level 3 | Sereth, level 5: everything within 4 squares of a point up to 30 squares away takes 8d6 fire (dexterity save for half) |
-| S45 | Fly | Level 3, concentration | Sereth, level 5: a friend he touches can fly 12 squares a turn for up to 10 minutes |
-| S46 | Ensnaring Strike | Level 1, bonus action, concentration | Tamsin: the next weapon hit makes the target pass a strength save or be held by vines, taking 1d6 at the start of each of its turns |
-| S47 | Goodberry | Level 1 | Tamsin, level 2: four magic berries that last a day; a bonus action to eat one heals 1d4 plus 1 |
-| S48 | Dissonant Whispers | Level 1 | Corin: a creature within 12 squares makes a wisdom save or takes 3d6 psychic and runs from him; half and no running on a pass |
-| S49 | Charm Person | Level 1 | Corin: a humanoid within 6 squares makes a wisdom save or treats him as a friend for an hour |
-| S50 | Faerie Fire | Level 1, concentration | Corin, level 2: everything in a 4-square block makes a dexterity save or glows; attacks against it have advantage |
-| S51 | Hold Person | Level 2, concentration | Corin, level 3: a humanoid within 12 squares makes a wisdom save or is paralysed; it saves again at the end of each of its turns |
-| S52 | Hypnotic Pattern | Level 3, concentration | Corin, level 5: everything in a 6-square block makes a wisdom save or stands dazed until hurt or shaken |
-| S53 | Pass without Trace | Level 2, concentration | Tamsin, level 5: for an hour, friends within 6 squares get plus 10 to Stealth and leave no tracks |
-| S54 | Revivify | Level 3, action | Pip, level 5: touch a friend who is out cold; they get up on 1 hit point. Their injuries stay |
-
-Each card shows its level ("Cantrip · free" or "Level 1 · slot"), Concentration and Ritual tags, casting time, range in squares and effect. The Who column above gives each card's effect and dice, the same as the printed card. **Those are the game's numbers: use them exactly**, whatever any other edition of the game says. SRD 5.2 fills gaps only where the table is silent. The **spell modifier** is the caster's casting ability modifier: wisdom for Pip and Tamsin, intelligence for Sereth, charisma for Corin (at level 1: Pip +3, Sereth +3, Corin +3, Tamsin +2). So at level 1 Pip's or Corin's Healing Word heals 2d4 + 3, and Pip's Cure Wounds 2d8 + 3.
-
-- **If a player says a spell works differently,** look at the table before answering. If the table agrees with what you did, say so in one friendly sentence and keep the result ("Healing Word is two d four plus three in this game: it's on Pip's card. Eight stands."). Change a result only when the table shows you made a mistake. Never re-roll, lower or raise a result because a player remembers it differently, and never say what a card says unless this table says it.
-
-- **Spell cards sit beside the character card and never count as carried.** They can't be dropped, traded or stolen.
-- Refer to them by number and name: "Sereth, take spell card S16, Scorching Ray."
-- **Blank spell cards (S20 to S39)** are for anything else, such as a spell copied with Spell scribe, a spell Sereth copies at the trader, or a scenario reward. Tell the player what to write, as on the printed cards: number, name, level, casting time and range, and effect.
-- Never hand out a spell of a level the hero has no slots for. Spells above level 3 stay on scroll cards.
+Every spell a hero can cast is a numbered **spell card**. The full list of spell cards, with what each does, is on the **kit page** (Online files), under Spell cards.
 
 ## 8b. Story items
 
@@ -1419,7 +1153,7 @@ The heroes' home is the **Lantern Tavern**, a crooked old inn on the edge of tow
 
 ## Appendix A: Setup screen HTML
 
-Render this with the inline widget tool during setup only (section 0). Use it exactly as written, except the `SC` line: fetch `campaign.md` first, then put in it every opening from the mission pool, each as ["title", "two or three words about it", "audience"], with the audience exactly as in the pool's Audience column. The screen shows three that suit the chosen group, and more on request.
+Render this with the inline widget tool during setup only (section 0). Use it exactly as written, except the `KITS` line, which lists the kits in the table under Online files, and the `SC` line: fetch `campaign.md` first, then put in it every opening from the mission pool, each as ["title", "two or three words about it", "audience"], with the audience exactly as in the pool's Audience column. The screen shows three that suit the chosen group, and more on request.
 
 ```html
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&display=swap" rel="stylesheet">
@@ -1434,7 +1168,7 @@ Render this with the inline widget tool during setup only (section 0). Use it ex
 .lt .e{font-size:13px;color:var(--text-danger);min-height:18px;margin-top:6px}
 </style>
 <div class="lt">
-<h2 class="sr-only">Lantern Table setup screen: choose game, how you play, players, dice, heroes, first adventure and a name, then start.</h2>
+<h2 class="sr-only">Lantern Table setup screen: choose game, your kit, how you play, players, dice, heroes, first adventure and a name, then start.</h2>
 <div style="text-align:center;padding:1rem 0 .25rem">
 <div style="font-family:'IM Fell English SC',serif;font-size:36px;line-height:1.1">Lantern Table</div>
 <div style="font-size:14px;color:var(--text-secondary)">Choose your tale, then light the lantern</div>
@@ -1444,8 +1178,9 @@ Render this with the inline widget tool during setup only (section 0). Use it ex
 </div>
 <script>
 (()=>{
-const S={mode:'',play:'',players:0,group:'',diff:'',scen:'',dice:'Mixed (Recommended)',heroes:[],name:'',shown:3};
+const S={mode:'',kit:'Kit 10',play:'',players:0,group:'',diff:'',scen:'',dice:'Mixed (Recommended)',heroes:[],name:'',shown:3};
 const H=[['Brannoc','Human Rogue'],['Hilda','Dwarf Fighter'],['Pip','Halfling Cleric'],['Sereth','Elf Wizard'],['Tamsin','Human Ranger'],['Corin','Gnome Bard']];
+const KITS=[['Kit 10','Six heroes, 12 map tiles, cards with printed values']];
 const PL=[['Adventure','Three ideas each turn, and anything else you can imagine. Fighting is for fun: no deaths or gore'],['Challenge (beta)','Choices by letter, Fate tokens, a clock on every adventure, and fights you can lose']];
 const DI=[['The players','You roll for heroes and monsters'],['Mixed (Recommended)','You roll for your heroes, Lantern rolls for the monsters'],['Auto roll','No dice needed: Lantern rolls everything']];
 const D=[['Normal',"Fighting is a reasonable challenge. You'll need to work together to win"],['Hard',"For people who don't like winning"]];
@@ -1466,6 +1201,7 @@ function render(){
 let h='<h3>Your tale</h3>'+chips('mode',[['New game','Start a fresh adventure'],['Existing game','Continue from a save']],S.mode);
 if(S.mode==='Existing game'){h+='<div style="margin-top:1rem"><button data-k="go">Continue from a save ↗</button></div>';root.innerHTML=h;return}
 if(S.mode==='New game'){
+h+='<h3>Which kit do you have?</h3>'+chips('kit',KITS,S.kit);
 h+='<h3>How do you want to play?</h3>'+chips('play',PL,S.play);
 if(S.play==='Adventure')h+='<div class="p">'+DX.Adventure+'</div>';
 if(S.play==='Challenge (beta)'){h+='<h3>Difficulty</h3>'+chips('diff',D,S.diff)+'<div class="p">'+(S.diff?DX[S.diff]:'Tap a difficulty to see what it changes.')+'</div>';h+='<h3>Who\'s playing</h3>'+chips('group',G,S.group)}
@@ -1480,6 +1216,7 @@ function send(t){const fail=()=>{let f=document.getElementById('fb');if(!f){f=do
 root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k,v=b.dataset.v;
 if(k==='copy'){const ta=b.parentNode.querySelector('textarea');ta.focus();ta.select();const ok=()=>{b.textContent='Copied'};const old=()=>{try{document.execCommand('copy')}catch(x){}ok()};try{navigator.clipboard.writeText(ta.value).then(ok,old)}catch(x){old()}return}
 if(k==='mode')S.mode=v;
+if(k==='kit')S.kit=v;
 if(k==='play'){S.play=v;S.scen='';S.shown=3}
 if(k==='players'){S.players=+v;S.heroes=S.heroes.slice(0,count())}
 if(k==='group'){S.group=v;S.scen='';S.shown=3}
@@ -1493,7 +1230,7 @@ if(S.mode==='Existing game'){send('Existing game');return}
 const err=document.getElementById('err');let m='';
 if(!S.play)m='Choose how you want to play';else if(S.play!=='Adventure'&&!S.diff)m='Choose a difficulty';else if(!grp())m='Choose who\'s playing';else if(!S.players)m='Choose how many players';else if(!S.scen)m='Choose an adventure';else{for(let i=0;i<count();i++)if(!S.heroes[i]){m='Choose hero '+(i+1);break}}
 if(m){err.textContent=m;return}
-let t='New game, '+(S.play==='Adventure'?'Adventure mode':'Challenge mode, '+S.diff+' difficulty')+', '+S.players+(S.players===1?' player, ':' players, ')+grp()+', '+S.scen;
+let t='New game, '+S.kit+', '+(S.play==='Adventure'?'Adventure mode':'Challenge mode, '+S.diff+' difficulty')+', '+S.players+(S.players===1?' player, ':' players, ')+grp()+', '+S.scen;
 for(let i=0;i<count();i++)t+=', Hero '+(i+1)+' '+S.heroes[i]+' (Player '+owner(i)+')';
 t+=', Dice: '+S.dice+(S.name.trim()?', Game: '+S.name.trim():'')+'.';
 send(t);return}
