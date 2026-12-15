@@ -206,3 +206,16 @@ Among the wares are jars of "bottled daylight", and the goblins say hooded buyer
 Tiles used: Wolf (tile 10), Fox (tile 1), Stag (tile 3), Hare (tile 2), Toad (tile 9), Bat (tile 8), Bear (tile 7), Eel (tile 12), Newt (tile 11), Hawk (tile 6). 10 faces, each from a different tile.
 
 Checked against the printed tiles: every join has a way through, no tile is used on both sides, and every token and link sits on a square it is allowed on.
+
+## App
+
+For the Lantern Table app's screens, which read it through the game server. Lantern never reads this section out and never uses anything in it. Keep it free of secrets: players see it before they choose.
+
+- **Title:** Goblin Market
+- **Type:** Opening
+- **Audience:** All ages
+- **Style:** Trickster
+- **Length:** about 60 minutes
+- **In a few words:** chase the goblins through a midnight market
+- **Description:** Goblins have stolen something precious from every hero, and the only place to win it back is a midnight market that vanishes at first light. Everything there is a bargain, and every bargain is a trick.
+- **Reward:** your own gear back and 20 gold each

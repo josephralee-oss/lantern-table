@@ -16,7 +16,7 @@ Do this quietly, then play it as if the map had always existed. Never show the p
 
 ## 2. What a map file holds
 
-In this order: Synopsis, Hook, Opponent, Opponent numbers (with a Nature line for each), Combat difficulty, Fights, Clock, Start (for the setup sheet), Areas, Links between levels, The location, Twist, Exits and rewards, Loot, Mission information (for sale at the Lantern Tavern), The longer nights, Kit check.
+In this order: Synopsis, Hook, Opponent, Opponent numbers (with a Nature line for each), Combat difficulty, Fights, Clock, Start (for the setup sheet), Areas, Links between levels, The location, Twist, Exits and rewards, Loot, Mission information (for sale at the Lantern Tavern), The longer nights, Kit check, App (for the Lantern Table app's screens: Title, Type, Audience, Style, Length, In a few words, Description and Reward, the same as the mission's row in the campaign page's pool, with no secrets in it).
 
 - **Areas** name their tiles and faces, their level (Ground, Upper 1, Cellar and so on), the ways onward, and the finds. Every square named anywhere must exist on the tile named.
 - **Fights** each give where and when, the squares for tokens in order, and a table of who fights for 1 to 4 heroes on Easy, Normal and Hard.

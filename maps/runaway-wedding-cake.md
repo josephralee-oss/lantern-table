@@ -201,3 +201,16 @@ Puddifoot grumbles that he bakes by candlelight now: "the sun gets up later ever
 Tiles used: Hawk (tile 6), Heron (tile 5), Ram (tile 12), Wolf (tile 10), Swan (tile 4), Owl (tile 2), Fox (tile 1), Otter (tile 11), Toad (tile 9), Bat (tile 8). 10 faces, each from a different tile.
 
 Checked against the printed tiles: every join has a way through, no tile is used on both sides, and every token and link sits on a square it is allowed on.
+
+## App
+
+For the Lantern Table app's screens, which read it through the game server. Lantern never reads this section out and never uses anything in it. Keep it free of secrets: players see it before they choose.
+
+- **Title:** The Runaway Wedding Cake
+- **Type:** Opening
+- **Audience:** Young family
+- **Style:** Comedy chase
+- **Length:** about 60 minutes
+- **In a few words:** catch a wedding cake that has run away
+- **Description:** Baker Puddifoot's three-tier wedding cake has sprung legs and run off into town, and the wedding is at noon. Catch it, calm it and get it to the chapel in one piece, before a jealous rival baker ruins it for good.
+- **Reward:** 20 gold each, and the best seat at the wedding feast

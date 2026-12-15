@@ -201,3 +201,16 @@ Joan Crowfoot says the taproom lamps burn lower every night, "as if the dark has
 Tiles used: Raven (tile 1), Heron (tile 5), Hawk (tile 6), Wren (tile 3), Ram (tile 12), Hare (tile 2), Swan (tile 4), Otter (tile 11), Adder (tile 10), Bat (tile 8). 10 faces, each from a different tile.
 
 Checked against the printed tiles: every join has a way through, no tile is used on both sides, and every token and link sits on a square it is allowed on.
+
+## App
+
+For the Lantern Table app's screens, which read it through the game server. Lantern never reads this section out and never uses anything in it. Keep it free of secrets: players see it before they choose.
+
+- **Title:** The Wake at Crowfoot Inn
+- **Type:** Opening
+- **Audience:** Grown-up
+- **Style:** Murder mystery
+- **Length:** about 60 minutes
+- **In a few words:** solve a murder at an innkeeper's wake
+- **Description:** Old Edwin Crowfoot lies in an open coffin in his own taproom, and at his wake the solicitor reads out a will that names the guest who poisoned him. Then the candles gutter, and when they're lit again the name has been torn away. The mourners' coach leaves at dawn, and the killer with it.
+- **Reward:** 20 gold each, and a room at the Crowfoot whenever you need one

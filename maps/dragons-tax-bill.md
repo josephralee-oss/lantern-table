@@ -335,3 +335,16 @@ Tiles used: Raven (tile 1), Owl (tile 2), Stag (tile 3), Lynx (tile 6), Badger (
 Most foes on the board at once: 6 (4 heroes). Tokens needed: M1 to M3 for the people, boss token B1 for the dragon, a Brazier, then up to 6 foe tokens, and 2 for each wave at ratings of 1400 and more.
 
 Every square named for a token, a find or a fight has been checked against the printed tiles by the build script.
+
+## App
+
+For the Lantern Table app's screens, which read it through the game server. Lantern never reads this section out and never uses anything in it. Keep it free of secrets: players see it before they choose.
+
+- **Title:** The Dragon's Tax Bill
+- **Type:** Opening
+- **Audience:** All ages
+- **Style:** Comedy
+- **Length:** about 75 minutes
+- **In a few words:** collect a dragon's unpaid taxes
+- **Description:** The Crown wants a dragon's unpaid taxes, and the heroes are sent to collect them before the King's guard storm his mountain. A bit of digging suggests the dragon may already have paid.
+- **Reward:** 20 gold each, and a dragon who owes you a favour

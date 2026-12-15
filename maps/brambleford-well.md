@@ -233,3 +233,16 @@ Father Gilly says the old toad only came up into the village because the nights 
 Tiles used: Wolf (tile 10), Ram (tile 12), Toad (tile 9), Newt (tile 11), Mole (tile 7), Heron (tile 5), Lynx (tile 6), Swan (tile 4), Owl (tile 2). 9 faces, each from a different tile.
 
 Checked against the printed tiles: every join has a way through, no tile is used on both sides, and every token and link sits on a square it is allowed on.
+
+## App
+
+For the Lantern Table app's screens, which read it through the game server. Lantern never reads this section out and never uses anything in it. Keep it free of secrets: players see it before they choose.
+
+- **Title:** The Toad in Brambleford Well
+- **Type:** Shard 1
+- **Audience:** All ages
+- **Style:** Rescue
+- **Length:** about 60 minutes
+- **In a few words:** climb down Brambleford's well after its keeper
+- **Description:** Brambleford's well-keeper climbed down the village well at dusk to fetch the bucket, and never came back up. Something down there croaks, and at midnight the miller opens the sluice and floods the old cistern.
+- **Reward:** 25 gold each, and a village that will never forget you

@@ -320,3 +320,16 @@ Tiles used: Stag (tile 3), Lynx (tile 6), Heron (tile 5), Otter (tile 11), Fox (
 Most foes on the board at once: 6 (4 heroes). Tokens needed: M1 to M3 for the people, then up to 6 foe tokens, and 2 for each wave at ratings of 1400 and more.
 
 Every square named for a token, a find or a fight has been checked against the printed tiles by the build script.
+
+## App
+
+For the Lantern Table app's screens, which read it through the game server. Lantern never reads this section out and never uses anything in it. Keep it free of secrets: players see it before they choose.
+
+- **Title:** Ashes at Thornwick Mill
+- **Type:** Opening
+- **Audience:** Grown-up
+- **Style:** Dark mystery
+- **Length:** about 75 minutes
+- **In a few words:** find out who really burned Thornwick Mill
+- **Description:** Thornwick's watermill burned to the ground last night with old Hob the miller asleep inside. The magistrate has a travelling tinker in irons and means to hang him at noon, every witness tells a different story, and the miller's apprentice swears she heard someone calling from under the ashes.
+- **Reward:** 20 gold each, and a village that owes you a life

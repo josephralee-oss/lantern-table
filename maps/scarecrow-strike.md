@@ -195,3 +195,16 @@ Granny Thistle says the crows grow bolder because dusk comes earlier every week,
 Tiles used: Stag (tile 3), Wolf (tile 10), Fox (tile 1), Lynx (tile 6), Badger (tile 4), Hare (tile 2), Mole (tile 7), Seal (tile 8), Heron (tile 5), Otter (tile 11). 10 faces, each from a different tile.
 
 Checked against the printed tiles: every join has a way through, no tile is used on both sides, and every token and link sits on a square it is allowed on.
+
+## App
+
+For the Lantern Table app's screens, which read it through the game server. Lantern never reads this section out and never uses anything in it. Keep it free of secrets: players see it before they choose.
+
+- **Title:** The Scarecrow Strike
+- **Type:** Opening
+- **Audience:** Young family
+- **Style:** Comedy
+- **Length:** about 60 minutes
+- **In a few words:** talk the scarecrows back to work
+- **Description:** Farmer Mallow's scarecrows have walked off his fields and gone on strike, demanding better hats, and a king of crows is stripping the harvest before the feast. Win the scarecrows back by sunset, or the village goes hungry.
+- **Reward:** 20 gold each, and a farmer who will always find you a bed

@@ -389,3 +389,16 @@ Mistress Inkwell says the reading lamps burn shorter every night, "as if the dar
 Tiles used: Wolf (tile 10), Ram (tile 12), Swan (tile 4), Raven (tile 1), Hawk (tile 6), Owl (tile 2), Heron (tile 5), Seal (tile 8), Mole (tile 7), Toad (tile 9). 10 faces, each from a different tile.
 
 Checked against the printed tiles: every join has a way through, no tile is used on both sides, and every token and link sits on a square it is allowed on.
+
+## App
+
+For the Lantern Table app's screens, which read it through the game server. Lantern never reads this section out and never uses anything in it. Keep it free of secrets: players see it before they choose.
+
+- **Title:** The Library of Lost Things
+- **Type:** Locate
+- **Audience:** All ages
+- **Style:** Spooky puzzle
+- **Length:** about 60 minutes
+- **In a few words:** catch a runaway atlas in the Library of Lost Things
+- **Description:** In the Library of Lost Things the books have started wandering, and Old Mappa, the atlas that saw the second shard fall, has fled to the roof. A hooded stranger with a black lantern is hunting it. Catch the atlas before first light, when the lost books fly south for the winter.
+- **Reward:** 25 gold each, and the place where the second shard fell

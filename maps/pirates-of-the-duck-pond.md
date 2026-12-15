@@ -207,3 +207,16 @@ The landlord says the fete used to run till nine, "but it's dark by six now, and
 Tiles used: Stag (tile 3), Wolf (tile 10), Otter (tile 11), Fox (tile 1), Toad (tile 9), Bat (tile 8), Heron (tile 5), Hawk (tile 6). 8 faces, each from a different tile.
 
 Checked against the printed tiles: every join has a way through, no tile is used on both sides, and every token and link sits on a square it is allowed on.
+
+## App
+
+For the Lantern Table app's screens, which read it through the game server. Lantern never reads this section out and never uses anything in it. Keep it free of secrets: players see it before they choose.
+
+- **Title:** Pirates of the Duck Pond
+- **Type:** Opening
+- **Audience:** Young family
+- **Style:** Comedy
+- **Length:** about 60 minutes
+- **In a few words:** rescue the prize duck from teacup pirates
+- **Description:** A crew of pirates no bigger than teacups has seized the village pond, and they're holding the prize duck to ransom on the day of the duck race. Get the duck back before four o'clock, and find out why the pirates came.
+- **Reward:** 20 gold each, and free cake at the fete

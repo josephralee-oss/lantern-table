@@ -187,3 +187,16 @@ Fennick mutters that his star charts are wrong: "the nights are longer than the 
 Tiles used: Wolf (tile 10), Swan (tile 4), Mole (tile 7), Toad (tile 9), Raven (tile 1), Owl (tile 2), Heron (tile 5), Hawk (tile 6), Seal (tile 8). 9 faces, each from a different tile.
 
 Checked against the printed tiles: every join has a way through, no tile is used on both sides, and every token and link sits on a square it is allowed on.
+
+## App
+
+For the Lantern Table app's screens, which read it through the game server. Lantern never reads this section out and never uses anything in it. Keep it free of secrets: players see it before they choose.
+
+- **Title:** The Wizard's Lost Familiar
+- **Type:** Opening
+- **Audience:** All ages
+- **Style:** Spooky puzzle
+- **Length:** about 60 minutes
+- **In a few words:** find a wizard's cat in his folding tower
+- **Description:** Old wizard Fennick's cat has vanished somewhere in his tower, and without the cat on its cushion the tower is slowly folding itself away. Find Mister Whiskerton before midnight, before the tower shuts for a hundred years.
+- **Reward:** 20 gold each, and a grateful wizard

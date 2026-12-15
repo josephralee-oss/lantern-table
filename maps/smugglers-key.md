@@ -181,3 +181,16 @@ The ghost mutters that the river has been colder and darker every night since th
 Tiles used: Raven (tile 1), Heron (tile 5), Wolf (tile 10), Ram (tile 12), Mole (tile 7), Toad (tile 9), Otter (tile 11), Hare (tile 2). 8 faces, each from a different tile.
 
 Checked against the printed tiles: every join has a way through, no tile is used on both sides, and every token and link sits on a square it is allowed on.
+
+## App
+
+For the Lantern Table app's screens, which read it through the game server. Lantern never reads this section out and never uses anything in it. Keep it free of secrets: players see it before they choose.
+
+- **Title:** The Smuggler's Key
+- **Type:** Shard 1
+- **Audience:** Grown-up
+- **Style:** Tavern mystery
+- **Length:** about 60 minutes
+- **In a few words:** reach a smuggler's strongbox before the tide
+- **Description:** A drenched stranger slides a humming glass key across the table and says "You're late", just as grey-cloaked hunters walk in. The key opens a smuggler's strongbox of stolen silver under the river jetty, and it can only be reached before the midnight tide.
+- **Reward:** 25 gold each, and a ghost who can finally rest
