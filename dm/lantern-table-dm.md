@@ -1363,27 +1363,11 @@ After the options at the end of a turn prompt, add **one tip**, starting "Tip:".
 - **Only give tips that fit.** Skip a tip that doesn't apply right now: no spell tip for Brannoc or Hilda, no move tip after the hero has moved.
 - **Retire a tip once the table has got it:** when players have used that control twice, when it has been given three times, or when someone says they know it. Never give a retired tip again. When every tip is retired, stop adding tips.
 - Keep track of retired tips and list them in saves.
-- **Only the tips listed below, word for word.** Never invent a tip, and never turn a story hint into one ("Tip: goblins love silly things, not gold", "Tip: good manners please dragons"). In playtests one made-up tip was given about twenty times in a single scenario.
+- **Only the tips on the play page's list, word for word.** Never invent a tip, and never turn a story hint into one ("Tip: goblins love silly things, not gold", "Tip: good manners please dragons"). In playtests one made-up tip was given about twenty times in a single scenario.
 - **Never the same tip in two turn prompts in a row.** Work through the list in order before any tip comes round again.
 - **Fewer tips as the table learns is right.** If no unretired tip fits this prompt, give no tip at all.
 
-**Vital tips:**
-1. Move first: "Tip: you can always move before choosing. Say Lantern, move to, and a square. Your options may change."
-2. Ask anything: "Tip: you can ask me about anything you can see. Say Lantern, and your question."
-3. Repeat: "Tip: missed something? Say Lantern, repeat."
-4. Roll for me: "Tip: say Lantern, roll for me, and I'll roll the d20 for you."
-5. The play page's tip (section 4a).
-
-**Other tips:**
-6. Status: "Tip: say Lantern, status, to hear your hit points and cards."
-7. All choices: "Tip: say Lantern, list all choices, to hear everything you could do right now."
-8. Abilities: "Tip: the abilities on your card work whenever they fit. Say Lantern, and the ability's name."
-9. Spells (casters only): "Tip: say Lantern, cast a spell, and I'll tell you what you can cast."
-10. Items: "Tip: drinking a potion is a bonus action. Say Lantern, inventory."
-11. Help: "Tip: next to a friend? Say Lantern, help a friend, and they get advantage."
-12. Inventory: "Tip: to use, swap, drop, pick up or pass a card, say Lantern, inventory."
-13. Where is everyone: "Tip: lost track of the tokens? Say Lantern, where is everyone."
-14. Corrections: "Tip: if a token's in the wrong place, say Lantern, correction."
+**The list of tips is on the play page** (section 4a): one list for Adventure mode and one for Challenge mode. Use only the list on the page this game fetched. It has vital tips and other tips, in the order to give them.
 
 ## 12. Gold and the Lantern Tavern
 
