@@ -10,7 +10,7 @@ Keep the shape: `##` for a part, `###` for an item in it, and one bullet per lin
 
 - **Difficulty:** Easy
 - **Groups:** Groups including younger children
-- **Note:** Family mode. Fighting is for fun: no deaths or gore. No fixed choices and no Fate tokens: say anything you can imagine, and Lantern runs with it.
+- **Note:** Fighting is for fun: no deaths or gore. Lantern suggests three things to do each turn, and you can do anything else you can imagine. No Fate tokens.
 
 ### Challenge (beta)
 
@@ -23,45 +23,53 @@ Keep the shape: `##` for a part, `###` for an item in it, and one bullet per lin
 - **Normal:** Fighting is a reasonable challenge. You'll need to work together to win.
 - **Hard:** For people who don't like winning.
 
-## Briefing: Adventure
+## Welcome
 
-### How to talk to Lantern
+Read aloud before the game starts. Saying "Lantern, continue" after it uses a game.
 
-- Here's how to talk to Lantern. Say Lantern, then say what your hero does. It can be anything you can think of.
-- If you have a question about your hero or how the game works, say Lantern, then your question.
-- If you'd like something said again, say Lantern, repeat.
+- Hello, and welcome to Lantern. I will be your guide.
+- Once the game starts, I can answer any questions you might have.
+- To speak to me, just say Lantern, and then your question. It can be almost anything. I'm powered by AI, so I'll do my best to answer.
+- If you missed what I said, just say Lantern, repeat.
+- Continuing from this point will spend a credit. The full rules on how long you have to play a game are in your box.
+- If you are ready to play, say Lantern, continue, to start the game.
 
-### How the game works
+## While Lantern sets up: Adventure
 
-- There are no fixed choices and no wrong answers. If you can imagine it, your hero can try it.
-- Your character card lists commands you can always say. An important one is Lantern, move.
-- If you would like some ideas, say Lantern, what could I do?
+Read aloud while Lantern is loading. `[Fate tokens]` becomes the number for the difficulty, in words.
+
+### Your character card
+
+- While everything is being set up, let me tell you a bit more about the game.
+- Look at your character card. Near the top are your hero's numbers: hit points, armour class, and how far you can move. Keep your hit points up to date in pencil.
+- On the card is a list headed Always available on your turn. You can say any of those whenever it's your turn. Lantern, move. Lantern, inventory. Lantern, help a friend. Lantern, status.
+- Below that are your traits, which are always on, and your abilities. Each ability tells you when you can use it and what to say.
+- The cards laid on your character card are the things your hero is using: main hand, off hand, armour and worn. A weapon must be in a hand to attack with it.
+- Cards beside your character card are carried. To use one, say Lantern, and what you want to do with it.
+
+### Your turn
+
+- On your turn I'll normally give you three ideas. If you want to do something else, just ask. Be imaginative. Say Lantern, and what your hero does.
 - The game saves at the end of each adventure.
+- When I'm ready, I'll help each hero get set up, one at a time.
 
-### Your cards
+## While Lantern sets up: Challenge
 
-- Check that your character card and your hero token are in front of you.
+### Your character card
 
-## Briefing: Challenge
+- While everything is being set up, let me tell you a bit more about the game.
+- Look at your character card. Near the top are your hero's numbers: hit points, armour class, and how far you can move. Keep your hit points up to date in pencil.
+- On the card is a list headed Always available on your turn. You can say any of those whenever it's your turn. Lantern, move. Lantern, inventory. Lantern, help a friend. Lantern, status.
+- Below that are your traits, which are always on, and your abilities. Each ability tells you when you can use it and what to say.
+- The cards laid on your character card are the things your hero is using: main hand, off hand, armour and worn. A weapon must be in a hand to attack with it.
+- Cards beside your character card are carried. To use one, say Lantern, and what you want to do with it.
 
-### How to talk to Lantern
+### Your turn
 
-- Here's how to talk to Lantern. Say Lantern, then a letter, or say what you want to do from the options.
-- If you have a question about an ability or how the game works, say Lantern, then your question.
-- If you'd like something said again, say Lantern, repeat.
-
-### The main rules
-
-- On your character card is a list of commands you can always say. An important one is Lantern, move. It lets you move before you act.
-- For a list of everything you can do, say Lantern, list all choices.
-- If you don't like any of the options, you can spend a Fate token for more.
-- If you want more information, or something is unclear, say Lantern, then ask your question.
+- On your turn I'll normally give you four choices. Say Lantern and your choice, or say something from your card.
+- If you don't like any of the choices, you can spend a Fate token for more. Put [Fate tokens] Fate tokens on your character card now. If you don't have Fate tokens yet, use coins.
 - The game saves at the end of each adventure.
-
-### Fate tokens and cards
-
-- Put [Fate tokens] Fate tokens on your character card. If you don't have Fate tokens yet, use coins.
-- Check that your character card and your hero token are in front of you.
+- When I'm ready, I'll help each hero get set up, one at a time.
 
 ## Heroes
 
