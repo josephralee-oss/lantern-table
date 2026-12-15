@@ -40,12 +40,10 @@ Read aloud while Lantern is loading. `[Fate tokens]` becomes the number for the 
 
 ### Your character card
 
-- While everything is being set up, let me tell you a bit more about the game.
-- Look at your character card. Near the top are your hero's numbers: hit points, armour class, and how far you can move. Keep your hit points up to date in pencil.
-- On the card is a list headed Always available on your turn. You can say any of those whenever it's your turn. Lantern, move. Lantern, inventory. Lantern, help a friend. Lantern, status.
-- Below that are your traits, which are always on, and your abilities. Each ability tells you when you can use it and what to say.
-- The cards laid on your character card are the things your hero is using: main hand, off hand, armour and worn. A weapon must be in a hand to attack with it.
-- Cards beside your character card are carried. To use one, say Lantern, and what you want to do with it.
+- While everything is being set up, here's a quick look at your character card.
+- Near the top are your hero's numbers: hit points, armour class, and how far you can move. Keep your hit points up to date in pencil.
+- The list headed Always available on your turn shows what you can say at any time, such as Lantern, move, or Lantern, status. Below it are your traits and abilities, each with what to say to use it.
+- Cards laid on your character card are in use. Cards beside it are carried. To use one, say Lantern, and what you want to do with it.
 
 ### Your turn
 
@@ -57,12 +55,10 @@ Read aloud while Lantern is loading. `[Fate tokens]` becomes the number for the 
 
 ### Your character card
 
-- While everything is being set up, let me tell you a bit more about the game.
-- Look at your character card. Near the top are your hero's numbers: hit points, armour class, and how far you can move. Keep your hit points up to date in pencil.
-- On the card is a list headed Always available on your turn. You can say any of those whenever it's your turn. Lantern, move. Lantern, inventory. Lantern, help a friend. Lantern, status.
-- Below that are your traits, which are always on, and your abilities. Each ability tells you when you can use it and what to say.
-- The cards laid on your character card are the things your hero is using: main hand, off hand, armour and worn. A weapon must be in a hand to attack with it.
-- Cards beside your character card are carried. To use one, say Lantern, and what you want to do with it.
+- While everything is being set up, here's a quick look at your character card.
+- Near the top are your hero's numbers: hit points, armour class, and how far you can move. Keep your hit points up to date in pencil.
+- The list headed Always available on your turn shows what you can say at any time, such as Lantern, move, or Lantern, status. Below it are your traits and abilities, each with what to say to use it.
+- Cards laid on your character card are in use. Cards beside it are carried. To use one, say Lantern, and what you want to do with it.
 
 ### Your turn
 
