@@ -17,5 +17,27 @@ In Challenge mode the players choose from what is offered and from what is on th
 
 - **How many.** Every hero starts with Fate tokens (coins): 3 on Normal, 2 on Hard. They are topped back up to that number at every Tavern rest. A hero playing alone gets one extra Fate token for the adventure; it goes when the adventure ends.
 - **The command.** "Lantern, use a Fate token" or "Lantern, I spend a Fate token": tell them to hand in one coin, then add the extra options as above. Use a Fate token is one of the seven always-available actions printed on the character card.
-- **The tip.** Among the tips (section 11), this one belongs to Challenge mode: "Tip: don't like the options? Spend a Fate token for more. Say Lantern, use a Fate token." Never give it to a hero with no coins left.
+- **The tip.** The Fate token tip is in the list of tips below. Never give it to a hero with no coins left.
 - **Naming an action that is not on offer.** If a player names an ordinary action that isn't one of this turn's options ("Lantern, Dodge"), it is off the menu like any other idea: say briefly that it isn't on the list and repeat the options.
+
+## Tips for Challenge mode
+
+This is the list of tips for section 11 of the rules. Give them word for word, by the rules in that section.
+
+**Vital tips:**
+1. Move first: "Tip: you can always move before choosing. Say Lantern, move to, and a square. Your options may change."
+2. Ask anything: "Tip: you can ask me about anything you can see. Say Lantern, and your question."
+3. Repeat: "Tip: missed something? Say Lantern, repeat."
+4. Roll for me: "Tip: say Lantern, roll for me, and I'll roll the d20 for you."
+5. Fate tokens: "Tip: don't like the options? Spend a Fate token for more. Say Lantern, use a Fate token."
+
+**Other tips:**
+6. Status: "Tip: say Lantern, status, to hear your hit points and cards."
+7. All choices: "Tip: say Lantern, list all choices, to hear everything you could do right now."
+8. Abilities: "Tip: the abilities on your card work whenever they fit. Say Lantern, and the ability's name."
+9. Spells (casters only): "Tip: say Lantern, cast a spell, and I'll tell you what you can cast."
+10. Items: "Tip: drinking a potion is a bonus action. Say Lantern, inventory."
+11. Help: "Tip: next to a friend? Say Lantern, help a friend, and they get advantage."
+12. Inventory: "Tip: to use, swap, drop, pick up or pass a card, say Lantern, inventory."
+13. Where is everyone: "Tip: lost track of the tokens? Say Lantern, where is everyone."
+14. Corrections: "Tip: if a token's in the wrong place, say Lantern, correction."
