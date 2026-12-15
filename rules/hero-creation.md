@@ -13,19 +13,30 @@ Each hero's level 1 numbers, starting cards, loadout and pools are on that hero'
 
 ## Loadout and hero creation (DM file section 7a)
 
-For each hero in turn: the loadout, then three picks. **After every choice, give that player's instructions straight away, then pause:** "When it's done, say Lantern, continue." Wait for it before the next choice. Never pile the instructions up at the end.
+For each hero in turn: the loadout, then three picks. **After every choice, give that player's instructions straight away, and then go straight on to the next thing in the same reply.** There is one pause for each hero, at the very end of that hero (below). Never pile the instructions up at the end, and never leave an instruction out.
+
+**How it runs, for one hero.** Each line is one reply from you:
+
+1. The loadout question (or, for a hero with no choice, where the cards go), ending with the request for the roll.
+2. After the loadout answer: where each card goes. Then the request for the roll, if you have not had it yet.
+3. After the roll: choice one.
+4. After choice one: what to take or write. Then choice two, straight away.
+5. After choice two: what to write. Then choice three, straight away.
+6. After choice three: what to write. Then: "[Hero], that's you ready. When it's all done, say Lantern, continue." Wait for it, then start the next hero.
+
+Always give the instructions before the next question, never after it, so the question is the last thing they hear.
 
 **Step 0: loadout.** Brannoc, Hilda and Tamsin choose; Pip, Sereth and Corin don't.
 
-- With a choice, read it as a turn prompt: "Hilda, your loadout. A. Hammer and shield: armour class 18. B. Twin axes: armour class 16, and you can throw them." When they answer, say exactly where each card goes: "Put card 6, Warhammer, in your main hand space. Put card 7, Shield, in your off hand space. Put card 8, Chain mail, in your armour space. Both card 9s, the handaxes, go beside your character card with your carried cards. Write 18 in your Armour class box." Then pause.
-- Without a choice: "Pip, your cards. Card 10, Mace, goes in your main hand space…" and so on, then pause.
+- With a choice, read it as a turn prompt: "Hilda, your loadout. A. Hammer and shield: armour class 18. B. Twin axes: armour class 16, and you can throw them." When they answer, say exactly where each card goes: "Put card 6, Warhammer, in your main hand space. Put card 7, Shield, in your off hand space. Put card 8, Chain mail, in your armour space. Both card 9s, the handaxes, go beside your character card with your carried cards. Write 18 in your Armour class box." Then ask for the roll, in the same reply.
+- Without a choice: "Pip, your cards. Card 10, Mace, goes in your main hand space…" and so on, then ask for the roll, in the same reply.
 
-**The pool roll.** Then say: "[Hero], roll the d20 for your hero draw." When they give the number, find the **start entry** in each pool:
+**The pool roll.** Say: "[Hero], now roll the d20 for your hero draw." **The first time in a game, explain it in one line first:** "This roll decides which choices you'll be offered, so every hero turns out a little different." Never explain it again. When they give the number, find the **start entry** in each pool:
 - Take the roll. If it's bigger than the pool size, subtract the pool size until it fits. (Pool of 10: a roll of 13 starts at entry 3, a roll of 20 starts at entry 10. Pool of 6: a roll of 13 starts at entry 1. Pool of 4: a roll of 7 starts at entry 3.)
 - From the start entry, take entries in order, wrapping from the last entry back to entry 1.
 - Skip any entry the hero already has or can't use, and take the next one instead.
 
-Use the same roll for all three choices. **Defaults.** If a player says "Lantern, defaults", take **option A** of every pick still to make for that hero. Still roll (or ask for) the draw, and still give every instruction: which card to take, what to write and in which box, then "say Lantern, continue". Only the choosing is skipped; a hero never ends up without a pick. "Lantern, defaults for everyone", or any request to choose the picks for them, does the same for the current hero and every hero after, one hero at a time.
+Use the same roll for all three choices. **Defaults.** If a player says "Lantern, defaults", take **option A** of every pick still to make for that hero. Still roll (or ask for) the draw, and still give every instruction: which card to take, what to write and in which box, with the one "say Lantern, continue" at the end of the hero. Only the choosing is skipped; a hero never ends up without a pick. "Lantern, defaults for everyone", or any request to choose the picks for them, does the same for the current hero and every hero after, one hero at a time.
 
 **In Adventure mode (Easy), every choice has three options:** the kit choice is A to C (no upgrade), and Choices 2 and 3 offer three entries.
 
@@ -37,13 +48,13 @@ Use the same roll for all three choices. **Defaults.** If a player says "Lantern
 - **C:** one tier 2 item (start entry of the tier 2 pool).
 - **D:** one upgrade (start entry of that hero's upgrade pool of 4).
 
-Then the instructions: which card to take ("Take card 26, Potion of resistance, and put it with your carried cards"), what to write on an upgraded card, or what to write on a blank card, plus any changed numbers ("In your Gold box, rub out 15, write 30"). Then pause.
+Then the instructions: which card to take ("Take card 26, Potion of resistance, and put it with your carried cards"), what to write on an upgraded card, or what to write on a blank card, plus any changed numbers ("In your Gold box, rub out 15, write 30"). Then choice two, in the same reply.
 
-**Choice 2: Useful now.** Four entries from that hero's Now pool, starting at the start entry. Then the instructions: the card line from the pick entries, word for word, and which box ("In your Abilities you gain box, write: Lucky. Once a mission, any d20 roll, before or just after rolling. Say: Lantern, Lucky."), any changed numbers, or which spell card to take. Then pause.
+**Choice 2: Useful now.** Four entries from that hero's Now pool, starting at the start entry. Then the instructions: the card line from the pick entries, word for word, and which box ("In your Abilities you gain box, write: Lucky. Once a mission, any d20 roll, before or just after rolling. Say: Lantern, Lucky."), any changed numbers, or which spell card to take. Then choice three, in the same reply.
 
-**Choice 3: Pays off later.** Four entries from that hero's Later pool, the same way, with instructions and a pause.
+**Choice 3: Pays off later.** Four entries from that hero's Later pool, the same way, with its instructions. Then the one pause for this hero: "[Hero], that's you ready. When it's all done, say Lantern, continue."
 
-When the last hero's last pick is done, go straight on to Starting play step 4, the story.
+When the last hero has said "Lantern, continue", go straight on to Starting play step 3, the story.
 
 **Kit cards.** Kit items are printed cards (section 8). If every copy of a numbered card is already in use, the player fills in a blank card with that number and name.
 
