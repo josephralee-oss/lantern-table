@@ -5,38 +5,38 @@ What Lantern should set up at each party rating (row at or below, then extra hit
 ## 3 heroes, party rating 700
 
 - **F1. The rats in the scullery:** row 649: Old Gnash: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 rats: 12 hit points, armour class 13, +4 to hit, 1d6+2. Extra hit points: 13, on Old Gnash.
-- **F2. The hooded ones at the bedside:** row 654: Sister Gloam: 29 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 hooded followers: 14 hit points, armour class 13, +4 to hit, 1d6+3. Extra hit points: 12, on Sister Gloam.
-- **F3. Marmalade the cat (optional):** row 675: Marmalade: 72 hit points, armour class 13, +4 to hit, 1d6+7, two attacks a turn. Extra hit points: 1, on Marmalade.
+- **F2. The hooded ones at the bedside:** row 674: Sister Gloam: 23 hit points, armour class 13, +4 to hit, 2d4, two attacks a turn; 3 hooded followers: 11 hit points, armour class 13, +4 to hit, 2d4. Extra hit points: 8, on Sister Gloam.
+- **F3. Marmalade the cat (optional):** row 670: Marmalade: 73 hit points, armour class 13, +4 to hit, 2d6+3, two attacks a turn. Extra hit points: 2, on Marmalade.
 
 ## 3 heroes, party rating 1100
 
-- **F1. The rats in the scullery:** row 1014: Old Gnash: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 rats: 13 hit points, armour class 13, +4 to hit, 1d6+2. Extra hit points: 22, on Old Gnash.
-- **F2. The hooded ones at the bedside:** row 1051: Sister Gloam: 33 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 hooded followers: 17 hit points, armour class 13, +4 to hit, 1d6+3. Extra hit points: 7, on Sister Gloam.
-- **F3. Marmalade the cat (optional):** row 1098: Marmalade: 85 hit points, armour class 13, +4 to hit, 1d6+9, two attacks a turn. Extra hit points: 0, on Marmalade.
+- **F1. The rats in the scullery:** row 1091: Old Gnash: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 4 rats: 14 hit points, armour class 13, +4 to hit, 2d4+1. Extra hit points: 2, on Old Gnash.
+- **F2. The hooded ones at the bedside:** row 1100: Sister Gloam: 32 hit points, armour class 13, +4 to hit, 2d6, two attacks a turn; 4 hooded followers: 16 hit points, armour class 13, +4 to hit, 2d6. Extra hit points: 0, on Sister Gloam.
+- **F3. Marmalade the cat (optional):** row 1091: Marmalade: 86 hit points, armour class 13, +4 to hit, 2d6+5, two attacks a turn. Extra hit points: 0, on Marmalade.
 
 ## 3 heroes, party rating 1450
 
-- **F1. The rats in the scullery:** row 1429: Old Gnash: 38 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn; 4 rats: 19 hit points, armour class 13, +4 to hit, 1d6+4. Extra hit points: 2, on Old Gnash.
-- **F2. The hooded ones at the bedside:** row 1434: Sister Gloam: 42 hit points, armour class 13, +4 to hit, 1d6+5, two attacks a turn; 4 hooded followers: 21 hit points, armour class 13, +4 to hit, 1d6+5. Extra hit points: 1, on Sister Gloam.
-- **F3. Marmalade the cat (optional):** row 1380: Marmalade: 97 hit points, armour class 13, +4 to hit, 1d6+10, two attacks a turn. Extra hit points: 3, on Marmalade.
+- **F1. The rats in the scullery:** row 1382: Old Gnash: 35 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn; 4 rats: 18 hit points, armour class 13, +4 to hit, 1d6+4. Extra hit points: 6, on Old Gnash.
+- **F2. The hooded ones at the bedside:** row 1386: Sister Gloam: 39 hit points, armour class 13, +4 to hit, 1d6+5, two attacks a turn; 4 hooded followers: 20 hit points, armour class 13, +4 to hit, 1d6+5. Extra hit points: 5, on Sister Gloam.
+- **F3. Marmalade the cat (optional):** row 1448: Marmalade: 99 hit points, armour class 13, +4 to hit, 2d6+7, two attacks a turn. Extra hit points: 0, on Marmalade.
 
 ## 4 heroes, party rating 700
 
-- **F1. The rats in the scullery:** row 629: Old Gnash: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 rats: 12 hit points, armour class 13, +4 to hit, 1d6+2. Extra hit points: 24, on Old Gnash.
-- **F2. The hooded ones at the bedside:** row 672: Sister Gloam: 28 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 hooded followers: 14 hit points, armour class 13, +4 to hit, 1d6+2. Extra hit points: 11, on Sister Gloam.
+- **F1. The rats in the scullery:** row 682: Old Gnash: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 rats: 14 hit points, armour class 13, +4 to hit, 2d4+1. Extra hit points: 6, on Old Gnash.
+- **F2. The hooded ones at the bedside:** row 674: Sister Gloam: 23 hit points, armour class 13, +4 to hit, 2d4, two attacks a turn; 5 hooded followers: 12 hit points, armour class 13, +4 to hit, 2d4. Extra hit points: 12, on Sister Gloam.
 - **F3. Marmalade the cat (optional):** row 672: Marmalade: 80 hit points, armour class 13, +4 to hit, 1d6+8, two attacks a turn. Extra hit points: 1, on Marmalade.
 
 ## 4 heroes, party rating 1100
 
-- **F1. The rats in the scullery:** row 1021: Old Gnash: 33 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn; 4 rats: 17 hit points, armour class 13, +4 to hit, 1d6+4. Extra hit points: 12, on Old Gnash.
-- **F2. The hooded ones at the bedside:** row 1016: Sister Gloam: 38 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn; 5 hooded followers: 19 hit points, armour class 13, +4 to hit, 1d6+4. Extra hit points: 11, on Sister Gloam.
-- **F3. Marmalade the cat (optional):** row 1051: Marmalade: 98 hit points, armour class 13, +4 to hit, 1d6+10, two attacks a turn. Extra hit points: 3, on Marmalade.
+- **F1. The rats in the scullery:** row 1049: Old Gnash: 33 hit points, armour class 13, +4 to hit, 2d6, two attacks a turn; 5 rats: 16 hit points, armour class 13, +4 to hit, 2d6. Extra hit points: 8, on Old Gnash.
+- **F2. The hooded ones at the bedside:** row 1093: Sister Gloam: 39 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn; 5 hooded followers: 20 hit points, armour class 13, +4 to hit, 2d6+1. Extra hit points: 1, on Sister Gloam.
+- **F3. Marmalade the cat (optional):** row 1086: Marmalade: 99 hit points, armour class 13, +4 to hit, 2d6+7, two attacks a turn. Extra hit points: 1, on Marmalade.
 
 ## 4 heroes, party rating 1450
 
-- **F1. The rats in the scullery:** row 1341: Old Gnash: 41 hit points, armour class 13, +4 to hit, 1d6+5, two attacks a turn; 5 rats: 21 hit points, armour class 13, +4 to hit, 1d6+5. Extra hit points: 10, on Old Gnash.
-- **F2. The hooded ones at the bedside:** row 1444: Sister Gloam: 47 hit points, armour class 13, +4 to hit, 1d6+7, two attacks a turn; 5 hooded followers: 24 hit points, armour class 13, +4 to hit, 1d6+7. Extra hit points: 1, on Sister Gloam.
-- **F3. Marmalade the cat (optional):** row 1391: Marmalade: 112 hit points, armour class 13, +4 to hit, 1d6+12, two attacks a turn. Extra hit points: 3, on Marmalade.
+- **F1. The rats in the scullery:** row 1438: Old Gnash: 44 hit points, armour class 13, +4 to hit, 2d6+2, two attacks a turn; 5 rats: 22 hit points, armour class 13, +4 to hit, 2d6+2. Extra hit points: 1, on Old Gnash.
+- **F2. The hooded ones at the bedside:** row 1380: Sister Gloam: 46 hit points, armour class 13, +4 to hit, 2d6+3, two attacks a turn; 5 hooded followers: 23 hit points, armour class 13, +4 to hit, 2d6+3. Extra hit points: 6, on Sister Gloam.
+- **F3. Marmalade the cat (optional):** row 1439: Marmalade: 113 hit points, armour class 13, +4 to hit, 2d6+9, two attacks a turn. Extra hit points: 1, on Marmalade.
 
 ## Other things to check on this map
 
