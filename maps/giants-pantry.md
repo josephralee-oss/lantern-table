@@ -24,51 +24,51 @@ Use the row for the heroes' level. These are each opponent's plain numbers. In a
 
 ### Pantry rat (each rat is one token)
 
-Attack: bite, melee. Move 6 squares. A **big** rat has half as many hit points again and does 1 more damage.
+Attack: bite, melee. Move 6 squares.
 
 **Nature:** Greedy bullies who do what Old Gnash says. They never flee and never give up while they can still bite. A beaten rat scurries off under the skirting board and is not seen again tonight.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
-| 2 | 12 | 9 | +4 | 1d4+2 | one attack | +1 |
-| 3 | 12 | 12 | +4 | 1d6+2 | one attack | +1 |
-| 4 | 12 | 16 | +5 | 1d6+3 | one attack | +2 |
+| 2 | 13 | 13 | +4 | 1d6+2 | one attack | +1 |
+| 3 | 14 | 18 | +5 | 1d6+3 | one attack | +1 |
+| 4 | 14 | 22 | +5 | 1d6+4 | one attack | +2 |
 
 ### Old Gnash, the boss rat
 
-Attack: bite, melee. Move 6 squares. Leader. He is twice the size of the others, with one torn ear and a thimble for a crown.
+Attack: bite, melee, two bites a turn. Move 6 squares. Leader. He is twice the size of the others, with one torn ear and a thimble for a crown.
 
 **Nature:** Proud and greedy. He never flees and never gives up: he fights until he is beaten. He attacks the nearest hero every turn. He wants a toll from everyone who comes in under the door, and the toll is everything shiny they have. Nothing the party offers is ever enough for him.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
-| 2 | 13 | 22 | +4 | 1d8+2 | one attack | +2 |
-| 3 | 13 | 30 | +5 | 1d8+3 | one attack | +2 |
-| 4 | 14 | 40 | +6 | 1d10+3 | one attack | +3 |
+| 2 | 13 | 26 | +4 | 1d6+2 | two attacks | +1 |
+| 3 | 14 | 36 | +5 | 1d6+3 | two attacks | +1 |
+| 4 | 14 | 44 | +5 | 1d6+4 | two attacks | +2 |
 
 ### Hooded follower (each follower is one token)
 
-Attack: a short black cudgel, melee. Move 6 squares. A **big** follower has half as many hit points again and does 1 more damage.
+Attack: a short black cudgel, melee. Move 6 squares.
 
 **Nature:** Silent and obedient. They never flee and never give up, and they fight on when Sister Gloam falls. A beaten follower drops in a heap of cloak. Tied up and asked, a follower says only: "The dark is coming. You cannot keep it out with four bits of glass."
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
-| 2 | 12 | 11 | +4 | 1d6+1 | one attack | +1 |
-| 3 | 12 | 15 | +4 | 1d6+2 | one attack | +1 |
-| 4 | 13 | 19 | +5 | 1d8+2 | one attack | +2 |
+| 2 | 13 | 13 | +4 | 1d6+2 | one attack | +1 |
+| 3 | 14 | 18 | +5 | 1d6+3 | one attack | +1 |
+| 4 | 14 | 22 | +5 | 1d6+4 | one attack | +2 |
 
 ### Sister Gloam
 
-Attack: a cold iron rod, melee. Move 6 squares. Leader. **The black lantern:** once a fight, as a bonus action on her first turn, she lifts her black lantern and the room dims: until the start of her next turn every foe has advantage on its attacks. The shard's glow does not go out.
+Attack: a cold iron rod, melee. Move 6 squares. Leader. Two blows a turn. **The black lantern** is story only: on her first turn she lifts it and the room dims, but it changes nothing in the fight and costs her nothing. The shard's glow does not go out.
 
-**Nature:** Calm, cold and certain. She never flees and never gives up: she fights until she is beaten. She uses the black lantern on her first turn, and attacks the nearest hero with her rod on every turn. She does not want to wake the giant, but she does not fear him either. Beaten, she says: "There are more of us than there are of you," and nothing else.
+**Nature:** Calm, cold and certain. She never flees and never gives up: she fights until she is beaten. She lifts the black lantern on her first turn, and attacks the nearest hero with her rod on every turn. She does not want to wake the giant, but she does not fear him either. Beaten, she says: "There are more of us than there are of you," and nothing else.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
-| 2 | 13 | 26 | +5 | 1d8+2 | one attack | +3 |
-| 3 | 14 | 34 | +5 | 1d8+3 | one attack | +3 |
-| 4 | 14 | 46 | +6 | 1d10+3 | one attack | +4 |
+| 2 | 13 | 26 | +4 | 1d6+2 | two attacks | +1 |
+| 3 | 14 | 36 | +5 | 1d6+3 | two attacks | +1 |
+| 4 | 14 | 44 | +5 | 1d6+4 | two attacks | +2 |
 
 ### Marmalade, the giant's cat (boss token B1)
 
@@ -78,9 +78,9 @@ Attack: claws, melee, two attacks a turn. Move 8 squares. **Pounce:** a hero hit
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
-| 2 | 13 | 48 | +5 | 1d6+3 | two attacks | +3 |
-| 3 | 13 | 62 | +5 | 1d8+3 | two attacks | +3 |
-| 4 | 14 | 78 | +6 | 1d8+4 | two attacks | +4 |
+| 2 | 13 | 39 | +4 | 1d6+2 | two attacks | +1 |
+| 3 | 14 | 54 | +5 | 1d6+3 | two attacks | +1 |
+| 4 | 14 | 66 | +5 | 1d6+4 | two attacks | +2 |
 
 ### Grumbold the giant
 
@@ -90,7 +90,7 @@ Anyone else who fights (a spider nobody mentioned, a stray beetle): use the pant
 
 ## Combat difficulty
 
-Sized by the map guide (version 7, section 6) for level 2, 3 and 4 heroes: each fight's adjusted XP matches the anchor for the number of heroes and the setting, big changes first and then hit points and damage. No simulation is used. F1 and F2 are on every route. F3 is optional and sits between them in size. Every foe is on the board at the start of every fight: this map has no reinforcements and no summons at any rating. The tables are balanced for **3 or 4 heroes**; the rows for 1 and 2 heroes are a rough guide.
+**Lab build (16 December 2026), plain foes.** Every foe has the same plain base (armour 13 and +4 to hit at level 2, one more of each from level 3). A follower is the base, a leader has twice its hit points and two attacks, and the cat three times with two attacks. Fights are sized by the map guide's anchors with count multipliers measured in the fight simulator (1 foe 1.06, 2 1.63, 3 1.94, 4 1.99, 5 1.98, 6 1.86) instead of the 2014 ones, and no foe's hit points and damage are scaled more than 1.2 times the base, except the cat. F1 and F2 are on every route. F3 is optional. Every foe is on the board at the start of every fight: this map has no reinforcements.
 
 | Setting | Rank |
 |---|---|
@@ -98,7 +98,7 @@ Sized by the map guide (version 7, section 6) for level 2, 3 and 4 heroes: each 
 | Normal | 3 of 6, Steady |
 | Hard | 5 of 6, Hard (1.45 times Normal) |
 
-The level 2 sums are an extrapolation and nothing has been play-tested at level 2. This map has not been play-tested.
+This lab build has not been play-tested. Test 22 played an earlier build.
 
 ## Fights
 
@@ -108,7 +108,7 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 **Where and when:** A2, on Hawk, the moment the party comes in under the back door. There is no other way into the house, and the rats hold the scullery. Old Gnash is sitting on the doormat in the middle of the floor as if it were a throne. He demands his toll, takes offence at the answer whatever it is, and squeals for his rats.
 
-**Placing tokens:** Old Gnash on Hawk C3, on the mat. His rats go on Hawk B2, Hawk D2, Hawk A3, Hawk E3, Hawk C1, in that order, big ones on the last squares used. Heroes: Player 1 on Hawk C5, Player 2 on Hawk B5, Player 3 on Hawk D5, Player 4 on Hawk A5. The two sides start 2 to 3 squares apart, all hand to hand.
+**Placing tokens:** Old Gnash on Hawk C3, on the mat. His rats go on Hawk B2, Hawk D2, Hawk A3, Hawk E3, Hawk C1, in that order. Heroes: Player 1 on Hawk C5, Player 2 on Hawk B5, Player 3 on Hawk D5, Player 4 on Hawk A5. The two sides start 2 to 3 squares apart, all hand to hand.
 
 **Special rules for this fight:**
 
@@ -123,38 +123,38 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 1 (rough guide) | Old Gnash: 27 hit points, armour class 13, +4 to hit, 1d8+3 | Old Gnash: 20 hit points, armour class 13, +4 to hit, 1d8+2; 1 rat: 8 hit points, armour class 12, +4 to hit, 1d4+2 | Old Gnash: 29 hit points, armour class 13, +4 to hit, 1d8+4; 1 big rat: 18 hit points, armour class 12, +4 to hit, 1d4+5 |
-| 2 (rough guide) | Old Gnash: 25 hit points, armour class 13, +4 to hit, 1d8+3; 1 rat: 10 hit points, armour class 12, +4 to hit, 1d4+3 | Old Gnash: 19 hit points, armour class 13, +4 to hit, 1d8+1; 1 rat: 8 hit points, armour class 12, +4 to hit, 1d4+1; 2 big rats: 12 hit points, armour class 12, +4 to hit, 1d4+2 | Old Gnash: 25 hit points, armour class 13, +4 to hit, 1d8+3; 3 big rats: 15 hit points, armour class 12, +4 to hit, 1d4+4 |
-| 3 | Old Gnash: 25 hit points, armour class 13, +4 to hit, 1d8+3; 2 big rats: 15 hit points, armour class 12, +4 to hit, 1d4+4 | Old Gnash: 29 hit points, armour class 13, +4 to hit, 1d8+4; 4 big rats: 18 hit points, armour class 12, +4 to hit, 1d4+4 | Old Gnash: 40 hit points, armour class 13, +4 to hit, 1d8+7; 4 big rats: 26 hit points, armour class 12, +4 to hit, 1d4+7 |
-| 4 | Old Gnash: 20 hit points, armour class 13, +4 to hit, 1d8+2; 5 rats: 8 hit points, armour class 12, +4 to hit, 1d4+2 | Old Gnash: 31 hit points, armour class 13, +4 to hit, 1d8+5; 5 big rats: 20 hit points, armour class 12, +4 to hit, 1d4+5 | Old Gnash: 46 hit points, armour class 13, +4 to hit, 1d8+9; 5 big rats: 28 hit points, armour class 12, +4 to hit, 1d4+8 |
+| 1 (rough guide) | Old Gnash: 28 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn | Old Gnash: 17 hit points, armour class 13, +4 to hit, 1d4+1, two attacks a turn; 1 rat: 8 hit points, armour class 13, +4 to hit, 1d4+1 | Old Gnash: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 1 rat: 15 hit points, armour class 13, +4 to hit, 1d6+3 |
+| 2 (rough guide) | Old Gnash: 20 hit points, armour class 13, +4 to hit, 1d4+2, two attacks a turn; 1 rat: 10 hit points, armour class 13, +4 to hit, 1d4+2 | Old Gnash: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 rats: 13 hit points, armour class 13, +4 to hit, 1d6+2 | Old Gnash: 28 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 rats: 14 hit points, armour class 13, +4 to hit, 1d6+2 |
+| 3 | Old Gnash: 20 hit points, armour class 13, +4 to hit, 1d4+2, two attacks a turn; 2 rats: 10 hit points, armour class 13, +4 to hit, 1d4+2 | Old Gnash: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 rats: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Old Gnash: 38 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn; 4 rats: 19 hit points, armour class 13, +4 to hit, 1d6+4 |
+| 4 | Old Gnash: 29 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 rats: 14 hit points, armour class 13, +4 to hit, 1d6+3 | Old Gnash: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 5 rats: 16 hit points, armour class 13, +4 to hit, 1d6+3 | Old Gnash: 41 hit points, armour class 13, +4 to hit, 1d6+5, two attacks a turn; 5 rats: 21 hit points, armour class 13, +4 to hit, 1d6+5 |
 
 **Level 3**
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 1 (rough guide) | Old Gnash: 36 hit points, armour class 13, +5 to hit, 1d8+5 | Old Gnash: 32 hit points, armour class 13, +5 to hit, 1d8+3; 1 big rat: 20 hit points, armour class 12, +4 to hit, 1d6+3 | Old Gnash: 41 hit points, armour class 13, +5 to hit, 1d8+6; 1 big rat: 24 hit points, armour class 12, +4 to hit, 1d6+5 |
-| 2 (rough guide) | Old Gnash: 23 hit points, armour class 13, +5 to hit, 1d8+1; 2 rats: 9 hit points, armour class 12, +4 to hit, 1d6+1 | Old Gnash: 33 hit points, armour class 13, +5 to hit, 1d8+4; 3 rats: 13 hit points, armour class 12, +4 to hit, 1d6+2 | Old Gnash: 40 hit points, armour class 13, +5 to hit, 1d8+5; 3 big rats: 24 hit points, armour class 12, +4 to hit, 1d6+5 |
-| 3 | Old Gnash: 33 hit points, armour class 13, +5 to hit, 1d8+4; 2 rats: 13 hit points, armour class 12, +4 to hit, 1d6+3; 1 big rat: 20 hit points, armour class 12, +4 to hit, 1d6+4 | Old Gnash: 44 hit points, armour class 13, +5 to hit, 1d8+6; 4 big rats: 26 hit points, armour class 12, +4 to hit, 1d6+5 | Old Gnash: 59 hit points, armour class 13, +5 to hit, 1d8+10; 4 big rats: 36 hit points, armour class 12, +4 to hit, 1d6+8 |
-| 4 | Old Gnash: 33 hit points, armour class 13, +5 to hit, 1d8+4; 5 rats: 13 hit points, armour class 12, +4 to hit, 1d6+3 | Old Gnash: 49 hit points, armour class 13, +5 to hit, 1d8+8; 5 big rats: 28 hit points, armour class 12, +4 to hit, 1d6+6 | Old Gnash: 65 hit points, armour class 13, +5 to hit, 1d8+12; 5 big rats: 39 hit points, armour class 12, +4 to hit, 1d6+9 |
+| 1 (rough guide) | Old Gnash: 33 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn | Old Gnash: 45 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn | Old Gnash: 36 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 1 rat: 18 hit points, armour class 14, +5 to hit, 1d6+3 |
+| 2 (rough guide) | Old Gnash: 28 hit points, armour class 14, +5 to hit, 1d6+2, two attacks a turn; 1 rat: 14 hit points, armour class 14, +5 to hit, 1d6+2 | Old Gnash: 32 hit points, armour class 14, +5 to hit, 1d6+2, two attacks a turn; 2 rats: 16 hit points, armour class 14, +5 to hit, 1d6+2 | Old Gnash: 33 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 rats: 17 hit points, armour class 14, +5 to hit, 1d6+3 |
+| 3 | Old Gnash: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 1 rat: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash: 36 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 rats: 18 hit points, armour class 14, +5 to hit, 1d6+3 | Old Gnash: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 |
+| 4 | Old Gnash: 38 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 2 rats: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Old Gnash: 38 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 5 rats: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Old Gnash: 49 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 5 rats: 24 hit points, armour class 14, +5 to hit, 1d6+5 |
 
 **Level 4**
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 1 (rough guide) | Old Gnash: 42 hit points, armour class 14, +6 to hit, 1d10+4 | Old Gnash: 40 hit points, armour class 14, +6 to hit, 1d10+3; 1 big rat: 24 hit points, armour class 12, +5 to hit, 1d6+4 | Old Gnash: 52 hit points, armour class 14, +6 to hit, 1d10+5; 1 big rat: 32 hit points, armour class 12, +5 to hit, 1d6+6 |
-| 2 (rough guide) | Old Gnash: 44 hit points, armour class 14, +6 to hit, 1d10+4; 1 big rat: 27 hit points, armour class 12, +5 to hit, 1d6+5 | Old Gnash: 43 hit points, armour class 14, +6 to hit, 1d10+4; 3 rats: 17 hit points, armour class 12, +5 to hit, 1d6+3 | Old Gnash: 55 hit points, armour class 14, +6 to hit, 1d10+6; 3 big rats: 33 hit points, armour class 12, +5 to hit, 1d6+6 |
-| 3 | Old Gnash: 45 hit points, armour class 14, +6 to hit, 1d10+4; 2 rats: 18 hit points, armour class 12, +5 to hit, 1d6+4; 1 big rat: 27 hit points, armour class 12, +5 to hit, 1d6+5 | Old Gnash: 61 hit points, armour class 14, +6 to hit, 1d10+7; 1 rat: 24 hit points, armour class 12, +5 to hit, 1d6+6; 3 big rats: 36 hit points, armour class 12, +5 to hit, 1d6+7 | Old Gnash: 72 hit points, armour class 14, +6 to hit, 1d10+10; 1 rat: 29 hit points, armour class 12, +5 to hit, 1d6+8; 3 big rats: 44 hit points, armour class 12, +5 to hit, 1d6+9 |
-| 4 | Old Gnash: 45 hit points, armour class 14, +6 to hit, 1d10+4; 4 rats: 18 hit points, armour class 12, +5 to hit, 1d6+4; 1 big rat: 27 hit points, armour class 12, +5 to hit, 1d6+5 | Old Gnash: 66 hit points, armour class 14, +6 to hit, 1d10+8; 1 rat: 26 hit points, armour class 12, +5 to hit, 1d6+7; 4 big rats: 39 hit points, armour class 12, +5 to hit, 1d6+8 | Old Gnash: 78 hit points, armour class 14, +6 to hit, 1d10+11; 1 rat: 31 hit points, armour class 12, +5 to hit, 1d6+9; 4 big rats: 46 hit points, armour class 12, +5 to hit, 1d6+10 |
+| 1 (rough guide) | Old Gnash: 47 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn | Old Gnash: 41 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 1 rat: 20 hit points, armour class 14, +5 to hit, 1d6+3 | Old Gnash: 51 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 1 rat: 26 hit points, armour class 14, +5 to hit, 1d6+5 |
+| 2 (rough guide) | Old Gnash: 46 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 1 rat: 23 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash: 47 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 rats: 23 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash: 51 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 3 rats: 25 hit points, armour class 14, +5 to hit, 1d6+5 |
+| 3 | Old Gnash: 45 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 rats: 22 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash: 45 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 rats: 23 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash: 63 hit points, armour class 14, +5 to hit, 1d6+7, two attacks a turn; 4 rats: 32 hit points, armour class 14, +5 to hit, 1d6+7 |
+| 4 | Old Gnash: 46 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 rats: 23 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash: 56 hit points, armour class 14, +5 to hit, 1d6+6, two attacks a turn; 5 rats: 28 hit points, armour class 14, +5 to hit, 1d6+6 | Old Gnash: 71 hit points, armour class 14, +5 to hit, 1d6+9, two attacks a turn; 5 rats: 36 hit points, armour class 14, +5 to hit, 1d6+9 |
 
 ### F2. The hooded ones at the bedside (on every route)
 
 **Where and when:** A5, on Wren, the moment the first hero comes through the door crack from the kitchen. The stone is on a low stool by the bed, glowing softly. Sister Gloam is standing over it with her black lantern, and whoever is with her is spreading a black cloth to wrap it in. Describe only the foes this fight puts on the board at the rating played: never say a number of hooded figures that the tokens do not show. However fast or slow the party has been, they are here, and they have not yet touched the stone. Sister Gloam says quietly: "Too late, little ones. Put out the light." Talking does not stop her.
 
-**Placing tokens:** the shard is a Special token on Wren C4, the stool. Sister Gloam on Wren C3. Her followers go on Wren B3, Wren D3, Wren B4, Wren D4, Wren A3, in that order, big ones on the last squares used. Heroes: Player 1 on Wren C1, Player 2 on Wren B1, Player 3 on Wren D1, Player 4 on Wren A1. The two sides start 2 squares apart, all hand to hand.
+**Placing tokens:** the shard is a Special token on Wren C4, the stool. Sister Gloam on Wren C3. Her followers go on Wren B3, Wren D3, Wren B4, Wren D4, Wren A3, in that order. Heroes: Player 1 on Wren C1, Player 2 on Wren B1, Player 3 on Wren D1, Player 4 on Wren A1. The two sides start 2 squares apart, all hand to hand.
 
 **Special rules for this fight:**
 
-- **The black lantern** is Sister Gloam's once-a-fight bonus action, on her first turn (her entry above).
+- **The black lantern** is story only (her entry above): it has no effect on any roll.
 - **Grumbold stirs.** Keep a count of loud noises. A loud noise is: a spell or item that makes a bang, a roar, thunder or a flash; shelves toppled; a hero or a foe shouting on purpose; or a hero attacking Grumbold. Ordinary fighting is not loud: giants sleep deeply. Count each round's noise once, at the end of the round, however many noises there were.
   - **First loud round:** Grumbold mutters and rolls over. The floor shakes: no effect. Say that one more will bring his hand down.
   - **Second loud round:** his hand flops out of bed and sweeps the floor. Everyone standing on Wren's row 4, hero or foe (Wren B4, Wren C4 and Wren D4), makes a dexterity save (difficulty 11) or takes 1d6 damage and is knocked prone. It happens once. The stool and the shard are not moved.
@@ -167,28 +167,28 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 1 (rough guide) | Sister Gloam: 28 hit points, armour class 13, +5 to hit, 1d8+2 | Sister Gloam: 20 hit points, armour class 13, +5 to hit, 1d8+1; 1 big hooded follower: 12 hit points, armour class 12, +4 to hit, 1d6+1 | Sister Gloam: 32 hit points, armour class 13, +5 to hit, 1d8+3; 1 big hooded follower: 21 hit points, armour class 12, +4 to hit, 1d6+3 |
-| 2 (rough guide) | Sister Gloam: 24 hit points, armour class 13, +5 to hit, 1d8+2; 1 big hooded follower: 15 hit points, armour class 12, +4 to hit, 1d6+2 | Sister Gloam: 24 hit points, armour class 13, +5 to hit, 1d8+1; 2 big hooded followers: 15 hit points, armour class 12, +4 to hit, 1d6+2 | Sister Gloam: 29 hit points, armour class 13, +5 to hit, 1d8+3; 3 big hooded followers: 18 hit points, armour class 12, +4 to hit, 1d6+3 |
-| 3 | Sister Gloam: 29 hit points, armour class 13, +5 to hit, 1d8+3; 1 hooded follower: 12 hit points, armour class 12, +4 to hit, 1d6+2; 1 big hooded follower: 18 hit points, armour class 12, +4 to hit, 1d6+3 | Sister Gloam: 32 hit points, armour class 13, +5 to hit, 1d8+4; 4 big hooded followers: 21 hit points, armour class 12, +4 to hit, 1d6+3 | Sister Gloam: 44 hit points, armour class 13, +5 to hit, 1d8+6; 4 big hooded followers: 28 hit points, armour class 12, +4 to hit, 1d6+5 |
-| 4 | Sister Gloam: 29 hit points, armour class 13, +5 to hit, 1d8+3; 3 big hooded followers: 18 hit points, armour class 12, +4 to hit, 1d6+3 | Sister Gloam: 36 hit points, armour class 13, +5 to hit, 1d8+5; 1 hooded follower: 15 hit points, armour class 12, +4 to hit, 1d6+3; 4 big hooded followers: 22 hit points, armour class 12, +4 to hit, 1d6+4 | Sister Gloam: 48 hit points, armour class 13, +5 to hit, 1d8+8; 1 hooded follower: 20 hit points, armour class 12, +4 to hit, 1d6+5; 4 big hooded followers: 30 hit points, armour class 12, +4 to hit, 1d6+6 |
+| 1 (rough guide) | Sister Gloam: 33 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn | Sister Gloam: 20 hit points, armour class 13, +4 to hit, 1d4+2, two attacks a turn; 1 hooded follower: 10 hit points, armour class 13, +4 to hit, 1d4+2 | Sister Gloam: 33 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn; 1 hooded follower: 17 hit points, armour class 13, +4 to hit, 1d6+4 |
+| 2 (rough guide) | Sister Gloam: 26 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 1 hooded follower: 13 hit points, armour class 13, +4 to hit, 1d6+2 | Sister Gloam: 29 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 hooded followers: 14 hit points, armour class 13, +4 to hit, 1d6+3 | Sister Gloam: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 3 hooded followers: 16 hit points, armour class 13, +4 to hit, 1d6+3 |
+| 3 | Sister Gloam: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 hooded followers: 13 hit points, armour class 13, +4 to hit, 1d6+2 | Sister Gloam: 26 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 hooded followers: 13 hit points, armour class 13, +4 to hit, 1d6+2 | Sister Gloam: 42 hit points, armour class 13, +4 to hit, 1d6+5, two attacks a turn; 4 hooded followers: 21 hit points, armour class 13, +4 to hit, 1d6+5 |
+| 4 | Sister Gloam: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 hooded followers: 13 hit points, armour class 13, +4 to hit, 1d6+2 | Sister Gloam: 35 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn; 5 hooded followers: 18 hit points, armour class 13, +4 to hit, 1d6+4 | Sister Gloam: 47 hit points, armour class 13, +4 to hit, 1d6+7, two attacks a turn; 5 hooded followers: 24 hit points, armour class 13, +4 to hit, 1d6+7 |
 
 **Level 3**
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 1 (rough guide) | Sister Gloam: 24 hit points, armour class 14, +5 to hit, 1d8+1; 1 hooded follower: 10 hit points, armour class 12, +4 to hit, 1d6 | Sister Gloam: 36 hit points, armour class 14, +5 to hit, 1d8+4; 1 big hooded follower: 24 hit points, armour class 12, +4 to hit, 1d6+3 | Sister Gloam: 46 hit points, armour class 14, +5 to hit, 1d8+6; 1 big hooded follower: 30 hit points, armour class 12, +4 to hit, 1d6+5 |
-| 2 (rough guide) | Sister Gloam: 28 hit points, armour class 14, +5 to hit, 1d8+2; 2 hooded followers: 12 hit points, armour class 12, +4 to hit, 1d6+1 | Sister Gloam: 37 hit points, armour class 14, +5 to hit, 1d8+4; 1 hooded follower: 16 hit points, armour class 12, +4 to hit, 1d6+2; 2 big hooded followers: 24 hit points, armour class 12, +4 to hit, 1d6+3 | Sister Gloam: 47 hit points, armour class 14, +5 to hit, 1d8+6; 3 big hooded followers: 32 hit points, armour class 12, +4 to hit, 1d6+5 |
-| 3 | Sister Gloam: 37 hit points, armour class 14, +5 to hit, 1d8+4; 3 hooded followers: 16 hit points, armour class 12, +4 to hit, 1d6+2; 1 big hooded follower: 24 hit points, armour class 12, +4 to hit, 1d6+3 | Sister Gloam: 50 hit points, armour class 14, +5 to hit, 1d8+6; 4 big hooded followers: 33 hit points, armour class 12, +4 to hit, 1d6+6 | Sister Gloam: 62 hit points, armour class 14, +5 to hit, 1d8+9; 4 big hooded followers: 40 hit points, armour class 12, +4 to hit, 1d6+8 |
-| 4 | Sister Gloam: 38 hit points, armour class 14, +5 to hit, 1d8+4; 2 hooded followers: 17 hit points, armour class 12, +4 to hit, 1d6+3; 3 big hooded followers: 26 hit points, armour class 12, +4 to hit, 1d6+4 | Sister Gloam: 55 hit points, armour class 14, +5 to hit, 1d8+8; 5 big hooded followers: 36 hit points, armour class 12, +4 to hit, 1d6+6 | Sister Gloam: 68 hit points, armour class 14, +5 to hit, 1d8+10; 5 big hooded followers: 45 hit points, armour class 12, +4 to hit, 1d6+8 |
+| 1 (rough guide) | Sister Gloam: 42 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn | Sister Gloam: 32 hit points, armour class 14, +5 to hit, 1d6+2, two attacks a turn; 1 hooded follower: 16 hit points, armour class 14, +5 to hit, 1d6+2 | Sister Gloam: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 1 hooded follower: 22 hit points, armour class 14, +5 to hit, 1d6+4 |
+| 2 (rough guide) | Sister Gloam: 39 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 1 hooded follower: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Sister Gloam: 39 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 hooded followers: 19 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam: 42 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 hooded followers: 21 hit points, armour class 14, +5 to hit, 1d6+4 |
+| 3 | Sister Gloam: 38 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 2 hooded followers: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Sister Gloam: 39 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 hooded followers: 19 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam: 54 hit points, armour class 14, +5 to hit, 1d6+6, two attacks a turn; 4 hooded followers: 27 hit points, armour class 14, +5 to hit, 1d6+6 |
+| 4 | Sister Gloam: 38 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 hooded followers: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Sister Gloam: 47 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 5 hooded followers: 24 hit points, armour class 14, +5 to hit, 1d6+5 | Sister Gloam: 61 hit points, armour class 14, +5 to hit, 1d6+8, two attacks a turn; 5 hooded followers: 31 hit points, armour class 14, +5 to hit, 1d6+8 |
 
 **Level 4**
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 1 (rough guide) | Sister Gloam: 48 hit points, armour class 14, +6 to hit, 1d10+3 | Sister Gloam: 43 hit points, armour class 14, +6 to hit, 1d10+2; 1 big hooded follower: 27 hit points, armour class 13, +5 to hit, 1d8+3 | Sister Gloam: 55 hit points, armour class 14, +6 to hit, 1d10+5; 1 big hooded follower: 34 hit points, armour class 13, +5 to hit, 1d8+4 |
-| 2 (rough guide) | Sister Gloam: 48 hit points, armour class 14, +6 to hit, 1d10+3; 1 big hooded follower: 30 hit points, armour class 13, +5 to hit, 1d8+3 | Sister Gloam: 49 hit points, armour class 14, +6 to hit, 1d10+4; 2 big hooded followers: 30 hit points, armour class 13, +5 to hit, 1d8+3 | Sister Gloam: 54 hit points, armour class 14, +6 to hit, 1d10+5; 3 big hooded followers: 33 hit points, armour class 13, +5 to hit, 1d8+4 |
-| 3 | Sister Gloam: 52 hit points, armour class 14, +6 to hit, 1d10+4; 2 big hooded followers: 32 hit points, armour class 13, +5 to hit, 1d8+4 | Sister Gloam: 57 hit points, armour class 14, +6 to hit, 1d10+5; 4 big hooded followers: 36 hit points, armour class 13, +5 to hit, 1d8+5 | Sister Gloam: 70 hit points, armour class 14, +6 to hit, 1d10+7; 4 big hooded followers: 44 hit points, armour class 13, +5 to hit, 1d8+6 |
-| 4 | Sister Gloam: 51 hit points, armour class 14, +6 to hit, 1d10+4; 3 hooded followers: 21 hit points, armour class 13, +5 to hit, 1d8+3; 1 big hooded follower: 32 hit points, armour class 13, +5 to hit, 1d8+4 | Sister Gloam: 63 hit points, armour class 14, +6 to hit, 1d10+6; 1 hooded follower: 26 hit points, armour class 13, +5 to hit, 1d8+4; 4 big hooded followers: 39 hit points, armour class 13, +5 to hit, 1d8+5 | Sister Gloam: 78 hit points, armour class 14, +6 to hit, 1d10+9; 1 hooded follower: 32 hit points, armour class 13, +5 to hit, 1d8+6; 4 big hooded followers: 48 hit points, armour class 13, +5 to hit, 1d8+7 |
+| 1 (rough guide) | Sister Gloam: 52 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn | Sister Gloam: 45 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 1 hooded follower: 22 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam: 54 hit points, armour class 14, +5 to hit, 1d6+6, two attacks a turn; 1 hooded follower: 27 hit points, armour class 14, +5 to hit, 1d6+6 |
+| 2 (rough guide) | Sister Gloam: 49 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 1 hooded follower: 24 hit points, armour class 14, +5 to hit, 1d6+5 | Sister Gloam: 47 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 hooded followers: 23 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam: 58 hit points, armour class 14, +5 to hit, 1d6+6, two attacks a turn; 3 hooded followers: 29 hit points, armour class 14, +5 to hit, 1d6+6 |
+| 3 | Sister Gloam: 47 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 2 hooded followers: 24 hit points, armour class 14, +5 to hit, 1d6+5 | Sister Gloam: 50 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 4 hooded followers: 25 hit points, armour class 14, +5 to hit, 1d6+5 | Sister Gloam: 68 hit points, armour class 14, +5 to hit, 1d6+8, two attacks a turn; 4 hooded followers: 34 hit points, armour class 14, +5 to hit, 1d6+8 |
+| 4 | Sister Gloam: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 5 hooded followers: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam: 63 hit points, armour class 14, +5 to hit, 1d6+7, two attacks a turn; 5 hooded followers: 32 hit points, armour class 14, +5 to hit, 1d6+7 | Sister Gloam: 79 hit points, armour class 14, +5 to hit, 1d6+10, two attacks a turn; 5 hooded followers: 40 hit points, armour class 14, +5 to hit, 1d6+10 |
 
 ### F3. Marmalade the cat (only if the party chooses it)
 
@@ -208,28 +208,28 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 1 (rough guide) | Marmalade: 19 hit points, armour class 13, +5 to hit, 1d6, two attacks a turn | Marmalade: 37 hit points, armour class 13, +5 to hit, 1d6+2, two attacks a turn | Marmalade: 46 hit points, armour class 13, +5 to hit, 1d6+3, two attacks a turn |
-| 2 (rough guide) | Marmalade: 43 hit points, armour class 13, +5 to hit, 1d6+2, two attacks a turn | Marmalade: 58 hit points, armour class 13, +5 to hit, 1d6+4, two attacks a turn | Marmalade: 66 hit points, armour class 13, +5 to hit, 1d6+5, two attacks a turn |
-| 3 | Marmalade: 66 hit points, armour class 13, +5 to hit, 1d6+5, two attacks a turn | Marmalade: 77 hit points, armour class 13, +5 to hit, 1d6+7, two attacks a turn | Marmalade: 96 hit points, armour class 13, +5 to hit, 1d6+9, two attacks a turn |
-| 4 | Marmalade: 73 hit points, armour class 13, +5 to hit, 1d6+6, two attacks a turn | Marmalade: 89 hit points, armour class 13, +5 to hit, 1d6+9, two attacks a turn | Marmalade: 110 hit points, armour class 13, +5 to hit, 1d6+11, two attacks a turn |
+| 1 (rough guide) | Marmalade: 39 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn | Marmalade: 51 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn | Marmalade: 63 hit points, armour class 13, +4 to hit, 1d6+5, two attacks a turn |
+| 2 (rough guide) | Marmalade: 56 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn | Marmalade: 71 hit points, armour class 13, +4 to hit, 1d6+7, two attacks a turn | Marmalade: 81 hit points, armour class 13, +4 to hit, 1d6+8, two attacks a turn |
+| 3 | Marmalade: 71 hit points, armour class 13, +4 to hit, 1d6+6, two attacks a turn | Marmalade: 84 hit points, armour class 13, +4 to hit, 1d6+8, two attacks a turn | Marmalade: 97 hit points, armour class 13, +4 to hit, 1d6+10, two attacks a turn |
+| 4 | Marmalade: 78 hit points, armour class 13, +4 to hit, 1d6+7, two attacks a turn | Marmalade: 94 hit points, armour class 13, +4 to hit, 1d6+10, two attacks a turn | Marmalade: 112 hit points, armour class 13, +4 to hit, 1d6+12, two attacks a turn |
 
 **Level 3**
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 1 (rough guide) | Marmalade: 40 hit points, armour class 13, +5 to hit, 1d8, two attacks a turn | Marmalade: 52 hit points, armour class 13, +5 to hit, 1d8+2, two attacks a turn | Marmalade: 66 hit points, armour class 13, +5 to hit, 1d8+3, two attacks a turn |
-| 2 (rough guide) | Marmalade: 60 hit points, armour class 13, +5 to hit, 1d8+3, two attacks a turn | Marmalade: 74 hit points, armour class 13, +5 to hit, 1d8+4, two attacks a turn | Marmalade: 82 hit points, armour class 13, +5 to hit, 1d8+5, two attacks a turn |
-| 3 | Marmalade: 81 hit points, armour class 13, +5 to hit, 1d8+5, two attacks a turn | Marmalade: 106 hit points, armour class 13, +5 to hit, 1d8+8, two attacks a turn | Marmalade: 127 hit points, armour class 13, +5 to hit, 1d8+11, two attacks a turn |
-| 4 | Marmalade: 92 hit points, armour class 13, +5 to hit, 1d8+7, two attacks a turn | Marmalade: 124 hit points, armour class 13, +5 to hit, 1d8+10, two attacks a turn | Marmalade: 149 hit points, armour class 13, +5 to hit, 1d8+14, two attacks a turn |
+| 1 (rough guide) | Marmalade: 46 hit points, armour class 14, +5 to hit, 1d6+2, two attacks a turn | Marmalade: 60 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn | Marmalade: 72 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn |
+| 2 (rough guide) | Marmalade: 66 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn | Marmalade: 79 hit points, armour class 14, +5 to hit, 1d6+6, two attacks a turn | Marmalade: 97 hit points, armour class 14, +5 to hit, 1d6+8, two attacks a turn |
+| 3 | Marmalade: 75 hit points, armour class 14, +5 to hit, 1d6+6, two attacks a turn | Marmalade: 99 hit points, armour class 14, +5 to hit, 1d6+8, two attacks a turn | Marmalade: 117 hit points, armour class 14, +5 to hit, 1d6+11, two attacks a turn |
+| 4 | Marmalade: 86 hit points, armour class 14, +5 to hit, 1d6+7, two attacks a turn | Marmalade: 113 hit points, armour class 14, +5 to hit, 1d6+10, two attacks a turn | Marmalade: 140 hit points, armour class 14, +5 to hit, 1d6+13, two attacks a turn |
 
 **Level 4**
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 1 (rough guide) | Marmalade: 43 hit points, armour class 14, +6 to hit, 1d8, two attacks a turn | Marmalade: 56 hit points, armour class 14, +6 to hit, 1d8+2, two attacks a turn | Marmalade: 67 hit points, armour class 14, +6 to hit, 1d8+3, two attacks a turn |
-| 2 (rough guide) | Marmalade: 64 hit points, armour class 14, +6 to hit, 1d8+2, two attacks a turn | Marmalade: 78 hit points, armour class 14, +6 to hit, 1d8+4, two attacks a turn | Marmalade: 94 hit points, armour class 14, +6 to hit, 1d8+6, two attacks a turn |
-| 3 | Marmalade: 91 hit points, armour class 14, +6 to hit, 1d8+5, two attacks a turn | Marmalade: 117 hit points, armour class 14, +6 to hit, 1d8+8, two attacks a turn | Marmalade: 147 hit points, armour class 14, +6 to hit, 1d8+11, two attacks a turn |
-| 4 | Marmalade: 105 hit points, armour class 14, +6 to hit, 1d8+7, two attacks a turn | Marmalade: 142 hit points, armour class 14, +6 to hit, 1d8+11, two attacks a turn | Marmalade: 165 hit points, armour class 14, +6 to hit, 1d8+14, two attacks a turn |
+| 1 (rough guide) | Marmalade: 60 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn | Marmalade: 73 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn | Marmalade: 84 hit points, armour class 14, +5 to hit, 1d6+6, two attacks a turn |
+| 2 (rough guide) | Marmalade: 79 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn | Marmalade: 99 hit points, armour class 14, +5 to hit, 1d6+8, two attacks a turn | Marmalade: 119 hit points, armour class 14, +5 to hit, 1d6+10, two attacks a turn |
+| 3 | Marmalade: 94 hit points, armour class 14, +5 to hit, 1d6+7, two attacks a turn | Marmalade: 123 hit points, armour class 14, +5 to hit, 1d6+11, two attacks a turn | Marmalade: 150 hit points, armour class 14, +5 to hit, 1d6+14, two attacks a turn |
+| 4 | Marmalade: 109 hit points, armour class 14, +5 to hit, 1d6+9, two attacks a turn | Marmalade: 147 hit points, armour class 14, +5 to hit, 1d6+13, two attacks a turn | Marmalade: 164 hit points, armour class 14, +5 to hit, 1d6+15, two attacks a turn |
 
 ## Party rating (3 or 4 heroes)
 
@@ -251,7 +251,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build the figh
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row.
 5. With **1 or 2 heroes**, use the Fights tables instead: the Easy column below a rating of 800, Normal from 800 to 1224, Hard from 1225.
 
-Example: 3 heroes at level 2, rating played 700, F2. On the level 2, 3 heroes page, the row at or below 700 is rated 654: Sister Gloam: 29 hit points, armour class 13, +5 to hit, 1d8+3; 3 hooded followers: 12 hit points, armour class 12, +4 to hit, 1d6+1. Extra hit points = (700 - 654) / 4 = 12, added to Sister Gloam.
+Example: 3 heroes at level 2, rating played 700, F2. On the level 2, 3 heroes page, the row at or below 700 is rated 654: Sister Gloam: 29 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 hooded followers: 14 hit points, armour class 13, +4 to hit, 1d6+3. Extra hit points = (700 - 654) / 3.9 = 12, added to Sister Gloam.
 
 ## Clock
 
