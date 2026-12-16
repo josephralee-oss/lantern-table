@@ -4,15 +4,15 @@ Map file: `library-lost-things` · Slot: Locate · Spooky puzzle, about 60 minut
 
 ## Synopsis
 
-In the Library of Lost Things the books have started wandering, and Old Mappa, the atlas that saw the second shard fall, has fled to the roof. A hooded stranger with a black lantern is hunting it. Catch the atlas before first light, when the lost books fly south for the winter. Likely reward: 25 gold each, and the place where the second shard fell.
+In the Library of Lost Things the books have started wandering, and Old Mappa, the atlas that saw the shard fall, has fled to the roof. A hooded stranger with a black lantern is hunting it. Catch the atlas before first light, when the lost books fly south for the winter. Likely reward: 25 gold each, and the place where the shard fell.
 
 ## Hook
 
-A runaway atlas saw where the second shard fell. Catch it before the books fly south.
+A runaway atlas saw where the shard fell. Catch it before the books fly south.
 
 ## Opponent
 
-Brother Ashe, a hooded acolyte with a cold black lantern, who wants to burn the one page that shows where the second shard fell. He brings ink imps poured from his pen and a cloud of paper moths. Who fights, and how many, is in Fights below.
+Brother Ashe, a hooded acolyte with a cold black lantern, who wants to burn the one page that shows where the shard fell. He brings ink imps poured from his pen and a cloud of paper moths. Who fights, and how many, is in Fights below.
 
 ## Opponent numbers
 
@@ -311,7 +311,7 @@ Glue pots, presses and half-sewn books, with spilt ink everywhere, and some of i
 **To find** (offer these as search options, mixed with red herrings of your own):
 
 - The lamp shelf: card 22, Flask of oil.
-- Old Mappa (a proper conversation, once Brother Ashe is beaten, gone or talked down): the atlas opens to the page that shows where the second shard fell (see The location).
+- Old Mappa (a proper conversation, once Brother Ashe is beaten, gone or talked down): the atlas opens to the page that shows where the shard fell (see The location).
 - Brother Ashe's black lantern, if he drops it: unlit, and cold as ice to touch. Don't explain it.
 
 ### A5. The lost-property cellar (Mole, Toad; Cellar)
@@ -339,17 +339,19 @@ Cages of umbrellas, single gloves, walking sticks and unclaimed books, and somet
 
 ## The location
 
-Old Mappa's page shows where the second shard came down. Don't name the place: say the heroes now know exactly where it fell, and that the Lantern Tavern will show them the ways to reach it (the get missions at the next step). If Brother Ashe tears or burns half the page, they learn half the clue (a partial).
+"The shard" is whichever shard the party is hunting at this step (the campaign table says which: shard 3 at step 2.2, shard 4 at step 2.5). At step 2.7 the thing hunted is who can mend the lantern, and Old Mappa's page shows where the mender lives instead.
+
+Old Mappa's page shows where the shard came down. Don't name the place: say the heroes now know exactly where it fell, and that the Lantern Tavern will show them the ways to reach it (the get missions at the next step). If Brother Ashe tears or burns half the page, they learn half the clue (a partial).
 
 ## Twist
 
-Brother Ashe isn't trying to steal the atlas. He wants to burn the one page that shows where the second shard fell, so nobody can follow it. Old Mappa is no villain, just terrified: it trusts whoever stands between it and the black lantern. After the fight, talking to it gently (Persuasion or Animal Handling, difficulty 12) brings it down from the parapet; if that fails, it flaps to the far corner and needs a second try.
+Brother Ashe isn't trying to steal the atlas. He wants to burn the one page that shows where the shard fell, so nobody can follow it. Old Mappa is no villain, just terrified: it trusts whoever stands between it and the black lantern. After the fight, talking to it gently (Persuasion or Animal Handling, difficulty 12) brings it down from the parapet; if that fails, it flaps to the far corner and needs a second try.
 
 ## Exits and rewards
 
 | Exit | What happens | Reward |
 |---|---|---|
-| Win | Old Mappa is safe and shows the heroes where the second shard fell, before first light. | 25 gold each |
+| Win | Old Mappa is safe and shows the heroes where the shard fell, before first light. | 25 gold each |
 | Partial | Mappa is saved, but Brother Ashe tears out half the page: the heroes learn half the clue. | 12 gold each |
 | Lose | First light comes first, or Ashe burns the page: the books fly south, and the trail goes cold. | Nothing |
 
@@ -400,5 +402,5 @@ For the Lantern Table app's screens, which read it through the game server. Lant
 - **Style:** Spooky puzzle
 - **Length:** about 60 minutes
 - **In a few words:** catch a runaway atlas in the Library of Lost Things
-- **Description:** In the Library of Lost Things the books have started wandering, and Old Mappa, the atlas that saw the second shard fall, has fled to the roof. A hooded stranger with a black lantern is hunting it. Catch the atlas before first light, when the lost books fly south for the winter.
-- **Reward:** 25 gold each, and the place where the second shard fell
+- **Description:** In the Library of Lost Things the books have started wandering, and Old Mappa, the atlas that saw the shard fall, has fled to the roof. A hooded stranger with a black lantern is hunting it. Catch the atlas before first light, when the lost books fly south for the winter.
+- **Reward:** 25 gold each, and the place where the shard fell

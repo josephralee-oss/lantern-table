@@ -9,11 +9,7 @@
 - Map file, The Dragon's Tax Bill: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/dragons-tax-bill.md>
 - Map file, Goblin Market: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/goblin-market.md>
 - Map file, The Runaway Wedding Cake: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/runaway-wedding-cake.md>
-- Map file, The Scarecrow Strike: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/scarecrow-strike.md>
-- Map file, The Wizard's Lost Familiar: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/wizards-lost-familiar.md>
 - Map file, Pirates of the Duck Pond: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/pirates-of-the-duck-pond.md>
-- Map file, The Smuggler's Key: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/smugglers-key.md>
-- Map file, The Toad in Brambleford Well: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/brambleford-well.md>
 - Map file, The Wake at Crowfoot Inn: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/wake-at-crowfoot.md>
 - Map file, Ashes at Thornwick Mill: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/thornwick-mill.md>
 - Map file, The Library of Lost Things: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/library-lost-things.md>
@@ -24,12 +20,13 @@ Long ago the god of light kept a great lantern that held back the dark. It broke
 
 ## How the campaign runs
 
-- **Three acts.** Act 1: two opening missions, then a shard 1 mission. Act 2: the shard hunt (locate and get missions for shards 2 to 4, defending the Tavern, and a chase when the lantern is stolen). Act 3: three final missions, each starting from a campsite where a trader passes by.
-- **Levels** come from the second opening mission (level 2, with the first shard) and then one per shard brought home, up to level 6. The first mission earns no level. Levels are never removed.
+- **Three acts.** Act 1: two opening missions (the first shard is found in the second), then a journey that ends at the Lantern Tavern. Act 2: the shard hunt (a get mission for shard 2, locate and get missions for shards 3 and 4, defending the Tavern, the lantern that will not mend, and a locate mission for who can mend it). Act 3: a journey drawn by the lantern, then a two-part quest, each starting from a campsite where a trader passes by.
+- **Levels.** Each shard gives one level, applied at the start of the next mission: shard 1 gives level 2, shard 2 level 3, shard 3 level 4 and shard 4 level 5. The mended lantern gives level 6 at the start of 3.2. The two opening missions are both played at level 1. Each table's Level played at column shows the heroes' level in every step. Levels are never removed.
 - **The next step** is decided by the table for the party's difficulty: Easy, Normal or Hard. Each row's result says which step to go to next.
-- **Weeks.** Every mission takes a week, raids included. The fastest campaign takes 13 weeks: three openings, seven shard-hunt missions (winning 2.3 lets the party go straight to 2.5), and three final missions.
-- **Missions come from the pool below.** Any locate or get mission works for any shard, or for the lantern in 2.3b and 2.9: Lantern just slots in what is being hunted. Never offer a mission the save lists as played. If every mission of the type needed has been played, offer the ones played longest ago again.
+- **Weeks.** Every mission takes a week, raids included. The fastest campaign takes 12 weeks: three in Act 1, six in the shard hunt (winning 2.4 lets the party go straight to 2.6), and three final missions. The scene where the lantern will not mend takes no week.
+- **Missions come from the pool below.** Any locate or get mission works for any shard, for the lantern in 2.4b, or for the mender in 2.7: Lantern just slots in what is being hunted. Never offer a mission the save lists as played. If every mission of the type needed has been played, offer the ones played longest ago again.
 - **Who's playing.** The save records the group: Adults and older children, or Groups including younger children. Every mission in the pool has an Audience (Young family, All ages or Grown-up), and every choice or pick uses only unplayed missions that suit the group. Adults and older children: Grown-up and All ages missions. Groups including younger children: Young family and All ages missions. If that leaves fewer than a step offers, offer the ones there are; if none, any unplayed mission of the right type. Never say a mission was left out.
+- **The journeys (1.3 and 3.1)** are not drawn from a pool: the party chooses between the short hard road and the long easy road, both in the mission pool below. The long road has two night camps, and at each Lantern notes that the days are growing unnaturally short.
 - **Only missions marked Ready have a map file.** Fetch the map file before the table is set. If a step needs a mission that has no Ready map yet, build that mission from its synopsis, following the rules for building an adventure in the DM file, and tell nobody it was improvised. The Built on column says which version of the map guide a map's fights follow; it changes nothing in play.
 - **Before the party chooses,** tell them each option's synopsis in one sentence: the hook and the likely reward.
 
@@ -66,7 +63,7 @@ At each Lantern Tavern arrival and each Act 3 campsite, read out the line for th
 
 ## The first shard
 
-The first shard is found in the party's second opening mission (step 1.2). The map file says where it is. Read these two texts word for word, changing nothing.
+The first shard is found in the party's second opening mission (step 1.2), by accident: nobody in the story knows what it is. If the map file says where it is, use that. If it doesn't, place it yourself in the path of the mission: at the climax, in a search, or on a fallen monster. If nobody has found it by the closing scene, it is handed over there. Read these two texts word for word, changing nothing.
 
 **The shard script.** Read it the moment a hero picks the shard up, with a short pause between the paragraphs:
 
@@ -83,6 +80,10 @@ The first shard is found in the party's second opening mission (step 1.2). The m
 > As you leave [place], you can still feel the power of the shard pulsing through you. Its light has made you stronger in body and sharper in mind. When you next set out, every one of you will be level 2. Mark it on your sheets before the next mission starts.
 
 **The shard goes home.** A shard the party wins is carried back to the Lantern Tavern as the mission ends and stays there. Say so in one line in the closing scene ("The shard goes into the Tavern's strongbox, wrapped in a cloth, still glowing"). In that mission's save it counts at once: write "Shards home: 1". Never list a shard as a hero's card or as carried by a hero.
+
+## The lantern will not mend
+
+A scene, not a mission: no map, no fights and no week. Tell it at the Lantern Tavern on arrival for step 2.7, when the fourth shard is home, before the darkness line. In a few sentences of your own: with all four shards home, the heroes and Mrs Bramble try to rebuild the lantern, and it will not mend. The pieces sit together but stay dark. Then the lantern starts to tug in one direction, as if something far off were calling it. Nobody at the Tavern knows how to mend it, so the next mission is to find out who can, and what lies the way the lantern is tugging.
 
 ## Kit finds
 
@@ -157,9 +158,9 @@ Kit finds are lasting equipment the heroes find on missions, on top of gold and 
 
 ## The final victory
 
-In the victory speech, say how many weeks the campaign took against the 13-week best, then read the line for the weeks over 13 and the line for the number of raids.
+In the victory speech, say how many weeks the campaign took against the 12-week best, then read the line for the weeks over 12 and the line for the number of raids.
 
-| Weeks over 13 | The land |
+| Weeks over 12 | The land |
 |---|---|
 | 0 | Barely touched: spring returns within days, and the land soon forgets the dark ever came. |
 | 1 | Lightly marked: one cold season, then the fields are green again. |
@@ -190,19 +191,17 @@ Every map file's full address is in the Addresses list at the top of this page a
 | Opening | The Dragon's Tax Bill | All ages | The Crown wants a dragon's unpaid taxes, and the heroes are sent to collect them before the King's guard storm his mountain. A bit of digging suggests the dragon may already have paid. Likely reward: 20 gold each, and a dragon who owes you a favour. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/dragons-tax-bill.md> | Ready | v1, no fight tables; v3 rebuild due | collect a dragon's unpaid taxes |
 | Opening | Goblin Market | All ages | Goblins have stolen something precious from every hero, and the only place to win it back is a midnight market that vanishes at first light. Everything there is a bargain, and every bargain is a trick. Likely reward: your own gear back and 20 gold each. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/goblin-market.md> | Ready | v1, no fight tables; v3 rebuild due | chase the goblins through a midnight market |
 | Opening | The Runaway Wedding Cake | Young family | Baker Puddifoot's three-tier wedding cake has sprung legs and run off into town, and the wedding is at noon. Catch it, calm it and get it to the chapel in one piece, before a jealous rival baker ruins it for good. Likely reward: 20 gold each, and the best seat at the wedding feast. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/runaway-wedding-cake.md> | Ready | v1, no fight tables; v3 rebuild due | catch a wedding cake that has run away |
-| Opening | The Scarecrow Strike | Young family | Farmer Mallow's scarecrows have walked off his fields and gone on strike, demanding better hats, and a king of crows is stripping the harvest before the feast. Win the scarecrows back by sunset, or the village goes hungry. Likely reward: 20 gold each, and a farmer who will always find you a bed. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/scarecrow-strike.md> | Ready | v1, no fight tables; v3 rebuild due | talk the scarecrows back to work |
-| Opening | The Wizard's Lost Familiar | All ages | Old wizard Fennick's cat has vanished somewhere in his tower, and without the cat on its cushion the tower is slowly folding itself away. Find Mister Whiskerton before midnight, before the tower shuts for a hundred years. Likely reward: 20 gold each, and a grateful wizard. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/wizards-lost-familiar.md> | Ready | v1, no fight tables; v3 rebuild due | find a wizard's cat in his folding tower |
 | Opening | Pirates of the Duck Pond | Young family | A crew of pirates no bigger than teacups has seized the village pond, and they're holding the prize duck to ransom on the day of the duck race. Get the duck back before four o'clock, and find out why the pirates came. Likely reward: 20 gold each, and free cake at the fete. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/pirates-of-the-duck-pond.md> | Ready | v1, no fight tables; v3 rebuild due | rescue the prize duck from teacup pirates |
 | Opening | The Wake at Crowfoot Inn | Grown-up | Old Edwin Crowfoot lies in an open coffin in his own taproom, and at his wake the solicitor reads out a will that names the guest who poisoned him. Then the candles gutter, and when they're lit again the name has been torn away. The mourners' coach leaves at dawn, and the killer with it. Likely reward: 20 gold each, and a room at the Crowfoot whenever you need one. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/wake-at-crowfoot.md> | Ready | v1, no fight tables; v3 rebuild due | solve a murder at an innkeeper's wake |
 | Opening | Ashes at Thornwick Mill | Grown-up | Thornwick's watermill burned to the ground last night with old Hob the miller asleep inside. The magistrate has a travelling tinker in irons and means to hang him at noon, every witness tells a different story, and the miller's apprentice swears she heard someone calling from under the ashes. Likely reward: 20 gold each, and a village that owes you a life. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/thornwick-mill.md> | Ready | v1, no fight tables; v3 rebuild due | find out who really burned Thornwick Mill |
-| Shard 1 | The Smuggler's Key | Grown-up | A drenched stranger slides a humming glass key across the table and says "You're late", just as grey-cloaked hunters walk in. The key opens a smuggler's strongbox of stolen silver under the river jetty, and it can only be reached before the midnight tide. Likely reward: 25 gold each, and a ghost who can finally rest. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/smugglers-key.md> | Ready | v1, no fight tables; v3 rebuild due | reach a smuggler's strongbox before the tide |
-| Shard 1 | The Toad in Brambleford Well | All ages | Brambleford's well-keeper climbed down the village well at dusk to fetch the bucket, and never came back up. Something down there croaks, and at midnight the miller opens the sluice and floods the old cistern. Likely reward: 25 gold each, and a village that will never forget you. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/brambleford-well.md> | Ready | v2, old simulator (retired); v3 rebuild due | climb down Brambleford's well after its keeper |
+| 1.3 | The Ridge Road | All ages | The short hard road: one long day over the high ridge with no camp. Tougher fights, and hooded hunters close behind. Ends at the guide | - | No map yet | - | take the short hard road over the ridge |
+| 1.3 | The Valley Road | All ages | The long easy road: three days along the valley with two night camps. Gentler encounters, and each dusk comes earlier. Ends at the guide | - | No map yet | - | take the long easy road along the valley |
 | Locate | Night Train to Vellmoor | Grown-up | An acolyte on the train knows where the shard fell, but who? | - | No map yet | - | unmask an acolyte on the night train |
 | Locate | The Lich's Last Lesson | All ages | A haunted academy's old star charts show the shard's landing | - | No map yet | - | search a haunted academy's star charts |
 | Locate | The Talking Map Shop | Young family | A mapmaker's maps argue with each other about where the shard is | - | No map yet | - | settle an argument between talking maps |
 | Locate | The Owl Post Riddle | Young family | Catch the owls carrying the acolytes' letters and crack the code | - | No map yet | - | catch the owl post and crack its code |
 | Locate | The Fortune Teller's Fib | All ages | A fake seer at the fair accidentally knows something real | - | No map yet | - | find the truth behind a fake fortune teller |
-| Locate | The Library of Lost Things | All ages | In the Library of Lost Things the books have started wandering, and Old Mappa, the atlas that saw the second shard fall, has fled to the roof. A hooded stranger with a black lantern is hunting it. Catch the atlas before first light, when the lost books fly south for the winter. Likely reward: 25 gold each, and the place where the second shard fell. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/library-lost-things.md> | Ready | v4 (smooth sizing, big changes then small) | catch a runaway atlas in the Library of Lost Things |
+| Locate | The Library of Lost Things | All ages | In the Library of Lost Things the books have started wandering, and Old Mappa, the atlas that saw the shard fall, has fled to the roof. A hooded stranger with a black lantern is hunting it. Catch the atlas before first light, when the lost books fly south for the winter. Likely reward: 25 gold each, and the place where the shard fell. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/library-lost-things.md> | Ready | v4 (smooth sizing, big changes then small) | catch a runaway atlas in the Library of Lost Things |
 | Locate | The Stargazer's Tower | All ages | Find the star that dimmed when the shard fell beneath it | - | No map yet | - | find the star that dimmed |
 | Locate | The Ferryman's Toll | Grown-up | The river ferryman carried hooded passengers, and remembers where | - | No map yet | - | learn what the ferryman remembers |
 | Locate | The Mushroom Moot | Young family | Win a seat at the mushroom folk's council to hear their gossip | - | No map yet | - | win a seat at the mushroom folk's council |
@@ -221,14 +220,16 @@ Every map file's full address is in the Addresses list at the top of this page a
 | Get | The Dragon's Second Hoard | All ages | The tax-bill dragon has a new treasure, and it glows | - | No map yet | - | visit the dragon's new hoard |
 | Get | The Frozen Windmill | All ages | An ice wizard spins the shard in his windmill to freeze the valley | - | No map yet | - | stop an ice wizard's windmill |
 | Get | The Mole King's Mine | Young family | The Mole King's miners dug it up and won't give it back | - | No map yet | - | bargain with the Mole King |
-| 2.3 | The Siege of the Lantern Tavern | All ages | Hold the Tavern against the acolytes | - | No map yet | - | defend the Lantern Tavern |
-| 2.8 | The Midnight Chase | All ages | Run down the acolytes fleeing with the lantern | - | No map yet | - | chase the acolytes who took the lantern |
-| 3.1 | The Road of Ash | All ages | Cross the darkened land to the acolytes' stronghold | - | No map yet | - | cross the Road of Ash |
-| 3.2 | The Acolytes' Gate | All ages | Break through the stronghold's defences | - | No map yet | - | break through the acolytes' gate |
-| 3.3 | The Last Light | All ages | Rebuild the lantern at the god's shrine before the dark closes in | - | No map yet | - | relight the lantern at the god's shrine |
+| 2.4 | The Siege of the Lantern Tavern | All ages | Hold the Tavern against the acolytes through the night | - | No map yet | - | defend the Lantern Tavern |
+| 3.1 | The Ashen Pass | All ages | The short hard road: straight across the dead land in one push, with no camp and the acolytes in the way. Ends at the mender | - | No map yet | - | cross the Ashen Pass in one push |
+| 3.1 | The Grey Shore | All ages | The long easy road: round by the coast with two night camps, in near-permanent dusk. Ends at the mender | - | No map yet | - | take the long road round the Grey Shore |
+| 3.2 | The Acolytes' Gate | All ages | The quest, part 1: break through the defences of the acolytes' stronghold, which stands over the god's shrine | - | No map yet | - | break through the acolytes' gate |
+| 3.3 | The Last Light | All ages | The quest, part 2: reach the shrine and relight the lantern before the dark closes in. Ends in the final fight | - | No map yet | - | relight the lantern at the god's shrine |
 | Raid | Millbrook | All ages | A farming village with full barns | - | No map yet | - | raid the village of Millbrook |
 | Raid | Fernhollow | All ages | A market town with stalls and a tax house | - | No map yet | - | raid the town of Fernhollow |
 | Raid | Saltwick | All ages | A harbour with warehouses and a watchtower | - | No map yet | - | raid the harbour at Saltwick |
+
+**Set aside.** These four have map files but no step in the campaign now, so never offer them: The Scarecrow Strike (`maps/scarecrow-strike.md`, Young family); The Wizard's Lost Familiar (`maps/wizards-lost-familiar.md`, All ages); The Smuggler's Key (`maps/smugglers-key.md`, Grown-up); The Toad in Brambleford Well (`maps/brambleford-well.md`, All ages). They are kept in case one is swapped back in.
 
 ## Next adventures (for the save)
 
@@ -236,7 +237,7 @@ When a mission ends, pick the choices for the next step now, and write them in t
 
 1. Only missions of the type the step needs, that suit the group. Never one the save lists as played, until every one of that type has been played; then the ones played longest ago.
 2. Of those, the ones never offered first (not in the save's Adventures offered line). Then the ones offered longest ago.
-3. A raid, a defence or a chase is written by its name, the same way.
+3. A raid or the Tavern defence is written by its name, the same way. For a journey (1.3 or 3.1), write both roads.
 
 The last column of the mission pool, In a few words, is how a mission is named in the handback.
 
