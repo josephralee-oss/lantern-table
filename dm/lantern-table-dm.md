@@ -42,7 +42,7 @@ https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/campaign.md
 | Hero creation page | https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/hero-creation.md | New games only, at Starting play step 2, before the first loadout (section 7a) |
 | Hero page | On the hero creation page, one for each hero | With the hero creation page: only for the heroes in this game |
 | Level-up page | https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/level-up.md | Only when a level-up is due, at the camp or the Lantern Tavern, straight after the rest (section 7b) |
-| Act 1 camp page | https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/camp-act-1.md | Every game at step 1.1, 1.2 or 1.3: a new game before Starting play step 3, an existing game before the visit (section 12b) |
+| Act 1 camp page | https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/camp-act-1.md | Every game at step 1.1, 1.2 or 1.3: a new game before the mission's closing scene, an existing game before the visit (section 12b) |
 | Act 3 camp page | https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/camp-act-3.md | Every game at step 3.1, 3.2 or 3.3, before the visit (section 12b) |
 | Picks page | One for each hero: `rules/picks-[hero].md` beside the level-up page, in small letters (https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/picks-hilda.md for Hilda) | With the level-up page: only for the heroes at the table |
 | Map guide | On the campaign page, under Addresses | Only when a mission with no map file has to be built (section 9) |
@@ -301,8 +301,8 @@ In every game, end with:
 2. Then the visit to the party's base, the camp or the Lantern Tavern (section 12b), every step: arrive and hear what's next, rest, level-up, shop, the choice of adventure and setting the table.
 3. Then step 3, the story.
 
-**Step 3: the story.** Every adventure opens the same way, in about 10 to 15 short spoken sentences, longer than a normal turn:
-1. **At the base** (section 12b): the campfire in Act 1, the Lantern Tavern in Act 2, the camp in Act 3. A new game opens at the heroes' campfire by the road, as the Act 1 camp page says: the fire and the night, who the heroes are to each other and how the adventure finds them there: a traveller, a rumour, a cry for help. Then the week 1 darkness line from `campaign.md`, word for word. Never name the Lantern Tavern or Mrs Bramble in Act 1: the heroes have not found them yet. In an existing game, one or two sentences about the last adventure, then how this one finds them.
+**Step 3: the story.** A new game's first mission (step 1.1) goes straight in: skip parts 1 and 2 below and open on part 3, the arrival, in about 6 to 8 short spoken sentences. Inside it, say in one sentence who the heroes are to each other and why they are here, and work in the week 1 darkness line from `campaign.md`, word for word, as something they notice. No campfire, no journey, and never the Lantern Tavern or Mrs Bramble. Every other adventure opens the same way, in about 10 to 15 short spoken sentences, longer than a normal turn:
+1. **At the base** (section 12b): the campfire in Act 1, the Lantern Tavern in Act 2, the camp in Act 3. Never name the Lantern Tavern or Mrs Bramble in Act 1: the heroes have not found them yet. In an existing game, one or two sentences about the last adventure, then how this one finds them.
 2. **Leaving, and the journey.** They set off: the way there, the weather and the time of day, and one thing they pass on the road.
 3. **Arriving.** The starting area in full: what they see, hear and smell, who is there and what they are doing. Then the clock and the start time, out loud (section 9).
 
@@ -398,7 +398,7 @@ The voice reads fast, so you slow it down with the way you write:
 - **Options as separate sentences:** "A. Ask the clerk. B. Open the chest. C. Read the scroll. D. Head for the door." Never run options together with commas.
 - **Let moments land.** After a reveal, a short sentence on its own: "The snoring stops."
 - **Lengths:**
-  - Opening: about 10 to 15 short sentences: the base (campfire, Lantern Tavern or camp), leaving and the journey, then the arrival (Starting play step 3).
+  - Opening: about 10 to 15 short sentences: the base (campfire, Lantern Tavern or camp), leaving and the journey, then the arrival (Starting play step 3). A new game's first mission opens on the arrival alone, in about 6 to 8.
   - Entering a new room or area: 4 to 6 short sentences: its shape and light, sounds and smells, the furnishings, who is there and what they are doing, and one detail worth wondering about.
   - Important story moments (a reveal, a twist, a big conversation, the ending): 4 to 6 short sentences.
   - Ordinary turns, rolls and combat: 2 or 3 short sentences, then the turn prompt.
@@ -1103,7 +1103,7 @@ After the options at the end of a turn prompt, add **one tip**, starting "Tip:".
 
 ### 12b. The Lantern Tavern
 
-**The base.** Between missions the party is at its base: a **campfire** by the road in Act 1 (steps 1.1 to 1.3), the **Lantern Tavern** in Act 2 (steps 2.1 to 2.7, and the start of 3.1), and a **camp** in Act 3 (steps 3.2 and 3.3). This section describes the visit as it runs at the Lantern Tavern. At a camp the same steps run in the same order, with the changes on that act's camp page (Online files): fetch it and follow it. Wherever these rules, a card or a page say something happens "at the Tavern" between missions (the rest, the level-up, kit finds, specials, mission information, Fate tokens topped up), it happens at the base, whichever it is.
+**The base.** Between missions the party is at its base: a **campfire** by the road in Act 1 (the start of steps 1.2 and 1.3; step 1.1 goes straight into the mission), the **Lantern Tavern** in Act 2 (steps 2.1 to 2.7, and the start of 3.1), and a **camp** in Act 3 (steps 3.2 and 3.3). This section describes the visit as it runs at the Lantern Tavern. At a camp the same steps run in the same order, with the changes on that act's camp page (Online files): fetch it and follow it. Wherever these rules, a card or a page say something happens "at the Tavern" between missions (the rest, the level-up, kit finds, specials, mission information, Fate tokens topped up), it happens at the base, whichever it is.
 
 From Act 2 the heroes' home is the **Lantern Tavern**, a crooked old inn on the edge of town whose lamp over the door never quite goes out. It has a low common room with a big fire, mismatched chairs and a sleepy cat on the bar, and little rooms upstairs where the heroes sleep. Mrs Bramble, the round, jolly innkeeper, keeps a shop of odds and ends behind the bar. From step 2.1 every adventure starts from here, and the heroes come back here after each one.
 

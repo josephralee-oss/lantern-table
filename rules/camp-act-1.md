@@ -6,7 +6,7 @@ In Act 1 (steps 1.1, 1.2 and 1.3) the heroes are travellers with no home yet. Be
 
 ## A new game (step 1.1)
 
-The story opens at the heroes' campfire by the road (Starting play, step 3): the fire, the night, who the heroes are to each other, and how the adventure finds them there: a traveller, a rumour, a cry for help. Then read the week 1 darkness line from the campaign page, word for word. Then they set off.
+There is no campfire yet. The story goes straight into the mission and opens on the arrival (Starting play, step 3): where the heroes are, what they see and who is there, with one sentence on who the heroes are to each other and why they are here, and the week 1 darkness line from the campaign page, word for word, as something they notice. The campfire first appears in this mission's closing scene, and the next chat starts there.
 
 ## Steps 1.2 and 1.3: the chat begins at the campfire
 

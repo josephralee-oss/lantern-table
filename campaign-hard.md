@@ -8,7 +8,7 @@ As on Normal, the Lantern Tavern offers a choice at every step, shown in the Mis
 
 | ID | Mission | Full win | Partial | Lose | Level played at | Notes |
 |---|---|---|---|---|---|---|
-| 1.1 | Opening mission: choose from 3 openings that suit the group | Full gold; go to 1.2 | Half gold; go to 1.2 | No gold; go to 1.2 | 1 | Starts at the campfire, and ends with the heroes making camp by the road |
+| 1.1 | Opening mission: choose from 3 openings that suit the group | Full gold; go to 1.2 | Half gold; go to 1.2 | No gold; go to 1.2 | 1 | Goes straight into the mission. Ends with the heroes making camp by the road |
 | 1.2 | Opening mission, where shard 1 is found: choose from 3 openings left that suit the group | Shard 1, full gold; go to 1.3 | Shard 1, half gold; go to 1.3 | Shard 1, no gold; go to 1.3 | 1 | Starts at the campfire. Shard 1 is always found (campaign page, The first shard), and the party carries it |
 | 1.3 | The journey: choose the short hard road or the long easy road | Full gold; go to 2.1 | Half gold; go to 2.1 | No gold; go to 2.1 | 2 | Starts at the campfire. The party always arrives: a guide points the way to the Lantern Tavern (campaign page, Arriving at the Lantern Tavern, part 1). End of Act 1 |
 | 2.1 | Get shard 2: choose from 3 get missions | Shard 2, full gold; go to 2.2 | No shard, half gold; go to 2.1 (new map) | No shard, no gold; go to 2.1 (new map) | 2 | Starts with Arriving at the Lantern Tavern, part 2. No locate mission: Mrs Bramble already knows where shard 2 fell |

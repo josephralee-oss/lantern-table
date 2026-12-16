@@ -32,7 +32,7 @@ Long ago the god of light kept a great lantern that held back the dark. It broke
 
 ## The darkness
 
-At the start of every mission's chat (the Act 1 campfire, each Lantern Tavern arrival and each Act 3 camp), read out the line for the current week, word for word.
+At the start of every mission's chat (the Act 1 campfire, each Lantern Tavern arrival and each Act 3 camp), read out the line for the current week, word for word. In a new game's first mission, which has no campfire, the week 1 line is worked into the opening.
 
 | Week | What the darkness is doing |
 |---|---|
@@ -87,7 +87,7 @@ Every mission's chat starts at the party's base and its closing scene ends where
 
 | Step | The chat starts at | The closing scene ends with |
 |---|---|---|
-| 1.1 | The campfire: the story opens there (Act 1 camp page) | The heroes walking on and making camp by the road |
+| 1.1 | Nowhere: the story goes straight into the mission, opening on the arrival | The heroes walking on and making camp by the road |
 | 1.2 | The campfire | Making camp by the road, the first shard wrapped in a cloth, then the level-up notice |
 | 1.3 | The campfire | The guide, then Arriving at the Lantern Tavern, part 1 |
 | 2.1 | The Lantern Tavern, with Arriving at the Lantern Tavern, part 2 | Going home to the Tavern, where the shard goes into the lantern frame |
