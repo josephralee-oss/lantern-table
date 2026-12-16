@@ -276,7 +276,7 @@ When it is played second, the first shard of the lantern is on this map, and the
 2. **At the climax, on Corvin.** If the party has not found it when F2 starts, Corvin picked it up as he crossed the side cave. It falls from his coat when he falls.
 3. **If it is still not found,** Scorchmaw drops it into a hero's hand in the closing scene, held between two claws like something unpleasant.
 
-The moment a hero picks it up, read **the shard script** from the campaign page (`campaign.md`, section The first shard), word for word. In the closing scene, after the reward, read **the level-up notice** from the same section. The shard goes back to the Lantern Tavern with the party, and the save counts it: "Shards home: 1". On this map [place] is Ember Peak: "As you leave Ember Peak, ...".
+The moment a hero picks it up, read **the shard script** from the campaign page (`campaign.md`, section The first shard), word for word. In the closing scene, after the reward, read **the level-up notice** from the same section. The party carries the shard with them, wrapped in a cloth, and the save counts it: "Shards home: 1". On this map [place] is Ember Peak: "As you leave Ember Peak, ...".
 
 ## Exits and rewards
 
@@ -315,9 +315,9 @@ Everything worth carrying on this map, by area. Values are what a hero gets for 
 
 The Ring of Protection and the Mending salve that used to be on this map have been taken out: they were too much for a level 1 map.
 
-## Mission information (for sale at the Lantern Tavern)
+## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in Mrs Bramble's voice.
+Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
 
 1. **The opponent.** Somebody high up at the Counting House has hired thugs and a nasty dog to stop you on the road, and he won't leave the rest to them. Expect two fights.
 2. **The challenge.** Ember Peak is a long climb against the clock, and the dragon blocks the cave mouth. You'll want another way in, or very good manners.

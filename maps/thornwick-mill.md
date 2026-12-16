@@ -262,7 +262,7 @@ When it is played second, the first shard of the lantern is on this map, and the
 3. **At the climax, on Crake.** If the party has found it in neither place when F2 starts, Crake picked it out of the ashes at dawn. It falls from his coat when he falls.
 4. **If it is still not found,** Tilly presses it into a hero's hand in the closing scene: she found it in the ashes and thinks it should go with them.
 
-The moment a hero picks it up, read **the shard script** from the campaign page (`campaign.md`, section The first shard), word for word. In the closing scene, after the reward, read **the level-up notice** from the same section. The shard goes back to the Lantern Tavern with the party, and the save counts it: "Shards home: 1". On this map [place] is Thornwick: "As you leave Thornwick, ...".
+The moment a hero picks it up, read **the shard script** from the campaign page (`campaign.md`, section The first shard), word for word. In the closing scene, after the reward, read **the level-up notice** from the same section. The party carries the shard with them, wrapped in a cloth, and the save counts it: "Shards home: 1". On this map [place] is Thornwick: "As you leave Thornwick, ...".
 
 ## Exits and rewards
 
@@ -300,9 +300,9 @@ Everything worth carrying on this map, by area. Values are what a hero gets for 
 
 The Scroll of Revival that used to be in the medicine chest has been taken out: it was too much for a level 1 map.
 
-## Mission information (for sale at the Lantern Tavern)
+## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in Mrs Bramble's voice.
+Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
 
 1. **The opponent.** The magistrate's steward, a man called Crake, with the village constables behind him and hired roughs on his payroll. The magistrate himself never lifts a finger.
 2. **The challenge.** A race against the gallows: a tinker hangs at noon, and the witnesses are scared, lying or hiding. Expect two fights.

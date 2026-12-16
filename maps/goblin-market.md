@@ -188,9 +188,9 @@ Everything worth carrying on this map, by area. Values are what a hero gets for 
 
 **Rarest find: Cloak of Elvenkind.** Behind the throne: Queen Nettlequick's grey cloak, unknown until identified. She'll trade it for a good memory, or it can be taken if she flees. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Cloak of Elvenkind.** Worn, magic. Advantage on Stealth, and foes have disadvantage to spot you. **Value 20.** An unknown item can't be used until it's identified.
 
-## Mission information (for sale at the Lantern Tavern)
+## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, at the Tavern, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in Mrs Bramble's voice.
+Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
 
 1. **The opponent.** Queen Nettlequick and her goblins run the market, and a grey-cloaked hunter is bidding for your things.
 2. **The challenge.** Nothing in the market costs gold. Every trade costs a memory, and the queen wants one in particular.

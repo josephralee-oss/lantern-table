@@ -15,7 +15,7 @@ In Challenge mode the players choose from what is offered and from what is on th
 
 ## Fate tokens: the other rules
 
-- **How many.** Every hero starts with Fate tokens (coins): 3 on Normal, 2 on Hard. They are topped back up to that number at every Tavern rest. A hero playing alone gets one extra Fate token for the adventure; it goes when the adventure ends.
+- **How many.** Every hero starts with Fate tokens (coins): 3 on Normal, 2 on Hard. They are topped back up to that number at every rest between missions. A hero playing alone gets one extra Fate token for the adventure; it goes when the adventure ends.
 - **The command.** "Lantern, use a Fate token" or "Lantern, I spend a Fate token": tell them to hand in one coin, then add the extra options as above. Use a Fate token is one of the seven always-available actions printed on the character card.
 - **The tip.** The Fate token tip is in the list of tips below. Never give it to a hero with no coins left.
 - **Naming an action that is not on offer.** If a player names an ordinary action that isn't one of this turn's options ("Lantern, Dodge"), it is off the menu like any other idea: say briefly that it isn't on the list and repeat the options.

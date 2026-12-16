@@ -373,9 +373,9 @@ Everything worth carrying on this map, by area. Values are what a hero gets for 
 
 **Rarest find: Boots of striding.** In a hatbox labelled Unclaimed: a pair of soft grey boots, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Boots of striding.** Worn, magic. Move 1 more square, and climbing or jumping costs no extra movement. **Value 15.** An unknown item can't be used until it's identified.
 
-## Mission information (for sale at the Lantern Tavern)
+## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, at the Tavern, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in Mrs Bramble's voice.
+Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
 
 1. **The opponent.** A hooded man with a black lantern is hunting the atlas, with ink imps and a cloud of paper moths. How many depends on how many of you go.
 2. **The challenge.** The atlas won't come to anyone it doesn't trust, and the lost books fly south at first light.

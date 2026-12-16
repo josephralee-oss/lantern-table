@@ -163,9 +163,9 @@ Everything worth carrying on this map, by area. Values are what a hero gets for 
 
 **Rarest find: Bag of Holding.** In the strongbox, beside the silver: a soft leather bag that seems empty, unknown until identified. The will leaves it to the heroes. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Bag of Holding.** Carried, magic. Counts as one carried card; up to 6 more cards tucked under it don't count. **Value 20.** An unknown item can't be used until it's identified.
 
-## Mission information (for sale at the Lantern Tavern)
+## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, at the Tavern, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in Mrs Bramble's voice.
+Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
 
 1. **The opponent.** Grey-cloaked treasure hunters led by a sharp-tongued woman called Vasse. They search room by room.
 2. **The challenge.** The strongbox can only be reached at low tide, and the tide turns at midnight. Two hours, no more.

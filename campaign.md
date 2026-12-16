@@ -32,7 +32,7 @@ Long ago the god of light kept a great lantern that held back the dark. It broke
 
 ## The darkness
 
-At each Lantern Tavern arrival and each Act 3 campsite, read out the line for the current week, word for word.
+At the start of every mission's chat (the Act 1 campfire, each Lantern Tavern arrival and each Act 3 camp), read out the line for the current week, word for word.
 
 | Week | What the darkness is doing |
 |---|---|
@@ -79,7 +79,52 @@ The first shard is found in the party's second opening mission (step 1.2), by ac
 
 > As you leave [place], you can still feel the power of the shard pulsing through you. Its light has made you stronger in body and sharper in mind. When you next set out, every one of you will be level 2. Mark it on your sheets before the next mission starts.
 
-**The shard goes home.** A shard the party wins is carried back to the Lantern Tavern as the mission ends and stays there. Say so in one line in the closing scene ("The shard goes into the Tavern's strongbox, wrapped in a cloth, still glowing"). In that mission's save it counts at once: write "Shards home: 1". Never list a shard as a hero's card or as carried by a hero.
+**The shard goes home.** In Act 2, a shard the party wins is carried back to the Lantern Tavern as the mission ends and stays there. Say so in one line in the closing scene ("Back at the Tavern the shard slips into the lantern frame beside the others, and the room grows a little brighter"). The first shard is different: the party carries it, wrapped in a cloth, until they reach the Tavern at the end of step 1.3. In that mission's save it counts at once: write "Shards home: 1". Never list a shard as a hero's card or as carried by a hero.
+
+## Where each mission starts and ends
+
+Every mission's chat starts at the party's base and its closing scene ends where this table says. The Act 1 and Act 3 camps each have their own page.
+
+| Step | The chat starts at | The closing scene ends with |
+|---|---|---|
+| 1.1 | The campfire: the story opens there (Act 1 camp page) | The heroes walking on and making camp by the road |
+| 1.2 | The campfire | Making camp by the road, the first shard wrapped in a cloth, then the level-up notice |
+| 1.3 | The campfire | The guide, then Arriving at the Lantern Tavern, part 1 |
+| 2.1 | The Lantern Tavern, with Arriving at the Lantern Tavern, part 2 | Going home to the Tavern, where the shard goes into the lantern frame |
+| 2.2 to 2.6 | The Lantern Tavern | Going home to the Tavern |
+| 2.7 | The Lantern Tavern, with The lantern will not mend | Going home to the Tavern, knowing who can mend the lantern and where |
+| 3.1 | The Lantern Tavern, for the last time | Reaching the mender: the lantern is mended and the quest is set (Act 3 camp page) |
+| 3.2 | The mender's camp | Making camp on the quest road |
+| 3.3 | A camp on the quest road | The final victory |
+
+- Act 1 camp page: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/camp-act-1.md>
+- Act 3 camp page: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/camp-act-3.md>
+
+## Arriving at the Lantern Tavern
+
+The heroes first reach the Lantern Tavern at the end of step 1.3. It is told in two parts. Read both word for word, changing nothing, with a short pause between the paragraphs.
+
+**Part 1.** Read it in the closing scene of step 1.3, after the rewards. Put the guide's name where it says [the guide] (the journey's map file gives it):
+
+> The road bends one last time, and there it is: a crooked old inn on the edge of town, with a lamp over the door that never quite goes out. "The Lantern Tavern," says [the guide]. "This is as far as I go. What you are carrying belongs in there."
+>
+> The door opens before you can knock. A round, jolly woman looks at the bundle in your hands, and her smile turns gentle. "So one has come home at last," says Mrs Bramble. "Come in, all of you. You look half frozen."
+>
+> Above the fire hangs an old iron lantern frame, empty and dark. Mrs Bramble nods towards it. When the shard is lifted to the frame it slips into place by itself, with a sound like a small bell. A soft glow spreads across the room, and for the first time in weeks the shadows in the corners draw back.
+>
+> "There are beds upstairs and soup on the fire," she says. "Sleep. Tomorrow I will tell you what that is, and why there are people who would rather it stayed lost."
+
+**Part 2.** Read it at the very start of the step 2.1 chat, in place of the usual sentence about the inn, before the darkness line, the rest and the shop:
+
+> Morning comes late to the Lantern Tavern, as it does everywhere now. Mrs Bramble puts down breakfast and sits with you by the fire, under the lantern frame and its one glowing shard.
+>
+> "Long ago the god of light kept a great lantern that held back the dark," she says. "It broke, and its shards were scattered across the land. That is why the nights are growing longer. This inn has kept the frame ever since, waiting. There are four shards. You have brought home the first."
+>
+> "You are not the only ones looking. The hooded ones serve a dying god, and they hunt the shards so the light can never be lit again. You may have seen them already."
+>
+> "This is your home now, for as long as you want it. Rest here, trade with me, and set out from my door. And I can tell you this much already: I know where the second shard fell."
+
+Then go on as usual: the darkness line, then the get missions on offer, as the ways to reach the second shard. The save now records that the Lantern Tavern has been introduced.
 
 ## The lantern will not mend
 
@@ -87,7 +132,7 @@ A scene, not a mission: no map, no fights and no week. Tell it at the Lantern Ta
 
 ## Kit finds
 
-Kit finds are lasting equipment the heroes find on missions, on top of gold and one-use cards. Lantern picks them **one step at a time**: each mission's finds at that mission's Tavern visit (in a new game, when hero creation is finished), and records them in the save (DM file, section 7a). The trader's specials for a visit are picked when the shop opens, from the same list. Nothing is ever picked ahead, so a save never gives away what is still to come.
+Kit finds are lasting equipment the heroes find on missions, on top of gold and one-use cards. Lantern picks them **one step at a time**: each mission's finds at the visit to the camp or the Tavern before that mission (in a new game, when hero creation is finished), and records them in the save (DM file, section 7a). The trader's specials for a visit are picked when the shop opens, from the same list. Nothing is ever picked ahead, so a save never gives away what is still to come.
 
 **How many, by the heroes' level on the mission** (the Level column of the campaign table):
 
@@ -105,7 +150,7 @@ Kit finds are lasting equipment the heroes find on missions, on top of gold and 
 - Never pick the same item twice in a campaign. The exceptions are plain kit, a masterwork weapon and a plus 1 weapon, which may be picked once for each hero, and a second time for a hero's second weapon.
 - Never pick a starting upgrade the hero already chose at the new game.
 - Anything a map file names uses up one of the step's kit finds: a named spot ("a fine kit find in the chest behind the leader") takes the pick of that tier, and a map's own item (its rarest find) takes the place of one pick. Lantern chooses where all the others are (DM file, section 8c).
-- Two specials for each Tavern visit (one on Easy), never an item among the finds and never the same two as the visit before.
+- Two specials for each visit to the trader, at a camp or the Tavern (one on Easy), never an item among the finds and never the same two as the visit before.
 - The shop price is what it costs to buy, and Lantern reads it out. The value is what the trader pays if the card is sold.
 
 **Plain kit**
