@@ -1,6 +1,6 @@
 # The Library of Lost Things
 
-Map file: `library-lost-things` · Slot: Locate · Spooky puzzle, about 60 minutes · Map version 3 · Status: Ready · Built on map guide v4 (smooth sizing, big changes then small)
+Map file: `library-lost-things` · Slot: Locate · Spooky puzzle, about 60 minutes · Map version 4 · Status: Ready · Built on map guide v7 (fight numbers unchanged from version 3; rules brought up to date)
 
 ## Synopsis
 
@@ -20,9 +20,9 @@ Use the row for the heroes' level. These numbers are the same on every difficult
 
 ### Brother Ashe
 
-Attack: black-fire bolt, range 16. Move 6 squares. Leader: two attacks a turn from level 4. Once a fight, holds up his black lantern: every light within 4 squares goes out, and until his next turn attacks against heroes there have advantage. Flees through a skylight at a quarter of his hit points if the atlas is out of his reach.
+Attack: black-fire bolt, range 16. Move 6 squares. Leader: two attacks a turn from level 4. Once a fight, on his first turn, as a bonus action, he holds up his black lantern: every light within 4 squares goes out, and until the start of his next turn attacks against heroes there have advantage. He then attacks as usual on that same turn.
 
-**Nature:** Fanatic. Never surrenders and never falters. He leaves only by the skylight, as above.
+**Nature:** Fanatic. Never surrenders, never falters and never flees. He cannot be talked out of it. He fights until he is beaten.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -39,7 +39,7 @@ Attack: black-fire bolt, range 16. Move 6 squares. Leader: two attacks a turn fr
 
 Attack: paper cuts. Move 6 squares. Flies. Fire does double damage to it.
 
-**Nature:** Mindless, held together by Ashe's will. Never flees or surrenders. If Ashe falls or flees, every swarm falters for one round, then fights on.
+**Nature:** Mindless, held together by Ashe's will. Never flees or surrenders. If Ashe falls, every swarm falters for one round, then fights on.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -56,7 +56,7 @@ Attack: paper cuts. Move 6 squares. Flies. Fire does double damage to it.
 
 Attack: inky claws. Move 5 squares. A hero it hits gets ink in their eyes: disadvantage on their next attack.
 
-**Nature:** Spiteful and out for itself, but only ink: it can't be reasoned with and never surrenders. It fights while the imps outnumber the heroes. An imp that is badly hurt (a quarter of its hit points or less), or the last one left, flees on its turn, pouring itself down a crack in the floorboards.
+**Nature:** Spiteful and out for itself, but only ink: it can't be reasoned with and never surrenders. An imp that is badly hurt (a quarter of its hit points or less) flees on its turn, pouring itself down a crack in the floorboards, within the limits on fleeing in the DM file. Nothing else makes it run: not being outnumbered, and not being the last one left.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -71,9 +71,9 @@ Attack: inky claws. Move 5 squares. A hero it hits gets ink in their eyes: disad
 
 ### The Bookworm (boss token B1 (a second one is B2))
 
-Attack: bite. Move 4 squares. Burrows: its move can go through Shelves squares. Eats paper: a hero who feeds it a book, scroll or spell card stops it for a round.
+Attack: bite. Move 4 squares. Burrows: its move can go through Shelves squares. Eats paper: in a fight, a hero can use an action to throw it a scroll card or a spell card (the card goes back in the box). It snaps the paper up, and its next attack has disadvantage. That is all it does: feeding never stops a bookworm, never costs it a turn and never sends it away once a fight has started.
 
-**Nature:** A hungry beast. It fights while there's food in reach. Badly hurt (a quarter of its hit points or less), or once fed a book, scroll or spell card, it flees on its turn, burrowing away through the shelves.
+**Nature:** A hungry beast. Never surrenders. Badly hurt (a quarter of its hit points or less), it flees on its turn, burrowing away through the shelves, within the limits on fleeing in the DM file. Nothing else makes it leave a fight.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -90,7 +90,7 @@ Anyone else who fights (a bystander, a guard dog nobody mentioned): use the clos
 
 ## Combat difficulty
 
-Sized by the map guide (version 4, section 6): every fight's adjusted XP matches the anchor for the heroes' level, number and setting, big changes first and then hit points and damage. No simulation is used. The tables are balanced for **3 or 4 heroes**; the rows for 1 and 2 heroes are a rough guide. Skipping the optional fight is assumed.
+Sized by the map guide (version 7, section 6): every fight's adjusted XP matches the anchor for the heroes' level, number and setting, big changes first and then hit points and damage. No simulation is used. The tables are balanced for **3 or 4 heroes**; the rows for 1 and 2 heroes are a rough guide. Skipping the optional fight is assumed. The numbers were checked again against the guide's sums on 16 December 2026 and are unchanged.
 
 | Setting | Rank |
 |---|---|
@@ -106,7 +106,16 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 **Where and when:** A4, on Heron, as soon as the heroes come up the stairs: Brother Ashe has left his imps to guard the way to the roof.
 
-**Placing tokens:** Heron B2, D2, B4, D4, C2, E3, in that order. The big ones go on the last squares used.
+**Placing tokens:** Heron D2, D4, C4, E2, E4, C2, in that order. The big ones go on the last squares used. The heroes come up the stairs on Heron A2 and stand on free squares next to it.
+
+**Starting distance:** the nearest imp starts 2 squares from the stairs, the rest 3 or more. Nobody starts next to a hero.
+
+**Special rules for this fight:**
+
+- Ink in the eyes: a hero hit by an imp has disadvantage on their next attack.
+- The shelves on Heron A5 and B5 can be toppled (below). This stops later waves. It never ends the fight.
+- An imp flees only when it is itself badly hurt, by its Nature line.
+- The fight ends only when no imp is left on the board.
 
 **Level 3**
 
@@ -141,7 +150,17 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 **Where and when:** A4, on Seal, when the first hero steps onto the roof. Ashe is coaxing the atlas towards his black lantern, and his moths wheel round the telescope.
 
-**Placing tokens:** Brother Ashe on Seal D2. Moth swarms on Seal B2, D4, B4, C4, E3, in that order.
+**Placing tokens:** Brother Ashe on Seal D2. Moth swarms on Seal C2, C4, D4, E3, D3, in that order. The big ones go on the last squares used. The heroes come through the roof door on Seal A3. Old Mappa has no token: it flaps on the parapet behind Ashe, out of everyone's reach until the fight is over.
+
+**Starting distance:** the nearest swarm starts 2 squares from the door, and Ashe 3. Nobody starts next to a hero. The telescope on Seal C3 is a pillar: it blocks movement and sight. From Seal A4 or B4 a hero cannot see Ashe on D2 past it; from every other square they can. Ashe never moves to keep the telescope between himself and a hero: he does not hide behind it.
+
+**Special rules for this fight:**
+
+- The black lantern: Ashe uses it on his first turn, as a bonus action, and attacks as usual on the same turn.
+- The page: at the end of round 4, if Ashe is still standing, say that he has one hand on the atlas. At the end of round 6, if he is still standing, he tears the page in half. Tearing is free: it never costs him an attack or a move. From then on the best result is a partial (see Exits and rewards). He tears it once only. He burns the rest only if the party is beaten or gives up.
+- Ashe never flees, never hides and cannot be talked down. Nothing a hero says or shows him ends this fight or takes him off the board.
+- When Ashe falls, every swarm falters for one round (their Nature), then fights on.
+- The fight ends only when no foe is left on the board.
 
 **Level 3**
 
@@ -174,9 +193,18 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 ### F3. The Bookworm (only if the party chooses it)
 
-**Where and when:** A5, on Mole, if the heroes open the lost-property cages or make a noise near the far shelves. It has been eating unclaimed books for years.
+**Where and when:** A5, on Mole. The Bookworm has been eating unclaimed books for years, and it sleeps on its nest of chewed paper on Mole E4 and E5. The fight starts if a hero attacks it, steps onto the nest without sneaking, or fails the sneak (see The nest, in A5). Otherwise it never starts: a party that leaves the nest alone never meets the Bookworm.
 
-**Placing tokens:** The Bookworm on Mole D3 (boss token B1, one square). A second one, if the table says so, on Toad A4 (boss token B2).
+**Placing tokens:** The Bookworm on Mole D3 (boss token B1, one square), in front of its nest. A second one, if the table says so, on Toad A4 (boss token B2).
+
+**Starting distance:** the hero who set it off is 1 or 2 squares from the Bookworm. This is the one fight on this map that can start at arm's length, because the party chose to wake it.
+
+**Special rules for this fight:**
+
+- Eats paper: a scroll card or spell card thrown to it gives its next attack disadvantage, and nothing more.
+- Burrows: its move can go through Shelves squares, but it never ends its move on one.
+- A bookworm flees only when it is itself badly hurt, by its Nature line.
+- The fight ends only when no bookworm is left on the board. Then the nest is clear.
 
 **Level 3**
 
@@ -205,7 +233,7 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 | 3 | 2 bookworms, each bookworm: armour class 15, 82 hit points, +6 to hit, 2d6+5 | 2 bookworms, each bookworm: armour class 15, 115 hit points, +6 to hit, 2d6+5 | 3 bookworms, each bookworm: armour class 15, 90 hit points, +6 to hit, 2d6+6 |
 | 4 | 2 bookworms, each bookworm: armour class 15, 103 hit points, +6 to hit, 2d6+4 | 3 bookworms, each bookworm: armour class 15, 86 hit points, +6 to hit, 2d6+6 | 3 bookworms, each bookworm: armour class 15, 112 hit points, +6 to hit, 2d6+5 |
 
-Bookworms 1 and 2 go on boss tokens B1 and B2 as in Placing tokens. Bookworms 3 and 4 use the next free monster tokens, one on Mole A4 and one on Toad D2, chewing out through the shelves.
+Bookworms 1 and 2 go on boss tokens B1 and B2 as in Placing tokens. Bookworms 3 and 4 use the next free monster tokens, one on Mole B3 and one on Toad D2, having chewed out through the shelves.
 
 ## Party rating (3 or 4 heroes)
 
@@ -311,8 +339,8 @@ Glue pots, presses and half-sewn books, with spilt ink everywhere, and some of i
 **To find** (offer these as search options, mixed with red herrings of your own):
 
 - The lamp shelf: card 22, Flask of oil.
-- Old Mappa (a proper conversation, once Brother Ashe is beaten, gone or talked down): the atlas opens to the page that shows where the shard fell (see The location).
-- Brother Ashe's black lantern, if he drops it: unlit, and cold as ice to touch. Don't explain it.
+- Old Mappa (a proper conversation, once Brother Ashe is beaten): the atlas opens to the page that shows where the shard fell (see The location).
+- Brother Ashe's black lantern, once he is beaten: unlit, and cold as ice to touch. Don't explain it.
 
 ### A5. The lost-property cellar (Mole, Toad; Cellar)
 
@@ -329,7 +357,15 @@ Cages of umbrellas, single gloves, walking sticks and unclaimed books, and somet
 
 - Cage 7: chewed open from the inside.
 - A basket of lost umbrellas, with 6 gold in odd coins at the bottom.
-- In a hatbox labelled Unclaimed: a pair of soft grey boots, unknown until identified.
+- The nest (Mole E4 and E5), behind the far shelves: a heap of chewed paper as big as a haystack, with the Bookworm asleep in front of it. Half buried in the nest is a hatbox labelled Unclaimed, and in it a pair of soft grey boots, unknown until identified. See The nest, below.
+
+**The nest.** The hatbox is this map's rarest find, and the Bookworm guards it. There are three ways to get it:
+
+- **Fight.** Attack the Bookworm, or walk onto the nest. Fight F3 starts.
+- **Sneak.** One hero creeps onto the nest and lifts the hatbox out: a Stealth check (10 on Easy, 12 on Normal, 14 on Hard). On a success the hero has the hatbox and the Bookworm sleeps on. On a failure it wakes and fight F3 starts, with that hero next to it. One try only: after a failed sneak there is no second.
+- **Lure.** Before any fight has started, a hero lays a scroll card or a spell card on any square at least 3 squares from the nest (the card goes back in the box). Every bookworm shuffles over to eat it and is busy for ten minutes. The nest is clear for that time, and the hatbox can simply be taken. If the heroes are still on the nest when the ten minutes are up, fight F3 starts.
+
+The rest of the cellar is not guarded: the umbrellas and the first-aid tin can be searched without going near the nest.
 - In a lost first-aid tin on the umbrella shelf: card 36, Mending salve.
 
 ## Links between levels
@@ -341,7 +377,9 @@ Cages of umbrellas, single gloves, walking sticks and unclaimed books, and somet
 
 "The shard" is whichever shard the party is hunting at this step (the campaign table says which: shard 3 at step 2.2, shard 4 at step 2.5). At step 2.7 the thing hunted is who can mend the lantern, and Old Mappa's page shows where the mender lives instead.
 
-Old Mappa's page shows where the shard came down. Don't name the place: say the heroes now know exactly where it fell, and that the Lantern Tavern will show them the ways to reach it (the get missions at the next step). If Brother Ashe tears or burns half the page, they learn half the clue (a partial).
+Old Mappa's page shows the country where the shard came down: which hills, which river, which road. It is not a cross on a map. Don't name a place. Say the heroes now know which part of the land to search, and that Mrs Bramble will know the places worth looking in that country (the get missions at the next step, offered by the rule on the campaign page: she has had word of more than one place, and points to the one the players choose). If Brother Ashe tears the page (fight F2, The page), they bring home half of it: half the clue, a partial.
+
+**What the save records.** On a win: nothing extra, and the next campaign step is the get mission. On a partial: "Half clue: yes", and the campaign table for the difficulty played says what half a clue costs. The page itself is a story item for whoever carried Old Mappa down: "Old Mappa's page" or "half of Old Mappa's page". Old Mappa goes back to its stand in the reading room and is added to Companions and friends.
 
 ## Twist
 
@@ -352,8 +390,8 @@ Brother Ashe isn't trying to steal the atlas. He wants to burn the one page that
 | Exit | What happens | Reward |
 |---|---|---|
 | Win | Old Mappa is safe and shows the heroes where the shard fell, before first light. | 25 gold each |
-| Partial | Mappa is saved, but Brother Ashe tears out half the page: the heroes learn half the clue. | 12 gold each |
-| Lose | First light comes first, or Ashe burns the page: the books fly south, and the trail goes cold. | Nothing |
+| Partial | Mappa is saved, but Brother Ashe was still standing at the end of round 6 and tore the page in half (fight F2, The page): the heroes learn half the clue. | 12 gold each |
+| Lose | First light comes first, or the party is beaten or gives up and Ashe burns the page: the books fly south, and the trail goes cold. | Nothing |
 
 Found gold on this map comes only from the To find lists above. Any card a hero takes is a printed card by number; give the usual instructions (section 8c of the DM file).
 
@@ -369,9 +407,9 @@ Everything worth carrying on this map, by area. Values are what a hero gets for 
 | A4 | Card 22, Flask of oil | 1 |
 | A5 | 6 gold | - |
 | A5 | Card 36, Mending salve | 13 |
-| A5 | Rarest find: Boots of striding (blank card) | 15 |
+| A5 | Rarest find: Boots of striding (blank card), in the Bookworm's nest | 15 |
 
-**Rarest find: Boots of striding.** In a hatbox labelled Unclaimed: a pair of soft grey boots, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Boots of striding.** Worn, magic. Move 1 more square, and climbing or jumping costs no extra movement. **Value 15.** An unknown item can't be used until it's identified.
+**Rarest find: Boots of striding.** In a hatbox labelled Unclaimed, in the Bookworm's nest (A5, The nest): a pair of soft grey boots, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Boots of striding.** Worn, magic. Move 1 more square, and climbing or jumping costs no extra movement. **Value 15.** An unknown item can't be used until it's identified.
 
 ## Mission information (for sale before the mission)
 
