@@ -127,9 +127,9 @@ The heroes first reach the Lantern Tavern at the end of step 1.3. It is told by 
 >
 > "You are not the only ones looking. The hooded ones serve a dying god, and they hunt the shards so the light can never be lit again. You may have seen them already."
 >
-> "This is your home now, for as long as you want it. Rest here, trade with me, and set out from my door. And I can tell you this much already: I know where the second shard fell."
+> "This is your home now, for as long as you want it. Rest here, trade with me, and set out from my door. And I can tell you this much already: I have had word of the second shard. More than one word, in truth, and they do not agree."
 
-Then go on as usual: the darkness line, then the get missions on offer, as the ways to reach the second shard. The save now records that the Lantern Tavern has been introduced.
+Then go on as usual: the darkness line, then the get missions on offer. Offer them as the places Mrs Bramble has had word of, never as three ways to one place and never saying the shard is at any of them. Once the players have chosen, Mrs Bramble points them to it in one line of her own, naming the mission chosen: "Then that is where it fell, I am sure of it. Go to [the place of the mission chosen]." The shard is where the players chose to look. Do the same at every later step where a shard, the lantern or the mender is hunted. The save now records that the Lantern Tavern has been introduced.
 
 ## The lantern will not mend
 

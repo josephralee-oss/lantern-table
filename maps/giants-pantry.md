@@ -148,7 +148,7 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 ### F2. The hooded ones at the bedside (on every route)
 
-**Where and when:** A5, on Wren, the moment the first hero comes through the door crack from the kitchen. The stone is on a low stool by the bed, glowing softly. Sister Gloam is standing over it with her black lantern, and her followers are spreading a black cloth to wrap it in. However fast or slow the party has been, they are here, and they have not yet touched the stone. Sister Gloam says quietly: "Too late, little ones. Put out the light." Talking does not stop her.
+**Where and when:** A5, on Wren, the moment the first hero comes through the door crack from the kitchen. The stone is on a low stool by the bed, glowing softly. Sister Gloam is standing over it with her black lantern, and whoever is with her is spreading a black cloth to wrap it in. Describe only the foes this fight puts on the board at the rating played: never say a number of hooded figures that the tokens do not show. However fast or slow the party has been, they are here, and they have not yet touched the stone. Sister Gloam says quietly: "Too late, little ones. Put out the light." Talking does not stop her.
 
 **Placing tokens:** the shard is a Special token on Wren C4, the stool. Sister Gloam on Wren C3. Her followers go on Wren B3, Wren D3, Wren B4, Wren D4, Wren A3, in that order, big ones on the last squares used. Heroes: Player 1 on Wren C1, Player 2 on Wren B1, Player 3 on Wren D1, Player 4 on Wren A1. The two sides start 2 squares apart, all hand to hand.
 
@@ -435,7 +435,7 @@ Four pieces of information about this mission, sold by the trader for 10 gold ea
 
 1. **The opponent.** The giant's no trouble, bless him. But there are rats in his scullery that think they own the place, and I've heard hooded folk were asking the way to his house. Expect two fights.
 2. **The challenge.** You'll be the size of mice in there, and there's a cat. Go quietly across that kitchen, and don't make a racket by the bed: a giant's hand comes down hard.
-3. **A hint.** He keeps that stone because he's afraid of the dark. Leave him another light and he'll not miss it. And there's nothing a cat won't do for a bit of kipper.
+3. **A hint.** That giant has never once slept in the dark, so think on that before you take anything from his bedside. And make friends with the mice: they know that cat better than anyone.
 4. **The rarest find.** That cat lost her collar years ago, somewhere under the stove. They say the bell on it could turn any head in a room.
 
 ## The longer nights
