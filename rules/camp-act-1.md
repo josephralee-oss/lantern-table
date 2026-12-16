@@ -25,4 +25,4 @@ Anything a card or a rule says happens "at the Lantern Tavern" or "at the Tavern
 
 - **Steps 1.1 and 1.2.** The closing scene ends on the road: the heroes walk on and make camp for the night. Never send them home, and never to an inn they will stay at.
 - **Step 1.2, the first shard.** The party carries the shard with them, wrapped in a cloth. It is the party's, not any one hero's: never write it on a hero's card or list it as a card. In the save it counts as "Shards home: 1" from now on.
-- **Step 1.3.** The journey ends at the guide, who points the way to the Lantern Tavern. Then read **Arriving at the Lantern Tavern, part 1** from the campaign page, word for word. That is the end of Act 1. From the next chat the heroes' base is the Lantern Tavern.
+- **Step 1.3.** After the rewards, read **The guide** and then **Arriving at the Lantern Tavern, part 1** from the campaign page, word for word, as the last scene. That is the end of Act 1. From the next chat the heroes' base is the Lantern Tavern.

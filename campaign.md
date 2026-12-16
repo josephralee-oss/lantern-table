@@ -89,7 +89,7 @@ Every mission's chat starts at the party's base and its closing scene ends where
 |---|---|---|
 | 1.1 | Nowhere: the story goes straight into the mission, opening on the arrival | The heroes walking on and making camp by the road |
 | 1.2 | The campfire | Making camp by the road, the first shard wrapped in a cloth, then the level-up notice |
-| 1.3 | The campfire | The guide, then Arriving at the Lantern Tavern, part 1 |
+| 1.3 | The campfire | The guide, then Arriving at the Lantern Tavern, part 1 (both scripts are under Arriving at the Lantern Tavern) |
 | 2.1 | The Lantern Tavern, with Arriving at the Lantern Tavern, part 2 | Going home to the Tavern, where the shard goes into the lantern frame |
 | 2.2 to 2.6 | The Lantern Tavern | Going home to the Tavern |
 | 2.7 | The Lantern Tavern, with The lantern will not mend | Going home to the Tavern, knowing who can mend the lantern and where |
@@ -102,11 +102,15 @@ Every mission's chat starts at the party's base and its closing scene ends where
 
 ## Arriving at the Lantern Tavern
 
-The heroes first reach the Lantern Tavern at the end of step 1.3. It is told in two parts. Read both word for word, changing nothing, with a short pause between the paragraphs.
+The heroes first reach the Lantern Tavern at the end of step 1.3. It is told by the guide's scene and then in two parts. Read them all word for word, changing nothing, with a short pause between the paragraphs.
 
-**Part 1.** Read it in the closing scene of step 1.3, after the rewards. Put the guide's name where it says [the guide] (the journey's map file gives it):
+**The guide.** Read it as the last scene of step 1.3, after the rewards, on either road:
 
-> The road bends one last time, and there it is: a crooked old inn on the edge of town, with a lamp over the door that never quite goes out. "The Lantern Tavern," says [the guide]. "This is as far as I go. What you are carrying belongs in there."
+> Where the road meets the first houses, an old man is lighting the street lamps, though it is barely afternoon. He stops with his pole in the air and stares at the bundle you carry. "It is glowing through the cloth," he says quietly. "Forty years I have lit these lamps, hoping to see that. My name is Tallow. Come with me, and keep it covered."
+
+**Part 1.** Read it straight after The guide:
+
+> The road bends one last time, and there it is: a crooked old inn on the edge of town, with a lamp over the door that never quite goes out. "The Lantern Tavern," says Tallow. "This is as far as I go. What you are carrying belongs in there."
 >
 > The door opens before you can knock. A round, jolly woman looks at the bundle in your hands, and her smile turns gentle. "So one has come home at last," says Mrs Bramble. "Come in, all of you. You look half frozen."
 >
@@ -262,7 +266,6 @@ Every map file's full address is in the Addresses list at the top of this page a
 | Get | The Bee Queen's Hive | Young family | Giant bees have made the shard the heart of their hive | - | No map yet | - | venture into the Bee Queen's hive |
 | Get | The Hooded Hall | Grown-up | Sneak into the acolytes' own mountain monastery | - | No map yet | - | sneak into the acolytes' monastery |
 | Get | The Glass Maze | All ages | The shard hides among a thousand reflections | - | No map yet | - | find your way through the glass maze |
-| Get | The Dragon's Second Hoard | All ages | The tax-bill dragon has a new treasure, and it glows | - | No map yet | - | visit the dragon's new hoard |
 | Get | The Frozen Windmill | All ages | An ice wizard spins the shard in his windmill to freeze the valley | - | No map yet | - | stop an ice wizard's windmill |
 | Get | The Mole King's Mine | Young family | The Mole King's miners dug it up and won't give it back | - | No map yet | - | bargain with the Mole King |
 | 2.4 | The Siege of the Lantern Tavern | All ages | Hold the Tavern against the acolytes through the night | - | No map yet | - | defend the Lantern Tavern |
