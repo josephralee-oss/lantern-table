@@ -169,9 +169,9 @@ Everything worth carrying on this map, by area. Values are what a hero gets for 
 
 **Rarest find: Wand of magic missiles.** Fennick's desk drawer: a short ash wand with three notches, unknown until identified. Fennick lets a hero keep it if the tower is saved. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Wand of magic missiles.** Main hand, magic. Three charges, back each mission. Action: one charge fires Magic Missile (3 darts, 1d4 + 1 each, never miss). **Value 25.** An unknown item can't be used until it's identified.
 
-## Mission information (for sale at the Lantern Tavern)
+## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, at the Tavern, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in Mrs Bramble's voice.
+Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
 
 1. **The opponent.** Sable, the wizard's sacked apprentice, and two animated brooms that sweep anyone in their way.
 2. **The challenge.** The tower is folding shut and its rooms keep swapping round. You'll have half an hour before the doors move again.

@@ -215,9 +215,9 @@ Everything worth carrying on this map, by area. Values are what a hero gets for 
 
 **Rarest find: Ring of warmth.** Among the coins Gulp coughs up: a copper ring, warm to the touch, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Ring of warmth.** Worn, magic. Cold never harms you. Once a mission, bonus action: a friend next to you gains 1d4 + 1 temporary hit points. **Value 15.** An unknown item can't be used until it's identified.
 
-## Mission information (for sale at the Lantern Tavern)
+## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, at the Tavern, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in Mrs Bramble's voice.
+Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
 
 1. **The opponent.** Old Gulp, a giant toad the size of a cart, and toads the size of dogs for company: how many depends on how many of you go. Gulp isn't wicked, he's cold.
 2. **The challenge.** A boy is trapped down the well, the cistern is dark and flooding, and Gulp won't move off what he's sitting on.

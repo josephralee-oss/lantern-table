@@ -1,102 +1,96 @@
 # The Library of Lost Things
 
-Map file: `library-lost-things` · Slot: Locate · Spooky puzzle, about 60 minutes · Map version 3 · Status: Ready · Built on map guide v4 (smooth sizing, big changes then small)
+Map file: `library-lost-things` · Slot: Locate · Spooky puzzle, about 60 minutes · Map version 4 · Status: Ready · Built on map guide v7 (fight numbers unchanged from version 3; rules brought up to date)
 
 ## Synopsis
 
-In the Library of Lost Things the books have started wandering, and Old Mappa, the atlas that saw the second shard fall, has fled to the roof. A hooded stranger with a black lantern is hunting it. Catch the atlas before first light, when the lost books fly south for the winter. Likely reward: 25 gold each, and the place where the second shard fell.
+In the Library of Lost Things the books have started wandering, and Old Mappa, the atlas that saw the shard fall, has fled to the roof. A hooded stranger with a black lantern is hunting it. Catch the atlas before first light, when the lost books fly south for the winter. Likely reward: 25 gold each, and the place where the shard fell.
 
 ## Hook
 
-A runaway atlas saw where the second shard fell. Catch it before the books fly south.
+A runaway atlas saw where the shard fell. Catch it before the books fly south.
 
 ## Opponent
 
-Brother Ashe, a hooded acolyte with a cold black lantern, who wants to burn the one page that shows where the second shard fell. He brings ink imps poured from his pen and a cloud of paper moths. Who fights, and how many, is in Fights below.
+Brother Ashe, a hooded acolyte with a cold black lantern, who wants to burn the one page that shows where the shard fell. He brings ink imps poured from his pen and a cloud of paper moths. Who fights, and how many, is in Fights below.
 
 ## Opponent numbers
 
-Use the row for the heroes' level. These numbers are the same on every difficulty: difficulty changes how many opponents there are (see Fights), not how strong each one is. Never make up an opponent's numbers. To hit means its attack bonus: it needs the hero's armour class minus that bonus (never less than 2). Saves is its bonus on every saving throw. Damage is per attack, with the dice rolled honestly.
+Use the row for the heroes' level. These are each opponent's plain numbers. In a fight, the numbers in the fight's table or rating row replace them. Never make up an opponent's numbers. To hit means its attack bonus: it needs the hero's armour class minus that bonus (never less than 2). Saves is its bonus on every saving throw. Damage is per attack, with the dice rolled honestly.
 
 ### Brother Ashe
 
-Attack: black-fire bolt, range 16. Move 6 squares. Leader: two attacks a turn from level 4. Once a fight, holds up his black lantern: every light within 4 squares goes out, and until his next turn attacks against heroes there have advantage. Flees through a skylight at a quarter of his hit points if the atlas is out of his reach.
+Attack: black-fire bolt, range 16, two bolts a turn. Move 6 squares. Leader. **The black lantern** is story only: on his first turn he holds it up and every light within 4 squares gutters, but it changes nothing in the fight and costs him nothing.
 
-**Nature:** Fanatic. Never surrenders and never falters. He leaves only by the skylight, as above.
+**Nature:** Fanatic. Never surrenders, never falters and never flees. He cannot be talked out of it. He fights until he is beaten. He shoots the nearest hero every turn; if a hero is next to him he first steps away, then shoots.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
-| 1 | 12 | 22 | +4 | 1d8+2 | one attack | +3 |
-| 2 | 12 | 35 | +4 | 1d8+3 | one attack | +3 |
-| 3 | 13 | 48 | +5 | 1d8+4 | one attack | +4 |
-| 4 | 13 | 62 | +5 | 1d8+5 | two attacks | +4 |
-| 5 | 14 | 75 | +6 | 1d8+6 | two attacks | +5 |
-| 6 | 14 | 88 | +6 | 1d8+7 | two attacks | +5 |
-| 7 | 14 | 101 | +6 | 1d8+8 | two attacks | +5 |
-| 8 | 14 | 114 | +6 | 1d8+9 | two attacks | +5 |
+| 3 | 14 | 36 | +5 | 1d6+3 | two attacks | +4 |
+| 4 | 14 | 44 | +5 | 1d6+4 | two attacks | +4 |
+| 5 | 15 | 54 | +6 | 1d6+5 | two attacks | +5 |
 
 ### Paper moth swarm (each swarm is one token)
 
-Attack: paper cuts. Move 6 squares. Flies. Fire does double damage to it.
+Attack: paper cuts, melee. Move 6 squares. Flies.
 
-**Nature:** Mindless, held together by Ashe's will. Never flees or surrenders. If Ashe falls or flees, every swarm falters for one round, then fights on.
+**Nature:** Mindless, held together by Ashe's will. Never flees or surrenders, and fights on when Ashe falls. It attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
-| 1 | 12 | 9 | +4 | 1d4+1 | one attack | +0 |
-| 2 | 12 | 14 | +4 | 1d4+2 | one attack | +0 |
-| 3 | 13 | 20 | +5 | 1d4+3 | one attack | +1 |
-| 4 | 13 | 25 | +5 | 1d4+4 | one attack | +1 |
-| 5 | 14 | 31 | +6 | 1d4+5 | one attack | +2 |
-| 6 | 14 | 36 | +6 | 1d4+6 | one attack | +2 |
-| 7 | 14 | 41 | +6 | 1d4+7 | one attack | +2 |
-| 8 | 14 | 47 | +6 | 1d4+8 | one attack | +2 |
+| 3 | 14 | 18 | +5 | 1d6+3 | one attack | +1 |
+| 4 | 14 | 22 | +5 | 1d6+4 | one attack | +1 |
+| 5 | 15 | 27 | +6 | 1d6+5 | one attack | +2 |
 
 ### Ink imp (each imp is one token)
 
-Attack: inky claws. Move 5 squares. A hero it hits gets ink in their eyes: disadvantage on their next attack.
+Attack: inky claws, melee. Move 6 squares.
 
-**Nature:** Spiteful and out for itself, but only ink: it can't be reasoned with and never surrenders. It fights while the imps outnumber the heroes. An imp that is badly hurt (a quarter of its hit points or less), or the last one left, flees on its turn, pouring itself down a crack in the floorboards.
+**Nature:** Spiteful, but only ink: it can't be reasoned with, never surrenders and never flees. It attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
-| 1 | 13 | 8 | +4 | 1d6+1 | one attack | +1 |
-| 2 | 13 | 13 | +4 | 1d6+2 | one attack | +1 |
 | 3 | 14 | 18 | +5 | 1d6+3 | one attack | +2 |
 | 4 | 14 | 22 | +5 | 1d6+4 | one attack | +2 |
 | 5 | 15 | 27 | +6 | 1d6+5 | one attack | +3 |
-| 6 | 15 | 32 | +6 | 1d6+6 | one attack | +3 |
-| 7 | 15 | 37 | +6 | 1d6+7 | one attack | +3 |
-| 8 | 15 | 42 | +6 | 1d6+8 | one attack | +3 |
 
-### The Bookworm (boss token B1 (a second one is B2))
+### The big imp (one token, in F1)
 
-Attack: bite. Move 4 squares. Burrows: its move can go through Shelves squares. Eats paper: a hero who feeds it a book, scroll or spell card stops it for a round.
+Attack: inky claws, melee, two swipes a turn. Move 6 squares. Leader of the imps: a blot the size of a hearth rug.
 
-**Nature:** A hungry beast. It fights while there's food in reach. Badly hurt (a quarter of its hit points or less), or once fed a book, scroll or spell card, it flees on its turn, burrowing away through the shelves.
+**Nature:** As an ink imp. It never flees: it fights until it is beaten. It attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
-| 1 | 13 | 34 | +4 | 2d6+1 | one attack | +2 |
-| 2 | 13 | 54 | +4 | 2d6+2 | one attack | +2 |
-| 3 | 14 | 75 | +5 | 2d6+3 | one attack | +3 |
-| 4 | 14 | 95 | +5 | 2d6+4 | one attack | +3 |
-| 5 | 15 | 116 | +6 | 2d6+5 | one attack | +4 |
-| 6 | 15 | 136 | +6 | 2d6+6 | one attack | +4 |
-| 7 | 15 | 156 | +6 | 2d6+7 | one attack | +4 |
-| 8 | 15 | 177 | +6 | 2d6+8 | one attack | +4 |
+| 3 | 14 | 36 | +5 | 1d6+3 | two attacks | +2 |
+| 4 | 14 | 44 | +5 | 1d6+4 | two attacks | +2 |
+| 5 | 15 | 54 | +6 | 1d6+5 | two attacks | +3 |
 
-Anyone else who fights (a bystander, a guard dog nobody mentioned): use the closest opponent above, at the same row.
+### The Bookworm (boss token B1)
+
+Attack: bite, melee, two bites a turn. Move 4 squares. Burrows: its move can go through Shelves squares. Eats paper: in a fight, a hero can use an action to throw it a scroll card or a spell card (the card goes back in the box). It snaps the paper up, and its next attack has disadvantage. That is all it does: feeding never stops a bookworm, never costs it a turn and never sends it away once a fight has started.
+
+**Nature:** A hungry beast. Never surrenders and never flees: once woken, it fights until it is beaten. It attacks the nearest hero every turn.
+
+| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+|---|---|---|---|---|---|---|
+| 3 | 14 | 54 | +5 | 1d6+3 | two attacks | +3 |
+| 4 | 14 | 66 | +5 | 1d6+4 | two attacks | +3 |
+| 5 | 15 | 81 | +6 | 1d6+5 | two attacks | +4 |
+
+Anyone else who fights (a bystander, a guard dog nobody mentioned): use the ink imp's numbers, at the same row.
 
 ## Combat difficulty
 
-Sized by the map guide (version 4, section 6): every fight's adjusted XP matches the anchor for the heroes' level, number and setting, big changes first and then hit points and damage. No simulation is used. The tables are balanced for **3 or 4 heroes**; the rows for 1 and 2 heroes are a rough guide. Skipping the optional fight is assumed.
+**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover).** Every foe has the same plain base (armour 14 and +5 to hit at level 3). An imp or moth swarm is the base; a leader (the big imp, Brother Ashe) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 3 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the Bookworm, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Brother Ashe shoots from range. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|
-| Easy | 1 of 6, Gentle (0.6 times Normal) |
-| Normal | 3 of 6, Steady |
-| Hard | 5 of 6, Hard (1.45 times Normal) |
+| Easy | 1 of 6, Gentle (rating 600) |
+| Normal | 3 of 6, Steady (rating 1000) |
+| Hard | 5 of 6, Hard (rating 1450) |
+
+This build has not been play-tested. Tests 8 to 10 played an earlier build at Hard. **Levels 4 and 5** still use the earlier build (the map guide's sums, with waves at ratings of 1400 and more); they will be re-sized when the level 4 and 5 parties are agreed.
 
 ## Fights
 
@@ -106,16 +100,21 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 **Where and when:** A4, on Heron, as soon as the heroes come up the stairs: Brother Ashe has left his imps to guard the way to the roof.
 
-**Placing tokens:** Heron B2, D2, B4, D4, C2, E3, in that order. The big ones go on the last squares used.
+**Placing tokens:** the big imp on Heron D2, then the imps on Heron D4, C4, E2, E4, C2, E3, in that order. The heroes come up the stairs: Player 1 on Heron A2, Player 2 on Heron B2, Player 3 on Heron A3, Player 4 on Heron B3.
+
+**Starting distance:** the nearest imp starts 2 squares from the stairs, the rest 3 or more. Nobody starts next to a hero.
+
+**Special rules for this fight:**
+
+- The shelves on Heron A5 and B5 can be toppled (below). At levels 4 and 5 this stops later waves. It never ends the fight.
+- The fight ends only when no imp is left on the board.
 
 **Level 3**
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 1 (rough guide) | 1 ink imp, each ink imp: armour class 14, 20 hit points, +5 to hit, 1d6+4 | 2 ink imps, each ink imp: armour class 14, 12 hit points, +5 to hit, 1d6+1 | 2 ink imps, each ink imp: armour class 14, 19 hit points, +5 to hit, 1d6+4 |
-| 2 (rough guide) | 2 ink imps, each ink imp: armour class 14, 15 hit points, +5 to hit, 1d6+2 | 3 ink imps, each ink imp: armour class 14, 14 hit points, +5 to hit, 1d6+2 | 3 ink imps, each ink imp: armour class 14, 19 hit points, +5 to hit, 1d6+4 |
-| 3 | 3 ink imps, each ink imp: armour class 14, 15 hit points, +5 to hit, 1d6+2 | 3 ink imps, 1 big ink imp, each ink imp: armour class 14, 19 hit points, +5 to hit, 1d6+3 | 2 ink imps, 2 big ink imps, each ink imp: armour class 14, 19 hit points, +5 to hit, 1d6+4; then a wave of 2 ink imps from the shelves, acting from round 3 |
-| 4 | 2 ink imps, 1 big ink imp, each ink imp: armour class 14, 19 hit points, +5 to hit, 1d6+4 | 2 ink imps, 3 big ink imps, each ink imp: armour class 14, 17 hit points, +5 to hit, 1d6+3 | 2 ink imps, 3 big ink imps, each ink imp: armour class 14, 21 hit points, +5 to hit, 1d6+3; then 2 waves of 2 ink imps from the shelves, acting from rounds 3 and 5 |
+| 3 | the big imp: 41 hit points, armour class 14, +5 to hit, 2d4+1, two attacks a turn; 2 ink imps: 17 hit points, armour class 14, +5 to hit, 2d4+1 | the big imp: 47 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 ink imps: 21 hit points, armour class 14, +5 to hit, 1d6+4 | the big imp: 45 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 ink imps: 20 hit points, armour class 14, +5 to hit, 1d6+4 |
+| 4 | the big imp: 45 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 ink imps: 21 hit points, armour class 14, +5 to hit, 1d6+4 | the big imp: 42 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 5 ink imps: 19 hit points, armour class 14, +5 to hit, 2d6 | the big imp: 49 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 5 ink imps: 22 hit points, armour class 14, +5 to hit, 2d6+1 |
 
 **Level 4**
 
@@ -141,16 +140,24 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 **Where and when:** A4, on Seal, when the first hero steps onto the roof. Ashe is coaxing the atlas towards his black lantern, and his moths wheel round the telescope.
 
-**Placing tokens:** Brother Ashe on Seal D2. Moth swarms on Seal B2, D4, B4, C4, E3, in that order.
+**Placing tokens:** Brother Ashe on Seal D2. Moth swarms on Seal C2, C4, D4, E3, D3, E2, in that order. The heroes come through the roof door: Player 1 on Seal A3, Players 2 to 4 behind them in the bindery on Heron E3, E2 and E4. Old Mappa has no token: it flaps on the parapet behind Ashe, out of everyone's reach until the fight is over.
+
+**Starting distance:** the nearest swarm starts 2 squares from the door, and Ashe 3. Nobody starts next to a hero. The telescope on Seal C3 is a pillar: it blocks movement and sight. From Seal A4 or B4 a hero cannot see Ashe on D2 past it; from every other square they can. Ashe never moves to keep the telescope between himself and a hero: he does not hide behind it.
+
+**Special rules for this fight:**
+
+- The black lantern: Ashe lifts it on his first turn. It is story only (his entry).
+- The page: at the end of round 4, if Ashe is still standing, say that he has one hand on the atlas. At the end of round 6, if he is still standing, he tears the page in half. Tearing is free: it never costs him an attack or a move. From then on the best result is a partial (see Exits and rewards). He tears it once only. He burns the rest only if the party is beaten or gives up.
+- Ashe never flees, never hides and cannot be talked down. Nothing a hero says or shows him ends this fight or takes him off the board.
+- When Ashe falls, the swarms fight on.
+- The fight ends only when no foe is left on the board.
 
 **Level 3**
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 1 (rough guide) | Brother Ashe (armour class 13, 37 hit points, +5 to hit, 1d8+8) | Brother Ashe (armour class 13, 38 hit points, +5 to hit, 1d8+5), 1 paper moth swarm, each paper moth swarm: armour class 13, 21 hit points, +5 to hit, 1d4+3 | Brother Ashe (armour class 13, 40 hit points, +5 to hit, 1d8+3), 2 paper moth swarms, each paper moth swarm: armour class 13, 16 hit points, +5 to hit, 1d4+2 |
-| 2 (rough guide) | Brother Ashe (armour class 13, 51 hit points, +5 to hit, 1d8+5), 1 paper moth swarm, each paper moth swarm: armour class 13, 21 hit points, +5 to hit, 1d4+3 | Brother Ashe (armour class 13, 51 hit points, +5 to hit, 1d8+5), 2 paper moth swarms, each paper moth swarm: armour class 13, 21 hit points, +5 to hit, 1d4+3 | Brother Ashe (armour class 13, 54 hit points, +5 to hit, 1d8+5), 2 paper moth swarms, 1 big paper moth swarm, each paper moth swarm: armour class 13, 23 hit points, +5 to hit, 1d4+4 |
-| 3 | Brother Ashe (armour class 13, 45 hit points, +5 to hit, 1d8+4), 3 paper moth swarms, each paper moth swarm: armour class 13, 19 hit points, +5 to hit, 1d4+3 | Brother Ashe (armour class 13, 59 hit points, +5 to hit, 1d8+4, 2 attacks a turn), 2 paper moth swarms, 1 big paper moth swarm, each paper moth swarm: armour class 13, 19 hit points, +5 to hit, 1d4+3 | Brother Ashe (armour class 13, 60 hit points, +5 to hit, 1d8+5, 2 attacks a turn, 20 temporary hit points), 1 paper moth swarm, 2 big paper moth swarms, each paper moth swarm: armour class 13, 19 hit points, +5 to hit, 1d4+3 |
-| 4 | Brother Ashe (armour class 13, 56 hit points, +5 to hit, 1d8+5), 2 paper moth swarms, 1 big paper moth swarm, each paper moth swarm: armour class 13, 24 hit points, +5 to hit, 1d4+4 | Brother Ashe (armour class 13, 58 hit points, +5 to hit, 1d8+4, 2 attacks a turn, 20 temporary hit points), 1 paper moth swarm, 2 big paper moth swarms, each paper moth swarm: armour class 13, 19 hit points, +5 to hit, 1d4+3 | Brother Ashe (armour class 13, 60 hit points, +5 to hit, 1d8+5, 2 attacks a turn, 40 temporary hit points), 1 paper moth swarm, 2 big paper moth swarms, each paper moth swarm: armour class 13, 19 hit points, +5 to hit, 1d4+3; he summons a paper moth swarm (not big) every other round from round 2, numbers as his swarms |
+| 3 | Brother Ashe: 37 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 2 moth swarms: 18 hit points, armour class 14, +5 to hit, 1d6+3 | Brother Ashe: 36 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 moth swarms: 18 hit points, armour class 14, +5 to hit, 1d6+3 | Brother Ashe: 46 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 moth swarms: 20 hit points, armour class 14, +5 to hit, 1d6+4 |
+| 4 | Brother Ashe: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 moth swarms: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Brother Ashe: 45 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 moth swarms: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Brother Ashe: 49 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 moth swarms: 20 hit points, armour class 14, +5 to hit, 1d6+4 |
 
 **Level 4**
 
@@ -174,18 +181,24 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 ### F3. The Bookworm (only if the party chooses it)
 
-**Where and when:** A5, on Mole, if the heroes open the lost-property cages or make a noise near the far shelves. It has been eating unclaimed books for years.
+**Where and when:** A5, on Mole. The Bookworm has been eating unclaimed books for years, and it sleeps on its nest of chewed paper on Mole E4 and E5. The fight starts if a hero attacks it, steps onto the nest without sneaking, or fails the sneak (see The nest, in A5). Otherwise it never starts: a party that leaves the nest alone never meets the Bookworm.
 
-**Placing tokens:** The Bookworm on Mole D3 (boss token B1, one square). A second one, if the table says so, on Toad A4 (boss token B2).
+**Placing tokens:** The Bookworm on Mole D3 (boss token B1, one square), in front of its nest. At levels 4 and 5, a second one, if the table says so, on Toad A4 (boss token B2).
+
+**Starting distance:** the hero who set it off is 1 or 2 squares from the Bookworm. This is the one fight on this map that can start at arm's length, because the party chose to wake it.
+
+**Special rules for this fight:**
+
+- Eats paper: a scroll card or spell card thrown to it gives its next attack disadvantage, and nothing more.
+- Burrows: its move can go through Shelves squares, but it never ends its move on one.
+- The fight ends only when no bookworm is left on the board. Then the nest is clear.
 
 **Level 3**
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 1 (rough guide) | 1 bookworm, each bookworm: armour class 14, 36 hit points, +5 to hit, 2d6+2 | 1 bookworm, each bookworm: armour class 14, 55 hit points, +5 to hit, 2d6+4 | 1 bookworm, each bookworm: armour class 14, 77 hit points, +5 to hit, 2d6+3 |
-| 2 (rough guide) | 1 bookworm, each bookworm: armour class 14, 71 hit points, +5 to hit, 2d6+2 | 2 bookworms, each bookworm: armour class 14, 42 hit points, +5 to hit, 2d6+4 | 2 bookworms, each bookworm: armour class 14, 66 hit points, +5 to hit, 2d6+2 |
-| 3 | 2 bookworms, each bookworm: armour class 14, 51 hit points, +5 to hit, 2d6+3 | 2 bookworms, each bookworm: armour class 14, 79 hit points, +5 to hit, 2d6+3 | 3 bookworms, each bookworm: armour class 14, 66 hit points, +5 to hit, 2d6+2 |
-| 4 | 2 bookworms, each bookworm: armour class 14, 71 hit points, +5 to hit, 2d6+2 | 3 bookworms, each bookworm: armour class 14, 55 hit points, +5 to hit, 2d6+4 | 3 bookworms, each bookworm: armour class 14, 77 hit points, +5 to hit, 2d6+3 |
+| 3 | the Bookworm: 58 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn | the Bookworm: 70 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn | the Bookworm: 84 hit points, armour class 14, +5 to hit, 1d6+6, two attacks a turn |
+| 4 | the Bookworm: 65 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn | the Bookworm: 84 hit points, armour class 14, +5 to hit, 2d6+3, two attacks a turn | the Bookworm: 96 hit points, armour class 14, +5 to hit, 1d6+8, two attacks a turn |
 
 **Level 4**
 
@@ -205,7 +218,7 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 | 3 | 2 bookworms, each bookworm: armour class 15, 82 hit points, +6 to hit, 2d6+5 | 2 bookworms, each bookworm: armour class 15, 115 hit points, +6 to hit, 2d6+5 | 3 bookworms, each bookworm: armour class 15, 90 hit points, +6 to hit, 2d6+6 |
 | 4 | 2 bookworms, each bookworm: armour class 15, 103 hit points, +6 to hit, 2d6+4 | 3 bookworms, each bookworm: armour class 15, 86 hit points, +6 to hit, 2d6+6 | 3 bookworms, each bookworm: armour class 15, 112 hit points, +6 to hit, 2d6+5 |
 
-Bookworms 1 and 2 go on boss tokens B1 and B2 as in Placing tokens. Bookworms 3 and 4 use the next free monster tokens, one on Mole A4 and one on Toad D2, chewing out through the shelves.
+Bookworms 1 and 2 go on boss tokens B1 and B2 as in Placing tokens. Bookworms 3 and 4 use the next free monster tokens, one on Mole B3 and one on Toad D2, having chewed out through the shelves.
 
 ## Party rating (3 or 4 heroes)
 
@@ -227,9 +240,8 @@ When the save has a **party rating** and there are 3 or 4 heroes, build every fi
 2. In the fight's table, take the row with the **highest rating at or below the rating played**. If the rating played is below the first row, use the first row as it is.
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
-5. With **1 or 2 heroes**, use the Fights tables instead: the Easy column below a rating of 800, Normal from 800 to 1224, Hard from 1225.
 
-Example: 4 heroes at level 3, rating played 850, F3. On the level 3, 4 heroes page, the row at or below 850 is rated 819: 2 bookworms: 79 hit points, armour class 14, +5 to hit, 2d6+4. Extra hit points = (850 - 819) / 11.5 = 3, added to one bookworm.
+Example: 4 heroes at level 3, rating played 1080, F2. On the level 3, 4 heroes page, the row at or below 1080 is rated 1030: Brother Ashe: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 moth swarms: 21 hit points, armour class 14, +5 to hit, 1d6+4. Extra hit points = (1080 - 1030) / 10.0 = 5, added to Brother Ashe.
 
 ## Clock
 
@@ -311,8 +323,8 @@ Glue pots, presses and half-sewn books, with spilt ink everywhere, and some of i
 **To find** (offer these as search options, mixed with red herrings of your own):
 
 - The lamp shelf: card 22, Flask of oil.
-- Old Mappa (a proper conversation, once Brother Ashe is beaten, gone or talked down): the atlas opens to the page that shows where the second shard fell (see The location).
-- Brother Ashe's black lantern, if he drops it: unlit, and cold as ice to touch. Don't explain it.
+- Old Mappa (a proper conversation, once Brother Ashe is beaten): the atlas opens to the page that shows where the shard fell (see The location).
+- Brother Ashe's black lantern, once he is beaten: unlit, and cold as ice to touch. Don't explain it.
 
 ### A5. The lost-property cellar (Mole, Toad; Cellar)
 
@@ -329,7 +341,15 @@ Cages of umbrellas, single gloves, walking sticks and unclaimed books, and somet
 
 - Cage 7: chewed open from the inside.
 - A basket of lost umbrellas, with 6 gold in odd coins at the bottom.
-- In a hatbox labelled Unclaimed: a pair of soft grey boots, unknown until identified.
+- The nest (Mole E4 and E5), behind the far shelves: a heap of chewed paper as big as a haystack, with the Bookworm asleep in front of it. Half buried in the nest is a hatbox labelled Unclaimed, and in it a pair of soft grey boots, unknown until identified. See The nest, below.
+
+**The nest.** The hatbox is this map's rarest find, and the Bookworm guards it. There are three ways to get it:
+
+- **Fight.** Attack the Bookworm, or walk onto the nest. Fight F3 starts.
+- **Sneak.** One hero creeps onto the nest and lifts the hatbox out: a Stealth check (10 on Easy, 12 on Normal, 14 on Hard). On a success the hero has the hatbox and the Bookworm sleeps on. On a failure it wakes and fight F3 starts, with that hero next to it. One try only: after a failed sneak there is no second.
+- **Lure.** Before any fight has started, a hero lays a scroll card or a spell card on any square at least 3 squares from the nest (the card goes back in the box). Every bookworm shuffles over to eat it and is busy for ten minutes. The nest is clear for that time, and the hatbox can simply be taken. If the heroes are still on the nest when the ten minutes are up, fight F3 starts.
+
+The rest of the cellar is not guarded: the umbrellas and the first-aid tin can be searched without going near the nest.
 - In a lost first-aid tin on the umbrella shelf: card 36, Mending salve.
 
 ## Links between levels
@@ -339,19 +359,23 @@ Cages of umbrellas, single gloves, walking sticks and unclaimed books, and somet
 
 ## The location
 
-Old Mappa's page shows where the second shard came down. Don't name the place: say the heroes now know exactly where it fell, and that the Lantern Tavern will show them the ways to reach it (the get missions at the next step). If Brother Ashe tears or burns half the page, they learn half the clue (a partial).
+"The shard" is whichever shard the party is hunting at this step (the campaign table says which: shard 3 at step 2.2, shard 4 at step 2.5). At step 2.7 the thing hunted is who can mend the lantern, and Old Mappa's page shows where the mender lives instead.
+
+Old Mappa's page shows the country where the shard came down: which hills, which river, which road. It is not a cross on a map. Don't name a place. Say the heroes now know which part of the land to search, and that Mrs Bramble will know the places worth looking in that country (the get missions at the next step, offered by the rule on the campaign page: she has had word of more than one place, and points to the one the players choose). If Brother Ashe tears the page (fight F2, The page), they bring home half of it: half the clue, a partial.
+
+**What the save records.** On a win: nothing extra, and the next campaign step is the get mission. On a partial: "Half clue: yes", and the campaign table for the difficulty played says what half a clue costs. The page itself is a story item for whoever carried Old Mappa down: "Old Mappa's page" or "half of Old Mappa's page". Old Mappa goes back to its stand in the reading room and is added to Companions and friends.
 
 ## Twist
 
-Brother Ashe isn't trying to steal the atlas. He wants to burn the one page that shows where the second shard fell, so nobody can follow it. Old Mappa is no villain, just terrified: it trusts whoever stands between it and the black lantern. After the fight, talking to it gently (Persuasion or Animal Handling, difficulty 12) brings it down from the parapet; if that fails, it flaps to the far corner and needs a second try.
+Brother Ashe isn't trying to steal the atlas. He wants to burn the one page that shows where the shard fell, so nobody can follow it. Old Mappa is no villain, just terrified: it trusts whoever stands between it and the black lantern. After the fight, talking to it gently (Persuasion or Animal Handling, difficulty 12) brings it down from the parapet; if that fails, it flaps to the far corner and needs a second try.
 
 ## Exits and rewards
 
 | Exit | What happens | Reward |
 |---|---|---|
-| Win | Old Mappa is safe and shows the heroes where the second shard fell, before first light. | 25 gold each |
-| Partial | Mappa is saved, but Brother Ashe tears out half the page: the heroes learn half the clue. | 12 gold each |
-| Lose | First light comes first, or Ashe burns the page: the books fly south, and the trail goes cold. | Nothing |
+| Win | Old Mappa is safe and shows the heroes where the shard fell, before first light. | 25 gold each |
+| Partial | Mappa is saved, but Brother Ashe was still standing at the end of round 6 and tore the page in half (fight F2, The page): the heroes learn half the clue. | 12 gold each |
+| Lose | First light comes first, or the party is beaten or gives up and Ashe burns the page: the books fly south, and the trail goes cold. | Nothing |
 
 Found gold on this map comes only from the To find lists above. Any card a hero takes is a printed card by number; give the usual instructions (section 8c of the DM file).
 
@@ -367,13 +391,13 @@ Everything worth carrying on this map, by area. Values are what a hero gets for 
 | A4 | Card 22, Flask of oil | 1 |
 | A5 | 6 gold | - |
 | A5 | Card 36, Mending salve | 13 |
-| A5 | Rarest find: Boots of striding (blank card) | 15 |
+| A5 | Rarest find: Boots of striding (blank card), in the Bookworm's nest | 15 |
 
-**Rarest find: Boots of striding.** In a hatbox labelled Unclaimed: a pair of soft grey boots, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Boots of striding.** Worn, magic. Move 1 more square, and climbing or jumping costs no extra movement. **Value 15.** An unknown item can't be used until it's identified.
+**Rarest find: Boots of striding.** In a hatbox labelled Unclaimed, in the Bookworm's nest (A5, The nest): a pair of soft grey boots, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Boots of striding.** Worn, magic. Move 1 more square, and climbing or jumping costs no extra movement. **Value 15.** An unknown item can't be used until it's identified.
 
-## Mission information (for sale at the Lantern Tavern)
+## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, at the Tavern, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in Mrs Bramble's voice.
+Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
 
 1. **The opponent.** A hooded man with a black lantern is hunting the atlas, with ink imps and a cloud of paper moths. How many depends on how many of you go.
 2. **The challenge.** The atlas won't come to anyone it doesn't trust, and the lost books fly south at first light.
@@ -400,5 +424,5 @@ For the Lantern Table app's screens, which read it through the game server. Lant
 - **Style:** Spooky puzzle
 - **Length:** about 60 minutes
 - **In a few words:** catch a runaway atlas in the Library of Lost Things
-- **Description:** In the Library of Lost Things the books have started wandering, and Old Mappa, the atlas that saw the second shard fall, has fled to the roof. A hooded stranger with a black lantern is hunting it. Catch the atlas before first light, when the lost books fly south for the winter.
-- **Reward:** 25 gold each, and the place where the second shard fell
+- **Description:** In the Library of Lost Things the books have started wandering, and Old Mappa, the atlas that saw the shard fall, has fled to the roof. A hooded stranger with a black lantern is hunting it. Catch the atlas before first light, when the lost books fly south for the winter.
+- **Reward:** 25 gold each, and the place where the shard fell

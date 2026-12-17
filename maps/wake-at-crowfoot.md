@@ -183,9 +183,9 @@ Everything worth carrying on this map, by area. Values are what a hero gets for 
 
 **Rarest find: Brooch of shielding.** Beside the will in Martha's tomb: a black jet brooch, unknown until identified. Edwin's copy says the finder may keep it. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Brooch of shielding.** Worn, magic. Once a mission, a reaction when you are hit: halve the damage. **Value 15.** An unknown item can't be used until it's identified.
 
-## Mission information (for sale at the Lantern Tavern)
+## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, at the Tavern, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in Mrs Bramble's voice.
+Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
 
 1. **The opponent.** Someone at the wake poisoned Edwin Crowfoot, and two hired coachmen will stop anyone leaving the yard before dawn.
 2. **The challenge.** It's a mystery, not a fight. Every mourner has a reason to lie, and the coach leaves at dawn.

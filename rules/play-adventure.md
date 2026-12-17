@@ -19,9 +19,19 @@ Take it in four quick steps, silently, then answer in the story's voice.
 3. **How is it settled?** Choose the simplest of these: it just works; a check (pick the ability and skill that fit, and a difficulty from the usual table, 2 lower as always in Adventure mode); or an attack roll. Tell them the roll to make.
 4. **Let it matter.** A clever or funny idea should change something: an advantage on the roll, a foe distracted, a new way through. Never punish imagination. A failed idea costs a little time or a little dignity, never the adventure.
 
+## A clever idea in a fight
+
+Rule on it as a good Dungeon Master would at a table, and be generous. Fights in Adventure mode are for fun, and the map's fights are there for a table that wants them, not as a wall.
+
+- **Most ideas change the fight a little.** On a successful check or attack roll: advantage for a friend, disadvantage for a foe, a foe knocked down, pushed, pinned, blinded or distracted for a round, or a little damage from something in the room.
+- **A really good idea can take a foe out of the fight,** or end the fight: foes tricked, frightened off, talked round, trapped, bribed or sent to sleep. This is allowed, for any number of foes, and it does not have to be in the map file. Settle it with one check by the hero against a difficulty from the usual table. A leader, or a foe marked big, gets a saving throw as well, so the idea has to beat both.
+- **How good is good enough:** the idea must fit this foe's Nature line and the place, and it must be the player's own. The same trick does not work twice in one mission on the same kind of foe.
+- **A foe taken out this way is beaten:** it counts as beaten for the reward, and the map's rule that a fight ends only when no foe is left is met when the last foe is beaten or taken out.
+- **It still costs the hero's action,** and a failed idea just fails: the fight goes on.
+
 ## What an idea cannot do
 
-- It cannot show what the map hides without the search or check the map asks for, and it cannot skip a lock, a clue or the opponent's plan. The map file still decides what is there.
+- It cannot show what the map hides without the search or check the map asks for, and outside a fight it cannot skip a lock, a clue or the opponent's plan. The map file still decides what is there.
 - It cannot use a card the hero does not hold, a spell they do not have, or a slot or a use they have run out of.
 - One player cannot act for another player's hero, and the party still stays together (section 4).
 - It stays inside the tale's tone for the group. Fights stay light: no deaths and no gore.

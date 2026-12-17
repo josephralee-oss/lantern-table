@@ -2,96 +2,56 @@
 
 For the map file `maps/thornwick-mill.md`, section Party rating. Take the row with the highest rating at or below the rating played, set the fight up exactly as it says, then add extra hit points = (rating played - row rating) / rating per extra hit point, rounded, to the foe named. Everything the row doesn't give comes from the map file.
 
+Sized by the fight simulator on this map's own boards and starting squares (17 December 2026, foes may stand over a fallen hero): a rating of 600 should cost about half a hero down a mission, 1000 about one and a half, 1450 about three (three quarters of that with 3 heroes). The optional fight, where there is one, costs about the same as the first fight.
+
 ## F1. The ash-rakers at the burned mill
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 393 | 2 roughs: 5 hit points, armour class 12, +4 to hit, 1d6; 1 mastiff: 5 hit points, armour class 12, +4 to hit, 1d6 | one rough | 3.8 |
-| 413 | 2 roughs: 6 hit points, armour class 12, +4 to hit, 1d6; 1 mastiff: 5 hit points, armour class 12, +4 to hit, 1d6 | one rough | 2.3 |
-| 429 | 2 roughs: 7 hit points, armour class 12, +4 to hit, 1d6; 1 mastiff: 6 hit points, armour class 12, +4 to hit, 1d6 | one rough | 2.3 |
-| 450 | 2 roughs: 6 hit points, armour class 12, +4 to hit, 1d6; 1 mastiff: 5 hit points, armour class 12, +4 to hit, 1d6+1 | one rough | 2.3 |
-| 468 | 2 roughs: 7 hit points, armour class 12, +4 to hit, 1d6; 1 mastiff: 6 hit points, armour class 12, +4 to hit, 1d6+1 | one rough | 2.3 |
-| 489 | 2 roughs: 7 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 5 hit points, armour class 12, +4 to hit, 1d6 | one rough | 2.9 |
-| 508 | 2 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6 | one rough | 2.7 |
-| 534 | 2 roughs: 6 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 6 hit points, armour class 12, +4 to hit, 1d6+1 | one rough | 2.8 |
-| 553 | 2 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+1 | one rough | 2.6 |
-| 577 | 2 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2 | one rough | 2.7 |
-| 603 | 2 roughs: 7 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 6 hit points, armour class 12, +4 to hit, 1d6+1 | one rough | 2.6 |
-| 625 | 2 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 9 hit points, armour class 12, +4 to hit, 1d6+1 | one rough | 2.7 |
-| 648 | 2 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 8 hit points, armour class 12, +4 to hit, 1d6+2 | one rough | 2.7 |
-| 674 | 3 roughs: 7 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 6 hit points, armour class 12, +4 to hit, 1d6 | one rough | 2.7 |
-| 700 | 1 rough: 7 hit points, armour class 12, +4 to hit, 1d6; 2 big roughs: 11 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 6 hit points, armour class 12, +4 to hit, 1d6+1 | one big rough | 2.5 |
-| 726 | 3 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 8 hit points, armour class 12, +4 to hit, 1d6+1 | one rough | 2.6 |
-| 754 | 3 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2 | one rough | 2.6 |
-| 782 | 2 roughs: 7 hit points, armour class 12, +4 to hit, 1d6+1; 1 big rough: 11 hit points, armour class 12, +4 to hit, 1d6+3; 1 mastiff: 6 hit points, armour class 12, +4 to hit, 1d6+1 | one big rough | 3.1 |
-| 810 | 1 rough: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 8 hit points, armour class 12, +4 to hit, 1d6+1 | one big rough | 2.8 |
-| 839 | 1 rough: 8 hit points, armour class 12, +4 to hit, 1d6+2; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+1 | one big rough | 2.8 |
-| 869 | 1 rough: 8 hit points, armour class 12, +4 to hit, 1d6+2; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2 | one big rough | 2.8 |
-| 900 | 1 rough: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big roughs: 13 hit points, armour class 12, +4 to hit, 1d6+3; 1 mastiff: 8 hit points, armour class 12, +4 to hit, 1d6+2 | one big rough | 3.2 |
-| 940 | 3 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 1 big rough: 11 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+1 | one big rough | 2.8 |
-| 975 | 3 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 1 big rough: 13 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2 | one big rough | 2.9 |
-| 1014 | 2 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2 | one big rough | 2.8 |
-| 1056 | 1 rough: 8 hit points, armour class 12, +4 to hit, 1d6+1; 3 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2 | one big rough | 2.8 |
-| 1098 | 4 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2 | one big rough | 2.8 |
-| 1136 | 1 rough: 8 hit points, armour class 12, +4 to hit, 1d6+1; 3 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+3; 1 mastiff: 7 hit points, armour class 12, +4 to hit, 1d6+2 | one big rough | 3.2 |
-| 1178 | 2 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 2 mastiffs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | one big rough | 2.8 |
-| 1220 | 1 rough: 8 hit points, armour class 12, +4 to hit, 1d6+1; 3 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 2 mastiffs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | one big rough | 2.9 |
-| 1266 | 4 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 2 mastiffs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | one big rough | 2.9 |
-| 1322 | 4 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 2 mastiffs: 7 hit points, armour class 12, +4 to hit, 1d6+2 | one big rough | 2.9 |
-| 1369 | 4 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+3; 2 mastiffs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | one big rough | 3.3 |
-| 1429 | 4 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+3; 2 mastiffs: 7 hit points, armour class 12, +4 to hit, 1d6+2 | one big rough | 3.3 |
-| 1491 | 2 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+2; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 2 mastiffs: 7 hit points, armour class 12, +4 to hit, 1d6+1; a wave of 2 roughs (numbers as the ones that are not big) acting from round 3 | one big rough | 2.9 |
-| 1545 | 2 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+2; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+3; 2 mastiffs: 7 hit points, armour class 12, +4 to hit, 1d6+1; a wave of 2 roughs (numbers as the ones that are not big) acting from round 3 | one big rough | 3.3 |
-| 1605 | 2 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+2; 2 big roughs: 12 hit points, armour class 12, +4 to hit, 1d6+3; 2 mastiffs: 7 hit points, armour class 12, +4 to hit, 1d6+2; a wave of 2 roughs (numbers as the ones that are not big) acting from round 3 | one big rough | 3.3 |
-| 1668 | 2 roughs: 7 hit points, armour class 12, +4 to hit, 1d6+2; 2 big roughs: 11 hit points, armour class 12, +4 to hit, 1d6+3; 2 mastiffs: 6 hit points, armour class 12, +4 to hit, 1d6+2; waves of 2 roughs (numbers as the ones that are not big) acting from rounds 3 and 5 | one big rough | 3.2 |
-| 1729 | 2 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2; 2 big roughs: 14 hit points, armour class 12, +4 to hit, 1d6+3; 2 mastiffs: 9 hit points, armour class 12, +4 to hit, 1d6+2; waves of 2 roughs (numbers as the ones that are not big) acting from rounds 3 and 5 | one big rough | 3.4 |
-| 1801 | 2 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+3; 2 big roughs: 13 hit points, armour class 12, +4 to hit, 1d6+3; 2 mastiffs: 8 hit points, armour class 12, +4 to hit, 1d6+2; waves of 2 roughs (numbers as the ones that are not big) acting from rounds 3 and 5 | one big rough | 3.3 |
-| 1867 | 2 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+3; 2 big roughs: 13 hit points, armour class 12, +4 to hit, 1d6+3; 2 mastiffs: 8 hit points, armour class 12, +4 to hit, 1d6+3; waves of 2 roughs (numbers as the ones that are not big) acting from rounds 3 and 5 | one big rough | 3.3 |
+| 450 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 194.1 |
+| 605 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 19.5 |
+| 642 | the big rough: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big rough | 19.9 |
+| 661 | the big rough: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big rough | 19.4 |
+| 701 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 10.0 |
+| 789 | the big rough: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 roughs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 12.4 |
+| 813 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 16.9 |
+| 862 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 13.8 |
+| 915 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 10.2 |
+| 1000 | the big rough: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 roughs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 10.7 |
+| 1030 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 11.8 |
+| 1092 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 34.4 |
+| 1229 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 14.6 |
+| 1304 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 roughs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 13.8 |
+| 1343 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 15.8 |
+| 1425 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 18.5 |
+| 1512 | the big rough: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 34.9 |
+| 1557 | the big rough: 20 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn; 5 roughs: 10 hit points, armour class 12, +4 to hit, 2d4+1 | the big rough | 10.3 |
+| 1652 | the big rough: 21 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn; 5 roughs: 10 hit points, armour class 12, +4 to hit, 2d4+1 | the big rough | 6.7 |
+| 1702 | the big rough: 22 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn; 5 roughs: 11 hit points, armour class 12, +4 to hit, 1d6+3 | the big rough | 94.0 |
+| 1860 | the big rough: 23 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn; 5 roughs: 11 hit points, armour class 12, +4 to hit, 1d6+3 | the big rough | 216.7 |
 
 ## F2. Crake at the gallows
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 366 | Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 1 constable: 10 hit points, armour class 13, +3 to hit, 1d6+1 | Crake | 3 |
-| 379 | Crake: 20 hit points, armour class 13, +4 to hit, 1d8+3; 1 constable: 9 hit points, armour class 13, +3 to hit, 1d6+1 | Crake | 3.2 |
-| 396 | Crake: 19 hit points, armour class 13, +4 to hit, 1d8+3; 1 constable: 9 hit points, armour class 13, +3 to hit, 1d6+2 | Crake | 3.2 |
-| 410 | Crake: 23 hit points, armour class 13, +4 to hit, 1d8+3; 1 constable: 10 hit points, armour class 13, +3 to hit, 1d6+2 | Crake | 3.3 |
-| 425 | Crake: 22 hit points, armour class 13, +4 to hit, 1d8+4; 1 constable: 11 hit points, armour class 13, +3 to hit, 1d6+2 | Crake | 3.5 |
-| 440 | Crake: 22 hit points, armour class 13, +4 to hit, 1d8+4; 1 constable: 10 hit points, armour class 13, +3 to hit, 1d6+3 | Crake | 3.6 |
-| 473 | Crake: 11 hit points, armour class 13, +4 to hit, 1d8; 2 constables: 6 hit points, armour class 13, +3 to hit, 1d6 | Crake | 3 |
-| 492 | Crake: 16 hit points, armour class 13, +4 to hit, 1d8; 2 constables: 7 hit points, armour class 13, +3 to hit, 1d6 | Crake | 3.1 |
-| 509 | Crake: 12 hit points, armour class 13, +4 to hit, 1d8+1; 2 constables: 7 hit points, armour class 13, +3 to hit, 1d6 | Crake | 3.4 |
-| 533 | Crake: 18 hit points, armour class 13, +4 to hit, 1d8+1; 2 constables: 8 hit points, armour class 13, +3 to hit, 1d6 | Crake | 3.6 |
-| 553 | Crake: 14 hit points, armour class 13, +4 to hit, 1d8+2; 2 constables: 9 hit points, armour class 13, +3 to hit, 1d6 | Crake | 3.8 |
-| 578 | Crake: 13 hit points, armour class 13, +4 to hit, 1d8+1; 2 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 | Crake | 3.4 |
-| 599 | Crake: 19 hit points, armour class 13, +4 to hit, 1d8+1; 2 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 | Crake | 3.6 |
-| 620 | Crake: 15 hit points, armour class 13, +4 to hit, 1d8+2; 2 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1 | Crake | 3.9 |
-| 643 | Crake: 21 hit points, armour class 13, +4 to hit, 1d8+2; 2 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1 | Crake | 4.1 |
-| 668 | Crake: 21 hit points, armour class 13, +4 to hit, 1d8+3; 2 constables: 10 hit points, armour class 13, +3 to hit, 1d6+1 | Crake | 4.4 |
-| 693 | Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 2 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2 | Crake | 4.1 |
-| 721 | Crake: 21 hit points, armour class 13, +4 to hit, 1d8+3; 2 constables: 10 hit points, armour class 13, +3 to hit, 1d6+2 | Crake | 4.4 |
-| 747 | Crake: 18 hit points, armour class 13, +4 to hit, 1d8+1; 3 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 | Crake | 3.7 |
-| 778 | Crake: 18 hit points, armour class 13, +4 to hit, 1d8+2; 3 constables: 8 hit points, armour class 13, +3 to hit, 1d6+1 | Crake | 4.1 |
-| 813 | Crake: 20 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1 | Crake | 4.4 |
-| 842 | Crake: 21 hit points, armour class 13, +4 to hit, 1d8+2; 2 constables: 10 hit points, armour class 13, +3 to hit, 1d6+1; 1 big constable: 15 hit points, armour class 13, +3 to hit, 1d6+2 | Crake | 4.2 |
-| 873 | Crake: 21 hit points, armour class 13, +4 to hit, 1d8+2; 1 constable: 9 hit points, armour class 13, +3 to hit, 1d6+1; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+2 | Crake | 4.2 |
-| 904 | Crake: 20 hit points, armour class 13, +4 to hit, 1d8+3; 2 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2 | Crake | 4.4 |
-| 943 | Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 1 constable: 9 hit points, armour class 13, +3 to hit, 1d6+2; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+3 | Crake | 4.2 |
-| 985 | Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2 | Crake | 4.2 |
-| 1023 | Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 2 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+2 | Crake | 4.2 |
-| 1058 | Crake: 32 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2 | Crake | 7.2 |
-| 1096 | Crake: 32 hit points, armour class 13, +4 to hit, 1d8+3; 2 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+2 | Crake | 7.2 |
-| 1138 | Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 4 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2 | Crake | 4.2 |
-| 1180 | Crake: 21 hit points, armour class 13, +4 to hit, 1d8+2; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+2 | Crake | 4.3 |
-| 1223 | Crake: 20 hit points, armour class 13, +4 to hit, 1d8+2; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+3 | Crake | 4.2 |
-| 1274 | Crake: 32 hit points, armour class 13, +4 to hit, 1d8+4; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+2 | Crake | 8.3 |
-| 1331 | Crake: 32 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+2 | Crake | 7.2 |
-| 1378 | Crake: 32 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+3 | Crake | 7.9 |
-| 1428 | Crake: 32 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2; 1 big constable: 14 hit points, armour class 13, +3 to hit, 1d6+2; waves of 2 constables (numbers as the ones that are not big) acting from rounds 3 and 5 | Crake | 8.4 |
-| 1491 | Crake: 31 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+2; waves of 2 constables (numbers as the ones that are not big) acting from rounds 3 and 5 | Crake | 7.4 |
-| 1548 | Crake: 33 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+1; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+3; waves of 2 constables (numbers as the ones that are not big) acting from rounds 3 and 5 | Crake | 9.3 |
-| 1615 | Crake: 31 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+2; waves of 2 constables (numbers as the ones that are not big) acting from rounds 3 and 5 | Crake | 7.4 |
-| 1671 | Crake: 33 hit points, armour class 13, +4 to hit, 1d8+3; 3 constables: 9 hit points, armour class 13, +3 to hit, 1d6+2; 2 big constables: 14 hit points, armour class 13, +3 to hit, 1d6+3; waves of 2 constables (numbers as the ones that are not big) acting from rounds 3 and 5 | Crake | 8.9 |
-| 1731 | Crake: 34 hit points, armour class 13, +4 to hit, 1d8+4; 3 constables: 11 hit points, armour class 13, +3 to hit, 1d6+2; 2 big constables: 16 hit points, armour class 13, +3 to hit, 1d6+3; waves of 2 constables (numbers as the ones that are not big) acting from rounds 3 and 5 | Crake | 10.7 |
-| 1801 | Crake: 35 hit points, armour class 13, +4 to hit, 1d8+5; 3 constables: 10 hit points, armour class 13, +3 to hit, 1d6+2; 2 big constables: 15 hit points, armour class 13, +3 to hit, 1d6+4; waves of 2 constables (numbers as the ones that are not big) acting from rounds 3 and 5 | Crake | 12.4 |
-| 1868 | Crake: 36 hit points, armour class 13, +4 to hit, 1d8+5; 3 constables: 10 hit points, armour class 13, +3 to hit, 1d6+3; 2 big constables: 16 hit points, armour class 13, +3 to hit, 1d6+3; waves of 2 constables (numbers as the ones that are not big) acting from rounds 3 and 5 | Crake | 12.7 |
+| 450 | Crake: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 constables: 9 hit points, armour class 12, +4 to hit, 2d4 | Crake | 159.2 |
+| 605 | Crake: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 constables: 9 hit points, armour class 12, +4 to hit, 2d4 | Crake | 16.0 |
+| 623 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 constables: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 17.3 |
+| 701 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 8.0 |
+| 722 | Crake: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 constables: 8 hit points, armour class 12, +4 to hit, 2d4 | Crake | 9.1 |
+| 813 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 constables: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 14.7 |
+| 888 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 9.0 |
+| 942 | Crake: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 constables: 8 hit points, armour class 12, +4 to hit, 2d4 | Crake | 8.6 |
+| 1000 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 constables: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 10.0 |
+| 1060 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 14.8 |
+| 1125 | Crake: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 69.9 |
+| 1194 | Crake: 20 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn; 5 constables: 10 hit points, armour class 12, +4 to hit, 2d4+1 | Crake | 13.3 |
+| 1304 | Crake: 21 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn; 5 constables: 10 hit points, armour class 12, +4 to hit, 2d4+1 | Crake | 12.0 |
+| 1384 | Crake: 22 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn; 5 constables: 11 hit points, armour class 12, +4 to hit, 1d6+3 | Crake | 14.3 |
+| 1468 | Crake: 23 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn; 5 constables: 12 hit points, armour class 12, +4 to hit, 1d6+3 | Crake | 21.7 |
+| 1557 | Crake: 24 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn; 5 constables: 12 hit points, armour class 12, +4 to hit, 1d6+3 | Crake | 21.0 |
+| 1604 | Crake: 24 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn; 5 constables: 12 hit points, armour class 12, +4 to hit, 2d6 | Crake | 5.4 |
+| 1652 | Crake: 25 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn; 5 constables: 12 hit points, armour class 12, +4 to hit, 2d6 | Crake | 5.6 |
+| 1702 | Crake: 26 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn; 5 constables: 13 hit points, armour class 12, +4 to hit, 2d6 | Crake | 48.3 |
+| 1753 | Crake: 27 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn; 5 constables: 13 hit points, armour class 12, +4 to hit, 1d6+4 | Crake | 56.6 |
+| 1805 | Crake: 27 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn; 5 constables: 14 hit points, armour class 12, +4 to hit, 1d6+4 | Crake | 97.3 |

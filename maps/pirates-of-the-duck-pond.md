@@ -189,9 +189,9 @@ Everything worth carrying on this map, by area. Values are what a hero gets for 
 
 **Rarest find: Captain's compass.** In the pirates' treasure chest, under the buttons: a tiny brass compass, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Captain's compass.** Carried, magic. You never get lost. Once a mission, ask which way to the thing you seek, and get a true answer. **Value 13.** An unknown item can't be used until it's identified.
 
-## Mission information (for sale at the Lantern Tavern)
+## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, at the Tavern, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in Mrs Bramble's voice.
+Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
 
 1. **The opponent.** Captain Nibblesworth and his teacup-sized pirates, plus a grumpy miller and his dog.
 2. **The challenge.** Most of it happens on and around water: boats, a millstream and a pond full of very angry ducks.

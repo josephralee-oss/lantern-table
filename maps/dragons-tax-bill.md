@@ -22,33 +22,37 @@ This map is played at level 1 only. These are each opponent's plain numbers. In 
 
 ### Hired thug (each thug is one token)
 
-Attack: cudgel, melee. Move 6 squares. A **big** thug has half as many hit points again and does 1 more damage.
+Attack: cudgel, melee. Move 6 squares.
 
-**Nature:** Paid, not loyal. Badly hurt (a quarter of his hit points or less), he flees on his turn, within the limits on fleeing in the DM file. Nothing else makes him run, and he fights on when Corvin falls. A thug who is caught or knocked out says who paid him when he comes round: "Master Corvin, at the Counting House. He's gone up the mountain already."
+**Nature:** Paid, not loyal, but more afraid of Corvin than of the heroes. He fights until he is beaten, and fights on when Corvin falls. A thug who is caught or knocked out says who paid him when he comes round: "Master Corvin, at the Counting House. He's gone up the mountain already." He attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
 | 1 | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
 
-### Biter, the thugs' guard dog (each dog is one token)
+### The big thug (one token, in F1)
 
-Attack: bite, melee. Move 8 squares. On a hit the hero makes a strength save (difficulty 11) or is knocked prone.
+Attack: two cudgels, melee, two blows a turn. Move 6 squares. Leader of the gang on the road: twice the size of the others, with a broken nose and a farmer's hat he has stolen.
 
-**Nature:** Trained to guard. Never flees or gives up. Beaten, it slinks off whimpering and is not seen again.
+**Nature:** Enjoys his work. He never flees and never gives up: he fights until he is beaten. He attacks the nearest hero every turn. Knocked out and tied up, he says only that Corvin pays well and pays late.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
-| 1 | 12 | 7 | +4 | 1d6+1 | one attack | +1 |
+| 1 | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
+
+### Biter, the thugs' guard dog
+
+Biter stays tied to Pennick's gatepost during the ambush, barking. He never fights. Once the thugs are beaten, a hero who offers him food (or just a kind word, Animal Handling difficulty 8) has a friend for the rest of the mission who follows the party and growls at Corvin.
 
 ### Master Corvin Snitterby
 
-Attack: a silver-topped cane, swung hard, melee. Move 6 squares. Leader. Once a fight, as his action, he flings a shovelful of red-hot coins from his brazier onto a square within 4 squares: that square and every square next to it are covered in scorching coins until the end of the next round. Anyone, hero or foe, takes 1d6 fire the first time they enter those squares on a turn, or if they start a turn in them: never more than once a turn. The coins do not block movement or sight. Anyone may run across them and pay the price, so offer that as an option ("Run across the hot coins to the box, taking 1d6 fire") and never say the coins put anything out of reach.
+Attack: a silver-topped cane, swung hard, melee, two blows a turn. Move 6 squares. Leader. His brazier of red-hot coins is story only: he waves the shovel about and shouts, but it changes nothing in the fight.
 
-**Nature:** Pompous, and cornered. He never flees and never gives up: he fights until he is beaten. He attacks with his cane every turn he can, and flings the hot coins once, on the first turn two heroes stand within a square of each other, or on his second turn if that has not happened. Once he is beaten and tied up, he blames his great-great-grandfather Silas for everything.
+**Nature:** Pompous, and cornered. He never flees and never gives up: he fights until he is beaten. He attacks the nearest hero with his cane every turn. Once he is beaten and tied up, he blames his great-great-grandfather Silas for everything.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
-| 1 | 13 | 20 | +4 | 1d8+2 | one attack | +2 |
+| 1 | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
 
 ### Scorchmaw the dragon (boss token B1)
 
@@ -64,45 +68,43 @@ Anyone else who fights (a bystander, a farm animal nobody mentioned): use the hi
 
 ## Combat difficulty
 
-Sized by the map guide (version 7, section 6) for level 1 heroes: each fight's adjusted XP matches the anchor for the number of heroes and the setting, big changes first and then hit points and damage. No simulation is used. Both fights are on every route: there is no optional fight. Rows rated below 1400 have every foe on the board at the start; reinforcements appear only from 1400. The tables are balanced for **3 or 4 heroes**; the rows for 1 and 2 heroes are a rough guide.
+**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A thug is the base; a leader (the big thug, Corvin) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. Both fights are on every route: there is no optional fight. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|
-| Easy | 1 of 6, Gentle (0.6 times Normal) |
-| Normal | 3 of 6, Steady |
-| Hard | 5 of 6, Hard (1.45 times Normal) |
+| Easy | 1 of 6, Gentle (rating 600) |
+| Normal | 3 of 6, Steady (rating 1000) |
+| Hard | 5 of 6, Hard (rating 1450) |
 
-The level 1 sums are an extrapolation, tested only at Thornwick Mill on Normal. This map has not been play-tested since it was rebuilt.
+This build has not been play-tested.
 
 ## Fights
 
-Use the row for the number of heroes and the column for your difficulty: that is exactly who fights, with exactly those numbers. With 3 or 4 heroes and a party rating in the save, use the Party rating section instead. Never add or remove anyone.
+Use the row for the number of heroes and the column for your difficulty: that is exactly who fights, with exactly those numbers. With a party rating in the save, use the Party rating section instead. Never add or remove anyone.
 
 ### F1. The ambush at Pennick's farm (on every route)
 
 **Where and when:** A2, on the road (Lynx). The only way to Ember Peak passes Pennick's farm, and Corvin's thugs are waiting there: they have tied up the farmer so he cannot show anyone the goat track. They step out into the road the moment the party comes up it, or the moment a hero goes to untie the farmer. They have been paid to send the tax collectors home with sore heads. Talking does not stop them.
 
-**Placing tokens:** Lynx C2, Lynx B2, Lynx D2, Lynx C1, Lynx B1, Lynx D1, in that order. The dog and the big ones go on the last squares used. Heroes: Player 1 on Lynx B5, Player 2 on Lynx C5, Player 3 on Lynx D5, Player 4 on Lynx C4. The two sides start 2 to 3 squares apart, all hand to hand.
+**Placing tokens:** the big thug on Lynx C2, then his thugs on Lynx B2, Lynx D2, Lynx C1, Lynx B1, Lynx D1, in that order. Heroes: Player 1 on Lynx B5, Player 2 on Lynx C5, Player 3 on Lynx D5, Player 4 on Lynx C4. The two sides start 2 to 3 squares apart, all hand to hand.
 
 **Special rules for this fight:**
 
-- **The wave** (only in rows that have a wave: ratings of 1400 and more). A wave is 2 more thugs who were round the back of the barn. Warn the table two rounds before they act ("two more men are running round from the barn"); they arrive on Lynx B5 and D5, or the nearest free squares on the south edge, at the end of the round before they act. It cannot be stopped. If the heroes beat every foe before a wave is due, it comes at once (DM file, Foes who join a fight).
 - **Farmer Pennick** stays tied up in the farmyard (Stag C3) and takes no part. Nobody attacks him.
+- **Biter** barks from the gatepost and takes no part (his entry above).
 
 **After the fight.** One thug carries a purse of 6 gold and card 22, Flask of oil. A caught thug says who paid him (his Nature line). Farmer Pennick, untied, is very grateful (see A2).
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 1 (rough guide) | 1 thug: 7 hit points, armour class 12, +4 to hit, 1d6+2 | 2 thugs: 5 hit points, armour class 12, +4 to hit, 1d6 | 2 thugs: 9 hit points, armour class 12, +4 to hit, 1d6+1 |
-| 2 (rough guide) | 2 thugs: 5 hit points, armour class 12, +4 to hit, 1d6+1 | 2 thugs: 5 hit points, armour class 12, +4 to hit, 1d6; 1 dog: 6 hit points, armour class 12, +4 to hit, 1d6 | 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 1 dog: 7 hit points, armour class 12, +4 to hit, 1d6+2 |
-| 3 | 2 thugs: 6 hit points, armour class 12, +4 to hit, 1d6; 1 dog: 5 hit points, armour class 12, +4 to hit, 1d6+1 | 3 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 1 dog: 7 hit points, armour class 12, +4 to hit, 1d6+2 | 4 big thugs: 13 hit points, armour class 12, +4 to hit, 1d6+2; 1 dog: 7 hit points, armour class 12, +4 to hit, 1d6+1 |
-| 4 | 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+2; 1 dog: 6 hit points, armour class 12, +4 to hit, 1d6+1 | 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big thugs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 1 dog: 8 hit points, armour class 12, +4 to hit, 1d6+1 | 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big thugs: 12 hit points, armour class 12, +4 to hit, 1d6+2; 2 dogs: 7 hit points, armour class 12, +4 to hit, 1d6+1; waves of 2 thugs (numbers as the ones that are not big) acting from rounds 3 and 5 |
+| 3 | the big thug: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug: 18 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 |
+| 4 | the big thug: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug: 21 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug: 21 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 |
 
 ### F2. Corvin in the vault (on every route)
 
 **Where and when:** A5, on Newt, the moment the party comes into the vault by either way. Corvin got here first, by the crack and the water tunnel that his family has always known. He has just found Silas's carved box and is trying to burn what is in it. However fast the party travels, he is here when they arrive.
 
-**Placing tokens:** the carved box is on Newt A1. A Brazier token (Corvin's own, full of coins he has heated red) is on Newt A3. Corvin on Newt A2, beside the box. His thugs go on Newt B2, Newt B3, Newt B4, Newt C4, Newt A4, Newt B5, in that order, big ones on the last squares used. A wave (only in rows rated 1400 or more) is 2 more thugs who were keeping watch in the water tunnel: they arrive on Newt C5 and E5, or the nearest free squares on the south edge.
+**Placing tokens:** the carved box is on Newt A1. A Brazier token (Corvin's own, full of coins he has heated red) is on Newt A3. Corvin on Newt A2, beside the box. His thugs go on Newt B2, Newt B3, Newt B4, Newt C4, Newt A4, Newt B5, in that order.
 
 **Heroes:** if the party came down the ladder: Player 1 on Newt D1, Player 2 on Newt E2, Player 3 on Newt E3, Player 4 on Newt E4. If it came along the water tunnel: Player 1 on Toad B2, Player 2 on Toad C2, Player 3 on Toad D2, Player 4 on Toad A2. The two sides start 2 to 3 squares apart, all hand to hand.
 
@@ -111,18 +113,14 @@ Use the row for the number of heroes and the column for your difficulty: that is
 - **The smouldering box.** Corvin has already dropped a hot coin into the carved box. The receipt inside burns to ash **at the end of round 4** unless a hero has taken it out first. Taking it out is an action for a hero standing next to Newt A1 (Newt A2, B1 or B2), with no check. A Mage Hand, or any other sensible way of lifting a sheet of parchment from up to 6 squares away, also works as that hero's action. Say at the start of every round how the box is doing ("the box is smoking harder: two rounds left"), and always offer "snatch the receipt from the box" as a lettered option to a hero who can do it this turn, with the square to move to. Once a hero holds it, it is safe: nobody can take or burn it.
 - **If the receipt burns,** the fight goes on. The win is gone: see Exits and rewards.
 - **The pit** in the middle of the room (Newt C2, D2, C3, D3) is 2 squares deep. It never cuts the room in two: anyone can walk round it on every side, along the north wall (Newt B1, C1, D1), down the west side (Newt A2, A3, B2, B3), across the south (Newt B4, C4, D4, E4 and the row below) and down the east side (Newt E2, E3, E4). The rubble squares cost more to cross but block nothing. Never say a foe or a hero has no way across. Anyone who goes in, hero or foe, takes 1d6 damage from the fall and needs their whole move to climb out. Shoving works on foes as it does on heroes.
-- **The hot coins** are Corvin's once-a-fight action (his entry above). They never land on the box.
-- **Corvin furious.** In the rows where Corvin has more hit points and hits harder, use the numbers in the row.
 - **When Corvin falls** the fight goes on: the thugs keep fighting until they are beaten or flee. The fight ends when no foe is left standing.
 - **Scorchmaw cannot help.** He is far too big to get down the ladder. He shouts encouragement and legal advice down the hole.
 - **Pim,** if he came along, hides behind the ladder and takes no part. Nobody attacks him.
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 1 (rough guide) | Corvin: 10 hit points, armour class 13, +4 to hit, 1d8 | Corvin: 15 hit points, armour class 13, +4 to hit, 1d8+3 | Corvin: 11 hit points, armour class 13, +4 to hit, 1d8; 1 thug: 7 hit points, armour class 12, +4 to hit, 1d6 |
-| 2 (rough guide) | Corvin: 19 hit points, armour class 13, +4 to hit, 1d8+4 | Corvin: 20 hit points, armour class 13, +4 to hit, 1d8+3; 1 thug: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin: 14 hit points, armour class 13, +4 to hit, 1d8+1; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 |
-| 3 | Corvin: 10 hit points, armour class 13, +4 to hit, 1d8; 2 thugs: 5 hit points, armour class 12, +4 to hit, 1d6 | Corvin: 18 hit points, armour class 13, +4 to hit, 1d8+1; 3 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin: 32 hit points, armour class 13, +4 to hit, 1d8+3; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big thugs: 12 hit points, armour class 12, +4 to hit, 1d6+2 |
-| 4 | Corvin: 19 hit points, armour class 13, +4 to hit, 1d8+1; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin: 20 hit points, armour class 13, +4 to hit, 1d8+2; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big thugs: 12 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin: 31 hit points, armour class 13, +4 to hit, 1d8+3; 3 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 2 big thugs: 12 hit points, armour class 12, +4 to hit, 1d6+2; waves of 2 thugs (numbers as the ones that are not big) acting from rounds 3 and 5 |
+| 3 | Corvin: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin: 22 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 |
+| 4 | Corvin: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin: 21 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin: 21 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 |
 
 ## Party rating (3 or 4 heroes)
 
@@ -138,9 +136,8 @@ When the save has a **party rating** and there are 3 or 4 heroes, build both fig
 2. In the fight's table, take the row with the **highest rating at or below the rating played**. If the rating played is below the first row, use the first row as it is.
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
-5. With **1 or 2 heroes**, use the Fights tables instead: the Easy column below a rating of 800, Normal from 800 to 1224, Hard from 1225.
 
-Example: 4 heroes, rating played 1000, F2. On the 4 heroes page, the row at or below 1000 is rated 973: Corvin: 20 hit points, armour class 13, +4 to hit, 1d8+2; 3 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1; 1 big thug: 12 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points = (1000 - 973) / 4.2 = 6, added to Corvin.
+Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 915: Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4. Extra hit points = (1080 - 915) / 23.9 = 7, added to Corvin.
 
 ## Clock
 
@@ -276,7 +273,7 @@ When it is played second, the first shard of the lantern is on this map, and the
 2. **At the climax, on Corvin.** If the party has not found it when F2 starts, Corvin picked it up as he crossed the side cave. It falls from his coat when he falls.
 3. **If it is still not found,** Scorchmaw drops it into a hero's hand in the closing scene, held between two claws like something unpleasant.
 
-The moment a hero picks it up, read **the shard script** from the campaign page (`campaign.md`, section The first shard), word for word. In the closing scene, after the reward, read **the level-up notice** from the same section. The shard goes back to the Lantern Tavern with the party, and the save counts it: "Shards home: 1". On this map [place] is Ember Peak: "As you leave Ember Peak, ...".
+The moment a hero picks it up, read **the shard script** from the campaign page (`campaign.md`, section The first shard), word for word. In the closing scene, after the reward, read **the level-up notice** from the same section. The party carries the shard with them, wrapped in a cloth, and the save counts it: "Shards home: 1". On this map [place] is Ember Peak: "As you leave Ember Peak, ...".
 
 ## Exits and rewards
 
@@ -315,11 +312,11 @@ Everything worth carrying on this map, by area. Values are what a hero gets for 
 
 The Ring of Protection and the Mending salve that used to be on this map have been taken out: they were too much for a level 1 map.
 
-## Mission information (for sale at the Lantern Tavern)
+## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in Mrs Bramble's voice.
+Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
 
-1. **The opponent.** Somebody high up at the Counting House has hired thugs and a nasty dog to stop you on the road, and he won't leave the rest to them. Expect two fights.
+1. **The opponent.** Somebody high up at the Counting House has hired thugs to stop you on the road, and he won't leave the rest to them. Expect two fights.
 2. **The challenge.** Ember Peak is a long climb against the clock, and the dragon blocks the cave mouth. You'll want another way in, or very good manners.
 3. **A hint.** Before you threaten a dragon, check whether he's already paid. Old records don't lie, even when clerks do. And if you smell burning, grab the paperwork first and hit people second.
 4. **The rarest find.** Old Silas the clerk hid more than papers. A pair of silver spectacles is said to lie with his secrets, and they see what a purse is hiding.
@@ -332,7 +329,7 @@ Scorchmaw grumbles that his fire burns cooler every winter, and the nights on th
 
 Tiles used: Raven (tile 1), Owl (tile 2), Stag (tile 3), Lynx (tile 6), Badger (tile 4), Bear (tile 7), Eel (tile 12), Bat (tile 8), Newt (tile 11), Toad (tile 9). 10 faces, each from a different tile.
 
-Most foes on the board at once: 6 (4 heroes). Tokens needed: M1 to M3 for the people, boss token B1 for the dragon, a Brazier, then up to 6 foe tokens, and 2 for each wave at ratings of 1400 and more.
+Most foes on the board at once: 6 (4 heroes). Tokens needed: M1 to M3 for the people, boss token B1 for the dragon, a Brazier (scenery), a token for Biter (scenery), then up to 6 foe tokens.
 
 Every square named for a token, a find or a fight has been checked against the printed tiles by the build script.
 

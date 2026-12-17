@@ -1,6 +1,6 @@
 # Lantern Table: making a map
 
-Version 7, 10 December 2026. For anyone building a map file, and for a Lantern who has to build a mission on the spot because the table wants one that has no map yet. A finished map file follows the shape of the ready map files (fetch one, such as `maps/library-lost-things.md`, to see a complete example).
+Version 7, 10 December 2026 (optional fights and the fanatic example changed 16 December 2026; foe targeting added 17 December 2026). For anyone building a map file, and for a Lantern who has to build a mission on the spot because the table wants one that has no map yet. A finished map file follows the shape of the ready map files (fetch one, such as `maps/library-lost-things.md`, to see a complete example).
 
 ## 1. If you are a Lantern building a map in the middle of a game
 
@@ -41,10 +41,12 @@ Good level 1 starting points: a weak minion has armour class 12 to 13, 7 to 9 hi
 
 **Nature line.** Every opponent gets one line saying how it behaves when a fight turns, using the four responses in the DM file: fight on, falter (one round of holding back with disadvantage), flee (on its own turn, free swings unless it backs off carefully), surrender (only if it can talk). Examples:
 
-- A fanatic leader: "Never surrenders and never falters. Leaves only by the skylight."
+- A fanatic leader: "Never surrenders, never falters and never flees. He fights until he is beaten."
 - A summoned or mindless swarm: "Never flees or surrenders. If its master falls, it falters for one round, then fights on."
 - A selfish minion: "Paid, not loyal. Badly hurt (a quarter of its hit points or less), it flees on its turn, within the limits on fleeing in the DM file. Nothing else makes it run."
 - A hungry beast: "Badly hurt, or fed, it flees on its turn."
+
+**Targeting.** Every foe's Nature line ends by saying it attacks the nearest hero every turn ("It attacks the nearest hero every turn."). Fights are sized in the fight simulator with foes going for the nearest hero, so a foe left to pick its own target plays harder or easier than its rating. An optional beast can say it from the moment it wakes ("Woken, it attacks the nearest hero every turn."). A shooter shoots the nearest hero it can see, stepping away first if a hero is next to it.
 
 Never write a Nature line that makes a foe leave or give up because of how the fight is going for its side ("fights while its side outnumbers the heroes", "gives up when the leader falls", "runs when half are down"). One kill then empties the board, and the fight is far easier than its rating. A foe leaves only when it is itself badly hurt, inside the DM file's limits on fleeing: nobody before the end of round 2, never the two strongest foes, never more than half the starting foes.
 
@@ -54,13 +56,15 @@ Never write a Nature line that makes a foe leave or give up because of how the f
 
 - **Main:** on every route, before the climax. It should matter but not decide the mission.
 - **Climax:** on every route, the hardest fight, with the opponent from the story.
-- **Optional:** only if the party chooses it (a side room, a sleeping beast). It must be clearly avoidable, and worth something if fought.
+- **Optional:** only if the party chooses it (a side room, a sleeping beast). It must be clearly avoidable, and it always guards something worth having: a named item, or gold and cards. The map may give a clever way to reach the prize without fighting (a sneak, a lure, winning the beast over), or it may not. A fight with nothing behind it is not worth a table's time.
 
 **Shapes.** A swarm (many weak foes), a squad (a few regulars), a boss (one leader with helpers) or an elite (one or two strong foes). Mix shapes across the mission.
 
 **Most foes on the board at once:** 2 for 1 hero, 4 for 2 heroes, 5 for 3 heroes, 6 for 4 heroes. More can come later only as reinforcements (section 6).
 
 **Placing tokens.** List more squares than the largest row needs, in the order to use them, with big ones on the last squares used. Never place a foe next to a hero at the start unless the story says it is an ambush. Place foes who shoot or cast further back than those who fight hand to hand, behind them where the ground allows. How far apart the two sides should start has not been settled: it needs more play tests, so for now note each fight's starting distance in the map and record in every test how many rounds passed before each group of foes first attacked.
+
+**These limits are for the map file and for Challenge mode.** They say what a map may write into a fight, so that its rating holds. In Adventure mode the fights are built the same way, but at the table Lantern may let a player's clever idea take foes out or end a fight (the Adventure play page, A clever idea in a fight). Never write that into the map.
 
 **Keeping a fight as hard as its rating.** The sums in section 6 assume that every foe in the row is on the board and attacks on every one of its turns until it is beaten. Each rule below comes from a play test where a map broke that assumption and the fight turned out far easier than its number. (At Thornwick Mill, raising the party rating from 900 to 1150 gave an easier game, strain 19 against a target of 30, because of the map's own rules and not its numbers. With the rules below applied, the same rating gave strain 32.)
 
@@ -187,7 +191,7 @@ A wave or summons is a big change only in rows rated 1400 or more (section 7).
 
 There is no top or bottom: a party rating of any size is the same two steps. Keep the Normal lineup plain (no more than 5 foes on the board for 4 heroes, no tool at its limit), so there is room both ways.
 
-Build each fight this way for every level the map can be played at (Act 2: levels 3, 4 and 5) and for 3 and 4 heroes. Each level gets its own table: opponents' numbers grow more slowly than the heroes, so one table scaled up does not work. The optional fight sits between the main fight and the climax in size.
+Build each fight this way for every level the map can be played at (get missions: levels 2, 3 and 4; locate missions: levels 3, 4 and 5; the campaign tables' Level played at column) and for 3 and 4 heroes. Each level gets its own table: opponents' numbers grow more slowly than the heroes, so one table scaled up does not work. The optional fight costs about the same as the main fight (17 December 2026).
 
 The numbers are a guide, not a promise: the same fight played three times has cost a party anything from a tenth of its hit points to nearly everything, depending on dice and tactics. Aim for the band, then trust the play tests.
 
@@ -247,8 +251,8 @@ Each map file says which version of the method it was built on (see the mission 
 
 ## 10. Checklist
 
-- Every route reaches a main fight and the climax; the optional fight is clearly optional.
-- Every must-do fight equals its anchor size for each playable level (Act 2: levels 3, 4 and 5), big changes first, then hit points and damage.
+- Every route reaches a main fight and the climax; the optional fight is clearly optional, and it guards something worth having.
+- Every must-do fight equals its anchor size for each playable level (get missions: levels 2, 3 and 4; locate missions: levels 3, 4 and 5), big changes first, then hit points and damage.
 - Every opponent has numbers at the heroes' level, a range, a Move, its abilities with any save difficulty, and a Nature line.
 - Every fight has where and when, token squares in order, and a full table for 1 to 4 heroes on all three settings (3 and 4 balanced, 1 and 2 a rough guide).
 - Reinforcements give a round, a warning and an entry point; summons give a timetable. No row rated below 1400 has either.
@@ -288,7 +292,7 @@ A map file may name a spot or an item where the story wants one:
 - **A named spot:** give the tier and the place, "a fine kit find in the chest behind the leader". Lantern puts the step's pick of that tier there.
 - **A find of its own:** a named item with its place and what it does, such as the Mirror of true faces behind the portrait. List it in the Loot table with its value.
 
-Each one named uses up one of the mission's kit finds, so never name more than the mission has, and never name a tier the level does not have (the table on the campaign page). Never put a named find only behind the optional fight.
+Each one named uses up one of the mission's kit finds, so never name more than the mission has, and never name a tier the level does not have (the table on the campaign page). A named find may sit behind the optional fight: that is what the fight is for. A party that skips it goes without, and that is fine. Parties are allowed to do well or badly, and the party rating catches up over time.
 
-**Where it goes.** Spread the finds across the areas so that a party that skips one area still finds most of it. List every find in the Loot table with its area and value. Never put loot behind the optional fight only.
+**Where it goes.** Spread the finds across the areas so that a party that skips one area still finds most of it. List every find in the Loot table with its area and value.
 
