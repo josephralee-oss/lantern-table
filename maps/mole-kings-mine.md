@@ -24,7 +24,7 @@ Use the row for the heroes' level. These are each opponent's plain numbers. In a
 
 Attack: pincers, melee. Move 6 squares.
 
-**Nature:** Hungry for the shiny ore in the walls, and cross at being disturbed. Never flees or gives up: it fights until it is beaten, and fights on when Old Clatter falls. A beaten beetle rolls onto its back.
+**Nature:** Hungry for the shiny ore in the walls, and cross at being disturbed. Never flees or gives up: it fights until it is beaten, and fights on when Old Clatter falls. A beaten beetle rolls onto its back. It attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -72,7 +72,7 @@ Attack: an iron pick, melee, two blows a turn. Move 6 squares. Leader. **The bla
 
 Attack: a great sucking mouth, melee, two gulps a turn. Move 6 squares. Swims as easily as it moves.
 
-**Nature:** Grumpy, not wicked. Asleep in the deep water, he is no danger at all. Woken, he fights until he is beaten, then sinks to the bottom and sulks. He is not meant to be fought: before a hero dives in or attacks him, say plainly that he is as long as a cart and that this is the hardest fight in the mine.
+**Nature:** Grumpy, not wicked. Asleep in the deep water, he is no danger at all. Woken, he fights until he is beaten, then sinks to the bottom and sulks. He is not meant to be fought: before a hero dives in or attacks him, say plainly that he is as long as a cart and that this is the hardest fight in the mine. Woken, he attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|

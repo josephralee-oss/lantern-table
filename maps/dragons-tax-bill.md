@@ -24,7 +24,7 @@ This map is played at level 1 only. These are each opponent's plain numbers. In 
 
 Attack: cudgel, melee. Move 6 squares.
 
-**Nature:** Paid, not loyal, but more afraid of Corvin than of the heroes. He fights until he is beaten, and fights on when Corvin falls. A thug who is caught or knocked out says who paid him when he comes round: "Master Corvin, at the Counting House. He's gone up the mountain already."
+**Nature:** Paid, not loyal, but more afraid of Corvin than of the heroes. He fights until he is beaten, and fights on when Corvin falls. A thug who is caught or knocked out says who paid him when he comes round: "Master Corvin, at the Counting House. He's gone up the mountain already." He attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|

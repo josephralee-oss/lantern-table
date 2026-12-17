@@ -24,7 +24,7 @@ Use the row for the heroes' level. These are each opponent's plain numbers. In a
 
 Attack: a pointy pencil line, melee. Move 6 squares.
 
-**Nature:** Silly and spiteful. Never flees or gives up: it fights until it is beaten, and fights on when the Big Scribble falls. A beaten scribble rubs itself out, giggling.
+**Nature:** Silly and spiteful. Never flees or gives up: it fights until it is beaten, and fights on when the Big Scribble falls. A beaten scribble rubs itself out, giggling. It attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -72,7 +72,7 @@ Attack: a hot iron sealing-stamp, melee, two blows a turn. Move 6 squares. Leade
 
 Attack: painted fangs, melee, two bites a turn. Move 6 squares. Swims across the painted sea on the cellar floor as if it were real water.
 
-**Nature:** Vain, not wicked. Asleep, it is no danger at all. Woken, it fights until it is beaten, then slithers back into its chart and pretends nothing happened. It is not meant to be fought: before a hero wakes it on purpose, say plainly that it is as long as a barge and that this is the hardest fight in the shop.
+**Nature:** Vain, not wicked. Asleep, it is no danger at all. Woken, it fights until it is beaten, then slithers back into its chart and pretends nothing happened. It is not meant to be fought: before a hero wakes it on purpose, say plainly that it is as long as a barge and that this is the hardest fight in the shop. Woken, it attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|

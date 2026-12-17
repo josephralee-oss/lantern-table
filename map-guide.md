@@ -1,6 +1,6 @@
 # Lantern Table: making a map
 
-Version 7, 10 December 2026 (optional fights and the fanatic example changed 16 December 2026). For anyone building a map file, and for a Lantern who has to build a mission on the spot because the table wants one that has no map yet. A finished map file follows the shape of the ready map files (fetch one, such as `maps/library-lost-things.md`, to see a complete example).
+Version 7, 10 December 2026 (optional fights and the fanatic example changed 16 December 2026; foe targeting added 17 December 2026). For anyone building a map file, and for a Lantern who has to build a mission on the spot because the table wants one that has no map yet. A finished map file follows the shape of the ready map files (fetch one, such as `maps/library-lost-things.md`, to see a complete example).
 
 ## 1. If you are a Lantern building a map in the middle of a game
 
@@ -45,6 +45,8 @@ Good level 1 starting points: a weak minion has armour class 12 to 13, 7 to 9 hi
 - A summoned or mindless swarm: "Never flees or surrenders. If its master falls, it falters for one round, then fights on."
 - A selfish minion: "Paid, not loyal. Badly hurt (a quarter of its hit points or less), it flees on its turn, within the limits on fleeing in the DM file. Nothing else makes it run."
 - A hungry beast: "Badly hurt, or fed, it flees on its turn."
+
+**Targeting.** Every foe's Nature line ends by saying it attacks the nearest hero every turn ("It attacks the nearest hero every turn."). Fights are sized in the fight simulator with foes going for the nearest hero, so a foe left to pick its own target plays harder or easier than its rating. An optional beast can say it from the moment it wakes ("Woken, it attacks the nearest hero every turn."). A shooter shoots the nearest hero it can see, stepping away first if a hero is next to it.
 
 Never write a Nature line that makes a foe leave or give up because of how the fight is going for its side ("fights while its side outnumbers the heroes", "gives up when the leader falls", "runs when half are down"). One kill then empties the board, and the fight is far easier than its rating. A foe leaves only when it is itself badly hurt, inside the DM file's limits on fleeing: nobody before the end of round 2, never the two strongest foes, never more than half the starting foes.
 

@@ -22,7 +22,7 @@ This map is played at level 1 only. These are each opponent's plain numbers. In 
 
 Attack: cudgel or ash rake, melee. Move 6 squares.
 
-**Nature:** Paid, not loyal, but told there is a bonus for every witness silenced. He fights until he is beaten. A rough who is caught or knocked out says who paid him when he comes round: "the man with the limp".
+**Nature:** Paid, not loyal, but told there is a bonus for every witness silenced. He fights until he is beaten. A rough who is caught or knocked out says who paid him when he comes round: "the man with the limp". He attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -42,7 +42,7 @@ Attack: a long iron ash rake, melee, two swings a turn. Move 6 squares. Leader o
 
 Attack: cudgel, melee. Move 6 squares.
 
-**Nature:** Follows orders: they have been told the heroes are the arsonists. Shown strong proof (see F2), one constable stands aside for good. The rest fight until they are beaten, and they fight on when Crake falls. When the fight is over, any constable still standing gives himself up to the crowd.
+**Nature:** Follows orders: they have been told the heroes are the arsonists. Shown strong proof (see F2), one constable stands aside for good. The rest fight until they are beaten, and they fight on when Crake falls. When the fight is over, any constable still standing gives himself up to the crowd. They attack the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|

@@ -26,7 +26,7 @@ Use the row for the heroes' level. These are each opponent's plain numbers. In a
 
 Attack: bite, melee. Move 6 squares.
 
-**Nature:** Greedy bullies who do what Old Gnash says. They never flee and never give up while they can still bite. A beaten rat scurries off under the skirting board and is not seen again tonight.
+**Nature:** Greedy bullies who do what Old Gnash says. They never flee and never give up while they can still bite. A beaten rat scurries off under the skirting board and is not seen again tonight. They attack the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -50,7 +50,7 @@ Attack: bite, melee, two bites a turn. Move 6 squares. Leader. He is twice the s
 
 Attack: a short black cudgel, melee. Move 6 squares.
 
-**Nature:** Silent and obedient. They never flee and never give up, and they fight on when Sister Gloam falls. A beaten follower drops in a heap of cloak. Tied up and asked, a follower says only: "The dark is coming. You cannot keep it out with four bits of glass."
+**Nature:** Silent and obedient. They never flee and never give up, and they fight on when Sister Gloam falls. A beaten follower drops in a heap of cloak. Tied up and asked, a follower says only: "The dark is coming. You cannot keep it out with four bits of glass." They attack the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -74,7 +74,7 @@ Attack: a cold iron rod, melee. Move 6 squares. Leader. Two blows a turn. **The 
 
 Attack: claws, melee, two attacks a turn. Move 8 squares. **Pounce:** a hero hit by her first attack of a turn makes a strength save (difficulty 11 at level 2, 12 at levels 3 and 4) or is knocked prone.
 
-**Nature:** A cat. She is not wicked, only a hunter, and the heroes are the size of mice. Asleep, she is no danger at all. Awake, she hunts whatever moves and never gives up the chase by herself. She is not meant to be fought: before a hero attacks her or wakes her on purpose, say plainly that she is as big as a hay cart and that this is the hardest fight in the house. Beaten, she bolts up the chimney shelf and sulks. She can be won over instead (see A4), and a cat who has been won over is a friend for the rest of the mission.
+**Nature:** A cat. She is not wicked, only a hunter, and the heroes are the size of mice. Asleep, she is no danger at all. Awake, she hunts whatever moves and never gives up the chase by herself. She is not meant to be fought: before a hero attacks her or wakes her on purpose, say plainly that she is as big as a hay cart and that this is the hardest fight in the house. Beaten, she bolts up the chimney shelf and sulks. She can be won over instead (see A4), and a cat who has been won over is a friend for the rest of the mission. Awake, she attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|

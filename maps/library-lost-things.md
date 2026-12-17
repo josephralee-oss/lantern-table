@@ -58,7 +58,7 @@ Attack: inky claws, melee. Move 6 squares.
 
 Attack: inky claws, melee, two swipes a turn. Move 6 squares. Leader of the imps: a blot the size of a hearth rug.
 
-**Nature:** As an ink imp. It never flees: it fights until it is beaten.
+**Nature:** As an ink imp. It never flees: it fights until it is beaten. It attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -70,7 +70,7 @@ Attack: inky claws, melee, two swipes a turn. Move 6 squares. Leader of the imps
 
 Attack: bite, melee, two bites a turn. Move 4 squares. Burrows: its move can go through Shelves squares. Eats paper: in a fight, a hero can use an action to throw it a scroll card or a spell card (the card goes back in the box). It snaps the paper up, and its next attack has disadvantage. That is all it does: feeding never stops a bookworm, never costs it a turn and never sends it away once a fight has started.
 
-**Nature:** A hungry beast. Never surrenders and never flees: once woken, it fights until it is beaten.
+**Nature:** A hungry beast. Never surrenders and never flees: once woken, it fights until it is beaten. It attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
