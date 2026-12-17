@@ -8,45 +8,51 @@ Sized by the fight simulator on this map's own boards and starting squares (17 D
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 78.0 |
-| 681 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 29.9 |
-| 701 | the big thug: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 18.0 |
-| 722 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 19.8 |
-| 789 | the big thug: 13 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug | 26.0 |
-| 837 | the big thug: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug | 27.6 |
-| 862 | the big thug: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug | 41.6 |
-| 942 | the big thug: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug | 31.4 |
-| 1030 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 17.6 |
-| 1125 | the big thug: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 22.3 |
-| 1159 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 23.2 |
-| 1229 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 22.4 |
-| 1304 | the big thug: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug | 43.1 |
-| 1425 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 22.8 |
-| 1557 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 31.4 |
-| 1652 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 12.7 |
-| 1753 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 16.5 |
+| 450 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 crossbow thug: 10 hit points, armour class 12, +4 to hit, 1d6+2, range 16 | the big thug | 86.3 |
+| 623 | the big thug: 13 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 crossbow thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1, range 16 | the big thug | 15.8 |
+| 642 | the big thug: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 crossbow thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1, range 16 | the big thug | 15.8 |
+| 661 | the big thug: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 crossbow thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1, range 16 | the big thug | 15.8 |
+| 681 | the big thug: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 crossbow thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1, range 16 | the big thug | 15.5 |
+| 722 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 crossbow thugs: 8 hit points, armour class 12, +4 to hit, 2d4, range 16 | the big thug | 18.3 |
+| 813 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 crossbow thugs: 9 hit points, armour class 12, +4 to hit, 2d4, range 16 | the big thug | 35.2 |
+| 837 | the big thug: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 crossbow thugs: 9 hit points, armour class 12, +4 to hit, 2d4, range 16 | the big thug | 35.2 |
+| 888 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 crossbow thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2, range 16 | the big thug | 18.0 |
+| 942 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 crossbow thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2, range 16 | the big thug | 15.6 |
+| 1000 | the big thug: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 crossbow thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1, range 16 | the big thug | 42.2 |
+| 1125 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 crossbow thugs: 8 hit points, armour class 12, +4 to hit, 2d4, range 16 | the big thug | 18.4 |
+| 1229 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 crossbow thugs: 9 hit points, armour class 12, +4 to hit, 2d4, range 16 | the big thug | 54.2 |
+| 1304 | the big thug: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 crossbow thugs: 9 hit points, armour class 12, +4 to hit, 2d4, range 16 | the big thug | 12.3 |
+| 1343 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 crossbow thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2, range 16 | the big thug | 13.5 |
+| 1384 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 crossbow thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2, range 16 | the big thug | 20.2 |
+| 1425 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 crossbow thugs: 8 hit points, armour class 12, +4 to hit, 2d4, range 16 | the big thug | 28.7 |
+| 1652 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 crossbow thugs: 9 hit points, armour class 12, +4 to hit, 2d4, range 16 | the big thug | 10.9 |
+| 1702 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 crossbow thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2, range 16 | the big thug | 14.4 |
+| 1753 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 crossbow thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2, range 16 | the big thug | 15.4 |
+| 1805 | the big thug: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 crossbow thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2, range 16 | the big thug | 47.7 |
+| 1860 | the big thug: 20 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn; 4 crossbow thugs: 10 hit points, armour class 12, +4 to hit, 2d4+1, range 16 | the big thug | 43.9 |
 
 ## F2. Corvin in the vault
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 88.5 |
-| 661 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 30.2 |
-| 681 | Corvin: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 21.7 |
-| 722 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 19.3 |
-| 766 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 thug: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 19.3 |
-| 789 | Corvin: 13 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 23.8 |
-| 813 | Corvin: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 26.8 |
-| 837 | Corvin: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 26.8 |
-| 888 | Corvin: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 36.5 |
-| 1030 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 15.9 |
-| 1092 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 19.9 |
-| 1125 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 22.9 |
-| 1229 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 20.9 |
-| 1266 | Corvin: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 38.3 |
-| 1343 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 22.0 |
-| 1512 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 83.5 |
-| 1557 | Corvin: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 65.7 |
-| 1604 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 21.4 |
-| 1702 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 8.8 |
-| 1753 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 16.1 |
+| 450 | Corvin: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 guard dog: 8 hit points, armour class 12, +4 to hit, 1d6+1, pack hunter | Corvin | 109.8 |
+| 623 | Corvin: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 guard dog: 8 hit points, armour class 12, +4 to hit, 1d6+1, pack hunter | Corvin | 18.5 |
+| 661 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 guard dog: 8 hit points, armour class 12, +4 to hit, 2d4, pack hunter | Corvin | 20.2 |
+| 722 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 guard dog: 9 hit points, armour class 12, +4 to hit, 2d4, pack hunter | Corvin | 19.8 |
+| 744 | Corvin: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 guard dog: 9 hit points, armour class 12, +4 to hit, 2d4, pack hunter | Corvin | 19.8 |
+| 766 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 guard dog: 9 hit points, armour class 12, +4 to hit, 1d6+2, pack hunter | Corvin | 29.8 |
+| 837 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 guard dog: 10 hit points, armour class 12, +4 to hit, 1d6+2, pack hunter | Corvin | 45.1 |
+| 888 | Corvin: 13 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 guard dogs: 7 hit points, armour class 12, +4 to hit, 1d6+1, pack hunter | Corvin | 22.9 |
+| 942 | Corvin: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 guard dogs: 8 hit points, armour class 12, +4 to hit, 1d6+1, pack hunter | Corvin | 19.9 |
+| 1000 | Corvin: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 guard dogs: 8 hit points, armour class 12, +4 to hit, 1d6+1, pack hunter | Corvin | 52.5 |
+| 1125 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 guard dogs: 8 hit points, armour class 12, +4 to hit, 2d4, pack hunter | Corvin | 22.9 |
+| 1229 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 guard dogs: 9 hit points, armour class 12, +4 to hit, 2d4, pack hunter | Corvin | 83.5 |
+| 1266 | Corvin: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 guard dogs: 9 hit points, armour class 12, +4 to hit, 2d4, pack hunter | Corvin | 23.9 |
+| 1343 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 guard dogs: 9 hit points, armour class 12, +4 to hit, 1d6+2, pack hunter | Corvin | 16.8 |
+| 1384 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 guard dogs: 10 hit points, armour class 12, +4 to hit, 1d6+2, pack hunter | Corvin | 25.2 |
+| 1425 | Corvin: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 guard dogs: 8 hit points, armour class 12, +4 to hit, 1d6+1, pack hunter | Corvin | 37.9 |
+| 1468 | Corvin: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 guard dogs: 8 hit points, armour class 12, +4 to hit, 1d6+1, pack hunter | Corvin | 72.9 |
+| 1557 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 guard dogs: 8 hit points, armour class 12, +4 to hit, 2d4, pack hunter | Corvin | 19.3 |
+| 1702 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 guard dogs: 9 hit points, armour class 12, +4 to hit, 2d4, pack hunter | Corvin | 16.9 |
+| 1753 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 guard dogs: 9 hit points, armour class 12, +4 to hit, 1d6+2, pack hunter | Corvin | 30.6 |
+| 1860 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 guard dogs: 10 hit points, armour class 12, +4 to hit, 1d6+2, pack hunter | Corvin | 52.2 |

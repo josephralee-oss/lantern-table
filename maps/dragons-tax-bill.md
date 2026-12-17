@@ -1,6 +1,6 @@
 # The Dragon's Tax Bill
 
-Map file: `dragons-tax-bill` · Slot: Opening (step 1.1 or 1.2) · Level 1 only · Audience: All ages · Comedy, about 75 minutes · Map version 4 · Status: Ready, not yet play-tested · Built on map guide v7
+Map file: `dragons-tax-bill` · Slot: Opening (step 1.1 or 1.2) · Level 1 only · Audience: All ages · Comedy, about 75 minutes · Map version 4 (mixed-foe test version) · Status: test only, not for play · Built on map guide v7
 
 ## Synopsis
 
@@ -20,11 +20,25 @@ Master Corvin Snitterby, a Crown treasurer grown rich on three hundred years of 
 
 This map is played at level 1 only. These are each opponent's plain numbers. In a fight, the numbers in the fight's table or rating row replace them. Never make up an opponent's numbers. To hit means its attack bonus: it needs the hero's armour class minus that bonus (never less than 2). Saves is its bonus on every saving throw. Damage is per attack, with the dice rolled honestly.
 
-### Hired thug (each thug is one token)
+### Crossbow thug (each is one token, in F1)
 
-Attack: cudgel, melee. Move 6 squares.
+Attack: light crossbow, **ranged**, range 16 squares, one bolt a turn. Move 6 squares.
 
-**Nature:** Paid, not loyal, but more afraid of Corvin than of the heroes. He fights until he is beaten, and fights on when Corvin falls. A thug who is caught or knocked out says who paid him when he comes round: "Master Corvin, at the Counting House. He's gone up the mountain already." He attacks the nearest hero every turn.
+**Ranged.** He shoots the nearest hero he can see. With a hero next to him he shoots at disadvantage, so at the start of his turn, if a hero is next to him, he first steps back out of reach (that hero gets a free swing as he goes), then shoots. If there is another creature between him and his target, the target has half cover: +2 armour (DM file section 6d).
+
+**Nature:** Paid, not loyal, but more afraid of Corvin than of the heroes. He fights until he is beaten, and fights on when the big thug falls. A thug who is caught or knocked out says who paid him when he comes round: "Master Corvin, at the Counting House. He's gone up the mountain already." He shoots the nearest hero every turn.
+
+| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+|---|---|---|---|---|---|---|
+| 1 | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
+
+### Guard dog (each is one token, in F2)
+
+Attack: bite, melee. Move 6 squares. Corvin's own hounds, big, bad-tempered and very well fed.
+
+**Pack hunter.** A guard dog bites with **advantage** when Corvin or another guard dog is standing next to the same hero. Say so each time it applies.
+
+**Nature:** Loyal to Corvin and to nobody else. It fights until it is beaten, and fights on when Corvin falls. It attacks the nearest hero every turn. A beaten dog yelps and hides under the vault steps for the rest of the mission.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -64,11 +78,11 @@ Not an opponent, and not meant to be fought. He is as long as a barn. Before any
 
 They never fight the heroes on this map. They are the clock. Their captain will read a receipt if one is put in her hand.
 
-Anyone else who fights (a bystander, a farm animal nobody mentioned): use the hired thug's numbers.
+Anyone else who fights (a bystander, a farm animal nobody mentioned): use the guard dog's numbers, without Pack hunter.
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A thug is the base; a leader (the big thug, Corvin) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. Both fights are on every route: there is no optional fight. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A crossbow thug or a guard dog is the base; a leader (the big thug, Corvin) has twice its hit points and two attacks. **This is the mixed-foe test version:** the big thug's gang carry crossbows (ranged), and Corvin has guard dogs (pack hunters) instead of thugs, sized by the simulator with those abilities and with cover. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. Both fights are on every route: there is no optional fight. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|
@@ -86,25 +100,25 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 **Where and when:** A2, on the road (Lynx). The only way to Ember Peak passes Pennick's farm, and Corvin's thugs are waiting there: they have tied up the farmer so he cannot show anyone the goat track. They step out into the road the moment the party comes up it, or the moment a hero goes to untie the farmer. They have been paid to send the tax collectors home with sore heads. Talking does not stop them.
 
-**Placing tokens:** the big thug on Lynx C2, then his thugs on Lynx B2, Lynx D2, Lynx C1, Lynx B1, Lynx D1, in that order. Heroes: Player 1 on Lynx B5, Player 2 on Lynx C5, Player 3 on Lynx D5, Player 4 on Lynx C4. The two sides start 2 to 3 squares apart, all hand to hand.
+**Placing tokens:** the big thug on Lynx C2, then his crossbow thugs on Lynx B2, Lynx D2, Lynx C1, Lynx B1, Lynx D1, in that order. Heroes: Player 1 on Lynx B5, Player 2 on Lynx C5, Player 3 on Lynx D5, Player 4 on Lynx C4. The two sides start 2 to 3 squares apart. The big thug wades in; his crossbow thugs stay back and shoot from round 1.
 
 **Special rules for this fight:**
 
 - **Farmer Pennick** stays tied up in the farmyard (Stag C3) and takes no part. Nobody attacks him.
 - **Biter** barks from the gatepost and takes no part (his entry above).
 
-**After the fight.** One thug carries a purse of 6 gold and card 22, Flask of oil. A caught thug says who paid him (his Nature line). Farmer Pennick, untied, is very grateful (see A2).
+**After the fight.** One crossbow thug carries a purse of 6 gold and card 22, Flask of oil. A caught thug says who paid him (his Nature line). Farmer Pennick, untied, is very grateful (see A2).
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | the big thug: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug: 18 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 |
-| 4 | the big thug: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug: 21 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug: 21 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 |
+| 3 | the big thug: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 crossbow thug: 10 hit points, armour class 12, +4 to hit, 1d6+2, range 16 | the big thug: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 crossbow thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1, range 16 | the big thug: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 crossbow thugs: 8 hit points, armour class 12, +4 to hit, 2d4, range 16 |
+| 4 | the big thug: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 crossbow thugs: 8 hit points, armour class 12, +4 to hit, 2d4, range 16 | the big thug: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 crossbow thugs: 9 hit points, armour class 12, +4 to hit, 2d4, range 16 | the big thug: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 crossbow thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2, range 16 |
 
 ### F2. Corvin in the vault (on every route)
 
 **Where and when:** A5, on Newt, the moment the party comes into the vault by either way. Corvin got here first, by the crack and the water tunnel that his family has always known. He has just found Silas's carved box and is trying to burn what is in it. However fast the party travels, he is here when they arrive.
 
-**Placing tokens:** the carved box is on Newt A1. A Brazier token (Corvin's own, full of coins he has heated red) is on Newt A3. Corvin on Newt A2, beside the box. His thugs go on Newt B2, Newt B3, Newt B4, Newt C4, Newt A4, Newt B5, in that order.
+**Placing tokens:** the carved box is on Newt A1. A Brazier token (Corvin's own, full of coins he has heated red) is on Newt A3. Corvin on Newt A2, beside the box. His guard dogs go on Newt B2, Newt B3, Newt B4, Newt C4, Newt A4, Newt B5, in that order.
 
 **Heroes:** if the party came down the ladder: Player 1 on Newt D1, Player 2 on Newt E2, Player 3 on Newt E3, Player 4 on Newt E4. If it came along the water tunnel: Player 1 on Toad B2, Player 2 on Toad C2, Player 3 on Toad D2, Player 4 on Toad A2. The two sides start 2 to 3 squares apart, all hand to hand.
 
@@ -113,14 +127,14 @@ Use the row for the number of heroes and the column for your difficulty: that is
 - **The smouldering box.** Corvin has already dropped a hot coin into the carved box. The receipt inside burns to ash **at the end of round 4** unless a hero has taken it out first. Taking it out is an action for a hero standing next to Newt A1 (Newt A2, B1 or B2), with no check. A Mage Hand, or any other sensible way of lifting a sheet of parchment from up to 6 squares away, also works as that hero's action. Say at the start of every round how the box is doing ("the box is smoking harder: two rounds left"), and always offer "snatch the receipt from the box" as a lettered option to a hero who can do it this turn, with the square to move to. Once a hero holds it, it is safe: nobody can take or burn it.
 - **If the receipt burns,** the fight goes on. The win is gone: see Exits and rewards.
 - **The pit** in the middle of the room (Newt C2, D2, C3, D3) is 2 squares deep. It never cuts the room in two: anyone can walk round it on every side, along the north wall (Newt B1, C1, D1), down the west side (Newt A2, A3, B2, B3), across the south (Newt B4, C4, D4, E4 and the row below) and down the east side (Newt E2, E3, E4). The rubble squares cost more to cross but block nothing. Never say a foe or a hero has no way across. Anyone who goes in, hero or foe, takes 1d6 damage from the fall and needs their whole move to climb out. Shoving works on foes as it does on heroes.
-- **When Corvin falls** the fight goes on: the thugs keep fighting until they are beaten or flee. The fight ends when no foe is left standing.
+- **When Corvin falls** the fight goes on: the dogs keep fighting until they are beaten. The fight ends when no foe is left standing.
 - **Scorchmaw cannot help.** He is far too big to get down the ladder. He shouts encouragement and legal advice down the hole.
 - **Pim,** if he came along, hides behind the ladder and takes no part. Nobody attacks him.
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | Corvin: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin: 22 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 |
-| 4 | Corvin: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin: 21 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin: 21 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 |
+| 3 | Corvin: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 guard dog: 8 hit points, armour class 12, +4 to hit, 1d6+1, pack hunter | Corvin: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 guard dogs: 8 hit points, armour class 12, +4 to hit, 1d6+1, pack hunter | Corvin: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 guard dogs: 8 hit points, armour class 12, +4 to hit, 1d6+1, pack hunter |
+| 4 | Corvin: 14 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 guard dogs: 7 hit points, armour class 12, +4 to hit, 1d6+1, pack hunter | Corvin: 18 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 guard dogs: 8 hit points, armour class 12, +4 to hit, 1d6+1, pack hunter | Corvin: 22 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 guard dogs: 8 hit points, armour class 12, +4 to hit, 2d4, pack hunter |
 
 ## Party rating (3 or 4 heroes)
 
@@ -137,7 +151,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build both fig
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
 
-Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 915: Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4. Extra hit points = (1080 - 915) / 23.9 = 7, added to Corvin.
+Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1030: Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 guard dogs: 8 hit points, armour class 12, +4 to hit, 2d4, pack hunter. Extra hit points = (1080 - 1030) / 30.5 = 2, added to Corvin.
 
 ## Clock
 
