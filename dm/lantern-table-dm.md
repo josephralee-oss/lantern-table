@@ -615,6 +615,8 @@ Every scenario runs on a clock of real story time (section 9): a time of day now
 - **The opponent uses the same clock.** What they're doing happens on their schedule, whether or not the heroes are there. Time the heroes spend is time the opponent gets.
 - **Opening time.** The map file's Clock gives the opening time for Normal and for Hard; the deadline is the same on both, so Hard simply starts later. Maps that give only one opening time: use it for Normal, and on Hard start a quarter of the time later.
 - **Easy has no clock.** Say the deadline in the story if you like, but never count time, never say time left, and never let time run out. Anything the map times (an opponent's move, a bell, a flood) happens when the story needs it, never as a punishment.
+- **Long spells last the mission.** Any spell or effect that lasts 8 hours or more (Mage Armor, for one) lasts until the end of the mission, however much story time passes. Never say it has worn off.
+- **No rests inside a mission.** The rest at the start of each mission is the only one. A night camped on the road, or any pause between scenes, restores nothing: no hit points, no spell slots, no abilities. Say so plainly when the party camps.
 
 ### 4h2. Small parties
 

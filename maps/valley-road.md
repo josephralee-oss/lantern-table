@@ -95,7 +95,7 @@ This build has not been play-tested. This map is only ever played at level 2 (st
 
 Use the row for the number of heroes and the column for your difficulty: that is exactly who fights, with exactly those numbers. With a party rating in the save, use the Party rating section instead. Never add or remove anyone.
 
-**Nights on this road.** The two camps (A2 and A4) are cold and watchful: the hounds howl in the hills all night. Each night counts as a **short rest only**, never a long one. Say so plainly at each camp.
+**Nights on this road.** The two camps (A2 and A4) are cold and watchful: the hounds howl in the hills all night. A night camped on this road restores nothing (DM file section 4h): no hit points, no spell slots, no abilities. Say so plainly at each camp.
 
 ### F1. The dusk moths at Brackwater (on every route)
 
@@ -226,7 +226,7 @@ The first morning. A little river village of thatched cottages, a goose pond and
 
 **Lay:** Hare on its own, on the Ground level card. The campfire is on Hare C3.
 
-A clearing in the woods beside the road. The trees press close, and dusk came early: say that it is barely five o'clock and already dark. The hounds howl far off in the hills. **The night is a short rest only.**
+A clearing in the woods beside the road. The trees press close, and dusk came early: say that it is barely five o'clock and already dark. The hounds howl far off in the hills. **The night restores nothing.**
 
 Lantern notes, in one sentence of its own, that the days are growing unnaturally short.
 
@@ -280,11 +280,11 @@ A hero can also try to trick him (Deception, difficulty 10 on Easy, 12 on Normal
 
 **Lay:** Badger on its own, on the Ground level card. The campfire is on Badger C4.
 
-A rocky hilltop above the valley, with the river shining below. It is dark by four o'clock. The campfire shadows lean towards the bundle, all of them, the wrong way from the fire. And far off on the next hill, a single light bobs in the dark: a black lantern, with a tall hooded figure holding it, watching. **The night is a short rest only.**
+A rocky hilltop above the valley, with the river shining below. It is dark by four o'clock. The campfire shadows lean towards the bundle, all of them, the wrong way from the fire. And far off on the next hill, a single light bobs in the dark: a black lantern, with a tall hooded figure holding it, watching. **The night restores nothing.**
 
 Lantern notes, in one sentence of its own, that the days are growing unnaturally short.
 
-- **Heroes:** around the fire on Badger C4, B4, D4 and C5.
+- **Heroes:** around the fire on Badger B4, D4, C5 and C3.
 
 **The far hill.** Heroes who go towards the black lantern (thirty minutes) find it gone before they get there, and the grass where it stood burned grey and cold. They never catch up with it, and the figure never comes closer than the next hill.
 
@@ -302,7 +302,7 @@ Lantern notes, in one sentence of its own, that the days are growing unnaturally
 
 **Lay:** Lynx on its own, on the Ground level card. The party comes in at the north end (Lynx B1, C1, D1).
 
-The third day, late afternoon. A narrow lane between tall hedges, with a stile in the west hedge, and at the far end the first street lamps of a strange town. **F2 happens here.**
+The third day, early afternoon. A narrow lane between tall hedges, with a stile in the west hedge, and at the far end the first street lamps of a strange town. **F2 happens here.**
 
 **Ways on:**
 
