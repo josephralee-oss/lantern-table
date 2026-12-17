@@ -14,6 +14,8 @@
 - Map file, Ashes at Thornwick Mill: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/thornwick-mill.md>
 - Map file, The Library of Lost Things: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/library-lost-things.md>
 - Map file, The Giant's Pantry: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/giants-pantry.md>
+- Map file, The Mole King's Mine: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/mole-kings-mine.md>
+- Map file, The Talking Map Shop: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/talking-map-shop.md>
 
 ## The story
 
@@ -248,7 +250,7 @@ Every map file's full address is in the Addresses list at the top of this page a
 | 1.3 | The Valley Road | All ages | The long easy road: three days along the valley with two night camps. Gentler encounters, and each dusk comes earlier. Ends at the guide | - | No map yet | - | take the long easy road along the valley |
 | Locate | Night Train to Vellmoor | Grown-up | An acolyte on the train knows where the shard fell, but who? | - | No map yet | - | unmask an acolyte on the night train |
 | Locate | The Lich's Last Lesson | All ages | A haunted academy's old star charts show the shard's landing | - | No map yet | - | search a haunted academy's star charts |
-| Locate | The Talking Map Shop | Young family | A mapmaker's maps argue with each other about where the shard is | - | No map yet | - | settle an argument between talking maps |
+| Locate | The Talking Map Shop | Young family | A mapmaker's maps saw the shard fall, and every one of them says it came down in its own country. Hear them out, settle the argument, and keep them safe from a hooded stranger with a candle. Likely reward: 25 gold each, and where the shard fell. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/talking-map-shop.md> | Ready | v7 and the fight simulator, level 3, not yet play-tested | settle an argument between talking maps |
 | Locate | The Owl Post Riddle | Young family | Catch the owls carrying the acolytes' letters and crack the code | - | No map yet | - | catch the owl post and crack its code |
 | Locate | The Fortune Teller's Fib | All ages | A fake seer at the fair accidentally knows something real | - | No map yet | - | find the truth behind a fake fortune teller |
 | Locate | The Library of Lost Things | All ages | In the Library of Lost Things the books have started wandering, and Old Mappa, the atlas that saw the shard fall, has fled to the roof. A hooded stranger with a black lantern is hunting it. Catch the atlas before first light, when the lost books fly south for the winter. Likely reward: 25 gold each, and the place where the shard fell. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/library-lost-things.md> | Ready | v7 (numbers as v4; rules brought up to date) | catch a runaway atlas in the Library of Lost Things |
@@ -268,7 +270,7 @@ Every map file's full address is in the Addresses list at the top of this page a
 | Get | The Hooded Hall | Grown-up | Sneak into the acolytes' own mountain monastery | - | No map yet | - | sneak into the acolytes' monastery |
 | Get | The Glass Maze | All ages | The shard hides among a thousand reflections | - | No map yet | - | find your way through the glass maze |
 | Get | The Frozen Windmill | All ages | An ice wizard spins the shard in his windmill to freeze the valley | - | No map yet | - | stop an ice wizard's windmill |
-| Get | The Mole King's Mine | Young family | The Mole King's miners dug it up and won't give it back | - | No map yet | - | bargain with the Mole King |
+| Get | The Mole King's Mine | Young family | The Mole King's miners dug a glowing stone out of the deep seam, and he has set it in his throne. He won't give it away, but he does love a swap. Get past the rock beetles, strike a deal, and keep it from the hooded ones digging up from below. Likely reward: 25 gold each, and the shard. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/mole-kings-mine.md> | Ready | v7 and the fight simulator, level 2, not yet play-tested | bargain with the Mole King |
 | 2.4 | The Siege of the Lantern Tavern | All ages | Hold the Tavern against the acolytes through the night | - | No map yet | - | defend the Lantern Tavern |
 | 3.1 | The Ashen Pass | All ages | The short hard road: straight across the dead land in one push, with no camp and the acolytes in the way. Ends at the mender | - | No map yet | - | cross the Ashen Pass in one push |
 | 3.1 | The Grey Shore | All ages | The long easy road: round by the coast with two night camps, in near-permanent dusk. Ends at the mender | - | No map yet | - | take the long road round the Grey Shore |
