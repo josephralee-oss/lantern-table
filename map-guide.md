@@ -191,7 +191,7 @@ A wave or summons is a big change only in rows rated 1400 or more (section 7).
 
 There is no top or bottom: a party rating of any size is the same two steps. Keep the Normal lineup plain (no more than 5 foes on the board for 4 heroes, no tool at its limit), so there is room both ways.
 
-Build each fight this way for every level the map can be played at (get missions: levels 2, 3 and 4; locate missions: levels 3, 4 and 5; the campaign tables' Level played at column) and for 3 and 4 heroes. Each level gets its own table: opponents' numbers grow more slowly than the heroes, so one table scaled up does not work. The optional fight sits between the main fight and the climax in size.
+Build each fight this way for every level the map can be played at (get missions: levels 2, 3 and 4; locate missions: levels 3, 4 and 5; the campaign tables' Level played at column) and for 3 and 4 heroes. Each level gets its own table: opponents' numbers grow more slowly than the heroes, so one table scaled up does not work. The optional fight costs about the same as the main fight (17 December 2026).
 
 The numbers are a guide, not a promise: the same fight played three times has cost a party anything from a tenth of its hit points to nearly everything, depending on dice and tactics. Aim for the band, then trust the play tests.
 
