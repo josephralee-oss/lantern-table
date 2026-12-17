@@ -1,6 +1,6 @@
 # The Giant's Pantry
 
-Map file: `giants-pantry` · Slot: Get (steps 2.1, 2.3, 2.4b and 2.6) · Levels 2 to 4 · Audience: Young family · Stealth and comedy, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7
+Map file: `giants-pantry` · Slot: Get (steps 2.1, 2.3, 2.4b and 2.6) · Levels 2 to 4 · Audience: Young family · Stealth and comedy, about 60 minutes · Map version 1 (mixed-foe test version) · Status: test only, not for play · Built on map guide v7
 
 ## Synopsis
 
@@ -26,6 +26,8 @@ Use the row for the heroes' level. These are each opponent's plain numbers. In a
 
 Attack: bite, melee. Move 6 squares.
 
+**Pack hunter.** A rat bites with **advantage** when Old Gnash or another rat is standing next to the same hero. Say so each time it applies.
+
 **Nature:** Greedy bullies who do what Old Gnash says. They never flee and never give up while they can still bite. A beaten rat scurries off under the skirting board and is not seen again tonight. They attack the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
@@ -48,9 +50,11 @@ Attack: bite, melee, two bites a turn. Move 6 squares. Leader. He is twice the s
 
 ### Hooded follower (each follower is one token)
 
-Attack: a short black cudgel, melee. Move 6 squares.
+Attack: black darts, **ranged**, range 12 squares, one dart a turn. Move 6 squares.
 
-**Nature:** Silent and obedient. They never flee and never give up, and they fight on when Sister Gloam falls. A beaten follower drops in a heap of cloak. Tied up and asked, a follower says only: "The dark is coming. You cannot keep it out with four bits of glass." They attack the nearest hero every turn.
+**Ranged.** It shoots the nearest hero it can see. With a hero next to it, it shoots at disadvantage, so at the start of its turn, if a hero is next to it, it first steps back out of reach (that hero gets a free swing as it goes), then shoots. If there is another creature between it and its target, the target has half cover: +2 armour (DM file section 6d).
+
+**Nature:** Silent and obedient. They never flee and never give up, and they fight on when Sister Gloam falls. A beaten follower drops in a heap of cloak. Tied up and asked, a follower says only: "The dark is coming. You cannot keep it out with four bits of glass." They shoot the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -90,7 +94,7 @@ Anyone else who fights (a spider nobody mentioned, a stray beetle): use the pant
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover).** Every foe has the same plain base (armour 13 and +4 to hit at level 2, one more of each from level 3). A rat or follower is the base; a leader (Old Gnash, Sister Gloam) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 2 and level 3 parties, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the cat, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover).** **This is the mixed-foe test version, level 2 only:** Old Gnash's rats are pack hunters, and Sister Gloam's followers throw darts (ranged). Levels 3 and 4 on this branch are not re-sized for them. Every foe has the same plain base (armour 13 and +4 to hit at level 2, one more of each from level 3). A rat or follower is the base; a leader (Old Gnash, Sister Gloam) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 2 and level 3 parties, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the cat, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|
@@ -123,8 +127,8 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | Old Gnash: 26 hit points, armour class 13, +4 to hit, 2d4, two attacks a turn; 2 rats: 12 hit points, armour class 13, +4 to hit, 2d4 | Old Gnash: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 rats: 12 hit points, armour class 13, +4 to hit, 1d6+2 | Old Gnash: 37 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 3 rats: 15 hit points, armour class 13, +4 to hit, 1d6+3 |
-| 4 | Old Gnash: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 rats: 12 hit points, armour class 13, +4 to hit, 1d6+2 | Old Gnash: 32 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 rats: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Old Gnash: 31 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 5 rats: 14 hit points, armour class 13, +4 to hit, 2d4+1 |
+| 3 | Old Gnash: 30 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 1 rat: 15 hit points, armour class 13, +4 to hit, 2d4+1, pack hunter | Old Gnash: 28 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 rats: 14 hit points, armour class 13, +4 to hit, 2d4+1, pack hunter | Old Gnash: 28 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 rats: 14 hit points, armour class 13, +4 to hit, 1d6+2, pack hunter |
+| 4 | Old Gnash: 32 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 rats: 15 hit points, armour class 13, +4 to hit, 2d4+1, pack hunter | Old Gnash: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 3 rats: 15 hit points, armour class 13, +4 to hit, 1d6+3, pack hunter | Old Gnash: 32 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 rats: 15 hit points, armour class 13, +4 to hit, 1d6+3, pack hunter |
 
 **Level 3**
 
@@ -146,7 +150,7 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 **Where and when:** A5, on Wren, the moment the first hero comes through the door crack from the kitchen. The stone is on a low stool by the bed, glowing softly. Sister Gloam is standing over it with her black lantern, and whoever is with her is spreading a black cloth to wrap it in. Describe only the foes this fight puts on the board at the rating played: never say a number of hooded figures that the tokens do not show. However fast or slow the party has been, they are here, and they have not yet touched the stone. Sister Gloam says quietly: "Too late, little ones. Put out the light." Talking does not stop her.
 
-**Placing tokens:** the shard is a Special token on Wren C4, the stool. Sister Gloam on Wren C3. Her followers go on Wren B3, Wren D3, Wren B4, Wren D4, Wren A3, in that order. Heroes: Player 1 on Wren C1, Player 2 on Wren B1, Player 3 on Wren D1, Player 4 on Wren A1. The two sides start 2 squares apart, all hand to hand.
+**Placing tokens:** the shard is a Special token on Wren C4, the stool. Sister Gloam on Wren C3. Her followers (dart-throwers) go on Wren B3, Wren D3, Wren B4, Wren D4, Wren A3, in that order. Heroes: Player 1 on Wren C1, Player 2 on Wren B1, Player 3 on Wren D1, Player 4 on Wren A1. The two sides start 2 squares apart, all hand to hand.
 
 **Special rules for this fight:**
 
@@ -163,8 +167,8 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | Sister Gloam: 30 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 1 hooded follower: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Sister Gloam: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 hooded followers: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Sister Gloam: 29 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 hooded followers: 12 hit points, armour class 13, +4 to hit, 1d6+2 |
-| 4 | Sister Gloam: 28 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 hooded followers: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Sister Gloam: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 hooded followers: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Sister Gloam: 28 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 hooded followers: 14 hit points, armour class 13, +4 to hit, 1d6+2 |
+| 3 | Sister Gloam: 28 hit points, armour class 13, +4 to hit, 2d4, two attacks a turn; 2 hooded followers: 12 hit points, armour class 13, +4 to hit, 2d4, range 12 | Sister Gloam: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 hooded followers: 12 hit points, armour class 13, +4 to hit, 1d6+2, range 12 | Sister Gloam: 35 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 3 hooded followers: 15 hit points, armour class 13, +4 to hit, 1d6+3, range 12 |
+| 4 | Sister Gloam: 34 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 hooded followers: 15 hit points, armour class 13, +4 to hit, 1d6+3, range 12 | Sister Gloam: 29 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 hooded followers: 14 hit points, armour class 13, +4 to hit, 1d6+2, range 12 | Sister Gloam: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 5 hooded followers: 14 hit points, armour class 13, +4 to hit, 1d6+2, range 12 |
 
 **Level 3**
 
@@ -238,7 +242,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build the figh
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row.
 
-Example: 3 heroes at level 2, rating played 700, F2. On the level 2, 3 heroes page, the row at or below 700 is rated 681: Sister Gloam: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 1 hooded follower: 15 hit points, armour class 13, +4 to hit, 1d6+3. Extra hit points = (700 - 681) / 14.5 = 1, added to Sister Gloam.
+Example: 3 heroes at level 2, rating played 700, F2. On the level 2, 3 heroes page, the row at or below 700 is rated 681: Sister Gloam: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 hooded followers: 14 hit points, armour class 13, +4 to hit, 1d6+2, range 12. Extra hit points = (700 - 681) / 13.4 = 1, added to Sister Gloam.
 
 ## Clock
 

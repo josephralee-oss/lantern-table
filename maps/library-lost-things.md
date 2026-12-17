@@ -1,6 +1,6 @@
 # The Library of Lost Things
 
-Map file: `library-lost-things` · Slot: Locate · Spooky puzzle, about 60 minutes · Map version 4 · Status: Ready · Built on map guide v7 (fight numbers unchanged from version 3; rules brought up to date)
+Map file: `library-lost-things` · Slot: Locate · Spooky puzzle, about 60 minutes · Map version 4 (mixed-foe test version) · Status: Ready · Built on map guide v7 (fight numbers unchanged from version 3; rules brought up to date)
 
 ## Synopsis
 
@@ -34,6 +34,8 @@ Attack: black-fire bolt, range 16, two bolts a turn. Move 6 squares. Leader. **T
 
 Attack: paper cuts, melee. Move 6 squares. Flies.
 
+**Pack hunter.** A swarm attacks with **advantage** when Brother Ashe or another swarm is next to the same hero. Say so each time it applies.
+
 **Nature:** Mindless, held together by Ashe's will. Never flees or surrenders, and fights on when Ashe falls. It attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
@@ -44,9 +46,11 @@ Attack: paper cuts, melee. Move 6 squares. Flies.
 
 ### Ink imp (each imp is one token)
 
-Attack: inky claws, melee. Move 6 squares.
+Attack: flicked ink, **ranged**, range 12 squares, one flick a turn. Move 6 squares.
 
-**Nature:** Spiteful, but only ink: it can't be reasoned with, never surrenders and never flees. It attacks the nearest hero every turn.
+**Ranged.** It shoots the nearest hero it can see. With a hero next to it, it shoots at disadvantage, so at the start of its turn, if a hero is next to it, it first steps back out of reach (that hero gets a free swing as it goes), then shoots. If there is another creature between it and its target, the target has half cover: +2 armour (DM file section 6d).
+
+**Nature:** Spiteful, but only ink: it can't be reasoned with, never surrenders and never flees. It shoots the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -58,7 +62,7 @@ Attack: inky claws, melee. Move 6 squares.
 
 Attack: inky claws, melee, two swipes a turn. Move 6 squares. Leader of the imps: a blot the size of a hearth rug.
 
-**Nature:** As an ink imp. It never flees: it fights until it is beaten. It attacks the nearest hero every turn.
+**Nature:** Spiteful, but it fights hand to hand, not with ink. It never flees: it fights until it is beaten. It attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -82,7 +86,7 @@ Anyone else who fights (a bystander, a guard dog nobody mentioned): use the ink 
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover).** Every foe has the same plain base (armour 14 and +5 to hit at level 3). An imp or moth swarm is the base; a leader (the big imp, Brother Ashe) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 3 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the Bookworm, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Brother Ashe shoots from range. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover).** **This is the mixed-foe test version, level 3 only:** the ink imps flick ink (ranged), and Brother Ashe's moth swarms are pack hunters. Levels 4 and 5 on this branch are not re-sized for them. Every foe has the same plain base (armour 14 and +5 to hit at level 3). An imp or moth swarm is the base; a leader (the big imp, Brother Ashe) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 3 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the Bookworm, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Brother Ashe shoots from range. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|
@@ -113,8 +117,8 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | the big imp: 41 hit points, armour class 14, +5 to hit, 2d4+1, two attacks a turn; 2 ink imps: 17 hit points, armour class 14, +5 to hit, 2d4+1 | the big imp: 47 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 ink imps: 21 hit points, armour class 14, +5 to hit, 1d6+4 | the big imp: 45 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 ink imps: 20 hit points, armour class 14, +5 to hit, 1d6+4 |
-| 4 | the big imp: 45 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 ink imps: 21 hit points, armour class 14, +5 to hit, 1d6+4 | the big imp: 42 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 5 ink imps: 19 hit points, armour class 14, +5 to hit, 2d6 | the big imp: 49 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 5 ink imps: 22 hit points, armour class 14, +5 to hit, 2d6+1 |
+| 3 | the big imp: 38 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 2 ink imps: 18 hit points, armour class 14, +5 to hit, 1d6+3, range 12 | the big imp: 38 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 ink imps: 19 hit points, armour class 14, +5 to hit, 1d6+3, range 12 | the big imp: 45 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 ink imps: 21 hit points, armour class 14, +5 to hit, 1d6+4, range 12 |
+| 4 | the big imp: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 ink imps: 20 hit points, armour class 14, +5 to hit, 1d6+4, range 12 | the big imp: 47 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 5 ink imps: 22 hit points, armour class 14, +5 to hit, 2d6+1, range 12 | the big imp: 54 hit points, armour class 14, +5 to hit, 1d6+6, two attacks a turn; 5 ink imps: 26 hit points, armour class 14, +5 to hit, 1d6+6, range 12 |
 
 **Level 4**
 
@@ -156,8 +160,8 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | Brother Ashe: 37 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 2 moth swarms: 18 hit points, armour class 14, +5 to hit, 1d6+3 | Brother Ashe: 36 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 moth swarms: 18 hit points, armour class 14, +5 to hit, 1d6+3 | Brother Ashe: 46 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 moth swarms: 20 hit points, armour class 14, +5 to hit, 1d6+4 |
-| 4 | Brother Ashe: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 moth swarms: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Brother Ashe: 45 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 moth swarms: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Brother Ashe: 49 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 moth swarms: 20 hit points, armour class 14, +5 to hit, 1d6+4 |
+| 3 | Brother Ashe: 39 hit points, armour class 14, +5 to hit, 2d4+1, two attacks a turn; 2 moth swarms: 17 hit points, armour class 14, +5 to hit, 2d4+1, pack hunter | Brother Ashe: 47 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 moth swarms: 21 hit points, armour class 14, +5 to hit, 1d6+4, pack hunter | Brother Ashe: 44 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 moth swarms: 20 hit points, armour class 14, +5 to hit, 1d6+4, pack hunter |
+| 4 | Brother Ashe: 37 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 2 moth swarms: 17 hit points, armour class 14, +5 to hit, 1d6+3, pack hunter | Brother Ashe: 40 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 3 moth swarms: 19 hit points, armour class 14, +5 to hit, 2d6, pack hunter | Brother Ashe: 37 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 4 moth swarms: 19 hit points, armour class 14, +5 to hit, 1d6+3, pack hunter |
 
 **Level 4**
 
@@ -241,7 +245,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build every fi
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
 
-Example: 4 heroes at level 3, rating played 1080, F2. On the level 3, 4 heroes page, the row at or below 1080 is rated 1030: Brother Ashe: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 moth swarms: 21 hit points, armour class 14, +5 to hit, 1d6+4. Extra hit points = (1080 - 1030) / 10.0 = 5, added to Brother Ashe.
+Example: 4 heroes at level 3, rating played 1080, F2. On the level 3, 4 heroes page, the row at or below 1080 is rated 915: Brother Ashe: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 3 moth swarms: 19 hit points, armour class 14, +5 to hit, 2d6, pack hunter. Extra hit points = (1080 - 915) / 28.8 = 6, added to Brother Ashe.
 
 ## Clock
 
