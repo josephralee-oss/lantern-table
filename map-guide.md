@@ -39,6 +39,11 @@ Good level 1 starting points: a weak minion has armour class 12 to 13, 7 to 9 hi
 
 **Range, speed and abilities.** Say in the attack whether it is melee or has a range ("shortbow, range 16"), give its Move, and say if it flies, burrows or swims. Write any special ability plainly in its note, with a difficulty for any save. These all count towards how hard it is (section 6).
 
+**Foe types: Ranged and Pack hunter (tested December 2026).** Most fights should mix hand-to-hand foes with one of these. Mark them in the foe's entry, and copy the rule line from the DM file (section 4g) so Lantern has it in front of it:
+- **Ranged:** shoots the nearest hero it can see; steps back out of reach first if a hero is next to it (giving a free swing), or shoots at disadvantage if it cannot. Give the range ("range 12"). **Start ranged foes on Raised squares** where the area has them (a gallery, a stage, a cart), written into the fight's start positions: they get +2 to hit from there (DM file 6i), and the fight simulator sizes the fight with that in.
+- **Pack hunter:** attacks with advantage when another foe that is not incapacitated is next to the same hero. Best for animals and swarms, in groups of three or more.
+Both are sized in the fight simulator like everything else, so never add one to a fight without re-sizing it.
+
 **Nature line.** Every opponent gets one line saying how it behaves when a fight turns, using the four responses in the DM file: fight on, falter (one round of holding back with disadvantage), flee (on its own turn, free swings unless it backs off carefully), surrender (only if it can talk). Examples:
 
 - A fanatic leader: "Never surrenders, never falters and never flees. He fights until he is beaten."

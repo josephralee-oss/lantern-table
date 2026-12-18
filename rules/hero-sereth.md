@@ -6,7 +6,7 @@ Part of the Lantern Table rules. The DM file says when to read this page: a new 
 
 **Sereth Vael**, Elf Wizard. STR 8, DEX 14, CON 13, INT 16, WIS 12, CHA 10. Hit points 7, armour class 12, move 6. Attack with STR +1, with DEX +4. Spell attack +5, difficulty 13. Saves: STR -1, DEX +2, CON +1, INT +5, WIS +3, CHA +0. Carry limit 9. Gold 8. Spell slots: 2 level 1.
 Starting cards (no loadout choice): 15 Wand (main hand), 2 Dagger (off hand), 16 Robes (worn: clothing, not armour, so Mage Armor works). Armour space empty.
-Spell cards: S1 Fire Bolt (cantrip: spell attack, 1d10 fire, 24 squares), S11 Magic Missile (3 darts, 1d4+1 each, never miss), S13 Sleep (creatures within 1 square of a point make a WIS save or are incapacitated, then asleep if they fail again; concentration), S12 Shield (reaction, +5 armour class), S10 Mage Armor (armour class becomes 13 + DEX for 8 hours while wearing no armour). Sees in the dark. Skills: Arcana +5, History +5.
+Spell cards: S1 Fire Bolt (cantrip: spell attack, 1d10 fire, 24 squares), S11 Magic Missile (3 darts, 1d4+1 each, never miss), S13 Sleep (creatures you choose in the 4 squares round a corner, within 12 squares, make a WIS save or are incapacitated, then asleep if they fail again; concentration), S12 Shield (reaction, +5 armour class), S10 Mage Armor (armour class becomes 13 + DEX for 8 hours while wearing no armour). Sees in the dark. Skills: Arcana +5, History +5.
 
 ## Sereth's pools
 

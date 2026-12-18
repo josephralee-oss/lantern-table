@@ -123,7 +123,7 @@ The numbers are the level 1 numbers on the new game page. If one changes there, 
 - **Starts with:** Wand, Dagger and Robes.
 - **Fire Bolt:** A spell attack for 1d10 fire damage, up to 24 squares away.
 - **Magic Missile:** Three darts of 1d4 plus 1 each. They never miss.
-- **Sleep:** Creatures close to a point fall asleep if they fail their saves.
+- **Sleep:** Creatures you choose in 4 squares round a corner fall asleep if they fail two saves.
 - **Shield and Mage Armor:** Spells that make him much harder to hit.
 - **Elf:** Sees in the dark.
 - **Good at:** Arcana and History.

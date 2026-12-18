@@ -261,7 +261,7 @@ Every spell a hero can cast is a numbered **spell card**. Every spell the six he
 | S10 | Mage Armor | Level 1, action | Sereth: a willing creature touched, wearing no armour, has armour class 13 plus its dexterity modifier for 8 hours |
 | S11 | Magic Missile | Level 1, action | Sereth: three darts at targets within 24 squares, each 1d4 + 1 force. They never miss. One target or several |
 | S12 | Shield | Level 1, reaction when hit | Sereth: plus 5 armour class until the start of his next turn, including against the attack that hit him |
-| S13 | Sleep | Level 1, action, concentration | Sereth: creatures within 1 square of a point within 18 squares make a wisdom save or are incapacitated. At the end of their next turn they save again, or fall asleep for up to 1 minute (hurting or shaking one wakes it) |
+| S13 | Sleep | Level 1, action, concentration | Sereth: pick a corner where four squares meet, within 12 squares; creatures you choose in those 4 squares make a wisdom save or are incapacitated. At the end of their next turn they save again, or fall asleep for up to 1 minute (attacks on a sleeper have advantage, and a hit from next to it is a critical hit; damage, or a shake from next to it, wakes it) |
 | S14 | Aid | Level 2, action | Pip, level 3: up to 3 creatures within 6 squares gain 5 hit points and 5 maximum hit points for 8 hours |
 | S15 | Misty Step | Level 2, bonus action | Sereth, level 3: he teleports up to 6 squares to a space he can see |
 | S16 | Scorching Ray | Level 2, action | Sereth, level 3: three rays at targets within 24 squares. A spell attack for each one: 2d6 fire on a hit |
