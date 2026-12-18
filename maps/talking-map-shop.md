@@ -88,7 +88,7 @@ Anyone else who fights (a moth nobody mentioned): use the scribble's numbers.
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover).** Every foe has the same plain base (armour 14 and +5 to hit at level 3, one more of each from level 5). A scribble or golem is the base; a leader (the Big Scribble, Sister Smudge) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 3 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the painted sea serpent, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 14 and +5 to hit at level 3, one more of each from level 5). A scribble or golem is the base; a leader (the Big Scribble, Sister Smudge) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 3 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the painted sea serpent, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|
@@ -122,7 +122,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | the Big Scribble: 38 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 2 scribbles: 18 hit points, armour class 14, +5 to hit, 1d6+3 | the Big Scribble: 38 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 scribbles: 17 hit points, armour class 14, +5 to hit, 1d6+3 | the Big Scribble: 47 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 scribbles: 21 hit points, armour class 14, +5 to hit, 1d6+4 |
-| 4 | the Big Scribble: 38 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 3 scribbles: 19 hit points, armour class 14, +5 to hit, 2d6 | the Big Scribble: 48 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 scribbles: 19 hit points, armour class 14, +5 to hit, 2d6 | the Big Scribble: 48 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 5 scribbles: 20 hit points, armour class 14, +5 to hit, 1d6+4 |
+| 4 | the Big Scribble: 37 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 scribbles: 17 hit points, armour class 14, +5 to hit, 1d6+3 | the Big Scribble: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 scribbles: 19 hit points, armour class 14, +5 to hit, 2d6 | the Big Scribble: 42 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 5 scribbles: 19 hit points, armour class 14, +5 to hit, 2d6 |
 
 ### F2. Sister Smudge in the attic (on every route)
 
@@ -165,7 +165,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | the sea serpent: 60 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn | the sea serpent: 70 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn | the sea serpent: 85 hit points, armour class 14, +5 to hit, 1d6+7, two attacks a turn |
-| 4 | the sea serpent: 74 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn | the sea serpent: 90 hit points, armour class 14, +5 to hit, 2d6+4, two attacks a turn | the sea serpent: 113 hit points, armour class 14, +5 to hit, 1d6+10, two attacks a turn |
+| 4 | the sea serpent: 74 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn | the sea serpent: 90 hit points, armour class 14, +5 to hit, 2d6+4, two attacks a turn | the sea serpent: 112 hit points, armour class 14, +5 to hit, 1d6+10, two attacks a turn |
 
 ## Party rating (3 or 4 heroes)
 
@@ -182,7 +182,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build the figh
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row.
 
-Example: 4 heroes at level 3, rating played 1080, F2. On the level 3, 4 heroes page, the row at or below 1080 is rated 1060: Sister Smudge: 39 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 wax golems: 19 hit points, armour class 14, +5 to hit, 2d6. Extra hit points = (1080 - 1060) / 6.5 = 3, added to Sister Smudge.
+Example: 4 heroes at level 3, rating played 1080, F2. On the level 3, 4 heroes page, the row at or below 1080 is rated 1000: Sister Smudge: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 wax golems: 19 hit points, armour class 14, +5 to hit, 2d6. Extra hit points = (1080 - 1000) / 9.4 = 9, added to Sister Smudge.
 
 ## Clock
 

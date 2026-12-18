@@ -90,7 +90,7 @@ Anyone else who fights (a spider nobody mentioned, a stray beetle): use the pant
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover).** Every foe has the same plain base (armour 13 and +4 to hit at level 2, one more of each from level 3). A rat or follower is the base; a leader (Old Gnash, Sister Gloam) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 2 and level 3 parties, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the cat, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 13 and +4 to hit at level 2, one more of each from level 3). A rat or follower is the base; a leader (Old Gnash, Sister Gloam) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 2 and level 3 parties, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the cat, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|
@@ -124,14 +124,14 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Old Gnash: 26 hit points, armour class 13, +4 to hit, 2d4, two attacks a turn; 2 rats: 12 hit points, armour class 13, +4 to hit, 2d4 | Old Gnash: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 rats: 12 hit points, armour class 13, +4 to hit, 1d6+2 | Old Gnash: 37 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 3 rats: 15 hit points, armour class 13, +4 to hit, 1d6+3 |
-| 4 | Old Gnash: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 rats: 12 hit points, armour class 13, +4 to hit, 1d6+2 | Old Gnash: 32 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 rats: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Old Gnash: 31 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 5 rats: 14 hit points, armour class 13, +4 to hit, 2d4+1 |
+| 4 | Old Gnash: 26 hit points, armour class 13, +4 to hit, 2d4, two attacks a turn; 3 rats: 12 hit points, armour class 13, +4 to hit, 2d4 | Old Gnash: 30 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 rats: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Old Gnash: 28 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 5 rats: 14 hit points, armour class 13, +4 to hit, 1d6+2 |
 
 **Level 3**
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Old Gnash: 37 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 2 rats: 18 hit points, armour class 14, +5 to hit, 1d6+3 | Old Gnash: 39 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 rats: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Old Gnash: 45 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 |
-| 4 | Old Gnash: 42 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 3 rats: 20 hit points, armour class 14, +5 to hit, 2d6 | Old Gnash: 46 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash: 44 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 5 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 |
+| 4 | Old Gnash: 39 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 rats: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Old Gnash: 45 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 rats: 19 hit points, armour class 14, +5 to hit, 2d6 | Old Gnash: 41 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 5 rats: 19 hit points, armour class 14, +5 to hit, 2d6 |
 
 **Level 4**
 
@@ -164,14 +164,14 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Sister Gloam: 30 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 1 hooded follower: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Sister Gloam: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 hooded followers: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Sister Gloam: 29 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 hooded followers: 12 hit points, armour class 13, +4 to hit, 1d6+2 |
-| 4 | Sister Gloam: 28 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 hooded followers: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Sister Gloam: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 hooded followers: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Sister Gloam: 28 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 hooded followers: 14 hit points, armour class 13, +4 to hit, 1d6+2 |
+| 4 | Sister Gloam: 28 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 hooded followers: 13 hit points, armour class 13, +4 to hit, 1d6+2 | Sister Gloam: 29 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 hooded followers: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Sister Gloam: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 hooded followers: 13 hit points, armour class 13, +4 to hit, 1d6+2 |
 
 **Level 3**
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Sister Gloam: 41 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 1 hooded follower: 19 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam: 38 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 2 hooded followers: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Sister Gloam: 45 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 hooded followers: 21 hit points, armour class 14, +5 to hit, 1d6+4 |
-| 4 | Sister Gloam: 40 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 2 hooded followers: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Sister Gloam: 42 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 3 hooded followers: 19 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam: 38 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 4 hooded followers: 19 hit points, armour class 14, +5 to hit, 1d6+3 |
+| 4 | Sister Gloam: 45 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 2 hooded followers: 19 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam: 44 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 3 hooded followers: 19 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam: 40 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 hooded followers: 19 hit points, armour class 14, +5 to hit, 2d6 |
 
 **Level 4**
 
@@ -201,14 +201,14 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Marmalade: 40 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn | Marmalade: 53 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn | Marmalade: 63 hit points, armour class 13, +4 to hit, 1d6+5, two attacks a turn |
-| 4 | Marmalade: 48 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn | Marmalade: 58 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn | Marmalade: 70 hit points, armour class 13, +4 to hit, 1d6+6, two attacks a turn |
+| 4 | Marmalade: 45 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn | Marmalade: 58 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn | Marmalade: 68 hit points, armour class 13, +4 to hit, 2d6+2, two attacks a turn |
 
 **Level 3**
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Marmalade: 58 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn | Marmalade: 73 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn | Marmalade: 86 hit points, armour class 14, +5 to hit, 1d6+7, two attacks a turn |
-| 4 | Marmalade: 68 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn | Marmalade: 84 hit points, armour class 14, +5 to hit, 2d6+3, two attacks a turn | Marmalade: 96 hit points, armour class 14, +5 to hit, 1d6+8, two attacks a turn |
+| 4 | Marmalade: 72 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn | Marmalade: 87 hit points, armour class 14, +5 to hit, 2d6+3, two attacks a turn | Marmalade: 99 hit points, armour class 14, +5 to hit, 2d6+5, two attacks a turn |
 
 **Level 4**
 
