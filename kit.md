@@ -777,7 +777,7 @@ No.ItemWhat it doesPrice
  | 31 | Scroll: Invisibility | One friend turns invisible until they attack | 20
  | 26 | Potion of resistance | Half damage from one type for a fight | 24
  | 27 | Potion of heroism | 10 temporary hit points, plus 1d4 to attacks and saves | 30
- | 30 | Fire breath | Up to 3 times: 4d6 fire at a target 6 squares away | 40
+ | 30 | Fire breath | For an hour, up to 3 times, bonus action: a target 6 squares away makes a DEX save (13); 4d6 fire, half if it passes | 40
  | 17 | Greater healing | Heal 4d4 + 4 | 50
  | 35 | Scroll of Revival | Wakes a friend who is out cold, on 1 hit point | 50
  | 36 | Mending salve | Cures one lasting injury, anywhere | 50
@@ -801,7 +801,7 @@ No.ItemWhat it doesPrice
  | 31 | Scroll: Invisibility | One friend turns invisible until they attack | 20
  | 26 | Potion of resistance | Half damage from one type for a fight | 24
  | 27 | Potion of heroism | 10 temporary hit points, plus 1d4 to attacks and saves | 30
- | 30 | Fire breath | Up to 3 times: 4d6 fire at a target 6 squares away | 40
+ | 30 | Fire breath | For an hour, up to 3 times, bonus action: a target 6 squares away makes a DEX save (13); 4d6 fire, half if it passes | 40
  | 17 | Greater healing | Heal 4d4 + 4 | 50
  | 35 | Scroll of Revival | Wakes a friend who is out cold, on 1 hit point | 50
  | 36 | Mending salve | Cures one lasting injury, anywhere | 50
