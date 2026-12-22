@@ -44,6 +44,8 @@ Good level 1 starting points: a weak minion has armour class 12 to 13, 7 to 9 hi
 - **Pack hunter:** attacks with advantage when another foe that is not incapacitated is next to the same hero. Best for animals and swarms, in groups of three or more.
 Both are sized in the fight simulator like everything else, so never add one to a fight without re-sizing it.
 
+**Traps (December 2026).** Every area holds at least one trap, and at most as many as the heroes' level: a level 1 map has one an area, a level 3 map one to three. Choose the number area by area to fit the story, so some maps are heavily trapped and others light; say it in each area's entry ("Traps: 2, the doorway and the chest"), with a word on what each is (a falling flour bag, a snare, a loose stair, a dart in the lock). Never give a trap's numbers: the DM file's trap table sets them by level. Put traps where heroes are likely to go or to search, and give kids' maps funny traps (a flour bomb, a mousetrap, a bucket of custard). The fight simulator takes the expected trap damage off the heroes before each fight, so a map's traps must be written before its fights are sized.
+
 **Nature line.** Every opponent gets one line saying how it behaves when a fight turns, using the four responses in the DM file: fight on, falter (one round of holding back with disadvantage), flee (on its own turn, free swings unless it backs off carefully), surrender (only if it can talk). Examples:
 
 - A fanatic leader: "Never surrenders, never falters and never flees. He fights until he is beaten."

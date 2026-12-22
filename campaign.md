@@ -79,11 +79,59 @@ The first shard is found in the party's second opening mission (step 1.2), by ac
 >
 > Whatever this is, it was not meant to lie in the dark. It is searching. Searching for its home.
 
-**The level-up notice.** Read it in the closing scene, after the reward. Put the map's place name where it says [place] (the map file gives it):
+**The level-up notice.** Read it in the closing scene of every mission that wins a shard (the first and every later one), after the reward. Put the map's place name where it says [place] (the map file gives it), and the levels where it says [old] and [new]:
 
-> As you leave [place], you can still feel the power of the shard pulsing through you. Its light has made you stronger in body and sharper in mind. When you next set out, every one of you will be level 2. Mark it on your sheets before the next mission starts.
+> As you leave [place], you feel it: the shard's light, flowing out of the crystal and into you. It runs through your arms and into your thoughts, warm as sunlight and quick as a spark. You are stronger now. Sharper. Faster.
+>
+> Everyone, on your character card, cross out level [old] and write level [new]. At the start of your next adventure, you'll choose how your hero grows.
 
-**The shard goes home.** In Act 2, a shard the party wins is carried back to the Lantern Tavern as the mission ends and stays there. Say so in one line in the closing scene ("Back at the Tavern the shard slips into the lantern frame beside the others, and the room grows a little brighter"). The first shard is different: the party carries it, wrapped in a cloth, until they reach the Tavern at the end of step 1.3. In that mission's save it counts at once: write "Shards home: 1". Never list a shard as a hero's card or as carried by a hero.
+## The later shards
+
+Read the script for shards 2, 3 and 4 word for word, the moment a hero picks the shard up, with a short pause between the paragraphs. Then, in the closing scene, read the level-up notice above.
+
+**Shard 2.**
+
+> And there it is. Just as Mrs Bramble foretold: another shard.
+>
+> It is almost the twin of the first. Curved like a pane of lantern glass, lit from somewhere deep inside, with that same strange power pulsing slowly through it.
+>
+> As your hand closes round it, you could swear it knows you. As if it had been waiting. As if, somehow, it knew you were coming, and has been waiting for you all along.
+
+**Shard 3.**
+
+> At last. The third shard.
+>
+> Curved like a pane of lantern glass, lit from somewhere deep inside. You reach for it, and stop. Something isn't right.
+>
+> You hesitate, uneasy, then make yourself take it. The moment your fingers touch it, a voice cries out inside your head.
+>
+> Danger! Something is coming!
+>
+> But the shard isn't afraid for itself. It is afraid for the others. The shards waiting back at the Tavern, in the iron frame above the fire. Something is moving in the dark, and it is heading their way.
+>
+> They aren't safe.
+
+**Shard 4.**
+
+> The last shard. Yours.
+>
+> Curved like a pane of lantern glass, lit from somewhere deep inside. You reach out and touch it, and its power strikes you at once, like stepping into sunlight after a long winter.
+>
+> It belongs with you. You can feel it, humming in your bones.
+>
+> Then the visions come. Too many, too fast: faces, roads, fire, sky, a tumble of things you cannot understand. Until, at last, everything grows still, and one picture stays.
+>
+> A place. Far away, and unfamiliar.
+>
+> You don't know where it is. Not yet. But you know, as surely as you know your own name, that one day you must go there.
+
+**At the Tavern,** in the closing scene, one line for the shard going into the frame:
+
+- Shard 2: "The shard slips into the frame beside the first, and the room grows brighter. Mrs Bramble smiles for the first time in weeks."
+- Shard 3: "The third shard clicks into place. Light reaches every corner of the common room, and the fire burns a little higher."
+- Shard 4: "The fourth shard settles in, and the whole frame glows. For one breath, the night outside the window seems to step back."
+
+**The shard goes home.** In Act 2, a shard the party wins is carried back to the Lantern Tavern as the mission ends and stays there. Say so in the closing scene with that shard's Tavern line (The later shards, above). The first shard is different: the party carries it, wrapped in a cloth, until they reach the Tavern at the end of step 1.3. In that mission's save it counts at once: write "Shards home: 1". Never list a shard as a hero's card or as carried by a hero.
 
 ## Where each mission starts and ends
 

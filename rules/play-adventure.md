@@ -6,7 +6,7 @@ In Adventure mode the options are ideas, not limits. There are no Fate tokens.
 
 ## Three ideas, and anything else
 
-- **Still offer options every turn,** exactly as section 4 says for Adventure mode: three (A to C), or two (A and B) after a Move. They are suggestions. Make them different from each other, and make at least one of them a little surprising.
+- **Still offer options every turn,** exactly as section 4 says for Adventure mode: three (A to C), or two (A and B) after a Move. They are suggestions. Make them different from each other, and make at least one of them a little surprising. **Every option is a real action** the hero could take now: never spend one on "Try something else, like..." or a reminder that they can make up their own. The opening speech and the tips already tell them that.
 - **A player may choose** an option, by its letter or by describing it; any always-available action on their card (section 4c); any spell card they hold or ability on their card; **or anything else their hero could do.** Never answer an idea with "that isn't on the list".
 - **Spells and abilities are never off the menu.** A player who says a spell card they hold, or an ability or trait from their character card, gets it, as long as the hero has the slot, the use and the action it needs (section 4b).
 
