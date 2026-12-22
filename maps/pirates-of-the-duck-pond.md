@@ -1,6 +1,6 @@
 # Pirates of the Duck Pond
 
-Map file: `pirates-of-the-duck-pond` · Slot: Opening · Comedy, about 60 minutes · Map version 3 · Status: Ready · Built on map guide v1, no fight tables; v3 rebuild due
+Map file: `pirates-of-the-duck-pond` · Slot: Opening · Comedy, about 70 minutes · Map version 4 · Status: Ready · Built on the current map guide (December 2026), level 1, sized by the fight simulator with traps
 
 ## Synopsis
 
@@ -12,71 +12,180 @@ Tiny pirates have taken the duck pond, and the prize duck with it.
 
 ## Opponent
 
-Captain Nibblesworth and his teacup pirates, on a toy galleon called the Saucy Spoon. Stage 0: the captain and two pirate gangs (each gang is one token). They fire peas from a little cannon (1 damage, and very rude).
+Captain Nibblesworth and his teacup pirates, on a toy galleon called the Saucy Spoon. They think everyone in the village works for Miller Grout, who dammed the millstream that was their home, and they fight anyone who comes near the pond. The real villain is Grout, upstream at his mill, selling the village its own water by the bucket.
+
+**Tone.** This is a Young family comedy. Nobody gets hurt badly on this map. A beaten pirate gang is fished out of the pond, dripping and sulking. A beaten mill hand sits down in a heap of flour. Describe fights as slapstick: peas pinging off helmets, tiny cutlasses on shins, ducks joining in.
 
 ## Opponent numbers
 
-Use the row for the heroes' level, and the number for your difficulty (Easy / Normal / Hard). Never make up an opponent's numbers. To hit means its attack bonus: it needs the hero's armour class minus that bonus (never less than 2). Saves is its bonus on every saving throw. Damage is per attack, with the dice rolled honestly.
+This map is played at level 1 only. These are each opponent's plain numbers. In a fight, the numbers in the fight's table or rating row replace them. Never make up an opponent's numbers. To hit means its attack bonus: it needs the hero's armour class minus that bonus (never less than 2). Saves is its bonus on every saving throw. Damage is per attack, with the dice rolled honestly.
 
-### Pirate gang (each gang is one token)
+### Pirate gang (each gang of teacup pirates is one token, in F1)
 
-Attack: tiny cutlasses. Move 5 squares. Swims as well as it walks.
+Attack: a swarm of tiny cutlasses, melee. Move 6 squares. Swims as well as it walks.
 
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 5 / 10 / 15 | +2 / +3 / +4 | 1d6 / 1d6 / 1d6+1 | one attack | +0 / +1 / +2 |
-| 2 | 12 | 8 / 16 / 24 | +2 / +3 / +4 | 1d6+1 / 1d6+1 / 1d6+2 | one attack | +0 / +1 / +2 |
-| 3 | 13 | 11 / 22 / 33 | +3 / +4 / +5 | 1d6+2 / 1d6+2 / 1d6+3 | one attack | +1 / +2 / +3 |
-| 4 | 13 | 14 / 28 / 42 | +3 / +4 / +5 | 1d6+3 / 1d6+3 / 1d6+4 | one attack | +1 / +2 / +3 |
-| 5 | 14 | 17 / 34 / 51 | +4 / +5 / +6 | 1d6+4 / 1d6+4 / 1d6+5 | one attack | +2 / +3 / +4 |
-| 6 | 14 | 20 / 40 / 60 | +4 / +5 / +6 | 1d6+5 / 1d6+5 / 1d6+6 | one attack | +2 / +3 / +4 |
-
-### Captain Nibblesworth
-
-Attack: teaspoon sabre. Move 5 squares. Leader: two attacks a turn from level 4. Swims. Once a fight, a hero he hits is knocked prone.
+**Nature:** Brave, loyal to the captain, and sure the heroes are Grout's men. A gang fights until it is beaten, and fights on when the captain falls. It attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
-| 1 | 13 | 6 / 12 / 18 | +3 / +4 / +5 | 1d6+2 / 1d6+2 / 1d6+3 | one attack | +1 / +2 / +3 |
-| 2 | 13 | 10 / 19 / 28 | +3 / +4 / +5 | 1d6+3 / 1d6+3 / 1d6+4 | one attack | +1 / +2 / +3 |
-| 3 | 14 | 13 / 26 / 39 | +4 / +5 / +6 | 1d6+4 / 1d6+4 / 1d6+5 | one attack | +2 / +3 / +4 |
-| 4 | 14 | 17 / 34 / 51 | +4 / +5 / +6 | 1d6+5 / 1d6+5 / 1d6+6 | two attacks | +2 / +3 / +4 |
-| 5 | 15 | 21 / 41 / 61 | +5 / +6 / +7 | 1d6+6 / 1d6+6 / 1d6+7 | two attacks | +3 / +4 / +5 |
-| 6 | 15 | 24 / 48 / 72 | +5 / +6 / +7 | 1d6+7 / 1d6+7 / 1d6+8 | two attacks | +3 / +4 / +5 |
+| 1 | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
 
-### Miller Grout
+### Pea gunners (each gang of gunners is one token, in F1)
 
-Attack: cudgel. Move 6 squares. Gives up when his dog is beaten.
+Attack: pea-shooters and a tiny swivel gun, **Ranged**, range 8. Move 6 squares. Swims. The same numbers as a pirate gang. In a fight's row the gunners are counted among the pirate gangs: the fight's Placing tokens line says which gangs are gunners.
 
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 11 | 6 / 11 / 16 | +2 / +3 / +4 | 1d6+1 / 1d6+1 / 1d6+2 | one attack | +0 / +1 / +2 |
-| 2 | 11 | 9 / 18 / 27 | +2 / +3 / +4 | 1d6+2 / 1d6+2 / 1d6+3 | one attack | +0 / +1 / +2 |
-| 3 | 12 | 12 / 24 / 36 | +3 / +4 / +5 | 1d6+3 / 1d6+3 / 1d6+4 | one attack | +1 / +2 / +3 |
-| 4 | 12 | 16 / 31 / 46 | +3 / +4 / +5 | 1d6+4 / 1d6+4 / 1d6+5 | one attack | +1 / +2 / +3 |
-| 5 | 13 | 19 / 37 / 55 | +4 / +5 / +6 | 1d6+5 / 1d6+5 / 1d6+6 | one attack | +2 / +3 / +4 |
-| 6 | 13 | 22 / 44 / 66 | +4 / +5 / +6 | 1d6+6 / 1d6+6 / 1d6+7 | one attack | +2 / +3 / +4 |
+**Ranged foes.** A foe the map marks Ranged shoots the nearest hero it can see, up to its range. If a hero is next to it at the start of its turn, it first steps back out of reach (that hero gets a free swing as it goes), then shoots. If it cannot step away, it shoots at disadvantage.
 
-### Grout's dog
+**Nature:** as a pirate gang. It fights until it is beaten. It shoots the nearest hero it can see every turn.
 
-Attack: bite. Move 8 squares. Hates caltrops: it won't cross them.
+### Captain Nibblesworth (one token, in F1)
+
+Attack: a teaspoon sabre, melee, two blows a turn. Move 6 squares. Swims. Leader: a pirate the size of a teapot, with a thimble for a hat.
+
+**Nature:** Proud and furious. He never flees and never gives up in a fight: he fights until he is beaten. He attacks the nearest hero every turn. Beaten, he sits on a lily pad and tells the whole story (Twist), and gives Duchess back on his honour.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
-| 1 | 12 | 4 / 8 / 12 | +2 / +3 / +4 | 1d6+1 / 1d6+1 / 1d6+2 | one attack | +0 / +1 / +2 |
-| 2 | 12 | 7 / 13 / 19 | +2 / +3 / +4 | 1d6+2 / 1d6+2 / 1d6+3 | one attack | +0 / +1 / +2 |
-| 3 | 13 | 9 / 18 / 27 | +3 / +4 / +5 | 1d6+3 / 1d6+3 / 1d6+4 | one attack | +1 / +2 / +3 |
-| 4 | 13 | 11 / 22 / 33 | +3 / +4 / +5 | 1d6+4 / 1d6+4 / 1d6+5 | one attack | +1 / +2 / +3 |
-| 5 | 14 | 14 / 27 / 40 | +4 / +5 / +6 | 1d6+5 / 1d6+5 / 1d6+6 | one attack | +2 / +3 / +4 |
-| 6 | 14 | 16 / 32 / 48 | +4 / +5 / +6 | 1d6+6 / 1d6+6 / 1d6+7 | one attack | +2 / +3 / +4 |
+| 1 | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
 
-The pea cannon on the Saucy Spoon always does exactly 1 damage, at every level and difficulty.
+### Mill hand (each is one token, in F2)
 
-Anyone else who fights (a bystander, a guard dog nobody mentioned): use the closest opponent above, at the same row.
+Attack: a flour shovel, melee. Move 6 squares.
+
+**Nature:** Paid by the bucket, not loyal. He fights until he is beaten, and fights on when Grout falls. Beaten, he says the sluice lever is stiff "but it'll shift for a strong arm". He attacks the nearest hero every turn.
+
+| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+|---|---|---|---|---|---|---|
+| 1 | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
+
+### Miller Grout (one token, in F2)
+
+Attack: a cudgel, swung hard, melee, two blows a turn. Move 6 squares. Leader: a big, greedy man with a ledger in his apron pocket.
+
+**Nature:** Greedy, and cornered. He never flees and never gives up: he fights until he is beaten. He attacks the nearest hero every turn. Beaten and tied up, he grumbles that water was free anyway, so he might as well charge for it.
+
+| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+|---|---|---|---|---|---|---|
+| 1 | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
+
+### Mangle, the mill dog (boss token B1, in F3)
+
+Attack: bite and shake, melee, two attacks a turn. Move 6 squares. Beast: a huge, shaggy dog who guards the grain store, and hates caltrops: he won't cross them.
+
+**Nature:** Hungry, not cruel. Badly hurt (a quarter of his hit points or less), or given a sausage, he flees on his turn, under the mill. Woken, he attacks the nearest hero every turn.
+
+| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+|---|---|---|---|---|---|---|
+| 1 | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
+
+### Duchess
+
+The prize duck: very large, very white and very cross. She never fights, and nobody attacks her. Freed, she follows whoever untied her, honking.
+
+Anyone else who fights (a fete-goer, a duck nobody mentioned): use the pirate gang's numbers.
+
+## Combat difficulty
+
+**Plain foes, sized by the fight simulator (22 December 2026, for the DM 10.40 rules: Sleep, high ground, ranged foes and traps).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A pirate gang or a mill hand is the base; a leader (the captain, Grout) has twice its hit points and two attacks; Mangle is a beast, with three times a follower's hit points and two attacks. Half of the captain's gangs are pea gunners. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Mangle, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+
+| Setting | Rank |
+|---|---|
+| Easy | 1 of 6, Gentle (rating 600) |
+| Normal | 3 of 6, Steady (rating 1000) |
+| Hard | 5 of 6, Hard (rating 1450) |
+
+This build has not been play-tested.
+
+## Fights
+
+Use the row for the number of heroes and the column for your difficulty: that is exactly who fights, with exactly those numbers. With a party rating in the save, use the Party rating section instead. Never add or remove anyone.
+
+### F1. Captain Nibblesworth comes ashore (on every route)
+
+**Where and when:** A2, on the pond bank (Otter). The moment the party comes down to the pond, the Saucy Spoon fires a pea across their bows and the captain leads his crew ashore along the jetty and through the shallows, shouting "Grout's men! At 'em!". Talking does not stop them: they will only listen once they are beaten.
+
+**Placing tokens:** Captain Nibblesworth on Otter C3, at the end of the jetty, then his gangs on Otter B3, Otter C4, Otter D3, Otter C5, Otter A3, Otter E3, in that order. **The second, fourth and sixth placed (Otter C4, Otter C5, Otter E3) are pea gunners**, on the jetty and in the shallows; the rest have cutlasses. With fewer gangs, place only the first ones listed. Heroes, coming down from the green: Player 1 on Otter A1, Player 2 on Otter B1, Player 3 on Otter C1, Player 4 on Otter D1.
+
+**Special rules for this fight:**
+
+- **The shallows** (Otter A3, B3, D3, E3) are difficult to cross for heroes; the pirates swim through them as easily as walking.
+- **The pond** (Otter rows 4 and 5, apart from the jetty at C4 and C5) is deep water. A hero who goes in has to swim (DM file 6d).
+- **The long grass** (Otter C1, D1) gives partial cover. **The willow** (Otter E1) can be climbed: a hero on top is Raised.
+- **The Saucy Spoon** stays moored out on the pond (Fox D3) and takes no part. Its pea cannon is story only.
+
+**After the fight.** The captain, beaten, tells the story (Twist) and frees Duchess. His purse holds 6 gold, and the ship's stores give up card 24, Smoke pellet ("for cannon practice"). He will sail home the moment the stream runs again.
+
+| Heroes | Easy | Normal | Hard |
+|---|---|---|---|
+| 3 | Captain Nibblesworth: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 pirate gang: 8 hit points, armour class 12, +4 to hit, 2d4 | Captain Nibblesworth: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 pirate gangs: 8 hit points, armour class 12, +4 to hit, 2d4 | Captain Nibblesworth: 18 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 pirate gangs: 8 hit points, armour class 12, +4 to hit, 1d6+1 |
+| 4 | Captain Nibblesworth: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 pirate gang: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Captain Nibblesworth: 18 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 pirate gangs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Captain Nibblesworth: 25 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 pirate gangs: 8 hit points, armour class 12, +4 to hit, 2d4 |
+
+### F2. Miller Grout at the sluice (on every route)
+
+**Where and when:** A4, in the mill workshop (Heron), when the party comes to open the sluice. Grout stands at the sluice lever (Heron E3) with his mill hands, and will not let anyone touch it. Talking does not move him: he has a ledger full of money to protect.
+
+**Placing tokens:** Miller Grout on Heron E3, beside the lever, then his mill hands on Heron D2, Heron D4, Heron E2, Heron E4, Heron D5, Heron C4, in that order. All hand to hand. Heroes, coming in from the grain store: Player 1 on Heron A2, Player 2 on Heron A3, Player 3 on Heron A4, Player 4 on Heron B2.
+
+**Special rules for this fight:**
+
+- **The workbenches** (Heron B1, C1, B3) can be climbed: a hero standing on one is Raised.
+- **The loft steps** (Heron D5, E5) are Raised.
+- **The mill hearth** (Heron A1) blocks the way.
+- **The sluice lever** can be pulled by any hero next to it, as an action, once Grout is beaten: a strength check, difficulty 10, or automatic for two heroes pulling together.
+- **When Grout falls** the fight goes on: his mill hands keep fighting until they are beaten. The fight ends when no foe is left standing.
+
+| Heroes | Easy | Normal | Hard |
+|---|---|---|---|
+| 3 | Miller Grout: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 mill hand: 8 hit points, armour class 12, +4 to hit, 2d4 | Miller Grout: 18 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 mill hands: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Miller Grout: 18 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 mill hands: 8 hit points, armour class 12, +4 to hit, 1d6+1 |
+| 4 | Miller Grout: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 mill hand: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Miller Grout: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 mill hands: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Miller Grout: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 mill hands: 8 hit points, armour class 12, +4 to hit, 2d4 |
+
+### F3. Mangle, the mill dog (optional)
+
+**Where and when:** A4, in the grain store (Hawk). Mangle sleeps across the hatch down to the culvert (Hawk C5), in front of it on Hawk C4. He wakes if a hero comes within 2 squares of the hatch, attacks him, or makes a loud noise in the store. **This fight is optional.** The party never has to open the hatch: the mill's main door goes straight through to the workshop. There are also two ways past him without a fight, and Lantern offers them as choices once the party sees him:
+
+- **Give him a sausage.** The fete's sausage stall, a hero's rations, any meat. Put down where he can smell it, he wakes gently, takes it under the mill and does not come back.
+- **Calm him.** A hero who knows animals can soothe him with an Animal Handling check, difficulty 10, as an action. On a fail he wakes cross, and the fight begins. Caltrops scattered between him and the party keep him off as long as they lie there.
+
+**Placing tokens:** Mangle (boss token B1) on Hawk C4. Heroes, coming in from the yard door: Player 1 on Hawk B1, Player 2 on Hawk C1, Player 3 on Hawk D1, Player 4 on Hawk C2.
+
+**Special rules for this fight:**
+
+- **The rag rug** (Hawk C3) is ordinary floor.
+- **If he flees,** the fight is over, and nobody chases him.
+
+| Heroes | Easy | Normal | Hard |
+|---|---|---|---|
+| 3 | Mangle: 25 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Mangle: 34 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Mangle: 42 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn |
+| 4 | Mangle: 27 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Mangle: 37 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Mangle: 48 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn |
+
+## Party rating (3 or 4 heroes)
+
+When the save has a **party rating** and there are 3 or 4 heroes, build every fight from the party rating instead of the Easy, Normal and Hard columns (DM file section 9c). The rating played is the party rating.
+
+**Expected loot** (for the end-of-map scorecard, DM file section 9c): 20 gold for each hero, plus 56 for what a typical party finds: two thirds of the 40 gold placed (27) and a third of the 88 shop price of the one-use cards (29). That is 136 for 4 heroes and 116 for 3. Kit finds are not counted.
+
+1. **Fetch the rating tables** for the number of heroes, once, when the mission starts, at exactly the address below. Each row is a complete fight, numbers already worked out, and the rows climb in small steps, so any rating lands almost exactly.
+
+   - Level 1, 3 heroes: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/pirates-of-the-duck-pond-rating-1-3.md>
+   - Level 1, 4 heroes: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/pirates-of-the-duck-pond-rating-1-4.md>
+
+2. In the fight's table, take the row with the **highest rating at or below the rating played**. If the rating played is below the first row, use the first row as it is.
+3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand, which gangs are pea gunners) comes from the opponent's entry and the fight's own notes.
+4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
+
+Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1030: Miller Grout: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 mill hands: 8 hit points, armour class 12, +4 to hit, 1d6+1. Extra hit points = (1080 - 1030) / 25.5 = 2, added to Miller Grout.
 
 ## Clock
 
-The duck race starts at four. The game opens at one, three hours. If the pirates still have Duchess at four, they sail her down the millstream to the sea. Rough times: the green to the pond, a minute; the pond to Grout's mill, a quarter of an hour upstream.
+The duck race starts at four, down the millstream. The game opens at one o'clock.
+
+- **Easy:** no time limit. The race waits for its prize duck and its stream.
+- **Normal:** the race starts at four: three hours.
+- **Hard:** the vicar has moved the race to three: two hours.
+
+To win, Duchess must be back with Mrs Waddle and the stream running again before the race. If the pirates still have Duchess when the race should start, they sail her down the millstream to the sea.
+
+Times: a fight, ten minutes. Searching an area, ten minutes; searching a red herring, five minutes. A proper conversation, fifteen minutes. The green to the pond, five minutes. The green or the pond up the path to the mill, a quarter of an hour. The drain from the pond to the culvert, ten minutes; the dry culvert up to the hatch under the mill, ten minutes. Played straight, the party opens the sluice at about half past two.
 
 ## Start (for the setup sheet)
 
@@ -91,34 +200,41 @@ The duck race starts at four. The game opens at one, three hours. If the pirates
 
 **Lay:** Stag in the middle. Wolf to the right of Stag, with the front of the Fox and Fiddle inn along its top.
 
-Bunting, a cake stall, a brass band, and a ransom note pinned to the duck-race sign.
+Bunting, a cake stall, a sausage stall, a brass band, and a ransom note pinned to the duck-race sign.
+
+**Traps:** 1, a pirate tripwire of fishing line across the path down to the pond (Stag C5), strung with tin cups, that brings a bucket of pond water down on whoever trips it.
 
 **Ways on:**
 
-- Down to the pond (open edges south).
+- Down to the pond (Stag's south edge).
 - The inn door (Wolf C1): the landlord knows the miller dammed the stream last month.
 - The path upstream to Grout's mill.
 
 **To find** (offer these as search options, mixed with red herrings of your own):
 
 - The ransom note: "ONE HUNDRED GOLD OR THE DUCK SAILS. Signed, Capt. N." Written in very small letters.
-- The cake stall: a fruit cake heavy enough to sink a toy ship.
 - The tombola: card 22, Flask of oil, as a prize for 1 gold.
+- The bandstand: 6 gold dropped through the boards.
+- The sausage stall: a string of sausages for 1 gold. Mangle loves them.
+- The cake stall: a fruit cake heavy enough to sink a toy ship.
 
 ### A2. The duck pond (Otter, Fox; Ground)
 
 **Lay:** Otter below Stag, as the pond bank with the jetty. Fox to the right of Otter, as the reed bed and the stream.
 
-The Saucy Spoon is moored mid-stream (a Special token on Fox D3), cannons out. Duchess, a very large and very cross white duck, is tied to its mast.
+The Saucy Spoon is moored mid-pond (a Special token on Fox D3), cannons out. Duchess is tied to its mast. **F1 happens here.**
+
+**Traps:** 1, a pea-cannon booby trap hidden in the reeds (Fox B2), tied to a tripwire.
 
 **Ways on:**
 
 - Back up to the green.
 - A drain grate in the bank (Shaft 1 down on Otter E2): the pirates' way to their hideout, a tight squeeze.
+- The path along the stream up to the mill.
 
 **To find** (offer these as search options, mixed with red herrings of your own):
 
-- The jetty: a rowing boat with one oar.
+- The jetty's rowing boat: card 28, Potion of water breathing, in a tin under the seat.
 - Pirate washing on a reed: tiny shirts, and a map of the millstream marked "HOME".
 - The ducks: they hate the pirates and will charge if someone leads them.
 
@@ -128,34 +244,41 @@ The Saucy Spoon is moored mid-stream (a Special token on Fox D3), cannons out. D
 
 The pirates' hideout in the old culvert: hammocks made of handkerchiefs, and their treasure chest. The water here is a trickle, since the stream was dammed.
 
+**Traps:** 1, a handkerchief hammock rigged to drop a bucket of frogs on intruders (Bat C2).
+
 **Ways on:**
 
 - Up the drain to the pond bank (Shaft 1 up on Toad A2).
-- Upstream along the dry culvert (Toad's north doorway) to under Grout's mill, ten minutes.
+- Upstream along the dry culvert (Toad's north doorway) to the hatch under Grout's grain store, ten minutes.
 
 **To find** (offer these as search options, mixed with red herrings of your own):
 
-- The pirates' treasure chest (Bat D5): 9 gold in buttons and bottle tops, and 3 gold in real coins. Taking it makes Nibblesworth furious.
+- The pirates' treasure chest (Bat D5): buttons, bottle tops and 8 gold in real coins. Taking it makes the captain furious; giving it back makes him a friend for life.
+- In the treasure chest, under the buttons: a tiny brass compass (the map's own kit find, Loot).
+- The pirates' sick bay: card 14, Healing potion, and card 18, Antitoxin, in thimble-sized bottles (they work at full size).
 - The captain's log: the miller dammed their stream home, and they took the pond to get even.
 - A tiny cannon: harmless, and a perfect present.
-- In the pirates' treasure chest, under the buttons: a tiny brass compass, unknown until identified.
 
 ### A4. Grout's mill (Heron, Hawk; Ground)
 
 **Lay:** Laid on its own, upstream: Heron as the mill workshop, with Hawk to its left as the grain store.
 
-Miller Grout dammed the stream to sell the water by the bucket. The sluice gate lever is at Heron E3 (a Special token). Grout and his dog guard it.
+Miller Grout dammed the stream to sell the water by the bucket. The sluice gate lever is at Heron E3 (a Special token). The mill's main door opens into the workshop; the yard door opens into the grain store, where Mangle sleeps on the hatch. **F2 happens in the workshop. F3 can happen in the grain store.**
+
+**Traps:** 1, a rusty man-trap for thieves under a sack by the sluice lever (Heron E2), set by Grout.
 
 **Ways on:**
 
-- Back down the path to the green.
-- Down to the culvert, through a hatch in the grain store.
+- Back down the path to the green or the pond.
+- Down to the culvert, through the hatch in the grain store (Hawk C5).
 
 **To find** (offer these as search options, mixed with red herrings of your own):
 
 - The sluice lever (Heron E3): opening it sends the stream rushing back, and the Saucy Spoon sails for home.
-- Grout's ledger: what he's charged the village for water, 40 gold. Proof for the mayor.
-- The grain store: card 21, Caltrops (the dog hates them).
+- Grout's cash box, on the workbench: 12 gold, and his ledger: 40 gold charged for water. Proof for the mayor.
+- The lamp shelf: card 19, Alchemist's fire.
+- The flour bins: card 23, Flash powder.
+- The grain store: card 21, Caltrops (Mangle hates them), card 25, Potion of climbing, and Grout's secret savings in a sock, 8 gold.
 
 ## Links between levels
 
@@ -163,17 +286,31 @@ Miller Grout dammed the stream to sell the water by the bucket. The sluice gate 
 
 ## Twist
 
-The pirates aren't really villains. Miller Grout dammed the millstream, their home, and they took the pond to get even. Open the sluice and they'll happily give Duchess back and sail home.
+The pirates aren't really villains. Miller Grout dammed the millstream, their home, and they took the pond to get even. Beaten, the captain gives Duchess back; open the sluice and the pirates happily sail home, and the race can run.
+
+## The shard (only when this is the party's second mission, step 1.2)
+
+When this map is played first (step 1.1) there is no shard here: skip this section.
+
+When it is played second, the first shard of the lantern is on this map, and the party must have it by the end. It fell into the millstream in the autumn and the pirates found it, and set it on the Saucy Spoon as a figurehead light. There is one shard. Put it in the first of these places the party reaches, and never say it could have been somewhere else:
+
+1. **A discovery, in the pirates' treasure chest (A3).** Under the buttons and the compass: a sliver of crystal, glowing softly, wrapped in a tiny flag.
+2. **After F1, from the captain.** If the party has not found it when F1 ends, the captain unscrews it from the Saucy Spoon's prow and gives it over with Duchess: "Our lantern. You've earned it."
+3. **If it is still not found,** Mrs Waddle finds it tangled in Duchess's ribbon in the closing scene.
+
+The moment a hero picks it up, read **the shard script** from the campaign page (`campaign.md`, section The first shard), word for word. In the closing scene, after the reward, read **the level-up notice** from the same section. The party carries the shard with them, wrapped in a cloth, and the save counts it: "Shards home: 1". On this map [place] is the village green: "As you leave the village green, ...".
 
 ## Exits and rewards
 
 | Exit | What happens | Reward |
 |---|---|---|
-| Win | Duchess is back before four, the pirates sail home (or are beaten fairly), and the race goes ahead. | 20 gold each |
-| Partial | Duchess is back but late, or the pond floods the fete, or Grout gets away with it. | 10 gold each |
-| Lose | Four o'clock, and the Saucy Spoon sails off with Duchess. She'll turn up again one day, very cross. | Nothing |
+| Win | Duchess is back with Mrs Waddle and the stream runs again before the race. The pirates sail home, and the race goes ahead. | 20 gold each |
+| Partial | Duchess is back but late, or the stream is still dammed at race time (the race is run on the pond instead, and Grout gets away with it). | 10 gold each |
+| Lose | The race time comes and the Saucy Spoon sails off with Duchess, or the party is beaten in a fight. She'll turn up again one day, very cross. | Nothing |
 
-Found gold on this map comes only from the To find lists above. Any card a hero takes is a printed card by number; give the usual instructions (section 8c of the DM file).
+Example win speech: "Congratulations! You've won back the prize duck, beaten a greedy miller and sent the smallest pirates in the world home on their own stream. The duck race is off, and Duchess is in the lead. That's a win."
+
+Found gold on this map comes only from the To find lists. Any card a hero takes is a printed card by number; give the usual instructions (section 8c of the DM file).
 
 ## Loot
 
@@ -181,21 +318,31 @@ Everything worth carrying on this map, by area. Values are what a hero gets for 
 
 | Area | Find | Value |
 |---|---|---|
-| A1 | Card 22, Flask of oil | 1 |
-| A3 | 9 gold | - |
-| A3 | 3 gold | - |
+| A1 | 6 gold | - |
+| A1 | Card 22, Flask of oil (tombola, 1 gold) | 1 |
+| A2 | 6 gold, the captain's purse (after F1) | - |
+| A2 | Card 24, Smoke pellet (after F1) | 2 |
+| A2 | Card 28, Potion of water breathing | 3 |
+| A3 | 8 gold | - |
+| A3 | Card 14, Healing potion | 5 |
+| A3 | Card 18, Antitoxin | 3 |
+| A3 | The map's own kit find (one of the mission's 2): Captain's compass (blank card) | 13 |
+| A4 | 12 gold | - |
+| A4 | 8 gold | - |
+| A4 | Card 19, Alchemist's fire | 3 |
+| A4 | Card 23, Flash powder | 3 |
 | A4 | Card 21, Caltrops | 1 |
-| A3 | Rarest find: Captain's compass (blank card) | 13 |
+| A4 | Card 25, Potion of climbing | 3 |
 
-**Rarest find: Captain's compass.** In the pirates' treasure chest, under the buttons: a tiny brass compass, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Captain's compass.** Carried, magic. You never get lost. Once a mission, ask which way to the thing you seek, and get a true answer. **Value 13.** An unknown item can't be used until it's identified.
+**Rarest find: Captain's compass.** In the pirates' treasure chest, under the buttons: a tiny brass compass, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown brass compass"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Captain's compass.** Carried, magic. You never get lost. Once a mission, ask which way to the thing you seek, and get a true answer. **Value 13.** An unknown item can't be used until it's identified.
 
 ## Mission information (for sale before the mission)
 
 Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
 
-1. **The opponent.** Captain Nibblesworth and his teacup-sized pirates, plus a grumpy miller and his dog.
+1. **The opponent.** Captain Nibblesworth and his teacup-sized pirates, some with pea-shooters, plus a grumpy miller and his mill hands. Expect two fights.
 2. **The challenge.** Most of it happens on and around water: boats, a millstream and a pond full of very angry ducks.
-3. **A hint.** Ask why the pirates came. They aren't villains, and the answer is upstream.
+3. **A hint.** Ask why the pirates came. They aren't villains, and the answer is upstream. And take a sausage for the dog.
 4. **The rarest find.** The pirate captain steers by a tiny brass compass that has never once got him lost.
 
 ## The longer nights
@@ -206,7 +353,7 @@ The landlord says the fete used to run till nine, "but it's dark by six now, and
 
 Tiles used: Stag (tile 3), Wolf (tile 10), Otter (tile 11), Fox (tile 1), Toad (tile 9), Bat (tile 8), Heron (tile 5), Hawk (tile 6). 8 faces, each from a different tile.
 
-Checked against the printed tiles: every join has a way through, no tile is used on both sides, and every token and link sits on a square it is allowed on.
+Tokens needed: M5 for Mrs Waddle, a Special token for the Saucy Spoon and one for the sluice lever, boss token B1 for Mangle, then up to 5 foe tokens.
 
 ## App
 
@@ -216,7 +363,7 @@ For the Lantern Table app's screens, which read it through the game server. Lant
 - **Type:** Opening
 - **Audience:** Young family
 - **Style:** Comedy
-- **Length:** about 60 minutes
+- **Length:** about 70 minutes
 - **In a few words:** rescue the prize duck from teacup pirates
 - **Description:** A crew of pirates no bigger than teacups has seized the village pond, and they're holding the prize duck to ransom on the day of the duck race. Get the duck back before four o'clock, and find out why the pirates came.
 - **Reward:** 20 gold each, and free cake at the fete
