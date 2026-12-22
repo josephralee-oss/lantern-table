@@ -1,6 +1,6 @@
 # The Mole King's Mine
 
-Map file: `mole-kings-mine` · Slot: Get (steps 2.1, 2.3, 2.4b and 2.6) · Level 2 (levels 3 and 4 to follow) · Audience: Young family · Bargaining and comedy, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7, fights sized by the fight simulator
+Map file: `mole-kings-mine` · Slot: Get (steps 2.1, 2.3, 2.4b and 2.6) · Level 2 (levels 3 and 4 to follow) · Audience: Young family · Bargaining and comedy, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7, fights sized by the fight simulator · Traps added 22 December 2026: fights to be re-sized with traps
 
 ## Synopsis
 
@@ -153,7 +153,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 **Where and when:** A3, on Toad. Old Slurp sleeps in the deep water (Toad row 3), and the King's crown lies on the bottom under the plank. The fight starts only if a hero attacks him, dives for the crown without sneaking, or fails the sneak (see The crown, in A3). A party that crosses the plank and leaves the water alone never meets Old Slurp.
 
-**Placing tokens:** Old Slurp on Toad D3 (boss token B1, one square), in the deep water. The hero who woke him is where they were.
+**Placing tokens:** Old Slurp (boss token B1), in the deep water, covering Toad D3, E3, D4 and E4. The hero who woke him is where they were.
 
 **Starting distance:** the hero who woke him is 1 or 2 squares from him. This is the one fight on this map that can start at arm's length, because the party chose to wake him.
 
@@ -213,6 +213,8 @@ Times: a fight, ten minutes. Searching an area, ten minutes. A proper conversati
 
 A hole in the hillside with a painted sign: "MOLE KING'S MINE. NO SURFACE FOLK. THIS MEANS YOU." A cart of rubble stands by the entrance (the Crate), and a small mole in a miner's helmet is sitting on the lookout, very worried.
 
+**Traps:** 1, a loose prop timber at the mine mouth (Bear C3) that brings down a shower of grit.
+
 **Ways on:**
 
 - Down the ladder (Ladder 1 down on Bear C5) into the mine.
@@ -229,6 +231,8 @@ A hole in the hillside with a painted sign: "MOLE KING'S MINE. NO SURFACE FOLK. 
 **Lay:** Newt on its own, with the Cellar level card. The ladder comes down at Newt C1 (Ladder 1 up).
 
 A cave of picks and lanterns, with a deep pit in the middle where the miners dug too far. Rubble lies everywhere. The walls sparkle with ore, and the beetles are munching it. **F1 happens here.**
+
+**Traps:** 2, a runaway ore cart on a slope of rail (Newt B4), and a rotten plank at the pit's edge (Newt B2).
 
 **Ways on:**
 
@@ -258,6 +262,8 @@ A long tunnel with an underground stream across the middle (Toad row 3), deep an
 
 A potion of water breathing or a hero who can swim well (Athletics +4 or better) gets advantage on the sneak.
 
+**Traps:** 1, a slimy stepping stone beside the plank (Toad B2).
+
 **Ways on:**
 
 - South, through the doorway at Toad C5, into the King's hall (A4).
@@ -278,6 +284,8 @@ A long hall hung with tapestries of famous tunnels. At the south end, on a thron
 
 - **People:** M2, King Grubb, on his throne at Eel C3. The miners are scenery.
 - **Furnishings:** Barrel on Eel C3, the throne; Table on Eel E2, the King's snack table.
+
+**Traps:** 2, a digger's tripwire across the hall doorway (Eel C1), and a cracked lump of roof ready to fall (Eel D4).
 
 **Ways on:**
 
