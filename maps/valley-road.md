@@ -90,7 +90,6 @@ Anyone else who fights (a stray dog nobody mentioned): use the dusk moth's numbe
 
 This build has not been play-tested. This map is only ever played at level 2 (step 1.3).
 
-
 ## Fights
 
 Use the row for the number of heroes and the column for your difficulty: that is exactly who fights, with exactly those numbers. With a party rating in the save, use the Party rating section instead. Never add or remove anyone.
@@ -329,11 +328,11 @@ The third day, early afternoon. A narrow lane between tall hedges, with a stile 
 
 The end of the road. A cobbled street between the first houses, with iron lamp-posts down both sides. There is no fight here and nothing to find.
 
+**Traps:** 1, a loose cobble over an old cellar (Ram B2).
+
 - **People:** M3, Tallow the lamplighter, on Ram C3, with his long pole.
 
 After the rewards, read **The guide** and then **Arriving at the Lantern Tavern, part 1** from the campaign page, word for word, as the last scene (campaign page, Act 1 camp page). That is the end of Act 1.
-**Traps:** 1, a loose cobble over an old cellar (Ram C3).
-
 
 ## Links between levels
 
