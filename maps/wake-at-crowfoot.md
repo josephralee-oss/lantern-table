@@ -144,8 +144,8 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | the swarm: 25 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | the swarm: 34 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | the swarm: 41 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn |
-| 4 | the swarm: 29 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | the swarm: 38 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | the swarm: 49 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn |
+| 3 | the swarm: 24 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | the swarm: 32 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | the swarm: 40 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn |
+| 4 | the swarm: 30 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | the swarm: 41 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | the swarm: 51 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn |
 
 ## Party rating (3 or 4 heroes)
 
