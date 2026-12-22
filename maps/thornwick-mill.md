@@ -62,11 +62,21 @@ Attack: short sword, melee, two cuts a turn. Move 6 squares (he limps, but he is
 
 Never fights. If a fight starts in front of him he steps back behind his constables. Cornered, he offers each hero a fat purse (15 gold) to forget the whole thing. Taking it is a loss.
 
+### Malice, the magistrate's hound (boss token B1, in F3)
+
+Attack: bite and worry, melee, two attacks a turn. Move 8 squares. Beast: a boarhound as big as a pony, who sleeps under Sir Aldous's desk in the study.
+
+**Nature:** Trained to guard, not to kill. Given meat, he takes it under the desk and stays there. Woken and fighting, he fights until he is beaten, and attacks the nearest hero every turn. Beaten, he lies down and whines.
+
+| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+|---|---|---|---|---|---|---|
+| 1 | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
+
 Anyone else who fights (a bystander, a guard dog nobody mentioned): use the hired rough's numbers.
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A rough or constable is the base; a leader (the big rough, Crake) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. Both fights are on every route: there is no optional fight. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover, on 18 December for the DM 10.40 rules: Sleep, high ground, and on 22 December for traps and the optional fight).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A rough or constable is the base; a leader (the big rough, Crake) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Malice, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|
@@ -94,8 +104,8 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | the big rough: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 rough: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2 |
-| 4 | the big rough: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 roughs: 9 hit points, armour class 12, +4 to hit, 2d4 |
+| 3 | the big rough: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 rough: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 |
+| 4 | the big rough: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough: 23 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 |
 
 ### F2. Crake at the gallows (on every route)
 
@@ -124,8 +134,28 @@ Proof never makes the constables hang back or miss a turn, and it never ends the
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | Crake: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Crake: 22 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn; 4 constables: 10 hit points, armour class 12, +4 to hit, 2d4+1 |
-| 4 | Crake: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 constables: 9 hit points, armour class 12, +4 to hit, 2d4 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 constables: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Crake: 24 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn; 5 constables: 12 hit points, armour class 12, +4 to hit, 1d6+3 |
+| 3 | Crake: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 constables: 8 hit points, armour class 12, +4 to hit, 2d4 | Crake: 22 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 constables: 8 hit points, armour class 12, +4 to hit, 2d4 | Crake: 22 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 |
+| 4 | Crake: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 constables: 9 hit points, armour class 12, +4 to hit, 2d4 | Crake: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 constables: 9 hit points, armour class 12, +4 to hit, 2d4 | Crake: 25 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn; 5 constables: 11 hit points, armour class 12, +4 to hit, 1d6+3 |
+
+### F3. Malice, the magistrate's hound (optional)
+
+**Where and when:** A4, in the study at Fenn Hall (Owl), the first time a hero comes into the study without Sir Aldous. Malice lies across the floor in front of the desk (Owl B4 to C5) and wakes the moment anyone touches the desk, the portrait or him. **This fight is optional.** There are two ways past without a fight, and Lantern offers them as choices once the party sees it:
+
+- **Feed him.** Any meat: a pie from the green, a hero's rations, the ham on the sideboard in the hall. Put down where he can smell it, he takes it under the desk and stays there.
+- **Calm him.** A hero who knows animals can soothe him with an Animal Handling check, difficulty 10, as an action. On a fail he wakes, and the fight begins.
+
+**Placing tokens:** Malice (boss token B1) covering Owl B4, C4, B5 and C5. Heroes, coming in from the hall: Player 1 on Owl A2, Player 2 on Owl B2, Player 3 on Owl C2, Player 4 on Owl D2.
+
+**Special rules for this fight:**
+
+- **The bookshelves** (Owl A1, B1, D1, E1, A5, E5) block the way and the view. **The desk** (Owl D3) can be climbed to stand Raised.
+- **He never flees** once the fight has begun (a lone beast never does, DM file 4g): he fights until he is beaten.
+- **Sir Aldous** hears it, but stays in the great hall, pretending not to.
+
+| Heroes | Easy | Normal | Hard |
+|---|---|---|---|
+| 3 | Malice: 24 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Malice: 31 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Malice: 41 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn |
+| 4 | Malice: 27 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Malice: 36 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Malice: 46 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn |
 
 ## Party rating (3 or 4 heroes)
 
@@ -142,7 +172,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build both fig
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
 
-Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1060: Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points = (1080 - 1060) / 9.5 = 2, added to Crake.
+Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1060: Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points = (1080 - 1060) / 13.2 = 2, added to Crake.
 
 ## Clock
 
@@ -170,6 +200,8 @@ Times: a fight, ten minutes. Searching an area, ten minutes (a proper search of 
 
 Half the village has come to see a hanging: a gallows on the road, the tinker in irons, and the smell of smoke still in the air. Crake stands by the gallows with a watch in his hand. He is polite, and he wants the heroes gone.
 
+**Traps:** 1, a loose plank on the gallows steps (Lynx C1), half sawn through by someone who wanted the hanging to go wrong.
+
 **Ways on:**
 
 - Down the lane to the burned mill: a quarter of an hour.
@@ -188,6 +220,8 @@ Half the village has come to see a hanging: a gallows on the road, the tinker in
 
 Blackened beams and ash still warm underfoot (Rubble tokens on Heron A3 and D2). The half-burned wheel still stands in the race. Searching the ashes is hot, slow work. Fight F1 happens here.
 
+**Traps:** 1, a charred beam hanging by a thread over the ashes (Heron C3), that falls on whoever searches beneath it.
+
 **Ways on:**
 
 - A trapdoor under the ashes (Trapdoor 1 down on Heron B2), found by searching or by listening for Hob.
@@ -205,6 +239,8 @@ Blackened beams and ash still warm underfoot (Rubble tokens on Heron A3 and D2).
 
 A low grain cellar and the stone race where the millwheel turns. Hob Thornwick is hiding here (Mole B3): burned, frightened and half out of his wits.
 
+**Traps:** 1, a rotten rung on the trapdoor ladder (Mole C2).
+
 **Ways on:**
 
 - Up the trapdoor (Trapdoor 1 up on Mole C2).
@@ -220,6 +256,8 @@ A low grain cellar and the stone race where the millwheel turns. Hob Thornwick i
 **Lay:** Laid on its own, up the road: Swan as the great hall where the magistrate holds court, with Owl to its right as his study.
 
 Portraits and polished floors. Sir Aldous Fenn is courteous, busy and, as far as the village knows, above suspicion. Crake comes back here if he gets worried.
+
+**Traps:** 1, a spring blade in the lock of the study desk (Owl D3), set by a careful magistrate.
 
 **Ways on:**
 
@@ -307,7 +345,7 @@ Tilly says the fire burned strangely low and blue, "like even the flames were co
 
 Tiles used: Stag (tile 3), Lynx (tile 6), Heron (tile 5), Otter (tile 11), Fox (tile 1), Mole (tile 7), Toad (tile 9), Swan (tile 4), Owl (tile 2). 9 faces, each from a different tile.
 
-Most foes on the board at once: 6 (4 heroes). Tokens needed: M1 to M3 for the people, then up to 6 foe tokens.
+Most foes on the board at once: 6 (4 heroes). Tokens needed: M1 to M3 for the people, boss token B1 for Malice, then up to 6 foe tokens.
 
 Every square named for a token, a find or a fight has been checked against the printed tiles by the build script.
 

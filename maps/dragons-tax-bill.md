@@ -64,11 +64,21 @@ Not an opponent, and not meant to be fought. He is as long as a barn. Before any
 
 They never fight the heroes on this map. They are the clock. Their captain will read a receipt if one is put in her hand.
 
+### Grumblegut, the cave lizard (boss token B2, in F3)
+
+Attack: bite and tail, melee, two attacks a turn. Move 6 squares. Beast: a rock-eating lizard as big as a cart, Scorchmaw's lodger in the side cave, asleep on a nest of glittering stones.
+
+**Nature:** Sleepy and greedy, not cruel. Coaxed off its nest, it wanders off up the crack and stays away. Woken and fighting, it fights until it is beaten, and attacks the nearest hero every turn. Beaten, it curls up and sulks in the corner.
+
+| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+|---|---|---|---|---|---|---|
+| 1 | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
+
 Anyone else who fights (a bystander, a farm animal nobody mentioned): use the hired thug's numbers.
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A thug is the base; a leader (the big thug, Corvin) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. Both fights are on every route: there is no optional fight. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover, on 18 December for the DM 10.40 rules: Sleep, high ground, and on 22 December for traps and the optional fight).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A thug is the base; a leader (the big thug, Corvin) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Grumblegut, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|
@@ -97,8 +107,8 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | the big thug: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug: 18 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 |
-| 4 | the big thug: 14 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 |
+| 3 | the big thug: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 thug: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 |
+| 4 | the big thug: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 |
 
 ### F2. Corvin in the vault (on every route)
 
@@ -120,14 +130,34 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | Corvin: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin: 22 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 |
-| 4 | Corvin: 14 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 |
+| 3 | Corvin: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 |
+| 4 | Corvin: 17 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin: 21 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 |
+
+### F3. Grumblegut in the side cave (optional)
+
+**Where and when:** A4, in the side cave (Bat). Grumblegut sleeps on his nest in the corner (Bat B4 to C5), off the way through: the smoke vent and the crack both pass him by. He wakes if a hero searches the nest, attacks him, or makes a loud noise in the side cave. **This fight is optional.** There are two ways past without a fight, and Lantern offers them as choices once the party sees it:
+
+- **Coax him off.** A hero who knows animals can lure him away with an Animal Handling check, difficulty 10, as an action, or by rolling a shiny coin up the crack for him to chase (Scorchmaw will want it back later). On a failed check he wakes cross, and the fight begins.
+- **Search quietly.** One hero searches the nest with a Stealth check, difficulty 10. On a fail he wakes, and the fight begins.
+
+**Placing tokens:** Grumblegut (boss token B2) covering Bat B4, C4, B5 and C5. Heroes, coming down the smoke vent or in from the hoard: Player 1 on Bat B2, Player 2 on Bat C2, Player 3 on Bat D2, Player 4 on Bat E2.
+
+**Special rules for this fight:**
+
+- **The rubble** (Bat C3) is difficult to cross. **The boulder** (Bat D4), beside him, blocks the way and gives cover.
+- **He never flees** once the fight has begun (a lone beast never does, DM file 4g): he fights until he is beaten.
+- **Scorchmaw does not come.** He shouts down the vent that Grumblegut is a very poor tenant.
+
+| Heroes | Easy | Normal | Hard |
+|---|---|---|---|
+| 3 | Grumblegut: 25 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Grumblegut: 34 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Grumblegut: 42 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn |
+| 4 | Grumblegut: 31 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Grumblegut: 40 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn | Grumblegut: 51 hit points, armour class 12, +4 to hit, 1d6+6, two attacks a turn |
 
 ## Party rating (3 or 4 heroes)
 
 When the save has a **party rating** and there are 3 or 4 heroes, build both fights from the party rating instead of the Easy, Normal and Hard columns (DM file section 9c). The rating played is the party rating.
 
-**Expected loot** (for the end-of-map scorecard, DM file section 9c): 20 gold for each hero, plus 57 for what a typical party finds: two thirds of the 40 gold placed (27) and a third of the 90 shop price of the one-use cards (30). That is 137 for 4 heroes and 117 for 3. Kit finds are not counted.
+**Expected loot** (for the end-of-map scorecard, DM file section 9c): 20 gold for each hero, plus 58 for what a typical party finds: two thirds of the 40 gold placed (27) and a third of the 94 shop price of the one-use cards (31). That is 138 for 4 heroes and 118 for 3. Kit finds are not counted.
 
 1. **Fetch the rating tables** for the number of heroes, once, when the mission starts, at exactly the address below. Each row is a complete fight, numbers already worked out, and the rows climb in small steps, so any rating lands almost exactly.
 
@@ -138,7 +168,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build both fig
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
 
-Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 942: Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4. Extra hit points = (1080 - 942) / 21.0 = 7, added to Corvin.
+Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 915: Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4. Extra hit points = (1080 - 915) / 24.1 = 7, added to Corvin.
 
 ## Clock
 
@@ -167,6 +197,8 @@ Times: a fight, ten minutes. Searching an area, ten minutes (a thorough search o
 
 The counter is the Assessor's. She hands over the bill (three hundred years of unpaid tax, with interest, a sum with eleven noughts) and a map to Ember Peak, and wants it collected before the guard do something everyone will regret. Pim, the junior clerk, jumps every time the dragon is mentioned and keeps glancing at the records chest. Master Corvin is "out on Crown business".
 
+**Traps:** 1, a tower of old ledgers balanced on the records chest (Owl C4), that topples on whoever opens it.
+
 **Ways on:**
 
 - The front door (Raven A3) to the street and the north road.
@@ -187,6 +219,8 @@ The counter is the Assessor's. She hands over the bill (three hundred years of u
 The road runs north through Lynx. Farmer Pennick is tied to his own pump in the farmyard, on Stag C3, with a sack over his head. **F1 happens here.**
 
 - **People:** M3, Farmer Pennick, on Stag C3.
+
+**Traps:** 1, a rake left tines-up under the straw in the farmyard (Stag B4).
 
 **Ways on:**
 
@@ -209,6 +243,8 @@ Scorchmaw lies coiled in the cave mouth on Bear, in front of the rocky passage a
 
 **Getting past him** needs a parley. Knocking first (his sign says so), then any one of: Silas's note as proof; a Persuasion check (difficulty 10 on Easy, 13 on Normal, 15 on Hard); or a sincere compliment about his paperwork, which he keeps in perfect order. A failed check earns a warning snort of flame: the speaker makes a dexterity save (difficulty 12) or takes 1d6 fire. Then they may try again. Once he is listening he is delighted to be believed, lets the party through to look for the receipt, and tells them where the vault ladder is.
 
+**Traps:** 1, a loose rock on the high goat-track ledge (Badger E2), that rolls when stepped on.
+
 **Ways on:**
 
 - The rocky passage at Bear C5, past the dragon, down to the hoard.
@@ -225,6 +261,8 @@ Scorchmaw lies coiled in the cave mouth on Bear, in front of the rocky passage a
 
 Heaps of coin in Eel. The smoke vent comes down into Bat's alcove (Shaft 1 up on Bat D1).
 
+**Traps:** 1, a heap of coins that slides like scree when stepped on (Eel B2).
+
 **Ways on:**
 
 - A ladder down from the hoard (Ladder 1 down on Eel C4) to the vault.
@@ -235,12 +273,15 @@ Heaps of coin in Eel. The smoke vent comes down into Bat's alcove (Shaft 1 up on
 - The coin heaps: every coin is counted, and Scorchmaw knows. If a hero takes any, he notices within the minute and asks for it back, very politely, with smoke coming out of his nose. Only a hero who refuses makes him hostile.
 - A cracked potion bottle among the gold, which Scorchmaw says is nobody's: card 26, Potion of resistance (fire is the obvious choice).
 - Scorched armour: nothing worth carrying.
+- Grumblegut's nest in the side cave (Bat B4 to C5), under the sleeping lizard (F3): glittering stones, and card 21, Caltrops, among them.
 
 ### A5. Vault (Newt, Toad; Cellar)
 
 **Lay:** Newt, with Toad below it as the water tunnel.
 
 The ladder comes up at Newt D1 (Ladder 1 up). The carved box with the receipt is on Newt A1. **F2 happens here.**
+
+**Traps:** 1, Silas's old tripwire at the foot of the ladder (Newt C1), strung to a bucket of soot and gravel.
 
 **Ways on:**
 
@@ -303,6 +344,7 @@ Everything worth carrying on this map, by area. Values are what a hero gets for 
 | A3 | 8 gold | - |
 | A3 | Card 25, Potion of climbing | 3 |
 | A4 | Card 26, Potion of resistance | 6 |
+| A4 | Card 21, Caltrops, in Grumblegut's nest | 1 |
 | A5 | 12 gold | - |
 | A5 | Card 22, Flask of oil | 1 |
 | A5 | Card 24, Smoke pellet | 2 |
@@ -330,7 +372,7 @@ Scorchmaw grumbles that his fire burns cooler every winter, and the nights on th
 
 Tiles used: Raven (tile 1), Owl (tile 2), Stag (tile 3), Lynx (tile 6), Badger (tile 4), Bear (tile 7), Eel (tile 12), Bat (tile 8), Newt (tile 11), Toad (tile 9). 10 faces, each from a different tile.
 
-Most foes on the board at once: 6 (4 heroes). Tokens needed: M1 to M3 for the people, boss token B1 for the dragon, a Brazier (scenery), a token for Biter (scenery), then up to 6 foe tokens.
+Most foes on the board at once: 6 (4 heroes). Tokens needed: M1 to M3 for the people, boss token B1 for the dragon, boss token B2 for Grumblegut, a Brazier (scenery), a token for Biter (scenery), then up to 6 foe tokens.
 
 Every square named for a token, a find or a fight has been checked against the printed tiles by the build script.
 
