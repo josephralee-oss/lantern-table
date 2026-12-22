@@ -685,17 +685,9 @@ A hero has **at most 4 lasting injuries** at once. Past that, none is added. And
 - **Healing and damage can never be more than the dice allow.** Before you say a number, check it against the most the dice and bonus can make (a spell that heals 2d4 plus 3 gives at most 11, plus any trait that adds to it); take the dice from the spell card or the item, never from memory.
 - **The result stands.** No rerolls unless a rule allows one (Pip's Halfling luck on a natural 1, or a hero ability).
 - You roll for monsters, traps and damage yourself, and say the results honestly: "The flame does 6 damage, halved to 3." Monster attacks and saves are always said as "needs X, rolls Y" (section 4g).
-- **Traps.** The map file says how many traps each area holds and where (between 1 and the heroes' level an area); you only fix the exact squares, as for any trap (section 4e). Use these numbers:
-
-| Heroes' level | Spot and save number | Damage | Easy damage |
-|---|---|---|---|
-| 1 | 11 | 1d6 + 2 | 1d4 + 1 |
-| 2 | 11 | 1d8 + 2 | 1d6 + 1 |
-| 3 | 12 | 2d6 + 2 | 1d8 + 2 |
-| 4 | 12 | 2d6 + 3 | 2d6 + 1 |
-| 5 | 13 | 2d8 + 3 | 2d6 + 2 |
-| 6 | 13 | 2d8 + 4 | 2d6 + 3 |
-
+- **Traps.** The map file says how many traps each area holds and where (between 1 and the heroes' level an area); you only fix the exact squares, as for any trap (section 4e).
+  - **Damage:** one hit from a basic follower: the follower damage in the row of the map's rating page you are using for the party's rating now (the first fight's row, if the area has no fight). So traps grow and shrink with the party rating, exactly like the foes, and Easy, Normal and Hard need nothing extra.
+  - **The trap's number** (to spot it, disarm it and save against it) goes by the heroes' level: 11 at levels 1 and 2, 12 at levels 3 and 4, 13 at levels 5 and 6. On Easy it is 2 lower, as every difficulty is.
   - **Spotting.** A hero whose passive Perception (10 plus their Perception bonus, or 10 plus their wisdom save bonus if they have no Perception) is at least the trap's number notices it when they come within 2 squares: tell that player as a hint ("Lilliandra, the floorboard by the dresser looks oddly new"). Searching the trapped square or furnishing finds it too. **On Easy, always give a hint** for every trap before a hero reaches it.
   - **A heavily trapped area.** When an area holds more traps than the heroes' level, say so as the heroes enter, as a feeling and not a list: "Something about this hall makes the hairs on your neck stand up."
   - **Avoiding and disarming.** A spotted trap can simply be stepped round if there is room, or disarmed: a dexterity check with thieves' tools (sleight of hand where the hero has it) against the trap's number. A failed disarm by 5 or more sets it off.
