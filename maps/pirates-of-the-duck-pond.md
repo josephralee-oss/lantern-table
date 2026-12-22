@@ -118,7 +118,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Captain Nibblesworth: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 pirate gang: 8 hit points, armour class 12, +4 to hit, 2d4 | Captain Nibblesworth: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 pirate gangs: 8 hit points, armour class 12, +4 to hit, 2d4 | Captain Nibblesworth: 18 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 pirate gangs: 8 hit points, armour class 12, +4 to hit, 1d6+1 |
-| 4 | Captain Nibblesworth: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 pirate gang: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Captain Nibblesworth: 18 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 pirate gangs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Captain Nibblesworth: 25 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 pirate gangs: 8 hit points, armour class 12, +4 to hit, 2d4 |
+| 4 | Captain Nibblesworth: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 pirate gang: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Captain Nibblesworth: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 pirate gangs: 8 hit points, armour class 12, +4 to hit, 2d4 | Captain Nibblesworth: 25 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 pirate gangs: 8 hit points, armour class 12, +4 to hit, 2d4 |
 
 ### F2. Miller Grout at the sluice (on every route)
 
@@ -137,7 +137,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Miller Grout: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 mill hand: 8 hit points, armour class 12, +4 to hit, 2d4 | Miller Grout: 18 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 mill hands: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Miller Grout: 18 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 mill hands: 8 hit points, armour class 12, +4 to hit, 1d6+1 |
-| 4 | Miller Grout: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 mill hand: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Miller Grout: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 mill hands: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Miller Grout: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 mill hands: 8 hit points, armour class 12, +4 to hit, 2d4 |
+| 4 | Miller Grout: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 mill hand: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Miller Grout: 22 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 mill hands: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Miller Grout: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 mill hands: 8 hit points, armour class 12, +4 to hit, 2d4 |
 
 ### F3. Mangle, the mill dog (optional)
 
@@ -156,7 +156,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Mangle: 25 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Mangle: 34 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Mangle: 42 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn |
-| 4 | Mangle: 27 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Mangle: 37 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Mangle: 48 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn |
+| 4 | Mangle: 28 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Mangle: 36 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Mangle: 48 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn |
 
 ## Party rating (3 or 4 heroes)
 
@@ -173,7 +173,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build every fi
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand, which gangs are pea gunners) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
 
-Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1030: Miller Grout: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 mill hands: 8 hit points, armour class 12, +4 to hit, 1d6+1. Extra hit points = (1080 - 1030) / 25.5 = 2, added to Miller Grout.
+Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1060: Miller Grout: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 mill hands: 8 hit points, armour class 12, +4 to hit, 2d4. Extra hit points = (1080 - 1060) / 18.3 = 1, added to Miller Grout.
 
 ## Clock
 
