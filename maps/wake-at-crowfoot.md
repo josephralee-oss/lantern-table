@@ -26,7 +26,7 @@ Attack: bite, melee. Move 8 squares. **Pack hunter.**
 
 **Pack hunters.** A foe the map marks Pack hunter attacks with advantage when another foe that is not incapacitated stands next to the same hero.
 
-**Nature:** Half-starved and loyal to Shanks. Badly hurt (a quarter of its hit points or less), a dog flees on its turn, within the limits on fleeing in the DM file. If Shanks falls, the dogs falter for one round, then fight on. A dog attacks the nearest hero every turn.
+**Nature:** Half-starved and loyal to Shanks. A dog fights until it is beaten, and fights on when Shanks falls. A dog attacks the nearest hero every turn.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -66,7 +66,7 @@ Attack: swordstick, melee, two blows a turn. Move 6 squares. Leader. Would rathe
 
 Attack: a heaving mass of rats, bites, two attacks a turn. Move 6 squares. Beast: one token for the whole swarm.
 
-**Nature:** Hungry, and afraid of light. Badly hurt (a quarter of its hit points or less), or driven back by bright flame, it flees on its turn into the bone niches. Disturbed, it attacks the nearest hero every turn.
+**Nature:** Hungry, and afraid of light. Held back by bright flame, it stays in the bone niches. Once it boils out, it fights until it is beaten, and attacks the nearest hero every turn. Beaten, it scatters into the niches.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -135,12 +135,12 @@ Use the row for the number of heroes and the column for your difficulty: that is
 - **Bright flame.** A lit lantern, a torch or a burning flask of oil held up ahead keeps the swarm back: the party can walk the passage while it lasts.
 - **Quietly.** A hero leads the party through with a Stealth check, difficulty 10, for the whole party. On a fail the swarm boils out, and the fight begins.
 
-**Placing tokens:** the swarm (boss token B1) on Bat C4. Heroes, coming in from the vault: Player 1 on Bat A3, Player 2 on Bat B3, Player 3 on Bat B2, Player 4 on Bat C2.
+**Placing tokens:** the swarm (boss token B1) covering Bat B4, C4, B5 and C5. Heroes, coming along the passage from the vault: Player 1 on Bat B2, Player 2 on Bat C2, Player 3 on Bat D2, Player 4 on Bat E2.
 
 **Special rules for this fight:**
 
-- **The rubble** (Bat C3) is difficult to cross. **The fallen block** (Bat D4) blocks the way and gives cover.
-- **If it flees,** the fight is over, and nobody chases it.
+- **The rubble** (Bat C3) is difficult to cross. **The fallen block** (Bat D4), beside the swarm, blocks the way and gives cover.
+- **It never flees** once the fight has begun (a lone beast never does, DM file 4g): it fights until it is beaten.
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|

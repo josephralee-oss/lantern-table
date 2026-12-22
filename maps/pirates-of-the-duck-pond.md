@@ -72,7 +72,7 @@ Attack: a cudgel, swung hard, melee, two blows a turn. Move 6 squares. Leader: a
 
 Attack: bite and shake, melee, two attacks a turn. Move 6 squares. Beast: a huge, shaggy dog who guards the grain store, and hates caltrops: he won't cross them.
 
-**Nature:** Hungry, not cruel. Badly hurt (a quarter of his hit points or less), or given a sausage, he flees on his turn, under the mill. Woken, he attacks the nearest hero every turn.
+**Nature:** Hungry, not cruel. Given a sausage, he takes it under the mill and stays there. Woken and fighting, he fights until he is beaten, and attacks the nearest hero every turn. Beaten, he slinks off under the mill.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -141,17 +141,17 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 ### F3. Mangle, the mill dog (optional)
 
-**Where and when:** A4, in the grain store (Hawk). Mangle sleeps across the hatch down to the culvert (Hawk C5), in front of it on Hawk C4. He wakes if a hero comes within 2 squares of the hatch, attacks him, or makes a loud noise in the store. **This fight is optional.** The party never has to open the hatch: the mill's main door goes straight through to the workshop. There are also two ways past him without a fight, and Lantern offers them as choices once the party sees him:
+**Where and when:** A4, in the grain store (Hawk). Mangle sleeps across the hatch down to the culvert (Hawk C5), lying on top of it. He wakes if a hero comes within 2 squares of the hatch, attacks him, or makes a loud noise in the store. **This fight is optional.** The party never has to open the hatch: the mill's main door goes straight through to the workshop. There are also two ways past him without a fight, and Lantern offers them as choices once the party sees him:
 
 - **Give him a sausage.** The fete's sausage stall, a hero's rations, any meat. Put down where he can smell it, he wakes gently, takes it under the mill and does not come back.
 - **Calm him.** A hero who knows animals can soothe him with an Animal Handling check, difficulty 10, as an action. On a fail he wakes cross, and the fight begins. Caltrops scattered between him and the party keep him off as long as they lie there.
 
-**Placing tokens:** Mangle (boss token B1) on Hawk C4. Heroes, coming in from the yard door: Player 1 on Hawk B1, Player 2 on Hawk C1, Player 3 on Hawk D1, Player 4 on Hawk C2.
+**Placing tokens:** Mangle (boss token B1) covering Hawk C4, D4, C5 and D5, the hatch under him. Heroes, coming in from the yard door: Player 1 on Hawk B1, Player 2 on Hawk C1, Player 3 on Hawk D1, Player 4 on Hawk C2.
 
 **Special rules for this fight:**
 
 - **The rag rug** (Hawk C3) is ordinary floor.
-- **If he flees,** the fight is over, and nobody chases him.
+- **He never flees** once the fight has begun (a lone beast never does, DM file 4g): he fights until he is beaten.
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|

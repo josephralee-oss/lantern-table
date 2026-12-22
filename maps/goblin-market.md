@@ -62,7 +62,7 @@ Attack: jewelled sceptre, melee, two blows a turn. Move 6 squares. Leader.
 
 Attack: tongue lash and bite, melee, two attacks a turn. Move 4 squares. Beast: a toad the size of a pony, warty, sleepy and always hungry. He sleeps on the stolen-goods chest.
 
-**Nature:** Hungry, not cruel. Badly hurt (a quarter of his hit points or less), or fed, he flees on his turn, back into his puddle in the corner. Woken, he attacks the nearest hero every turn.
+**Nature:** Hungry, not cruel. Fed, he waddles off to his puddle in the corner and stays there. Woken and fighting, he fights until he is beaten, and attacks the nearest hero every turn. Beaten, he flops into his puddle and goes back to sleep.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -129,17 +129,17 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 ### F3. Old Gobblechops in the pit (optional)
 
-**Where and when:** A5, in the goblins' store (Hawk). Old Gobblechops is asleep on the stolen-goods chest (Hawk C5), in front of it on Hawk C4. He wakes if a hero touches the chest, attacks him, or makes a loud noise in the store. **This fight is optional.** There are two ways past him without a fight, and Lantern offers them as choices once the party sees him:
+**Where and when:** A5, in the goblins' store (Hawk). Old Gobblechops is asleep on the stolen-goods chest (Hawk C5), on top of it. He wakes if a hero touches the chest, attacks him, or makes a loud noise in the store. He is a boss token: four squares, Hawk C4, D4, C5 and D5. **This fight is optional.** There are two ways past him without a fight, and Lantern offers them as choices once the party sees him:
 
 - **Feed him.** Any food will do: the honey cakes from the oddities stall (A2), a hero's rations, a pie. Put down where he can smell it, it wakes him gently and he waddles off to eat it in his puddle, and does not come back.
 - **Lure him.** A hero who knows animals can coax him off the chest with an Animal Handling check, difficulty 10, as an action. On a fail he wakes cross, and the fight begins.
 
-**Placing tokens:** Old Gobblechops (boss token B1) on Hawk C4. The chest on Hawk C5. Heroes: Player 1 on Hawk B1, Player 2 on Hawk C1, Player 3 on Hawk D1, Player 4 on Hawk C2.
+**Placing tokens:** the chest on Hawk C5, and Old Gobblechops (boss token B1) asleep on top of it, covering Hawk C4, D4, C5 and D5. Heroes: Player 1 on Hawk B1, Player 2 on Hawk C1, Player 3 on Hawk D1, Player 4 on Hawk C2.
 
 **Special rules for this fight:**
 
 - **The rug** (Hawk C3) is ordinary floor.
-- **If he flees,** the fight is over, and nobody chases him.
+- **He never flees** once the fight has begun (a lone beast never does, DM file 4g): he fights until he is beaten.
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
@@ -191,7 +191,7 @@ Times: a fight, ten minutes. Searching an area, ten minutes; searching a red her
 
 Lanterns, haggling, goblins everywhere. The goblin hawker (M1) shouts that everything is half price, today only, and that nothing costs gold. The grey-cloaked hunter (M2) is looking over a list.
 
-**Traps:** 1, a tripwire of jangling spoons across the tent door (Fox B1) that brings a sack of turnips down on whoever trips it.
+**Traps:** 1, a tripwire of jangling spoons inside the tent flap (the Tent on Fox B2) that brings a sack of turnips down on whoever searches the tent without spotting it.
 
 **Ways on:**
 
@@ -279,7 +279,7 @@ The ladder comes down at Newt C1 (Ladder 2 up). The pit (Newt C2, D2, C3, D3) is
 
 **To find** (offer these as search options, mixed with red herrings of your own):
 
-- The stolen-goods chest (Hawk C5), locked: the queen's key opens it, or thieves' tools (Sleight of Hand, difficulty 12). Inside: **every stolen card**, 12 gold, card 14, Healing potion, and card 26, Potion of resistance.
+- The stolen-goods chest (Hawk C5), locked: the queen's key opens it, or thieves' tools (Sleight of Hand, difficulty 12). Inside: **every stolen card**, 12 gold (the key stays in the lock: it is not a card or a story item to keep), card 14, Healing potion, and card 26, Potion of resistance.
 - A sack of other people's things in Newt: card 19, Alchemist's fire.
 - The rubble in Newt: old bones and a lost shoe.
 

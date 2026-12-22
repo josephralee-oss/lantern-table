@@ -62,7 +62,7 @@ Attack: a big copper ladle, melee, two blows a turn. Move 6 squares. Leader. Her
 
 Attack: beak and wings, melee, two attacks a turn. Move 6 squares. Beast: a goose as tall as a hero, who rules the jetty and hates everyone.
 
-**Nature:** Furious, not cruel. Badly hurt (a quarter of her hit points or less), or given bread, she flees on her turn, honking, onto the river. Woken, she attacks the nearest hero every turn.
+**Nature:** Furious, not cruel. Given bread, she paddles off and forgets everyone. Once she charges, she fights until she is beaten, and attacks the nearest hero every turn. Beaten, she flaps off onto the river, honking.
 
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
@@ -133,12 +133,12 @@ Use the row for the number of heroes and the column for your difficulty: that is
 - **Give her bread.** The bakery's bread, a bun from the bun throwers, any crust. Thrown to her, she forgets everyone and paddles off to eat it.
 - **Calm her.** A hero who knows animals can soothe her with an Animal Handling check, difficulty 10, as an action. On a fail she charges, and the fight begins.
 
-**Placing tokens:** Gertrude (boss token B1) on Otter D2. Heroes, coming along the bank from Fox: Player 1 on Otter A1, Player 2 on Otter A2, Player 3 on Otter B1, Player 4 on Otter B2.
+**Placing tokens:** Gertrude (boss token B1) covering Otter D2, E2, D3 and E3. Heroes, coming along the bank from Fox: Player 1 on Otter A1, Player 2 on Otter A2, Player 3 on Otter B1, Player 4 on Otter B2.
 
 **Special rules for this fight:**
 
 - **The river** (Otter rows 4 and 5, apart from the jetty at C4 and C5) is deep water; the shallows (Otter A3, B3, D3, E3) are difficult to cross.
-- **If she flees,** the fight is over, and nobody chases her.
+- **She never flees** once the fight has begun (a lone beast never does, DM file 4g): she fights until she is beaten.
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
