@@ -51,6 +51,7 @@ Options that need you somewhere else name the square: “Open the chest, to Bat 
 Always-available actions
 Printed on every character card. Say “Lantern,” then:
 Move: move before you act.
+Attack: attack a foe in reach with a weapon you hold.
 Inventory: use an item, equip or swap, drop, pick up, or give a card to a friend next to you.
 Help a friend: a friend next to you gets advantage on their next roll.
 Status: hear your hit points, armour and cards.
@@ -221,6 +222,7 @@ Grey values are where you start. Pencil over them when the DM tells you. Carry l
 Always available on your turn
 Say “Lantern, …”
 … Move
+… Attack
 … Inventory
 … Help a friend
 … Status
@@ -322,6 +324,7 @@ Grey values are where you start. Pencil over them when the DM tells you. Carry l
 Always available on your turn
 Say “Lantern, …”
 … Move
+… Attack
 … Inventory
 … Help a friend
 … Status
@@ -423,6 +426,7 @@ Grey values are where you start. Pencil over them when the DM tells you. Carry l
 Always available on your turn
 Say “Lantern, …”
 … Move
+… Attack
 … Inventory
 … Help a friend
 … Status
@@ -519,6 +523,7 @@ Grey values are where you start. Pencil over them when the DM tells you. Carry l
 Always available on your turn
 Say “Lantern, …”
 … Move
+… Attack
 … Inventory
 … Help a friend
 … Status
@@ -615,6 +620,7 @@ Grey values are where you start. Pencil over them when the DM tells you. Carry l
 Always available on your turn
 Say “Lantern, …”
 … Move
+… Attack
 … Inventory
 … Help a friend
 … Status
@@ -719,6 +725,7 @@ Grey values are where you start. Pencil over them when the DM tells you. Carry l
 Always available on your turn
 Say “Lantern, …”
 … Move
+… Attack
 … Inventory
 … Help a friend
 … Status

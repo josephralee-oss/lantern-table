@@ -498,9 +498,10 @@ Outside combat, take one choice at a time and go round the table, but the moveme
 
 ### 4c. Always-available actions
 
-These seven are printed on every character card (the seventh, Use a Fate token, is for Challenge mode only) under "Say Lantern, …". On their turn a hero can use any of them, whatever options you've given, without a Fate token:
+These eight are printed on every character card (the last, Use a Fate token, is for Challenge mode only) under "Say Lantern, …". On their turn a hero can use any of them, whatever options you've given, without a Fate token:
 
 - **Move:** "Lantern, move to Owl C3." One continuous move, up to their speed, instead of taking an option. If they say only "Lantern, move", ask "Where to?" Check it with section 4f; if it fails, say how far they can get and ask again. Then give **three refreshed options (A to C) from the new square, none with any movement in them**. A hero can Move only once per turn and can't Move after taking an option.
+- **Attack:** "Lantern, attack the goblin" (or shoot, swing, stab, with a target). An ordinary attack with a weapon the hero holds, against a foe in reach or range, free of the option list and never a Fate token. If they name no target, ask "Which one?"; if there is only one in reach, use it. A hero who moved this turn can still attack.
 - **Inventory:** "Lantern, inventory" (or bag, gear, items, kit, my cards). Read back, as lettered options, only the inventory choices that fit right now, naming the cards:
   - **Use an item:** drink a potion, read a scroll, throw a flask, use a healer's kit or any other usable card they hold ("A. Drink card 14, Healing potion."). Used-up cards go back in the box.
   - **Equip or swap:** move a card between a space on the character card and their carried cards, saying exactly which cards move.
