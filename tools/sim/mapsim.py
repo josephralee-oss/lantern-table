@@ -98,7 +98,11 @@ class Mission:
         s.bless = False; s.mark = None; s.hm = False; s.sleep_conc = False; s.wall = False; s.shield = False; s.healed = set()
         st = dict(taken=0, drops=0, wipes=0, rounds=0, contact=None)
         s.st = st; s.first = {k: True for k in s.H}
-        order = [(R.randint(1, 20) + u.init, R.random(), u) for u in list(s.H.values()) + s.F]
+        if not OPT.get('nogroupinit'):     # Lantern: one roll for the leader, one for all followers, no bonus
+            gl, gf = R.randint(1, 20), R.randint(1, 20)
+            order = [(R.randint(1, 20) + u.init, R.random(), u) for u in s.H.values()] + [((gl if f.num == 1 else gf) + getattr(f, 'ginit', 0), R.random(), f) for f in s.F]
+        else:
+            order = [(R.randint(1, 20) + u.init, R.random(), u) for u in list(s.H.values()) + s.F]
         order.sort(key=lambda t: (-t[0], t[1]))
         c = getattr(s, 'chal', None)
         if c is not None and c['kind'] == 'reach':             # the hero best placed goes for the objective
@@ -338,7 +342,7 @@ class Mission:
             inway = [f for f in pool if f.pos in c['squares']]
             if inway: return min(inway, key=lambda f: f.hp)
         if OPT.get('sleeperslast'): return min(pool, key=lambda f: (f.asleep, f.hp, f.num)) if pool else None
-        if OPT.get('leaderfirst'): return min(pool, key=lambda f: (0 if (f.asleep and f.hp <= 7) else (2 if f.asleep else 1), 0 if f.num == 1 else 1, f.hp, f.num)) if pool else None
+        if OPT.get('leaderfirst') or not OPT.get('nofocus'): return min(pool, key=lambda f: (0 if (f.asleep and f.hp <= 7) else (2 if f.asleep else 1), 0 if f.num == 1 else 1, f.hp, f.num)) if pool else None
         return min(pool, key=lambda f: (0 if (f.asleep and f.hp <= 7) else (2 if f.asleep else 1), f.hp, f.num)) if pool else None
     def adj_foes(s, h): return [f for f in s.alive_foes() if s.B.adjacent(h.pos, f.pos)]
     def hero_melee(s, h, f, adv=0):
@@ -360,6 +364,23 @@ class Mission:
             h.down = False; h.stable = False; h.hp = 1 if s.mode == 'Easy' else min(h.max, n); s.stand_up(h)
         else: h.hp = min(h.max, h.hp + n)
         s.healed.add(h.name)
+    def tank_move(s, h):
+        # Hilda steps into the front line: a square next to a foe, between the foes and her friends, next to as many foes as possible
+        foes = [f for f in s.alive_foes() if not f.asleep and not f.incap] or s.alive_foes()
+        if not foes: return False
+        dist, prev = s.B.paths(h.pos, s.hero_pass() - {h.pos})
+        friends = [x.pos for x in s.standing() if x is not h]
+        best = None
+        for p in dist:
+            if dist[p] > h.speed or p in s.occupied(): continue
+            adj = sum(1 for f in foes if s.B.adjacent(p, f.pos))
+            if not adj: continue
+            front = sum(min(cheb(p, f.pos) for f in foes) <= min(cheb(q, f.pos) for f in foes) for q in friends)
+            lead = any(f.num == 1 and s.B.adjacent(p, f.pos) for f in foes)
+            key = (adj, front, lead, -dist[p])
+            if best is None or key > best[0]: best = (key, p)
+        if not best: return False
+        s.walk(h, best[1], prev, s.alive_foes()); h.moved = True; return True
     def move_to_engage(s, h, prefer):
         dist, prev = s.B.paths(h.pos, s.hero_pass() - {h.pos})
         for f in prefer:
@@ -376,7 +397,12 @@ class Mission:
             friends = [x for x in s.standing() if x is not h]
             near_friend = sorted([f for f in s.alive_foes() if any(s.B.adjacent(f.pos, x.pos) for x in friends)], key=lambda f: (f.hp, f.num))
             others = sorted(s.alive_foes(), key=lambda f: (cheb(f.pos, h.pos), f.hp))
-            s.move_to_engage(h, near_friend + others)
+            if not OPT.get('notank') and s.tank_move(h): pass
+            elif not OPT.get('nofocus'):
+                lead = [f for f in s.alive_foes() if f.num == 1 and not f.asleep and not f.incap]
+                s.move_to_engage(h, lead + near_friend + others)
+            else:
+                s.move_to_engage(h, near_friend + others)
             if h.down: return
             adj = s.adj_foes(h)
         if not adj: return
@@ -394,7 +420,7 @@ class Mission:
         adj = s.adj_foes(h)
         if adj:
             t = s.target(adj); s.hero_melee(h, t); return
-        adv = 0 if bonus_used else 1
+        adv = 0 if (bonus_used or (s.level < 2 and not OPT.get('oldaim'))) else 1     # Steady aim is a level 2 pick
         t = s.target()
         if not t: return
         b, n, sd, fl = s.L['Tamsin']['bow']

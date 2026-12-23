@@ -144,6 +144,9 @@ Write the squares, the action and the deadline in the fight's special rules, and
 
 **Hazards on the way.** Damage that is not a trap (a smoke-filled vent, a fall, freezing water) counts like a trap: give it in the area's text with its save and damage, and the simulator takes the expected damage off the heroes before the next fight, by how likely the party is to meet it (a side route half the time, the only way always) and the chance of failing the save. Traps and hazards land before the party patches up, so they can be healed like any other damage.
 
+**How the simulator's heroes play (23 December 2026).** They play as the AI-to-AI tests showed real tables play: the party goes for the leader first, Hilda steps into the front line next to as many foes as she can, heroes walk through each other's squares (never foes'), and initiative is one roll for the leader and one for all the followers, with no bonus, as Lantern rolls it. Tamsin has Steady aim only once she takes it at level 2. Replayed with the real dice from the tests, the simulator matched the real fights.
+
+
 **Re-size whenever anything a fight depends on changes:** a foe's type, a starting square, a board, a trap count, or a rule in the DM file that changes how fights play (Sleep and high ground did, in December 2026). Never change a foe's numbers by hand afterwards.
 
 **Building a mission on the spot (a Lantern, mid-game).** There is no simulator to hand. Use a sized map of the same level as the template: fetch its rating page for the number of heroes, and take its F1 row at the party rating for the main fight and its F2 row for the climax, with that map's foe counts, hit points and damage, renamed for your story. An optional beast is three times a follower's hit points with two attacks, at the base damage for the level. Keep foes on plain squares, 2 to 3 squares from the heroes, as the sized maps do.
