@@ -105,8 +105,8 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | Dollop: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 2d4 | Dollop: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop: 17 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 |
-| 4 | Dollop: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 apprentice: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Dollop: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop: 23 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 apprentices: 8 hit points, armour class 12, +4 to hit, 2d4 |
+| 3 | Dollop: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 |
+| 4 | Dollop: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 apprentice: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Dollop: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 apprentices: 8 hit points, armour class 12, +4 to hit, 2d4 |
 
 ### F2. Madam Crumbwell at the chapel (on every route)
 
@@ -123,8 +123,8 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | Madam Crumbwell: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Madam Crumbwell: 13 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 apprentices: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Madam Crumbwell: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 apprentices: 9 hit points, armour class 12, +4 to hit, 1d6+2 |
-| 4 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 apprentices: 9 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 apprentices: 9 hit points, armour class 12, +4 to hit, 1d6+2 |
+| 3 | Madam Crumbwell: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Madam Crumbwell: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Madam Crumbwell: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 |
+| 4 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 apprentices: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Madam Crumbwell: 23 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 apprentices: 9 hit points, armour class 12, +4 to hit, 1d6+2 |
 
 ### F3. Gertrude the goose (optional)
 
@@ -142,8 +142,8 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | Gertrude: 21 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Gertrude: 28 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Gertrude: 35 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn |
-| 4 | Gertrude: 18 hit points, armour class 12, +4 to hit, 1d6, two attacks a turn | Gertrude: 26 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Gertrude: 33 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn |
+| 3 | Gertrude: 21 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Gertrude: 30 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Gertrude: 38 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn |
+| 4 | Gertrude: 18 hit points, armour class 12, +4 to hit, 1d6, two attacks a turn | Gertrude: 25 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Gertrude: 34 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn |
 
 ## Party rating (3 or 4 heroes)
 
@@ -160,7 +160,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build every fi
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand, which apprentices are bun throwers) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
 
-Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1030: Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 apprentices: 9 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points = (1080 - 1030) / 17.0 = 3, added to Madam Crumbwell.
+Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1060: Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 apprentices: 10 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points = (1080 - 1060) / 15.1 = 1, added to Madam Crumbwell.
 
 ## Clock
 

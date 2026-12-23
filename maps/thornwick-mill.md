@@ -104,7 +104,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | the big rough: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 rough: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 |
+| 3 | the big rough: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 rough: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough: 22 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 |
 | 4 | the big rough: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 |
 
 ### F2. Crake at the gallows (on every route)
@@ -134,7 +134,7 @@ Proof never makes the constables hang back or miss a turn, and it never ends the
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | Crake: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 constables: 8 hit points, armour class 12, +4 to hit, 2d4 | Crake: 22 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 constables: 8 hit points, armour class 12, +4 to hit, 2d4 | Crake: 22 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 |
+| 3 | Crake: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 constables: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Crake: 25 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn; 4 constables: 10 hit points, armour class 12, +4 to hit, 2d4+1 |
 | 4 | Crake: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 constables: 8 hit points, armour class 12, +4 to hit, 2d4 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Crake: 23 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn; 5 constables: 10 hit points, armour class 12, +4 to hit, 2d4+1 |
 
 ### F3. Malice, the magistrate's hound (optional)
@@ -154,8 +154,8 @@ Proof never makes the constables hang back or miss a turn, and it never ends the
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | Malice: 24 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Malice: 31 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Malice: 41 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn |
-| 4 | Malice: 27 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Malice: 36 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Malice: 47 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn |
+| 3 | Malice: 24 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Malice: 28 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Malice: 41 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn |
+| 4 | Malice: 27 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Malice: 36 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Malice: 48 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn |
 
 ## Party rating (3 or 4 heroes)
 
@@ -172,7 +172,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build both fig
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
 
-Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1060: Crake: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 constables: 8 hit points, armour class 12, +4 to hit, 2d4. Extra hit points = (1080 - 1060) / 8.8 = 2, added to Crake.
+Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1060: Crake: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 constables: 8 hit points, armour class 12, +4 to hit, 2d4. Extra hit points = (1080 - 1060) / 8.6 = 2, added to Crake.
 
 ## Clock
 

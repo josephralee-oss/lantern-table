@@ -100,6 +100,15 @@ class Mission:
         s.st = st; s.first = {k: True for k in s.H}
         order = [(R.randint(1, 20) + u.init, R.random(), u) for u in list(s.H.values()) + s.F]
         order.sort(key=lambda t: (-t[0], t[1]))
+        c = getattr(s, 'chal', None)
+        if c is not None and c['kind'] == 'reach':             # the hero best placed goes for the objective
+            free = lambda: s.occupied()
+            best = None
+            for h in s.standing():
+                dist, _ = s.B.paths(h.pos, s.occupied() - {h.pos})
+                dd = min([dist[q] for q in c['squares'] if q in dist] or [99])
+                if best is None or dd < best[0]: best = (dd, h.name)
+            c['runner'] = best[1] if best else None
         while st['rounds'] < cap:
             st['rounds'] += 1
             for u in s.H.values(): u.react = True
@@ -117,16 +126,44 @@ class Mission:
                         if s.mode != 'Easy': s.death_save(u)
                         continue
                     if u.name == 'Sereth': s.shield = False
-                    getattr(s, 'act_' + u.name)(u); s.first[u.name] = False; s.healed.discard(u.name)
+                    s.actor = u
+                    if not s.chal_turn(u): getattr(s, 'act_' + u.name)(u)
+                    s.first[u.name] = False; s.healed.discard(u.name)
                 if s.mode != 'Easy' and not s.standing() and all(h.down or getattr(h, 'out', False) for h in s.H.values()):
                     s.failed = True; st['wipes'] += 1; break
                 if s.mode == 'Easy' and not s.standing():      # Easy: everyone up on 1 hit point, heroes act first
                     st['wipes'] += 1
                     for h in s.H.values(): h.down = False; h.hp = 1; s.stand_up(h)
+            if c is not None and not c.get('done') and not c.get('over'):
+                if c['kind'] == 'beat' and not any(f.num == c['foe'] for f in s.alive_foes()): c['done'] = True
+                elif st['rounds'] >= (c['deadline'][s.mode] if isinstance(c['deadline'], dict) else c['deadline']): c['over'] = True
             if not s.alive_foes() or s.failed: break
+        if c is not None and c['kind'] == 'beat' and not c.get('over') and not any(f.num == c['foe'] for f in s.alive_foes()): c['done'] = True
+        if c is not None and c['kind'] == 'reach' and not c.get('over') and not s.failed: c['done'] = True   # fight over in time: they take it out after
         for h in s.H.values():                                 # end of the fight: anyone down gets up on 1
             if h.down and not getattr(h, 'out', False): h.down = False; h.hp = 1
         return st
+    def chal_turn(s, h):
+        c = getattr(s, 'chal', None)
+        if c is None or c['kind'] != 'reach' or c.get('done') or c.get('over'): return False
+        if h.pos in c['squares']: c['done'] = True; return True          # any hero already there takes it out
+        if c.get('runner') != h.name:
+            r = s.H.get(c.get('runner'))
+            if r is not None and not r.down and not getattr(r, 'out', False): return False
+            c['runner'] = h.name                                         # the runner is down: this hero goes instead
+        dist, prev = s.B.paths(h.pos, s.occupied() - {h.pos})
+        open_t = [q for q in c['squares'] if q in dist and q not in s.occupied()]
+        if not open_t: c['clear'] = True; return False                   # blocked: fight the foe in the way this turn
+        goal = min(open_t, key=lambda q: dist[q])
+        if dist[goal] <= h.speed:
+            s.walk(h, goal, prev, s.alive_foes())
+            if not h.down: c['done'] = True
+            return True
+        back, _ = s.B.paths(goal, s.occupied() - {goal})
+        steps = [p for p in dist if dist[p] <= h.speed and p not in s.occupied() and p in back]
+        if not steps: return False
+        s.walk(h, min(steps, key=lambda p: back[p]), prev, s.alive_foes())
+        return True
     def death_save(s, h):
         if getattr(h, 'stable', False): return
         r = R.randint(1, 20)
@@ -289,6 +326,13 @@ class Mission:
     def awake_adj(s, pos, enemies): return any(s.B.adjacent(pos, e.pos) for e in enemies if not getattr(e, 'incap', False) and not getattr(e, 'asleep', False))
     def target(s, pool=None):
         pool = s.alive_foes() if pool is None else pool
+        c = getattr(s, 'chal', None)
+        if c is not None and c['kind'] == 'beat' and not c.get('done') and not c.get('over'):
+            mark = [f for f in pool if f.num == c['foe']]
+            if mark: return mark[0]
+        if c is not None and c['kind'] == 'reach' and c.get('clear') and not c.get('done') and getattr(getattr(s, 'actor', None), 'name', None) == c.get('runner'):
+            inway = [f for f in pool if f.pos in c['squares']]
+            if inway: return min(inway, key=lambda f: f.hp)
         if OPT.get('sleeperslast'): return min(pool, key=lambda f: (f.asleep, f.hp, f.num)) if pool else None
         return min(pool, key=lambda f: (0 if (f.asleep and f.hp <= 7) else (2 if f.asleep else 1), f.hp, f.num)) if pool else None
     def adj_foes(s, h): return [f for f in s.alive_foes() if s.B.adjacent(h.pos, f.pos)]
@@ -425,6 +469,16 @@ class Mission:
             if R.randint(1, 20) + s.DEXSAVE.get(h.name, 0) >= save: dd //= 2
             h.hp = max(1, h.hp - dd)     # a trap alone never drops a hero in the simulator
             s.log.append(('trap', h.name, dd))
+    def hazards(s, hz):
+        # each: dict(p=chance the party meets it, save=difficulty, ability='con' or 'dex', dmg=(n, sides, flat), each=True for every hero)
+        for z in hz:
+            if R.random() >= z.get('p', 1): continue
+            dc = z['save'] - (2 if s.mode == 'Easy' else 0) + (2 if s.mode == 'Hard' else 0)
+            who = [x for x in s.H.values() if x.hp > 0] if z.get('each', True) else [R.choice([x for x in s.H.values() if x.hp > 0])]
+            for h in who:
+                bonus = getattr(h, 'cons', 0) if z.get('ability', 'con') == 'con' else s.DEXSAVE.get(h.name, 0)
+                if R.randint(1, 20) + bonus >= dc: continue
+                dd = d(z['dmg'][0], z['dmg'][1]) + z['dmg'][2]; h.hp = max(1, h.hp - dd); s.log.append(('hazard', h.name, dd))
     def patch_up(s):
         for x in s.H.values():
             if x.hp * 2 < x.max and x.name != 'Pip' and x.name not in s.healer and not getattr(x, 'out', False) and not getattr(s.H['Pip'], 'out', False):
@@ -454,9 +508,18 @@ def run(fights, n=3000, mode='Easy', seed=1, level=2, heroes_n=4):
         for i, fx in enumerate(fights):
             b, hs, fs = fx[:3]
             if m.failed: break
-            if i: m.patch_up()
-            if len(fx) > 3 and fx[3]: m.traps(**fx[3])
+            extra = dict(fx[3]) if len(fx) > 3 and fx[3] else {}
+            haz = extra.pop('hazards', None); chal = extra.pop('challenge', None)
+            if OPT.get('oldorder'):
+                if i: m.patch_up()
+                if extra: m.traps(**extra)
+            else:
+                if extra: m.traps(**extra)
+                if haz: m.hazards(haz)
+                m.patch_up()
+            m.chal = dict(chal) if chal and not OPT.get('nochal') else None
             out.append(m.fight(b, hs, fs))
+            if m.chal is not None: out[-1]['chal_failed'] = not m.chal.get('done')
         rows.append(dict(f=out, capped=sum(min(2, v) for v in m.dropcount.values()), failed=m.failed, php=sum(h.max for h in m.H.values())))
     return rows
 

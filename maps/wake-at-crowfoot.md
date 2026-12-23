@@ -105,7 +105,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | Shanks: 11 hit points, armour class 12, +4 to hit, 1d4, two attacks a turn; 3 yard dogs: 4 hit points, armour class 12, +4 to hit, 1d4 | Shanks: 12 hit points, armour class 12, +4 to hit, 1d6, two attacks a turn; 3 yard dogs: 5 hit points, armour class 12, +4 to hit, 1d6 | Shanks: 19 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 yard dogs: 7 hit points, armour class 12, +4 to hit, 1d6+1 |
+| 3 | Shanks: 9 hit points, armour class 12, +4 to hit, 1d4, two attacks a turn; 3 yard dogs: 4 hit points, armour class 12, +4 to hit, 1d4 | Shanks: 12 hit points, armour class 12, +4 to hit, 1d6, two attacks a turn; 3 yard dogs: 5 hit points, armour class 12, +4 to hit, 1d6 | Shanks: 17 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 yard dogs: 7 hit points, armour class 12, +4 to hit, 1d6+1 |
 | 4 | Shanks: 9 hit points, armour class 12, +4 to hit, 1d4, two attacks a turn; 3 yard dogs: 4 hit points, armour class 12, +4 to hit, 1d4 | Shanks: 12 hit points, armour class 12, +4 to hit, 1d6, two attacks a turn; 3 yard dogs: 5 hit points, armour class 12, +4 to hit, 1d6 | Shanks: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 yard dogs: 7 hit points, armour class 12, +4 to hit, 1d6+1 |
 
 ### F2. Ambrose Pell unmasked (on every route)
@@ -125,8 +125,8 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | Ambrose Pell: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 coach guard: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Ambrose Pell: 14 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 coach guards: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Ambrose Pell: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 coach guards: 9 hit points, armour class 12, +4 to hit, 1d6+2 |
-| 4 | Ambrose Pell: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 coach guard: 8 hit points, armour class 12, +4 to hit, 2d4 | Ambrose Pell: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 coach guards: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Ambrose Pell: 24 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 coach guards: 8 hit points, armour class 12, +4 to hit, 2d4 |
+| 3 | Ambrose Pell: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 coach guard: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Ambrose Pell: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 coach guards: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Ambrose Pell: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 coach guards: 9 hit points, armour class 12, +4 to hit, 1d6+2 |
+| 4 | Ambrose Pell: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 coach guard: 9 hit points, armour class 12, +4 to hit, 2d4 | Ambrose Pell: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 coach guards: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Ambrose Pell: 26 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 coach guards: 8 hit points, armour class 12, +4 to hit, 2d4 |
 
 ### F3. The ossuary swarm (optional)
 
@@ -144,8 +144,8 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | the swarm: 24 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | the swarm: 32 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | the swarm: 40 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn |
-| 4 | the swarm: 31 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | the swarm: 41 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn | the swarm: 51 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn |
+| 3 | the swarm: 25 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | the swarm: 34 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | the swarm: 41 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn |
+| 4 | the swarm: 29 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | the swarm: 40 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | the swarm: 49 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn |
 
 ## Party rating (3 or 4 heroes)
 
@@ -162,7 +162,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build every fi
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
 
-Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 915: Ambrose Pell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 coach guards: 9 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points = (1080 - 915) / 52.3 = 3, added to Ambrose Pell.
+Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1060: Ambrose Pell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 coach guards: 10 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points = (1080 - 1060) / 25.4 = 1, added to Ambrose Pell.
 
 ## Clock
 

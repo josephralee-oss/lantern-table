@@ -14,6 +14,7 @@ def build(MAP, G, level, h, s, fids=('F1', 'F2')):
         tr = None
         if F.get('traps'):
             p0 = [p for p in parts if p[0] != 'leader'] or parts; die = p0[0][3][3]; tr = dict(n=F['traps'], dmg=(int(die[0]), int(die[2:]), p0[0][3][4]), spot=F.get('trap_spot', 14), save=F.get('trap_save', 11))
+        tr = dict(tr or {}); tr.update({k: F[k] for k in ('hazards', 'challenge') if F.get(k)})
         out.append((F['board'], F['heroes'][:h], C.foes_from(parts, extra, F['foes'], F['minion'][0] if F['minion'] else '', F.get('leader_range', 1), F.get('minion_kind')), tr))
     return out
 def sim(MAP, c, level, h, s, mode, n=1500, seed=7, fids=('F1', 'F2')):

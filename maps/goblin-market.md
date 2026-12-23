@@ -106,8 +106,8 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | Grabbit: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 goblin: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Grabbit: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 goblins: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Grabbit: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 goblins: 9 hit points, armour class 12, +4 to hit, 1d6+2 |
-| 4 | Grabbit: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 goblin: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Grabbit: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 goblins: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Grabbit: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 goblins: 8 hit points, armour class 12, +4 to hit, 2d4 |
+| 3 | Grabbit: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 goblin: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Grabbit: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 goblins: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Grabbit: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 goblins: 10 hit points, armour class 12, +4 to hit, 1d6+2 |
+| 4 | Grabbit: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 goblin: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Grabbit: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 goblins: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Grabbit: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 goblins: 8 hit points, armour class 12, +4 to hit, 2d4 |
 
 ### F2. Queen Nettlequick holds court (on every route that does not pay her)
 
@@ -125,7 +125,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Queen Nettlequick: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 goblin: 9 hit points, armour class 12, +4 to hit, 2d4 | Queen Nettlequick: 22 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 goblins: 8 hit points, armour class 12, +4 to hit, 2d4 | Queen Nettlequick: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 goblins: 9 hit points, armour class 12, +4 to hit, 2d4 |
-| 4 | Queen Nettlequick: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 goblin: 9 hit points, armour class 12, +4 to hit, 2d4 | Queen Nettlequick: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 goblins: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Queen Nettlequick: 24 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 goblins: 9 hit points, armour class 12, +4 to hit, 1d6+2 |
+| 4 | Queen Nettlequick: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 goblin: 9 hit points, armour class 12, +4 to hit, 2d4 | Queen Nettlequick: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 goblins: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Queen Nettlequick: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 goblins: 10 hit points, armour class 12, +4 to hit, 1d6+2 |
 
 ### F3. Old Gobblechops in the pit (optional)
 
@@ -144,7 +144,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Old Gobblechops: 26 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Old Gobblechops: 33 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Old Gobblechops: 43 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn |
-| 4 | Old Gobblechops: 27 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Old Gobblechops: 36 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Old Gobblechops: 45 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn |
+| 4 | Old Gobblechops: 28 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Old Gobblechops: 36 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Old Gobblechops: 45 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn |
 
 ## Party rating (3 or 4 heroes)
 
@@ -161,7 +161,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build every fi
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand, which goblins are slingers) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
 
-Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1030: Queen Nettlequick: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 goblins: 10 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points = (1080 - 1030) / 25.9 = 2, added to Queen Nettlequick.
+Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1060: Queen Nettlequick: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 goblins: 8 hit points, armour class 12, +4 to hit, 1d6+1. Extra hit points = (1080 - 1060) / 20.8 = 1, added to Queen Nettlequick.
 
 ## Clock
 

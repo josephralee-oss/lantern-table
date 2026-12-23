@@ -9,6 +9,8 @@ MAP = {'F1': dict(title="The ambush at Pennick's farm", role='main', leader='the
                   foes=[n1(q) for q in ('Lynx C2', 'Lynx B2', 'Lynx D2', 'Lynx C1', 'Lynx B1', 'Lynx D1')],
                   heroes=[n1(q) for q in ('Lynx B5', 'Lynx C5', 'Lynx D5', 'Lynx C4')]),
        'F2': dict(title='Corvin in the vault', role='climax', leader='Corvin', minion=('thug', 'thugs'), board=b2, traps=2,
+                  challenge=dict(kind='reach', squares=[n2(q) for q in ('Newt A2', 'Newt B1', 'Newt B2')], deadline=4),
+                  hazards=[dict(p=0.5, save=10, ability='con', dmg=(1, 4, 0), each=True)],
                   foes=[n2(q) for q in ('Newt A2', 'Newt B2', 'Newt B3', 'Newt B4', 'Newt C4', 'Newt A4', 'Newt B5')],
                   heroes=[n2(q) for q in ('Newt D1', 'Newt E2', 'Newt E3', 'Newt E4')]),
        'F3': dict(title='Grumblegut in the side cave', role='optional', leader='Grumblegut', minion=None, board=b3, traps=1,
