@@ -8,76 +8,74 @@ Sized by the fight simulator on this map's own boards and starting squares (17 D
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 77.8 |
-| 623 | the big rough: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 roughs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 13.4 |
-| 642 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 14.7 |
-| 701 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 13.6 |
-| 722 | the big rough: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big rough | 13.9 |
-| 744 | the big rough: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big rough | 13.9 |
-| 766 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 11.5 |
-| 862 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 16.1 |
-| 942 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 27.0 |
-| 1000 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 9.9 |
-| 1092 | the big rough: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 roughs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 10.8 |
-| 1125 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 12.2 |
-| 1194 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 42.9 |
-| 1266 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 18.7 |
-| 1425 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 14.7 |
-| 1512 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 19.1 |
-| 1604 | the big rough: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 19.0 |
-| 1652 | the big rough: 20 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn; 5 roughs: 10 hit points, armour class 12, +4 to hit, 2d4+1 | the big rough | 23.9 |
+| 450 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 75.1 |
+| 722 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 roughs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 7.8 |
+| 744 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 8.5 |
+| 766 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 8.5 |
+| 789 | the big rough: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 roughs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big rough | 9.0 |
+| 813 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 10.3 |
+| 888 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 roughs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 14.5 |
+| 915 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 23.3 |
+| 1000 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 25.3 |
+| 1092 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 13.4 |
+| 1194 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 roughs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 15.2 |
+| 1229 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 19.7 |
+| 1343 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 21.1 |
+| 1425 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 roughs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 24.1 |
+| 1557 | the big rough: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 roughs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 40.0 |
+| 1604 | the big rough: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 roughs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big rough | 7.2 |
+| 1652 | the big rough: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 roughs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 8.2 |
+| 1702 | the big rough: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 roughs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big rough | 40.6 |
+| 1753 | the big rough: 20 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn; 5 roughs: 10 hit points, armour class 12, +4 to hit, 2d4+1 | the big rough | 25.7 |
 
 ## F2. Crake at the gallows
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | Crake: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 constables: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Crake | 247.7 |
-| 570 | Crake: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 constables: 8 hit points, armour class 12, +4 to hit, 2d4 | Crake | 15.9 |
-| 701 | Crake: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 constables: 9 hit points, armour class 12, +4 to hit, 2d4 | Crake | 11.5 |
-| 722 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 constables: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 12.6 |
-| 766 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 11.0 |
-| 813 | Crake: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 constables: 8 hit points, armour class 12, +4 to hit, 2d4 | Crake | 9.0 |
-| 888 | Crake: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 constables: 9 hit points, armour class 12, +4 to hit, 2d4 | Crake | 13.4 |
-| 915 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 constables: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 24.0 |
-| 1000 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 8.1 |
-| 1060 | Crake: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 constables: 8 hit points, armour class 12, +4 to hit, 2d4 | Crake | 8.6 |
-| 1092 | Crake: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 constables: 9 hit points, armour class 12, +4 to hit, 2d4 | Crake | 9.4 |
-| 1125 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 constables: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 10.6 |
-| 1194 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 37.4 |
-| 1304 | Crake: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 13.6 |
-| 1343 | Crake: 20 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn; 5 constables: 10 hit points, armour class 12, +4 to hit, 2d4+1 | Crake | 13.6 |
-| 1425 | Crake: 21 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn; 5 constables: 10 hit points, armour class 12, +4 to hit, 2d4+1 | Crake | 11.5 |
-| 1468 | Crake: 21 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn; 5 constables: 11 hit points, armour class 12, +4 to hit, 2d4+1 | Crake | 12.4 |
-| 1512 | Crake: 22 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn; 5 constables: 11 hit points, armour class 12, +4 to hit, 1d6+3 | Crake | 16.8 |
-| 1604 | Crake: 23 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn; 5 constables: 12 hit points, armour class 12, +4 to hit, 1d6+3 | Crake | 16.9 |
-| 1702 | Crake: 24 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn; 5 constables: 12 hit points, armour class 12, +4 to hit, 2d6 | Crake | 24.3 |
+| 450 | Crake: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 constables: 9 hit points, armour class 12, +4 to hit, 2d4 | Crake | 223.2 |
+| 681 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 constables: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 8.5 |
+| 744 | Crake: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 constables: 8 hit points, armour class 12, +4 to hit, 2d4 | Crake | 6.7 |
+| 813 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 constables: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 7.7 |
+| 862 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 7.7 |
+| 888 | Crake: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 constables: 8 hit points, armour class 12, +4 to hit, 2d4 | Crake | 14.5 |
+| 970 | Crake: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 constables: 9 hit points, armour class 12, +4 to hit, 2d4 | Crake | 16.8 |
+| 1000 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 constables: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 16.2 |
+| 1125 | Crake: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 9.3 |
+| 1159 | Crake: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 5 constables: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Crake | 9.3 |
+| 1194 | Crake: 20 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn; 5 constables: 10 hit points, armour class 12, +4 to hit, 2d4+1 | Crake | 12.2 |
+| 1266 | Crake: 21 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn; 5 constables: 10 hit points, armour class 12, +4 to hit, 2d4+1 | Crake | 12.9 |
+| 1304 | Crake: 21 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn; 5 constables: 11 hit points, armour class 12, +4 to hit, 2d4+1 | Crake | 18.2 |
+| 1343 | Crake: 22 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn; 5 constables: 11 hit points, armour class 12, +4 to hit, 1d6+3 | Crake | 16.4 |
+| 1425 | Crake: 23 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn; 5 constables: 11 hit points, armour class 12, +4 to hit, 1d6+3 | Crake | 11.8 |
+| 1468 | Crake: 23 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn; 5 constables: 12 hit points, armour class 12, +4 to hit, 1d6+3 | Crake | 14.9 |
+| 1512 | Crake: 24 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn; 5 constables: 12 hit points, armour class 12, +4 to hit, 1d6+3 | Crake | 50.8 |
+| 1557 | Crake: 24 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn; 5 constables: 12 hit points, armour class 12, +4 to hit, 2d6 | Crake | 9.6 |
+| 1652 | Crake: 25 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn; 5 constables: 12 hit points, armour class 12, +4 to hit, 2d6 | Crake | 5.9 |
+| 1702 | Crake: 26 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn; 5 constables: 13 hit points, armour class 12, +4 to hit, 2d6 | Crake | 29.2 |
+| 1753 | Crake: 27 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn; 5 constables: 14 hit points, armour class 12, +4 to hit, 1d6+4 | Crake | 18.1 |
 
 ## F3. Malice, the magistrate's hound
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | Malice: 25 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Malice | 75.9 |
-| 642 | Malice: 26 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Malice | 19.3 |
-| 661 | Malice: 28 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Malice | 19.3 |
-| 681 | Malice: 28 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Malice | 20.1 |
-| 744 | Malice: 29 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Malice | 19.6 |
-| 766 | Malice: 30 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Malice | 17.1 |
-| 813 | Malice: 31 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Malice | 14.0 |
-| 862 | Malice: 33 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Malice | 18.1 |
-| 915 | Malice: 34 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Malice | 36.7 |
-| 942 | Malice: 35 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Malice | 36.7 |
-| 970 | Malice: 36 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Malice | 36.7 |
-| 1000 | Malice: 36 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Malice | 13.3 |
-| 1060 | Malice: 37 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Malice | 13.3 |
-| 1092 | Malice: 39 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Malice | 14.5 |
-| 1125 | Malice: 40 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn | Malice | 16.0 |
-| 1159 | Malice: 41 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn | Malice | 16.0 |
-| 1194 | Malice: 42 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn | Malice | 60.4 |
-| 1304 | Malice: 43 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn | Malice | 21.9 |
-| 1343 | Malice: 44 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn | Malice | 21.9 |
-| 1384 | Malice: 44 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn | Malice | 19.8 |
-| 1425 | Malice: 47 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn | Malice | 18.7 |
-| 1512 | Malice: 48 hit points, armour class 12, +4 to hit, 2d6+2, two attacks a turn | Malice | 25.8 |
-| 1557 | Malice: 49 hit points, armour class 12, +4 to hit, 1d6+6, two attacks a turn | Malice | 27.1 |
-| 1652 | Malice: 50 hit points, armour class 12, +4 to hit, 1d6+6, two attacks a turn | Malice | 27.6 |
-| 1702 | Malice: 52 hit points, armour class 12, +4 to hit, 2d6+3, two attacks a turn | Malice | 38.5 |
+| 450 | Malice: 25 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Malice | 101.4 |
+| 722 | Malice: 26 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Malice | 10.5 |
+| 744 | Malice: 28 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Malice | 11.5 |
+| 789 | Malice: 30 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Malice | 11.9 |
+| 813 | Malice: 31 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Malice | 13.4 |
+| 862 | Malice: 32 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Malice | 13.4 |
+| 888 | Malice: 33 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Malice | 20.3 |
+| 915 | Malice: 34 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Malice | 29.8 |
+| 942 | Malice: 35 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Malice | 29.8 |
+| 970 | Malice: 36 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Malice | 29.8 |
+| 1000 | Malice: 36 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Malice | 28.2 |
+| 1125 | Malice: 37 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Malice | 16.1 |
+| 1159 | Malice: 39 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Malice | 16.1 |
+| 1194 | Malice: 40 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn | Malice | 20.5 |
+| 1229 | Malice: 41 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn | Malice | 21.7 |
+| 1304 | Malice: 42 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn | Malice | 33.2 |
+| 1384 | Malice: 44 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn | Malice | 21.5 |
+| 1468 | Malice: 46 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn | Malice | 26.7 |
+| 1512 | Malice: 47 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn | Malice | 21.6 |
+| 1652 | Malice: 49 hit points, armour class 12, +4 to hit, 1d6+6, two attacks a turn | Malice | 10.9 |
+| 1702 | Malice: 52 hit points, armour class 12, +4 to hit, 2d6+3, two attacks a turn | Malice | 18.9 |

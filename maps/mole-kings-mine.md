@@ -1,6 +1,6 @@
 # The Mole King's Mine
 
-Map file: `mole-kings-mine` · Slot: Get (steps 2.1, 2.3, 2.4b and 2.6) · Level 2 (levels 3 and 4 to follow) · Audience: Young family · Bargaining and comedy, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7, fights sized by the fight simulator · Traps added 22 December 2026: fights to be re-sized with traps
+Map file: `mole-kings-mine` · Slot: Get (steps 2.1, 2.3, 2.4b and 2.6) · Level 2 (levels 3 and 4 to follow) · Audience: Young family · Bargaining and comedy, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7, fights sized by the fight simulator
 
 ## Synopsis
 
@@ -88,7 +88,7 @@ Anyone else who fights (a stray bat nobody mentioned): use the rock beetle's num
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 13 and +4 to hit at level 2, one more of each from level 3). A beetle or digger is the base; a leader (Old Clatter, Brother Cinder) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 2 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Old Slurp, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (re-sized 23 December 2026 with its traps, traps found only by checking, no automatic critical hits on sleepers and heroes passing through friends; 17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 13 and +4 to hit at level 2, one more of each from level 3). A beetle or digger is the base; a leader (Old Clatter, Brother Cinder) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 2 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Old Slurp, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|

@@ -11,3 +11,5 @@ MAP = {'F1': dict(title='The rock beetles in the digging chamber', role='main', 
        'F3': dict(title='Old Slurp', role='optional', leader='Old Slurp', minion=None)}
 b3 = M.Board([('Toad', 1, 1)], F); n3 = lambda q: b3.name({'Toad': (1, 1)}, q)
 MAP['F3'].update(board=b3, foes=[n3('Toad D3')], heroes=[n3(q) for q in ('Toad C2', 'Toad B2', 'Toad C1', 'Toad B1')])
+# traps (map file, 22 December 2026): A1 1 + A2 2 before the beetles; A3 1 before Old Slurp; A4 2 in the hall
+MAP['F1']['traps'] = 3; MAP['F2']['traps'] = 2; MAP['F3']['traps'] = 1

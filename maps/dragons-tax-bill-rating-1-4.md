@@ -8,77 +8,77 @@ Sized by the fight simulator on this map's own boards and starting squares (17 D
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | the big thug: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 192.8 |
-| 587 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 21.6 |
-| 661 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 thug: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 18.2 |
-| 681 | the big thug: 13 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug | 19.9 |
-| 701 | the big thug: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug | 19.3 |
-| 722 | the big thug: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug | 19.3 |
-| 766 | the big thug: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug | 19.3 |
-| 789 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 19.3 |
-| 915 | the big thug: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 18.9 |
-| 942 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 20.8 |
-| 1000 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 20.1 |
-| 1060 | the big thug: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug | 25.6 |
-| 1125 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 23.3 |
-| 1304 | the big thug: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 11.2 |
-| 1343 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 12.3 |
-| 1384 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 19.0 |
-| 1425 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 23.4 |
-| 1604 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 14.7 |
-| 1652 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 23.7 |
+| 450 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 57.4 |
+| 605 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 16.0 |
+| 623 | the big thug: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 16.0 |
+| 642 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 17.6 |
+| 681 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 thug: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 17.5 |
+| 701 | the big thug: 13 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug | 16.8 |
+| 744 | the big thug: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug | 16.8 |
+| 789 | the big thug: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug | 18.1 |
+| 813 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 29.0 |
+| 970 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 50.9 |
+| 1000 | the big thug: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 14.2 |
+| 1030 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 15.7 |
+| 1092 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 22.1 |
+| 1125 | the big thug: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug | 26.0 |
+| 1194 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 16.5 |
+| 1343 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 17.4 |
+| 1425 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug | 34.4 |
+| 1512 | the big thug: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | the big thug | 24.3 |
 
 ## F2. Corvin in the vault
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 thug: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 137.3 |
-| 605 | Corvin: 13 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 17.6 |
-| 642 | Corvin: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 17.6 |
-| 661 | Corvin: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 17.6 |
-| 681 | Corvin: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 17.3 |
-| 722 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 18.6 |
-| 813 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 17.0 |
-| 837 | Corvin: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 17.0 |
-| 862 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 18.6 |
-| 915 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 18.4 |
-| 970 | Corvin: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 18.5 |
-| 1030 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 28.6 |
-| 1194 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 17.4 |
-| 1229 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 16.5 |
-| 1304 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 10.8 |
-| 1343 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 17.3 |
-| 1468 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 24.2 |
-| 1512 | Corvin: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 17.6 |
-| 1557 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 16.2 |
-| 1652 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 4 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 14.9 |
-| 1702 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 5 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 30.4 |
+| 450 | Corvin: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 thug: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 95.8 |
+| 537 | Corvin: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 thug: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 31.6 |
+| 623 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 18.8 |
+| 681 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 18.6 |
+| 701 | Corvin: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 16.4 |
+| 722 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 18.0 |
+| 766 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 thug: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 18.0 |
+| 789 | Corvin: 13 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 21.2 |
+| 813 | Corvin: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 22.7 |
+| 837 | Corvin: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 22.7 |
+| 888 | Corvin: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 41.1 |
+| 942 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 23.1 |
+| 1092 | Corvin: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 23.5 |
+| 1125 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 25.8 |
+| 1229 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 19.1 |
+| 1266 | Corvin: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin | 18.6 |
+| 1304 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 17.1 |
+| 1425 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 47.3 |
+| 1468 | Corvin: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 | Corvin | 30.1 |
+| 1512 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 thugs: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 17.5 |
+| 1604 | Corvin: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Corvin | 34.3 |
 
 ## F3. Grumblegut in the side cave
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | Grumblegut: 25 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Grumblegut | 67.0 |
-| 642 | Grumblegut: 26 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Grumblegut | 19.3 |
-| 661 | Grumblegut: 28 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Grumblegut | 19.3 |
-| 681 | Grumblegut: 28 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Grumblegut | 20.7 |
-| 744 | Grumblegut: 29 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Grumblegut | 20.5 |
-| 766 | Grumblegut: 30 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Grumblegut | 20.5 |
-| 789 | Grumblegut: 31 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Grumblegut | 20.4 |
-| 862 | Grumblegut: 32 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Grumblegut | 20.0 |
-| 888 | Grumblegut: 33 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Grumblegut | 21.5 |
-| 942 | Grumblegut: 34 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Grumblegut | 21.4 |
-| 970 | Grumblegut: 35 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Grumblegut | 21.4 |
-| 1000 | Grumblegut: 36 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Grumblegut | 22.2 |
-| 1092 | Grumblegut: 37 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Grumblegut | 36.4 |
-| 1125 | Grumblegut: 38 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Grumblegut | 45.6 |
-| 1159 | Grumblegut: 39 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Grumblegut | 27.0 |
-| 1229 | Grumblegut: 40 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn | Grumblegut | 18.3 |
-| 1266 | Grumblegut: 41 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn | Grumblegut | 13.9 |
-| 1343 | Grumblegut: 43 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn | Grumblegut | 12.4 |
-| 1384 | Grumblegut: 44 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn | Grumblegut | 20.4 |
-| 1425 | Grumblegut: 47 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn | Grumblegut | 25.0 |
-| 1557 | Grumblegut: 48 hit points, armour class 12, +4 to hit, 2d6+2, two attacks a turn | Grumblegut | 20.2 |
-| 1604 | Grumblegut: 49 hit points, armour class 12, +4 to hit, 1d6+6, two attacks a turn | Grumblegut | 16.2 |
-| 1652 | Grumblegut: 52 hit points, armour class 12, +4 to hit, 1d6+6, two attacks a turn | Grumblegut | 16.9 |
-| 1702 | Grumblegut: 52 hit points, armour class 12, +4 to hit, 2d6+3, two attacks a turn | Grumblegut | 34.2 |
+| 450 | Grumblegut: 25 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Grumblegut | 57.0 |
+| 605 | Grumblegut: 26 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Grumblegut | 15.9 |
+| 623 | Grumblegut: 28 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Grumblegut | 15.9 |
+| 642 | Grumblegut: 28 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Grumblegut | 17.5 |
+| 681 | Grumblegut: 29 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Grumblegut | 17.4 |
+| 701 | Grumblegut: 30 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Grumblegut | 15.3 |
+| 744 | Grumblegut: 31 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Grumblegut | 16.7 |
+| 789 | Grumblegut: 32 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Grumblegut | 18.0 |
+| 813 | Grumblegut: 33 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Grumblegut | 20.8 |
+| 862 | Grumblegut: 34 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Grumblegut | 20.8 |
+| 888 | Grumblegut: 35 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Grumblegut | 30.7 |
+| 915 | Grumblegut: 36 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Grumblegut | 49.3 |
+| 970 | Grumblegut: 36 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Grumblegut | 19.6 |
+| 1060 | Grumblegut: 38 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Grumblegut | 14.9 |
+| 1092 | Grumblegut: 39 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Grumblegut | 21.0 |
+| 1125 | Grumblegut: 40 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn | Grumblegut | 25.9 |
+| 1159 | Grumblegut: 41 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn | Grumblegut | 21.0 |
+| 1229 | Grumblegut: 42 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn | Grumblegut | 17.7 |
+| 1266 | Grumblegut: 43 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn | Grumblegut | 16.8 |
+| 1304 | Grumblegut: 44 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn | Grumblegut | 11.9 |
+| 1343 | Grumblegut: 47 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn | Grumblegut | 16.1 |
+| 1425 | Grumblegut: 48 hit points, armour class 12, +4 to hit, 2d6+2, two attacks a turn | Grumblegut | 43.3 |
+| 1468 | Grumblegut: 49 hit points, armour class 12, +4 to hit, 1d6+6, two attacks a turn | Grumblegut | 19.5 |
+| 1557 | Grumblegut: 52 hit points, armour class 12, +4 to hit, 1d6+6, two attacks a turn | Grumblegut | 16.1 |
+| 1604 | Grumblegut: 52 hit points, armour class 12, +4 to hit, 2d6+3, two attacks a turn | Grumblegut | 31.7 |

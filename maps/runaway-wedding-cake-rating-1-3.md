@@ -8,74 +8,71 @@ Sized by the fight simulator on this map's own boards and starting squares (17 D
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | Dollop: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop | 169.1 |
-| 642 | Dollop: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop | 38.0 |
-| 722 | Dollop: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 2d4 | Dollop | 26.3 |
-| 813 | Dollop: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 apprentice: 9 hit points, armour class 12, +4 to hit, 2d4 | Dollop | 43.8 |
-| 862 | Dollop: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 apprentice: 9 hit points, armour class 12, +4 to hit, 2d4 | Dollop | 24.4 |
-| 915 | Dollop: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 apprentice: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Dollop | 12.7 |
-| 942 | Dollop: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 apprentice: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Dollop | 12.7 |
-| 970 | Dollop: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 apprentices: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop | 13.8 |
-| 1000 | Dollop: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop | 45.4 |
-| 1030 | Dollop: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop | 31.6 |
-| 1125 | Dollop: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 apprentices: 8 hit points, armour class 12, +4 to hit, 2d4 | Dollop | 23.3 |
-| 1229 | Dollop: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 apprentices: 9 hit points, armour class 12, +4 to hit, 2d4 | Dollop | 56.0 |
-| 1266 | Dollop: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 apprentices: 9 hit points, armour class 12, +4 to hit, 2d4 | Dollop | 23.8 |
-| 1343 | Dollop: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 apprentices: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Dollop | 18.0 |
-| 1384 | Dollop: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 apprentices: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Dollop | 25.5 |
-| 1425 | Dollop: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop | 35.6 |
-| 1468 | Dollop: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop | 69.9 |
-| 1557 | Dollop: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 apprentices: 8 hit points, armour class 12, +4 to hit, 2d4 | Dollop | 16.7 |
-| 1702 | Dollop: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 apprentices: 9 hit points, armour class 12, +4 to hit, 2d4 | Dollop | 19.4 |
-| 1753 | Dollop: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 apprentices: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Dollop | 23.0 |
-| 1805 | Dollop: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 apprentices: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Dollop | 35.1 |
+| 450 | Dollop: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop | 239.8 |
+| 744 | Dollop: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop | 78.8 |
+| 888 | Dollop: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 2d4 | Dollop | 20.4 |
+| 970 | Dollop: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 apprentice: 9 hit points, armour class 12, +4 to hit, 2d4 | Dollop | 17.9 |
+| 1000 | Dollop: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 apprentice: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Dollop | 9.8 |
+| 1030 | Dollop: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 apprentice: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Dollop | 9.8 |
+| 1060 | Dollop: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop | 10.7 |
+| 1092 | Dollop: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop | 34.6 |
+| 1125 | Dollop: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 apprentices: 8 hit points, armour class 12, +4 to hit, 2d4 | Dollop | 30.9 |
+| 1304 | Dollop: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 apprentices: 9 hit points, armour class 12, +4 to hit, 2d4 | Dollop | 69.1 |
+| 1343 | Dollop: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 apprentices: 9 hit points, armour class 12, +4 to hit, 2d4 | Dollop | 31.0 |
+| 1425 | Dollop: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 apprentices: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Dollop | 15.1 |
+| 1468 | Dollop: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 apprentices: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Dollop | 18.5 |
+| 1512 | Dollop: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Dollop | 42.0 |
+| 1604 | Dollop: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 apprentices: 8 hit points, armour class 12, +4 to hit, 2d4 | Dollop | 15.1 |
+| 1702 | Dollop: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 apprentices: 9 hit points, armour class 12, +4 to hit, 2d4 | Dollop | 49.9 |
+| 1753 | Dollop: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 apprentices: 9 hit points, armour class 12, +4 to hit, 2d4 | Dollop | 41.7 |
+| 1805 | Dollop: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 apprentices: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Dollop | 20.8 |
+| 1915 | Dollop: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 apprentices: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Dollop | 41.2 |
 
 ## F2. Madam Crumbwell at the chapel
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | Madam Crumbwell: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Madam Crumbwell | 168.9 |
-| 642 | Madam Crumbwell: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Madam Crumbwell | 38.0 |
-| 722 | Madam Crumbwell: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell | 26.3 |
-| 813 | Madam Crumbwell: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 apprentice: 9 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell | 43.8 |
-| 862 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 apprentice: 9 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell | 24.4 |
-| 915 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 apprentice: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Madam Crumbwell | 12.7 |
-| 942 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 apprentice: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Madam Crumbwell | 12.7 |
-| 970 | Madam Crumbwell: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 apprentices: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Madam Crumbwell | 13.8 |
-| 1000 | Madam Crumbwell: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Madam Crumbwell | 45.4 |
-| 1030 | Madam Crumbwell: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Madam Crumbwell | 31.6 |
-| 1125 | Madam Crumbwell: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 apprentices: 8 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell | 23.3 |
-| 1229 | Madam Crumbwell: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 apprentices: 9 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell | 56.0 |
-| 1266 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 apprentices: 9 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell | 23.8 |
-| 1343 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 apprentices: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Madam Crumbwell | 18.0 |
-| 1384 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 apprentices: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Madam Crumbwell | 25.5 |
-| 1425 | Madam Crumbwell: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Madam Crumbwell | 35.6 |
-| 1468 | Madam Crumbwell: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Madam Crumbwell | 69.8 |
-| 1557 | Madam Crumbwell: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 apprentices: 8 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell | 16.7 |
-| 1702 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 apprentices: 9 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell | 19.4 |
-| 1753 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 apprentices: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Madam Crumbwell | 23.0 |
-| 1805 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 apprentices: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Madam Crumbwell | 35.1 |
+| 450 | Madam Crumbwell: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Madam Crumbwell | 239.6 |
+| 744 | Madam Crumbwell: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Madam Crumbwell | 78.7 |
+| 888 | Madam Crumbwell: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 apprentice: 8 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell | 20.4 |
+| 970 | Madam Crumbwell: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 apprentice: 9 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell | 17.9 |
+| 1000 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 apprentice: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Madam Crumbwell | 9.8 |
+| 1030 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 apprentice: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Madam Crumbwell | 9.8 |
+| 1060 | Madam Crumbwell: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Madam Crumbwell | 10.7 |
+| 1092 | Madam Crumbwell: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Madam Crumbwell | 34.5 |
+| 1125 | Madam Crumbwell: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 apprentices: 8 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell | 30.9 |
+| 1304 | Madam Crumbwell: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 apprentices: 9 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell | 69.1 |
+| 1343 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 apprentices: 9 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell | 31.0 |
+| 1425 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 apprentices: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Madam Crumbwell | 15.1 |
+| 1468 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 apprentices: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Madam Crumbwell | 18.5 |
+| 1512 | Madam Crumbwell: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 apprentices: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Madam Crumbwell | 42.0 |
+| 1604 | Madam Crumbwell: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 apprentices: 8 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell | 15.1 |
+| 1702 | Madam Crumbwell: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 apprentices: 9 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell | 49.9 |
+| 1753 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 apprentices: 9 hit points, armour class 12, +4 to hit, 2d4 | Madam Crumbwell | 41.7 |
+| 1805 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 apprentices: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Madam Crumbwell | 20.7 |
+| 1915 | Madam Crumbwell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 apprentices: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Madam Crumbwell | 41.2 |
 
 ## F3. Gertrude the goose
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | Gertrude: 20 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Gertrude | 126.6 |
-| 701 | Gertrude: 22 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Gertrude | 25.7 |
-| 744 | Gertrude: 23 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Gertrude | 25.7 |
-| 766 | Gertrude: 24 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Gertrude | 29.2 |
-| 813 | Gertrude: 25 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Gertrude | 26.5 |
-| 942 | Gertrude: 28 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Gertrude | 13.3 |
-| 970 | Gertrude: 28 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Gertrude | 14.7 |
-| 1000 | Gertrude: 30 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Gertrude | 36.1 |
-| 1125 | Gertrude: 31 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Gertrude | 19.8 |
-| 1194 | Gertrude: 33 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Gertrude | 35.5 |
-| 1343 | Gertrude: 35 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Gertrude | 18.5 |
-| 1384 | Gertrude: 36 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Gertrude | 32.7 |
-| 1468 | Gertrude: 37 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Gertrude | 75.4 |
-| 1557 | Gertrude: 38 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Gertrude | 20.2 |
-| 1652 | Gertrude: 41 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn | Gertrude | 12.7 |
-| 1702 | Gertrude: 42 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn | Gertrude | 21.6 |
-| 1753 | Gertrude: 43 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn | Gertrude | 23.2 |
-| 1805 | Gertrude: 44 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn | Gertrude | 92.6 |
-| 1915 | Gertrude: 44 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn | Gertrude | 181.5 |
+| 450 | Gertrude: 20 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Gertrude | 188.2 |
+| 813 | Gertrude: 22 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Gertrude | 62.5 |
+| 915 | Gertrude: 23 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Gertrude | 18.6 |
+| 942 | Gertrude: 24 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Gertrude | 18.6 |
+| 970 | Gertrude: 25 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Gertrude | 13.8 |
+| 1030 | Gertrude: 28 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Gertrude | 10.3 |
+| 1060 | Gertrude: 28 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Gertrude | 11.3 |
+| 1092 | Gertrude: 30 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Gertrude | 36.7 |
+| 1125 | Gertrude: 31 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Gertrude | 36.9 |
+| 1266 | Gertrude: 32 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Gertrude | 21.7 |
+| 1304 | Gertrude: 33 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Gertrude | 42.6 |
+| 1425 | Gertrude: 35 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Gertrude | 15.5 |
+| 1468 | Gertrude: 36 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Gertrude | 29.2 |
+| 1557 | Gertrude: 37 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Gertrude | 41.5 |
+| 1604 | Gertrude: 38 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Gertrude | 14.5 |
+| 1652 | Gertrude: 40 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn | Gertrude | 16.0 |
+| 1702 | Gertrude: 41 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn | Gertrude | 47.3 |
+| 1805 | Gertrude: 42 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn | Gertrude | 18.2 |
+| 1860 | Gertrude: 44 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn | Gertrude | 24.8 |
+| 1915 | Gertrude: 44 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn | Gertrude | 44.2 |
