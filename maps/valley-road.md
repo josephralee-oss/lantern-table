@@ -1,6 +1,6 @@
 # The Valley Road
 
-Map file: `valley-road` · Slot: Journey (step 1.3, the long easy road) · Level 2 · Audience: All ages · Journey and chase, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7, fights sized by the fight simulator · Traps added 22 December 2026: fights to be re-sized with traps
+Map file: `valley-road` · Slot: Journey (step 1.3, the long easy road) · Level 2 · Audience: All ages · Journey and chase, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7, fights sized by the fight simulator · Traps added 22 December 2026, re-sized with them 23 December 2026
 
 ## Synopsis
 
@@ -80,7 +80,7 @@ Anyone else who fights (a stray dog nobody mentioned): use the dusk moth's numbe
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 13 and +4 to hit at level 2). A moth or hound is the base; a leader (Old Dusk, the hound-keeper) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 2 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Mossback, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (re-sized 23 December 2026 with traps and no automatic critical hits on sleepers; 17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 13 and +4 to hit at level 2). A moth or hound is the base; a leader (Old Dusk, the hound-keeper) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 2 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Mossback, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|
@@ -116,8 +116,8 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | Old Dusk: 33 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 1 dusk moth: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk: 35 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 3 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 |
-| 4 | Old Dusk: 30 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 dusk moths: 15 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk: 32 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 3 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk: 36 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 |
+| 3 | Old Dusk: 28 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 1 dusk moth: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk: 31 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 dusk moths: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk: 28 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 dusk moths: 14 hit points, armour class 13, +4 to hit, 2d4+1 |
+| 4 | Old Dusk: 29 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 dusk moths: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk: 31 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 dusk moths: 15 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk: 32 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 |
 
 ### F2. The hounds in Lamp Lane (on every route)
 
@@ -140,8 +140,8 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | the hound-keeper: 30 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 1 shadow hound: 14 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper: 28 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 shadow hounds: 14 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper: 28 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 shadow hounds: 12 hit points, armour class 13, +4 to hit, 1d6+2 |
-| 4 | the hound-keeper: 26 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 shadow hounds: 12 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper: 29 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 shadow hounds: 14 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper: 32 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 shadow hounds: 14 hit points, armour class 13, +4 to hit, 1d6+2 |
+| 3 | the hound-keeper: 30 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 1 shadow hound: 14 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper: 29 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 shadow hounds: 14 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper: 28 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 shadow hounds: 13 hit points, armour class 13, +4 to hit, 1d6+2 |
+| 4 | the hound-keeper: 25 hit points, armour class 13, +4 to hit, 2d4, two attacks a turn; 2 shadow hounds: 11 hit points, armour class 13, +4 to hit, 2d4 | the hound-keeper: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 shadow hounds: 12 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper: 28 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 shadow hounds: 13 hit points, armour class 13, +4 to hit, 1d6+2 |
 
 ### F3. Mossback the bridge troll (only if the party chooses it)
 
@@ -160,8 +160,8 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 3 | Mossback: 38 hit points, armour class 13, +4 to hit, 1d6+1, two attacks a turn | Mossback: 46 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn | Mossback: 56 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn |
-| 4 | Mossback: 44 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn | Mossback: 57 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn | Mossback: 72 hit points, armour class 13, +4 to hit, 2d6+2, two attacks a turn |
+| 3 | Mossback: 37 hit points, armour class 13, +4 to hit, 1d6+1, two attacks a turn | Mossback: 46 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn | Mossback: 56 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn |
+| 4 | Mossback: 41 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn | Mossback: 54 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn | Mossback: 69 hit points, armour class 13, +4 to hit, 2d6+2, two attacks a turn |
 
 ## Party rating (3 or 4 heroes)
 
@@ -178,7 +178,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build the figh
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row.
 
-Example: 4 heroes at level 2, rating played 1080, F2. On the level 2, 4 heroes page, the row at or below 1080 is rated 1030: the hound-keeper: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 shadow hounds: 14 hit points, armour class 13, +4 to hit, 2d4+1. Extra hit points = (1080 - 1030) / 17.1 = 3, added to the hound-keeper.
+Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1060: the hound-keeper: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 shadow hounds: 14 hit points, armour class 13, +4 to hit, 1d6+2. Extra hit points = (1080 - 1060) / 13.2 = 2, added to the hound-keeper.
 
 ## Clock
 
