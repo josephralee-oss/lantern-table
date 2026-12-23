@@ -76,7 +76,7 @@ Anyone else who fights (a mourner, the sexton, a dog nobody mentioned): use the 
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (22 December 2026, for the DM 10.40 rules: Sleep, high ground, pack hunters and traps).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A coach guard is the base; a leader (Shanks, Pell) has twice a follower's hit points and two attacks; the swarm is a beast, with three times a follower's hit points and two attacks. Shanks always has at least three dogs: the pack makes up for their small size. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the swarm, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (re-sized 23 December 2026 for no automatic critical hits on sleepers; 22 December 2026, for the DM 10.40 rules: Sleep, high ground, pack hunters and traps).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A coach guard is the base; a leader (Shanks, Pell) has twice a follower's hit points and two attacks; the swarm is a beast, with three times a follower's hit points and two attacks. Shanks always has at least three dogs: the pack makes up for their small size. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the swarm, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|
@@ -126,7 +126,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Ambrose Pell: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 coach guard: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Ambrose Pell: 14 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 coach guards: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Ambrose Pell: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 coach guards: 9 hit points, armour class 12, +4 to hit, 1d6+2 |
-| 4 | Ambrose Pell: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 coach guard: 8 hit points, armour class 12, +4 to hit, 2d4 | Ambrose Pell: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 coach guards: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Ambrose Pell: 21 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 coach guards: 9 hit points, armour class 12, +4 to hit, 2d4 |
+| 4 | Ambrose Pell: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 coach guard: 8 hit points, armour class 12, +4 to hit, 2d4 | Ambrose Pell: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 coach guards: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Ambrose Pell: 24 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 coach guards: 8 hit points, armour class 12, +4 to hit, 2d4 |
 
 ### F3. The ossuary swarm (optional)
 
@@ -145,7 +145,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | the swarm: 24 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | the swarm: 32 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | the swarm: 40 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn |
-| 4 | the swarm: 30 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | the swarm: 41 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | the swarm: 51 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn |
+| 4 | the swarm: 31 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | the swarm: 41 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn | the swarm: 51 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn |
 
 ## Party rating (3 or 4 heroes)
 
@@ -162,7 +162,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build every fi
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
 
-Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1060: Ambrose Pell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 coach guards: 10 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points = (1080 - 1060) / 25.5 = 1, added to Ambrose Pell.
+Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 915: Ambrose Pell: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 coach guards: 9 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points = (1080 - 915) / 52.3 = 3, added to Ambrose Pell.
 
 ## Clock
 

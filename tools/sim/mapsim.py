@@ -1,0 +1,479 @@
+#!/usr/bin/env python3
+"""Lantern Table map fight simulator (17 Dec 2026).
+Plays a mission's fights on the real tiles, back to back, with the real starting squares, free swings,
+melee and ranged foes, the DM file's Easy or Normal rules at 0 hit points, and the map lab's player script.
+Party: the level 2 baseline party from map lab 1 (Hilda, Pip, Tamsin, Sereth)."""
+import random, re, heapq, sys
+OPT = {}
+STATS = {}
+R = random.Random()
+def d(n, s): return sum(R.randint(1, s) for _ in range(n))
+def cheb(a, b): return max(abs(a[0] - b[0]), abs(a[1] - b[1]))
+COLS = "ABCDE"
+BLOCK = set('#PBFsoHT') ; DIFF = set('bcx,%"~') ; CLIMB = set('=a^fO') ; RAISED = set('=a^O')
+
+def load_tiles(kit):
+    t = {}
+    for m in re.finditer(r"\*\*(\w+)\*\* \(tile \d+[^\n]*\n```\n((?:.{5}\n){5})```", open(kit).read()):
+        t[m.group(1)] = m.group(2).split()
+    return t
+
+class Board:
+    """tiles: list of (face, x0, y0); seams: list of ((x,y),(x2,y2)) pairs that are passable across a tile join."""
+    def __init__(s, tiles, faces, doors=(), open_joins=False, blocked=''):
+        s.sq = {}; s.owner = {}; s.open = open_joins; s.xblock = set(blocked)
+        for face, x0, y0 in tiles:
+            g = faces[face]
+            for r in range(5):
+                for c in range(5):
+                    s.sq[(x0 + c, y0 + r)] = g[r][c]; s.owner[(x0 + c, y0 + r)] = (x0, y0)
+        s.doors = {frozenset(p) for p in doors}
+    def name(s, face_at, ref):    # 'Hawk C3' -> square, face_at maps face -> (x0, y0)
+        f, cell = ref.split(); x0, y0 = face_at[f]
+        return (x0 + COLS.index(cell[0]), y0 + int(cell[1]) - 1)
+    def step_ok(s, a, b):
+        if b not in s.sq or s.sq[b] in BLOCK or s.sq[b] in s.xblock: return False
+        if s.owner[a] == s.owner[b]: return True
+        if a[0] != b[0] and a[1] != b[1]: return False        # no diagonal through a tile join
+        return s.open or frozenset((a, b)) in s.doors
+    def cost(s, b): return 2 if s.sq[b] in DIFF or s.sq[b] in CLIMB else 1
+    def paths(s, start, blocked):
+        dist = {start: 0}; prev = {}; q = [(0, start)]
+        while q:
+            dd, c = heapq.heappop(q)
+            if dd > dist[c]: continue
+            for dx in (-1, 0, 1):
+                for dy in (-1, 0, 1):
+                    n = (c[0] + dx, c[1] + dy)
+                    if n == c or not s.step_ok(c, n): continue
+                    nd = dd + s.cost(n)
+                    if n in blocked and n != start: continue
+                    if nd < dist.get(n, 99): dist[n] = nd; prev[n] = c; heapq.heappush(q, (nd, n))
+        return dist, prev
+    def adjacent(s, a, b):
+        if cheb(a, b) != 1: return False
+        return s.step_ok(a, b) or s.step_ok(b, a) or s.owner[a] == s.owner[b]
+
+class U:
+    def __init__(s, **k): s.__dict__.update(k)
+
+# Level tables for the baseline parties (agreed kit): hit points, armour, weapon (bonus, dice, sides, flat), slots and abilities.
+LV = {
+ 1: dict(Hilda=dict(hp=15, ac=18, w=(5, 1, 8, 3)), Pip=dict(hp=10, ac=17, w=(3, 1, 6, 1), flame=(1, 8, 0), frange=12, slots=2, pots=2),
+         Tamsin=dict(hp=12, ac=14, bow=(5, 1, 8, 3), w=(5, 1, 6, 3), slots=2, init=5), Sereth=dict(hp=10, ac=15, bolt=(5, 1, 10, 0), slots=1),
+         surge=False, spark=False, arcane=False),
+ 2: dict(Hilda=dict(hp=20, ac=18, w=(6, 1, 8, 3)), Pip=dict(hp=17, ac=17, w=(3, 1, 6, 1), flame=(1, 8, 1), frange=18, slots=4),
+         Tamsin=dict(hp=20, ac=15, bow=(7, 1, 8, 4), w=(5, 1, 6, 3), slots=2), Sereth=dict(hp=12, ac=15, bolt=(5, 1, 10, 1), slots=2),
+         surge=True, spark=True, arcane=True),
+ # Level 3 (agreed 17 Dec): +1 warhammer and Hardy (Hilda); Life Domain and Hearty (Pip); masterwork longbow, Hunter
+ # (about 1d8 once a turn on a hurt foe, taken as +2 on every arrow) and Hardy (Tamsin); fine robes, Ring of Protection
+ # and Extra slot (Sereth). Spell slots are counted together; Mage Armor is already cast.
+ 3: dict(Hilda=dict(hp=32, ac=18, w=(6, 1, 8, 4)), Pip=dict(hp=28, ac=17, w=(4, 1, 6, 1), flame=(1, 8, 1), frange=18, slots=7),
+         Tamsin=dict(hp=32, ac=15, bow=(8, 1, 8, 6), w=(5, 1, 6, 3), slots=3), Sereth=dict(hp=17, ac=17, bolt=(5, 1, 10, 1), slots=6),
+         surge=True, spark=True, arcane=True)}
+INIT = dict(Hilda=1, Pip=1, Tamsin=3, Sereth=4); SPEED = dict(Hilda=5, Pip=5, Tamsin=6, Sereth=6); CONS = dict(Hilda=4, Pip=2, Tamsin=2, Sereth=1)
+ORDER = ('Hilda', 'Pip', 'Tamsin', 'Sereth')
+
+def heroes(level=2, n=4):
+    L = LV[level]
+    return {nm: U(name=nm, hp=L[nm]['hp'], max=L[nm]['hp'], ac=L[nm]['ac'], speed=SPEED[nm], init=L[nm].get('init', INIT[nm]), side='h', reach=1, cons=CONS[nm])
+            for nm in ORDER[:n]}
+
+class Mission:
+    def __init__(s, mode='Easy', level=2, n=4):
+        s.mode = mode; s.level = level; s.L = LV[level]; s.H = heroes(level, n)
+        s.slots = {nm: s.L[nm].get('slots', 0) for nm in ORDER}          # Sereth's slots are after Mage Armor
+        if n < 4: s.slots['Sereth'] = 0
+        s.pots = {k: s.L[k].get('pots', 1) for k in s.H}; s.dropcount = {k: 0 for k in s.H}; s.failed = False; s.used = set(); s.healer = set(); s.marks = 2; s.arcane = False; s.fightno = 0
+        s.log = []
+    # ------------------------------------------------------------------ one fight
+    def fight(s, board, hero_sq, foes, cap=40):
+        s.fightno += 1; s.B = board; s.F = []
+        for i, (spec, sq) in enumerate(foes):
+            s.F.append(U(name=f"{spec['name']}", hp=spec['hp'], max=spec['hp'], ac=spec.get('ac', 13), hit=spec.get('hit', 4),
+                         dmg=spec['dmg'], att=spec.get('attacks', 1), range=spec.get('range', 1), speed=spec.get('speed', 6),
+                         save=spec.get('save', 1), init=spec.get('init', 1), flee=spec.get('flee', False), pack=spec.get('pack', False), pos=sq, side='f', alive=True, incap=False, asleep=False, fresh=False, num=i + 1, react=True))
+        for nm, sq in zip([x for x in ORDER if x in s.H], hero_sq):
+            h = s.H[nm]; h.pos = sq; h.down = h.hp <= 0 or getattr(h, 'out', False); h.react = True; h.moved = False
+        s.bless = False; s.mark = None; s.hm = False; s.sleep_conc = False; s.wall = False; s.shield = False; s.healed = set()
+        st = dict(taken=0, drops=0, wipes=0, rounds=0, contact=None)
+        s.st = st; s.first = {k: True for k in s.H}
+        order = [(R.randint(1, 20) + u.init, R.random(), u) for u in list(s.H.values()) + s.F]
+        order.sort(key=lambda t: (-t[0], t[1]))
+        while st['rounds'] < cap:
+            st['rounds'] += 1
+            for u in s.H.values(): u.react = True
+            for f in s.F: f.react = True
+            for _, _, u in order:
+                if not s.alive_foes(): break
+                if u.side == 'f':
+                    if u.alive:
+                        fresh = u.fresh; u.fresh = False
+                        s.foe_turn(u)
+                        if not fresh and u.incap: s.sleep_end(u)
+                else:
+                    if getattr(u, 'out', False): continue
+                    if u.down:
+                        if s.mode != 'Easy': s.death_save(u)
+                        continue
+                    if u.name == 'Sereth': s.shield = False
+                    getattr(s, 'act_' + u.name)(u); s.first[u.name] = False; s.healed.discard(u.name)
+                if s.mode != 'Easy' and not s.standing() and all(h.down or getattr(h, 'out', False) for h in s.H.values()):
+                    s.failed = True; st['wipes'] += 1; break
+                if s.mode == 'Easy' and not s.standing():      # Easy: everyone up on 1 hit point, heroes act first
+                    st['wipes'] += 1
+                    for h in s.H.values(): h.down = False; h.hp = 1; s.stand_up(h)
+            if not s.alive_foes() or s.failed: break
+        for h in s.H.values():                                 # end of the fight: anyone down gets up on 1
+            if h.down and not getattr(h, 'out', False): h.down = False; h.hp = 1
+        return st
+    def death_save(s, h):
+        if getattr(h, 'stable', False): return
+        r = R.randint(1, 20)
+        if r == 20: h.down = False; h.hp = 1; s.stand_up(h); return
+        if r == 1: h.fails += 2
+        elif r >= 10: h.succ += 1
+        else: h.fails += 1
+        if h.fails >= 3: h.out = True
+        elif h.succ >= 3: h.stable = True
+    def alive_foes(s): return [f for f in s.F if f.alive]
+    def standing(s): return [h for h in s.H.values() if not h.down and not getattr(h, 'out', False)]
+    def occupied(s): return {u.pos for u in s.H.values()} | {f.pos for f in s.alive_foes()}
+    def foe_block(s):    # rule E: a foe may move onto and stop on a fallen hero's square, standing over them
+        return {u.pos for u in s.standing()} | {f.pos for f in s.alive_foes()}
+    def stand_up(s, h):  # a hero getting up under a foe moves to the nearest free square next to it
+        if not any(f.pos == h.pos for f in s.alive_foes()): return
+        occ = s.occupied() - {h.pos}
+        free = [q for q in ((h.pos[0] + dx, h.pos[1] + dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1)) if q != h.pos and q not in occ and s.B.step_ok(h.pos, q)]
+        if free: h.pos = free[0]
+    # ------------------------------------------------------------------ damage
+    def hurt_hero(s, h, n, crit=False):
+        lost = min(h.hp, n); h.hp -= lost; s.st['taken'] += lost
+        if h.hp <= 0:
+            h.down = True; s.st['drops'] += 1; s.dropcount[h.name] += 1; h.fails = h.succ = 0
+            if h.name == 'Tamsin': s.mark = None; s.hm = False
+            if h.name == 'Pip': s.bless = False
+            if h.name == 'Sereth' and s.sleep_conc: s.end_sleep()
+            return
+        if h.name in ('Pip', 'Tamsin', 'Sereth'):
+            if R.randint(1, 20) + h.cons + (d(1, 4) if s.bless and h.name in ('Pip', 'Tamsin') else 0) < max(10, n // 2):
+                if h.name == 'Pip': s.bless = False
+                if h.name == 'Tamsin': s.mark = None; s.hm = False
+                if h.name == 'Sereth' and s.sleep_conc: s.end_sleep()
+    def end_sleep(s):
+        s.sleep_conc = False
+        for f in s.F: f.incap = False; f.asleep = False
+    def hurt_foe(s, f, n):
+        if not f.alive: return
+        f.hp -= n; f.asleep = False
+        if f.incap and (not s.sleep_conc or not OPT.get('oldincap')): f.incap = False
+        if f.hp <= 0:
+            f.alive = False
+            if s.mark is f: s.mark = None
+    def roll(s, bonus, ac, adv=0, bless=False, halfling=False):
+        a, b = R.randint(1, 20), R.randint(1, 20)
+        r = max(a, b) if adv > 0 else min(a, b) if adv < 0 else a
+        if halfling and r == 1: r = R.randint(1, 20)
+        if r == 1: return 0
+        if r == 20: return 2
+        return 1 if r + bonus + (d(1, 4) if bless else 0) >= ac else 0
+    # ------------------------------------------------------------------ foes
+    def foe_attack(s, f, h):
+        if s.st['contact'] is None: s.st['contact'] = s.st['rounds']
+        ac = h.ac + (5 if h.name == 'Sereth' and s.shield else 0)
+        if f.range > 1: ac += s.cover(f.pos, h.pos)
+        hil = s.H['Hilda']
+        if h.name != 'Hilda' and not s.wall and not hil.down and s.B.adjacent(hil.pos, h.pos): s.wall = True; ac += 2
+        adv = -1 if f.range > 1 and any(s.B.adjacent(f.pos, x.pos) for x in s.standing()) else 0
+        if getattr(f, 'pack', False) and any(g is not f and s.B.adjacent(g.pos, h.pos) for g in s.alive_foes() if not g.incap and not g.asleep):
+            adv += 1     # pack hunter: advantage when another foe stands next to its target
+        a, b = R.randint(1, 20), R.randint(1, 20)
+        r = min(a, b) if adv < 0 else max(a, b) if adv > 0 else a
+        if r == 1: return
+        crit = r == 20
+        hb = s.up(f.pos, h.pos) if f.range > 1 else 0
+        if not crit and r + f.hit + hb < ac: return
+        if not crit and h.name == 'Sereth' and not OPT.get('noshield') and not s.shield and s.slots['Sereth'] > 0 and r + f.hit + hb < ac + 5:
+            s.slots['Sereth'] -= 1; s.shield = True; return
+        n, sides, flat = f.dmg
+        s.hurt_hero(h, d(n * (2 if crit else 1), sides) + flat)
+    def free_swings(s, mover, frm, to, enemies):
+        for e in enemies:
+            if e.react and s.B.adjacent(e.pos, frm) and not s.B.adjacent(e.pos, to):
+                e.react = False
+                if mover.side == 'f':
+                    if e.down: continue
+                    s.hero_melee(e, mover)
+                else:
+                    s.foe_attack(e, mover)
+    def walk(s, u, dest, prev, enemies):
+        path = []; c = dest
+        while c != u.pos: path.append(c); c = prev[c]
+        for nxt in reversed(path):
+            frm = u.pos; s.free_swings(u, frm, nxt, enemies); u.pos = nxt
+            if (u.side == 'f' and not u.alive) or (u.side == 'h' and u.down): return
+    def foe_turn(s, f):
+        if f.asleep: return
+        if f.flee and f.hp * 4 <= f.max: f.alive = False; return       # badly hurt: flees, by its Nature line
+        st = s.standing()
+        if not st: return
+        if OPT.get('soft'):    # goes for the softest hero it can reach this turn
+            dist0, _ = s.B.paths(f.pos, s.foe_block() - {f.pos})
+            reach = lambda h: min([dist0.get(p, 99) for p in dist0 if s.B.adjacent(p, h.pos)] + [0 if s.B.adjacent(f.pos, h.pos) else 99])
+            heroes_by = sorted(st, key=lambda h: (reach(h) > f.speed, h.ac, cheb(f.pos, h.pos)))
+        elif OPT.get('tie_ac'): heroes_by = sorted(st, key=lambda h: (cheb(f.pos, h.pos), h.ac))
+        else: heroes_by = sorted(st, key=lambda h: (cheb(f.pos, h.pos), R.random()))
+        if f.range > 1:      # ranged: step out of reach if a hero is next to it, then shoot the nearest in range
+            if any(s.B.adjacent(f.pos, h.pos) for h in st):
+                dist, prev = s.B.paths(f.pos, s.foe_block() - {f.pos})
+                spots = [p for p in dist if dist[p] <= f.speed and not any(cheb(p, h.pos) <= 1 for h in st)]
+                if spots: s.walk(f, min(spots, key=lambda p: dist[p]), prev, st)
+            if not f.alive or f.incap: return
+            tg = [h for h in s.standing() if cheb(f.pos, h.pos) <= f.range]
+            if not tg:
+                dist, prev = s.B.paths(f.pos, s.foe_block() - {f.pos})
+                near = min(dist, key=lambda p: (min(cheb(p, h.pos) for h in s.standing()), dist[p]))
+                if dist.get(near, 99) <= f.speed: s.walk(f, near, prev, st)
+                tg = [h for h in s.standing() if cheb(f.pos, h.pos) <= f.range]
+            if f.incap: return
+            for _ in range(f.att):
+                tg = sorted([h for h in s.standing() if cheb(f.pos, h.pos) <= f.range], key=lambda h: (cheb(f.pos, h.pos), R.random()))
+                if tg: s.foe_attack(f, tg[0])
+            return
+        target = None
+        for h in heroes_by:
+            if s.B.adjacent(f.pos, h.pos): target = h; break
+        if target is None:
+            dist, prev = s.B.paths(f.pos, s.foe_block() - {f.pos})
+            for h in heroes_by:
+                spots = [(dist[p], p) for p in dist if s.B.adjacent(p, h.pos) and p not in s.foe_block()]
+                if not spots: continue
+                dd, p = min(spots)
+                if dd <= f.speed: s.walk(f, p, prev, s.standing()); target = h if not h.down else None
+                else:
+                    back, _ = s.B.paths(p, s.foe_block() - {f.pos})
+                    cands = [q for q in dist if dist[q] <= f.speed and q not in s.foe_block() and q in back]
+                    if cands: s.walk(f, min(cands, key=lambda q: (back[q], dist[q])), prev, s.standing())
+                break
+        if f.incap or not f.alive or target is None: return
+        for _ in range(f.att):
+            if target.down:
+                adj = [h for h in s.standing() if s.B.adjacent(f.pos, h.pos)]
+                if not adj: break
+                target = R.choice(adj)
+            s.foe_attack(f, target)
+    def sleep_end(s, f):
+        f.incap = False
+        if s.sleep_conc and R.randint(1, 20) + f.save < 13: f.asleep = True
+    # ------------------------------------------------------------------ heroes
+    def cover(s, a, b):
+        """Cover for a ranged attack from square a at square b (17 Dec, Joe): +2 for half cover, +5 for three-quarters.
+        Any square the line passes through between them (not the two ends) gives cover: another creature, standing
+        or fallen, gives half; a printed feature gives what the DM file's table 6d says."""
+        if OPT.get('nocover') or cheb(a, b) <= 1: return 0
+        n = 4 * cheb(a, b); cells = set()
+        for i in range(1, n):
+            t = i / n; x = a[0] + (b[0] - a[0]) * t; y = a[1] + (b[1] - a[1]) * t
+            c = (int(round(x)), int(round(y)))
+            if c != a and c != b: cells.add(c)
+        bodies = {u.pos for u in s.H.values() if not getattr(u, 'out', False)} | {f.pos for f in s.alive_foes()}
+        best = 0
+        for c in cells:
+            ch = s.B.sq.get(c, '.')
+            if ch in 'PBsTO': best = max(best, 5)
+            elif ch in '=baxfo' or c in bodies: best = max(best, 2)
+        return best
+    def up(s, a, b):     # DM 10.40 6i: +2 to ranged attacks from a Raised square at a lower target
+        if OPT.get('noheight'): return 0
+        return 2 if s.B.sq.get(a) in RAISED and s.B.sq.get(b) not in RAISED else 0
+    def awake_adj(s, pos, enemies): return any(s.B.adjacent(pos, e.pos) for e in enemies if not getattr(e, 'incap', False) and not getattr(e, 'asleep', False))
+    def target(s, pool=None):
+        pool = s.alive_foes() if pool is None else pool
+        if OPT.get('sleeperslast'): return min(pool, key=lambda f: (f.asleep, f.hp, f.num)) if pool else None
+        return min(pool, key=lambda f: (0 if (f.asleep and f.hp <= 7) else (2 if f.asleep else 1), f.hp, f.num)) if pool else None
+    def adj_foes(s, h): return [f for f in s.alive_foes() if s.B.adjacent(h.pos, f.pos)]
+    def hero_melee(s, h, f, adv=0):
+        stats = s.L[h.name]['w'] if h.name != 'Sereth' else (4, 1, 4, 2)
+        b, n, sd, fl = stats
+        if f.asleep and not OPT.get('oldsleep'): adv = 1
+        r = s.roll(b, f.ac, adv, bless=s.bless and h.name in ('Hilda', 'Pip', 'Tamsin'), halfling=h.name == 'Pip')
+        if r and f.asleep and OPT.get('autocrit'): r = 2
+        if r:
+            dm = d(n * r, sd) + fl + (d(r, 6) if h.name == 'Tamsin' and s.mark is f else 0)
+            s.hurt_foe(f, dm)
+    def potion(s, h):
+        if s.pots[h.name] and h.hp * 3 < h.max and h.name not in s.healed:
+            s.pots[h.name] -= 1; s.heal(h, d(2, 4) + 2); return True
+        return False
+    def heal(s, h, n):
+        if getattr(h, 'out', False): return
+        if h.down:
+            h.down = False; h.stable = False; h.hp = 1 if s.mode == 'Easy' else min(h.max, n); s.stand_up(h)
+        else: h.hp = min(h.max, h.hp + n)
+        s.healed.add(h.name)
+    def move_to_engage(s, h, prefer):
+        dist, prev = s.B.paths(h.pos, s.occupied() - {h.pos})
+        for f in prefer:
+            spots = [(dist[p], p) for p in dist if dist[p] <= h.speed and s.B.adjacent(p, f.pos) and p not in s.occupied()]
+            if spots:
+                s.walk(h, min(spots)[1], prev, s.alive_foes()); h.moved = True; return True
+        return False
+    def act_Hilda(s, h):
+        bonus = False
+        if h.hp * 2 < h.max and 'wind' not in s.used: s.used.add('wind'); s.heal(h, d(1, 10) + 2); bonus = True
+        if not bonus: s.potion(h)
+        adj = s.adj_foes(h)
+        if not adj:
+            friends = [x for x in s.standing() if x is not h]
+            near_friend = sorted([f for f in s.alive_foes() if any(s.B.adjacent(f.pos, x.pos) for x in friends)], key=lambda f: (f.hp, f.num))
+            others = sorted(s.alive_foes(), key=lambda f: (cheb(f.pos, h.pos), f.hp))
+            s.move_to_engage(h, near_friend + others)
+            if h.down: return
+            adj = s.adj_foes(h)
+        if not adj: return
+        swings = 1
+        if s.L['surge'] and 'surge' not in s.used and len(adj) >= 2: s.used.add('surge'); swings = 2
+        for _ in range(swings):
+            t = s.target(s.adj_foes(h))
+            if t: s.hero_melee(h, t)
+    def act_Tamsin(s, h):
+        bonus_used = s.potion(h)
+        if not bonus_used and s.first['Tamsin'] and s.marks > 0 and s.fightno <= 2:
+            s.marks -= 1; s.hm = True; s.mark = s.target(); bonus_used = True
+        elif not bonus_used and s.hm and (s.mark is None or not s.mark.alive) and s.alive_foes():
+            s.mark = s.target(); bonus_used = True
+        adj = s.adj_foes(h)
+        if adj:
+            t = s.target(adj); s.hero_melee(h, t); return
+        adv = 0 if bonus_used else 1
+        t = s.target()
+        if not t: return
+        b, n, sd, fl = s.L['Tamsin']['bow']
+        if t.asleep and not OPT.get('oldsleep'): adv = 1
+        r = s.roll(b - 0 + s.up(h.pos, t.pos), t.ac + s.cover(h.pos, t.pos), adv, bless=s.bless)
+        if r: s.hurt_foe(t, d(n * r, sd) + fl + (d(r, 6) if s.mark is t else 0))
+    def act_Pip(s, h):
+        down = [x for x in s.H.values() if x.down and not getattr(x, 'out', False)]
+        low = [x for x in s.standing() if x.hp * 2 < x.max]
+        bonus_spell = False
+        if (down or low) and s.slots['Pip'] > 0:
+            x = down[0] if down else min(low, key=lambda x: x.hp / x.max)
+            if cheb(x.pos, h.pos) <= 12: s.slots['Pip'] -= 1; s.heal(x, d(2, 4) + 3); bonus_spell = True
+        if not bonus_spell: s.potion(h)
+        if s.first['Pip'] and not bonus_spell and s.slots['Pip'] > 0:
+            s.slots['Pip'] -= 1; s.bless = True; return
+        if not bonus_spell:
+            vlow = [x for x in s.standing() if x.hp * 3 < x.max and x is not h and cheb(x.pos, h.pos) <= 2]
+            if vlow and s.slots['Pip'] > 0:
+                s.slots['Pip'] -= 1; s.heal(vlow[0], d(2, 8) + 3); return
+        t = s.target([f for f in s.alive_foes() if cheb(f.pos, h.pos) <= s.L['Pip']['frange']])
+        if not t: return
+        if s.L['spark'] and 'spark' not in s.used and s.fightno == 1 and cheb(t.pos, h.pos) <= 6 and t.hp >= 4 and not bonus_spell:
+            s.used.add('spark'); s.hurt_foe(t, d(1, 8) + 3); return
+        n, sd, fl = s.L['Pip']['flame']
+        if (t.asleep and not OPT.get('oldsleep')) or R.randint(1, 20) + t.save + s.cover(h.pos, t.pos) < 13: s.hurt_foe(t, d(n, sd) + fl)
+    def act_Sereth(s, h):
+        s.potion(h)
+        if ('sleep%d' % s.fightno) not in s.used and ('sleep' not in s.used or not OPT.get('sleeponce')) and s.slots['Sereth'] > 0 and not OPT.get('nosleep'):
+            best = None; hs = [x.pos for x in s.H.values()]
+            if OPT.get('oldsleep'):
+                for c in s.B.sq:
+                    if cheb(c, h.pos) > 18 or any(cheb(c, p) <= 1 for p in hs): continue
+                    got = [f for f in s.alive_foes() if cheb(f.pos, c) <= 1 and not f.incap and not f.asleep]
+                    if len(got) >= 3 and (best is None or len(got) > len(best)): best = got
+            else:   # DM 10.40: 4 squares round a corner, within 12 squares, creatures of the caster's choice
+                for c in s.B.sq:
+                    blk = [c, (c[0] + 1, c[1]), (c[0], c[1] + 1), (c[0] + 1, c[1] + 1)]
+                    if min(cheb(q, h.pos) for q in blk) > 12: continue
+                    got = [f for f in s.alive_foes() if f.pos in blk and not f.incap and not f.asleep]
+                    if len(got) >= 2 and (best is None or (len(got), any(f.num == 1 for f in got)) > (len(best), any(f.num == 1 for f in best))): best = got
+            if best:
+                s.used.add('sleep'); s.used.add('sleep%d' % s.fightno); s.slots['Sereth'] -= 1; s.sleep_conc = True
+                STATS['casts'] = STATS.get('casts', 0) + 1; STATS['targets'] = STATS.get('targets', 0) + len(best)
+                for f in best:
+                    if R.randint(1, 20) + f.save < 13: f.incap = True; f.fresh = True; STATS['caught'] = STATS.get('caught', 0) + 1
+                STATS['fight%d' % s.fightno] = STATS.get('fight%d' % s.fightno, 0) + 1
+                return
+        fin = [f for f in s.alive_foes() if f.hp <= 6]
+        if s.slots['Sereth'] > 0 and fin:
+            s.slots['Sereth'] -= 1
+            for _ in range(3):
+                t = s.target()
+                if t: s.hurt_foe(t, d(1, 4) + 1)
+            return
+        t = s.target()
+        if t:
+            b, n, sd, fl = s.L['Sereth']['bolt']
+            adv = (-1 if s.awake_adj(h.pos, s.alive_foes()) else 0) + (1 if t.asleep and not OPT.get('oldsleep') else 0)
+            r = s.roll(b + s.up(h.pos, t.pos), t.ac + s.cover(h.pos, t.pos), max(-1, min(1, adv)))
+            if r: s.hurt_foe(t, d(n * r, sd) + fl)
+    # ------------------------------------------------------------------ between fights
+    # DM 10.40 traps: n traps passed on the way to this fight, each doing dmg (a follower's hit) to one hero.
+    PASSIVE = {1: dict(Hilda=11, Pip=13, Tamsin=14, Sereth=11), 2: dict(Hilda=11, Pip=13, Tamsin=14, Sereth=11), 3: dict(Hilda=11, Pip=13, Tamsin=14, Sereth=11)}
+    DEXSAVE = dict(Hilda=1, Pip=1, Tamsin=5, Sereth=2)
+    def traps(s, n=0, dmg=(1, 6, 2), spot=14, save=11):
+        if OPT.get('notraps'): return
+        easy = s.mode == 'Easy'
+        if easy: spot -= 2; save -= 2
+        can_spot = max(s.PASSIVE[s.level][k] for k in s.H) >= spot
+        for _ in range(n):
+            p_avoid = 0.9 if easy else (0.6 if can_spot else 0) + 0.25 * (0.4 if can_spot else 1)
+            if R.random() < p_avoid: continue
+            alive = [x for x in s.H.values() if x.hp > 0]
+            if not alive: return
+            h = R.choice(alive); dd = d(dmg[0], dmg[1]) + dmg[2]
+            if R.randint(1, 20) + s.DEXSAVE.get(h.name, 0) >= save: dd //= 2
+            h.hp = max(1, h.hp - dd)     # a trap alone never drops a hero in the simulator
+            s.log.append(('trap', h.name, dd))
+    def patch_up(s):
+        for x in s.H.values():
+            if x.hp * 2 < x.max and x.name != 'Pip' and x.name not in s.healer and not getattr(x, 'out', False) and not getattr(s.H['Pip'], 'out', False):
+                s.healer.add(x.name); x.hp = min(x.max, x.hp + d(1, 6) + 4)
+        for x in s.H.values():
+            if x.hp * 3 < x.max and s.pots[x.name]: s.pots[x.name] -= 1; x.hp = min(x.max, x.hp + d(2, 4) + 2)
+        if 'Sereth' in s.H and s.L['arcane'] and not s.arcane and s.slots['Sereth'] < s.L['Sereth']['slots']: s.arcane = True; s.slots['Sereth'] += 1
+
+def pantry_lab(faces):
+    b1 = Board([('Owl', 1, 1), ('Hawk', 6, 1)], faces, doors=[((5, 3), (6, 3))])
+    at1 = {'Owl': (1, 1), 'Hawk': (6, 1)}
+    b2 = Board([('Wren', 1, 1)], faces)
+    at2 = {'Wren': (1, 1)}
+    n1 = lambda r: b1.name(at1, r); n2 = lambda r: b2.name(at2, r)
+    F1 = [(dict(name='Old Gnash', hp=33, attacks=2, dmg=(2, 4, 1)), n1('Hawk C3'))] + \
+         [(dict(name='rat', hp=14, dmg=(2, 4, 1)), n1(q)) for q in ('Hawk B2', 'Hawk D2', 'Hawk A3')]
+    F2 = [(dict(name='Sister Gloam', hp=35, attacks=2, dmg=(2, 4, 0)), n2('Wren C3'))] + \
+         [(dict(name='follower', hp=12, dmg=(2, 4, 0)), n2(q)) for q in ('Wren B3', 'Wren D3', 'Wren B4', 'Wren D4', 'Wren A3')]
+    H1 = [n1(q) for q in ('Hawk C5', 'Hawk B5', 'Hawk D5', 'Hawk A5')]
+    H2 = [n2(q) for q in ('Wren C1', 'Wren B1', 'Wren D1', 'Wren A1')]
+    return [(b1, H1, F1), (b2, H2, F2)]
+
+def run(fights, n=3000, mode='Easy', seed=1, level=2, heroes_n=4):
+    R.seed(seed); rows = []
+    for _ in range(n):
+        m = Mission(mode, level, heroes_n); out = []
+        for i, fx in enumerate(fights):
+            b, hs, fs = fx[:3]
+            if m.failed: break
+            if i: m.patch_up()
+            if len(fx) > 3 and fx[3]: m.traps(**fx[3])
+            out.append(m.fight(b, hs, fs))
+        rows.append(dict(f=out, capped=sum(min(2, v) for v in m.dropcount.values()), failed=m.failed, php=sum(h.max for h in m.H.values())))
+    return rows
+
+def summary(rows, php=69):
+    if rows and isinstance(rows[0], dict) and 'php' in rows[0]: php = rows[0]['php']
+    rows = [r['f'] for r in rows if len(r['f']) == len(max((x['f'] for x in rows), key=len))]
+    k = len(rows[0]); res = []
+    for i in range(k):
+        t = sorted(r[i]['taken'] / php for r in rows); n = len(t)
+        rd = sorted(r[i]['rounds'] for r in rows)
+        res.append(dict(hp=sum(t) / n, lo=t[int(.1 * n)], hi=t[int(.9 * n)], drop=sum(1 for r in rows if r[i]['drops']) / n,
+                        drops=sum(r[i]['drops'] for r in rows) / n, wipe=sum(1 for r in rows if r[i]['wipes']) / n,
+                        r50=rd[n // 2], r10=rd[int(.1 * n)], r90=rd[int(.9 * n)], contact=sum(r[i]['contact'] or 0 for r in rows) / n))
+    return res
+
+if __name__ == '__main__':
+    faces = load_tiles(sys.argv[1] if len(sys.argv) > 1 else '/home/claude/lantern-table/kits/kit-10.md')
+    for i, s in enumerate(summary(run(pantry_lab(faces), 3000)), 1):
+        print(f"F{i}: hit points lost {s['hp']:.0%} (8 in 10 runs between {s['lo']:.0%} and {s['hi']:.0%}) | a hero drops {s['drop']:.0%} "
+              f"(drops per fight {s['drops']:.2f}) | whole party down {s['wipe']:.0%} | rounds {s['r50']} ({s['r10']}-{s['r90']}) | first contact round {s['contact']:.1f}")

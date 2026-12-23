@@ -1,0 +1,11 @@
+import mapsim as M, plainmap as P
+F = P.FACES
+base = M.pantry_lab(F)
+(B1, H1, F1), (B2, H2, F2) = base
+SQ1 = [sq for _, sq in F1] + [B1.name({'Owl': (1, 1), 'Hawk': (6, 1)}, q) for q in ('Hawk E3', 'Hawk C1')]
+SQ2 = [sq for _, sq in F2] + [B2.name({'Wren': (1, 1)}, 'Wren E3')]
+MAP = {'F1': dict(title='The rats in the scullery', role='main', leader='Old Gnash', minion=('rat', 'rats'), board=B1, foes=SQ1, heroes=H1),
+       'F2': dict(title='The hooded ones at the bedside', role='climax', leader='Sister Gloam', minion=('hooded follower', 'hooded followers'), board=B2, foes=SQ2, heroes=H2)}
+MAP['F3'] = dict(title='Marmalade the cat', role='optional', leader='Marmalade', minion=None)
+b3 = M.Board([('Heron', 1, 1)], F); n3 = lambda q: b3.name({'Heron': (1, 1)}, q)
+MAP['F3'].update(board=b3, foes=[n3('Heron B2')], heroes=[n3(q) for q in ('Heron C4', 'Heron D4', 'Heron C5', 'Heron D3')])

@@ -76,7 +76,7 @@ Anyone else who fights (a stallholder, a market dog nobody mentioned): use the g
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (22 December 2026, for the DM 10.40 rules: Sleep, high ground, ranged foes and traps).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A goblin is the base; a leader (Grabbit, the queen) has twice its hit points and two attacks; Old Gobblechops is a beast, with three times a goblin's hit points and two attacks. Half of Grabbit's goblins are slingers, at the back and partly in the long grass. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route that wins without paying a memory. F3, Old Gobblechops, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (re-sized 23 December 2026 for no automatic critical hits on sleepers; 22 December 2026, for the DM 10.40 rules: Sleep, high ground, ranged foes and traps).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A goblin is the base; a leader (Grabbit, the queen) has twice its hit points and two attacks; Old Gobblechops is a beast, with three times a goblin's hit points and two attacks. Half of Grabbit's goblins are slingers, at the back and partly in the long grass. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route that wins without paying a memory. F3, Old Gobblechops, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|
@@ -107,7 +107,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Grabbit: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 goblin: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Grabbit: 15 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 goblins: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Grabbit: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 goblins: 9 hit points, armour class 12, +4 to hit, 1d6+2 |
-| 4 | Grabbit: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 goblin: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Grabbit: 17 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 goblins: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Grabbit: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 goblins: 8 hit points, armour class 12, +4 to hit, 2d4 |
+| 4 | Grabbit: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 goblin: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Grabbit: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 goblins: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Grabbit: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 goblins: 8 hit points, armour class 12, +4 to hit, 2d4 |
 
 ### F2. Queen Nettlequick holds court (on every route that does not pay her)
 
@@ -125,7 +125,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Queen Nettlequick: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 goblin: 9 hit points, armour class 12, +4 to hit, 2d4 | Queen Nettlequick: 22 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 goblins: 8 hit points, armour class 12, +4 to hit, 2d4 | Queen Nettlequick: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 goblins: 9 hit points, armour class 12, +4 to hit, 2d4 |
-| 4 | Queen Nettlequick: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 goblin: 9 hit points, armour class 12, +4 to hit, 2d4 | Queen Nettlequick: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 goblins: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Queen Nettlequick: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 goblins: 10 hit points, armour class 12, +4 to hit, 1d6+2 |
+| 4 | Queen Nettlequick: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 goblin: 9 hit points, armour class 12, +4 to hit, 2d4 | Queen Nettlequick: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 goblins: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Queen Nettlequick: 24 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 goblins: 9 hit points, armour class 12, +4 to hit, 1d6+2 |
 
 ### F3. Old Gobblechops in the pit (optional)
 
@@ -144,7 +144,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Old Gobblechops: 26 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Old Gobblechops: 33 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Old Gobblechops: 43 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn |
-| 4 | Old Gobblechops: 28 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Old Gobblechops: 37 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Old Gobblechops: 47 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn |
+| 4 | Old Gobblechops: 27 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Old Gobblechops: 36 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Old Gobblechops: 45 hit points, armour class 12, +4 to hit, 2d6+1, two attacks a turn |
 
 ## Party rating (3 or 4 heroes)
 
@@ -161,7 +161,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build every fi
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand, which goblins are slingers) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
 
-Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1060: Queen Nettlequick: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 goblins: 8 hit points, armour class 12, +4 to hit, 1d6+1. Extra hit points = (1080 - 1060) / 28.3 = 1, added to Queen Nettlequick.
+Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1030: Queen Nettlequick: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 goblins: 10 hit points, armour class 12, +4 to hit, 1d6+2. Extra hit points = (1080 - 1030) / 25.9 = 2, added to Queen Nettlequick.
 
 ## Clock
 

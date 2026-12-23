@@ -86,7 +86,7 @@ Anyone else who fights (a fete-goer, a duck nobody mentioned): use the pirate ga
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (22 December 2026, for the DM 10.40 rules: Sleep, high ground, ranged foes and traps).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A pirate gang or a mill hand is the base; a leader (the captain, Grout) has twice its hit points and two attacks; Mangle is a beast, with three times a follower's hit points and two attacks. Half of the captain's gangs are pea gunners. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Mangle, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (re-sized 23 December 2026 for no automatic critical hits on sleepers; 22 December 2026, for the DM 10.40 rules: Sleep, high ground, ranged foes and traps).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A pirate gang or a mill hand is the base; a leader (the captain, Grout) has twice its hit points and two attacks; Mangle is a beast, with three times a follower's hit points and two attacks. Half of the captain's gangs are pea gunners. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Mangle, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|
@@ -118,7 +118,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Captain Nibblesworth: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 pirate gang: 8 hit points, armour class 12, +4 to hit, 2d4 | Captain Nibblesworth: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 pirate gangs: 8 hit points, armour class 12, +4 to hit, 2d4 | Captain Nibblesworth: 18 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 pirate gangs: 8 hit points, armour class 12, +4 to hit, 1d6+1 |
-| 4 | Captain Nibblesworth: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 pirate gang: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Captain Nibblesworth: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 pirate gangs: 8 hit points, armour class 12, +4 to hit, 2d4 | Captain Nibblesworth: 25 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 pirate gangs: 8 hit points, armour class 12, +4 to hit, 2d4 |
+| 4 | Captain Nibblesworth: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 pirate gang: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Captain Nibblesworth: 17 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 pirate gangs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Captain Nibblesworth: 21 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 pirate gangs: 8 hit points, armour class 12, +4 to hit, 2d4 |
 
 ### F2. Miller Grout at the sluice (on every route)
 
@@ -137,7 +137,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Miller Grout: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 mill hand: 8 hit points, armour class 12, +4 to hit, 2d4 | Miller Grout: 18 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 mill hands: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Miller Grout: 18 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 mill hands: 8 hit points, armour class 12, +4 to hit, 1d6+1 |
-| 4 | Miller Grout: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 mill hand: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Miller Grout: 22 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 mill hands: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Miller Grout: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 mill hands: 8 hit points, armour class 12, +4 to hit, 2d4 |
+| 4 | Miller Grout: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 mill hand: 9 hit points, armour class 12, +4 to hit, 1d6+2 | Miller Grout: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 mill hands: 10 hit points, armour class 12, +4 to hit, 1d6+2 | Miller Grout: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 mill hands: 8 hit points, armour class 12, +4 to hit, 2d4 |
 
 ### F3. Mangle, the mill dog (optional)
 
@@ -156,7 +156,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Mangle: 25 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Mangle: 34 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Mangle: 42 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn |
-| 4 | Mangle: 28 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Mangle: 36 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Mangle: 48 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn |
+| 4 | Mangle: 27 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Mangle: 36 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn | Mangle: 46 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn |
 
 ## Party rating (3 or 4 heroes)
 
@@ -173,7 +173,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build every fi
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand, which gangs are pea gunners) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
 
-Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1060: Miller Grout: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 mill hands: 8 hit points, armour class 12, +4 to hit, 2d4. Extra hit points = (1080 - 1060) / 18.3 = 1, added to Miller Grout.
+Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1030: Miller Grout: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 3 mill hands: 8 hit points, armour class 12, +4 to hit, 1d6+1. Extra hit points = (1080 - 1030) / 25.2 = 2, added to Miller Grout.
 
 ## Clock
 

@@ -78,7 +78,7 @@ Anyone else who fights (a bystander, a farm animal nobody mentioned): use the hi
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover, on 18 December for the DM 10.40 rules: Sleep, high ground, and on 22 December for traps and the optional fight).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A thug is the base; a leader (the big thug, Corvin) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Grumblegut, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (re-sized 23 December 2026 for no automatic critical hits on sleepers; 17 December 2026, re-sized for foes standing over fallen heroes and for cover, on 18 December for the DM 10.40 rules: Sleep, high ground, and on 22 December for traps and the optional fight).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A thug is the base; a leader (the big thug, Corvin) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Grumblegut, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|
@@ -108,7 +108,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | the big thug: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 1 thug: 8 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug: 16 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | the big thug: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 |
-| 4 | the big thug: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug: 21 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 3 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 |
+| 4 | the big thug: 20 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 1 thug: 9 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug: 19 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn; 2 thugs: 10 hit points, armour class 12, +4 to hit, 1d6+2 | the big thug: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 |
 
 ### F2. Corvin in the vault (on every route)
 
@@ -131,7 +131,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Corvin: 19 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 1 thug: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin: 18 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 |
-| 4 | Corvin: 17 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 8 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin: 21 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin: 20 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 9 hit points, armour class 12, +4 to hit, 2d4 |
+| 4 | Corvin: 14 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn; 2 thugs: 7 hit points, armour class 12, +4 to hit, 1d6+1 | Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 | Corvin: 25 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 4 thugs: 8 hit points, armour class 12, +4 to hit, 2d4 |
 
 ### F3. Grumblegut in the side cave (optional)
 
@@ -151,7 +151,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Grumblegut: 25 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Grumblegut: 34 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Grumblegut: 42 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn |
-| 4 | Grumblegut: 31 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Grumblegut: 40 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn | Grumblegut: 51 hit points, armour class 12, +4 to hit, 1d6+6, two attacks a turn |
+| 4 | Grumblegut: 28 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Grumblegut: 36 hit points, armour class 12, +4 to hit, 2d6, two attacks a turn | Grumblegut: 48 hit points, armour class 12, +4 to hit, 1d6+5, two attacks a turn |
 
 ## Party rating (3 or 4 heroes)
 
@@ -168,7 +168,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build both fig
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row (for several of that foe, any one of them).
 
-Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 915: Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4. Extra hit points = (1080 - 915) / 24.1 = 7, added to Corvin.
+Example: 4 heroes, rating played 1080, F2. On the 4 heroes page, the row at or below 1080 is rated 1000: Corvin: 17 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn; 3 thugs: 8 hit points, armour class 12, +4 to hit, 2d4. Extra hit points = (1080 - 1000) / 18.9 = 4, added to Corvin.
 
 ## Clock
 
