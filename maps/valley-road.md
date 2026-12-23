@@ -1,6 +1,6 @@
 # The Valley Road
 
-Map file: `valley-road` · Slot: Journey (step 1.3, the long easy road) · Level 2 · Audience: All ages · Journey and chase, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7, fights sized by the fight simulator
+Map file: `valley-road` · Slot: Journey (step 1.3, the long easy road) · Level 2 · Audience: All ages · Journey and chase, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7, fights sized by the fight simulator · Traps added 22 December 2026: fights to be re-sized with traps
 
 ## Synopsis
 
@@ -90,7 +90,6 @@ Anyone else who fights (a stray dog nobody mentioned): use the dusk moth's numbe
 
 This build has not been play-tested. This map is only ever played at level 2 (step 1.3).
 
-
 ## Fights
 
 Use the row for the number of heroes and the column for your difficulty: that is exactly who fights, with exactly those numbers. With a party rating in the save, use the Party rating section instead. Never add or remove anyone.
@@ -148,7 +147,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 **Where and when:** A3, on Otter. Mossback sits on the middle of his bridge. The fight starts only if a hero attacks him, or goes under the bridge for his stash without his say-so. A party that pays, bargains, answers his riddle or gives him a light never fights him (see The toll, in A3).
 
-**Placing tokens:** Mossback on Otter C4 (boss token B1, one square), on the bridge. The heroes are where they were.
+**Placing tokens:** Mossback (boss token B1), on the bridge, covering Otter C4, D4, C5 and D5. The heroes are where they were.
 
 **Starting distance:** the nearest hero is 1 or 2 squares from him. This is the one fight on this map that can start at arm's length, because the party chose it.
 
@@ -210,6 +209,8 @@ Each area of this map is laid on its own: when the party moves on, clear the boa
 
 The first morning. A little river village of thatched cottages, a goose pond and a well on the green. Every door is shut and every shutter barred, in broad daylight. Wenna, a girl with a goose under each arm, peeps over the fence. Yesterday, she says, it went dark at three in the afternoon, and the moths came. **F1 happens here.**
 
+**Traps:** 1, an old rusty mantrap lost in the long grass by the green (Stag D4).
+
 **Ways on:**
 
 - South, down the valley road, to the first night's camp (A2). The day's walk ends there at dusk.
@@ -248,6 +249,8 @@ What the heroes can do with him, all without a fight:
 - The grey cloak, only if he was grabbed: a black candle stub in the pocket, and a scrap of paper with three words: "Valley road. Lamp Lane." It tells the party where they will be waited for.
 - A fallen log: woodlice.
 
+**Traps:** 1, a poacher's snare under the leaves (Hare C2).
+
 **Ways on:**
 
 - South, down the valley road, to the Weir Bridge (A3), in the morning.
@@ -265,6 +268,8 @@ The second morning. The river roars over an old stone weir, and a narrow wooden 
 - **A light.** His lamp went out when the days grew short, and he is frightened of the dark. A hero who lights it for him (a flask of oil, a lit torch, a spell of light, a lantern) makes him a friend for life: he lets them across, and gives them his stash as well (see To find).
 
 A hero can also try to trick him (Deception, difficulty 10 on Easy, 12 on Normal, 14 on Hard; one try). A fail means he wants double. If a hero shows him the shard, he hides his eyes and shuffles aside: "Too bright. Too cold. Go on, go on." That works too.
+
+**Traps:** 1, a rotten plank in the bridge (Otter C3).
 
 **Ways on:**
 
@@ -294,6 +299,8 @@ Lantern notes, in one sentence of its own, that the days are growing unnaturally
 - The burned grass on the far hill (only if the party goes): a black candle stub, like the pilgrim's.
 - The view: the river, the valley, and far away to the south, the lights of a town.
 
+**Traps:** 2, a loose boulder on the slope above the camp (Badger B3), and a snare by the cairn (Badger C4).
+
 **Ways on:**
 
 - South, down the last of the valley, to Lamp Lane (A5), in the morning.
@@ -303,6 +310,8 @@ Lantern notes, in one sentence of its own, that the days are growing unnaturally
 **Lay:** Lynx on its own, on the Ground level card. The party comes in at the north end (Lynx B1, C1, D1).
 
 The third day, early afternoon. A narrow lane between tall hedges, with a stile in the west hedge, and at the far end the first street lamps of a strange town. **F2 happens here.**
+
+**Traps:** 1, a tripwire strung between the hedges (Lynx C3).
 
 **Ways on:**
 
@@ -318,6 +327,8 @@ The third day, early afternoon. A narrow lane between tall hedges, with a stile 
 **Lay:** Ram on its own, on the Ground level card. The lane comes in at Ram C1.
 
 The end of the road. A cobbled street between the first houses, with iron lamp-posts down both sides. There is no fight here and nothing to find.
+
+**Traps:** 1, a loose cobble over an old cellar (Ram B2).
 
 - **People:** M3, Tallow the lamplighter, on Ram C3, with his long pole.
 

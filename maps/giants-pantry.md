@@ -1,6 +1,6 @@
 # The Giant's Pantry
 
-Map file: `giants-pantry` · Slot: Get (steps 2.1, 2.3, 2.4b and 2.6) · Levels 2 to 4 · Audience: Young family · Stealth and comedy, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7
+Map file: `giants-pantry` · Slot: Get (steps 2.1, 2.3, 2.4b and 2.6) · Levels 2 to 4 · Audience: Young family · Stealth and comedy, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7 · Traps added 22 December 2026: fights to be re-sized with traps
 
 ## Synopsis
 
@@ -186,7 +186,7 @@ Use the table for the heroes' level, the row for the number of heroes and the co
 
 **Where and when:** A4, on Heron, only if the cat is woken and not settled, or if a hero attacks her. Asleep or won over, she never fights. Warn the table first (her entry above).
 
-**Placing tokens:** boss token B1, Marmalade, on Heron B2, by the stove. Heroes stay where they are when she wakes.
+**Placing tokens:** boss token B1, Marmalade, by the stove, covering Heron B2, C2, B3 and C3. Heroes stay where they are when she wakes.
 
 **Special rules for this fight:**
 
@@ -267,6 +267,8 @@ Times: a fight, ten minutes. Searching an area, ten minutes. A proper conversati
 
 A doorstep as wide as a village green, in the moonlight. The back door towers overhead like a cliff. There is a gap under it just high enough to crawl through (Wolf's north doorway, at Wolf C1). A rain barrel stands by the wall, and one of Grumbold's boots lies on its side like a beached boat. A small brown mouse in an apron is sitting on the step with her head in her paws.
 
+**Traps:** 1, a mousetrap baited with a crumb of cheese on the back step (Wolf C2).
+
 **Ways on:**
 
 - Under the back door (Wolf C1), into the scullery.
@@ -285,6 +287,8 @@ A doorstep as wide as a village green, in the moonlight. The back door towers ov
 The scullery is a bare stone floor with a doormat in the middle (Hawk's rug) and a mop bucket in the corner. **F1 happens here.** The pantry beside it has shelves like tower blocks, a round of cheese as big as a hill on the cheese board (Owl's counter, at Owl D3), and a mouse-hole in the skirting board.
 
 - **Furnishings:** Crate on Hawk A1, a sack of flour; Cauldron on Hawk E5, the mop bucket; Barrel on Owl D4, a jar of pickles.
+
+**Traps:** 2, a low-hanging strip of flypaper in the scullery (Hawk B3), and a jar of pickled onions balanced to topple off the pantry shelf (Owl C2).
 
 **Ways on:**
 
@@ -310,6 +314,8 @@ The mouse-hole comes out here (Trapdoor 1 up on Eel C2). A long, low hall under 
 
 - **People:** M2, Queen Brie of the pantry mice, on Eel C4.
 
+**Traps:** 1, a nail sticking up through a loose board (Eel C3).
+
 **Ways on:**
 
 - Back up the mouse-hole to the pantry. There is no other way out that a hero can fit through.
@@ -333,6 +339,8 @@ A kitchen floor like a town square. A table leg stands like a tree trunk, and th
 
 **Settling the cat.** Any one of these works, with no check: the kipper skin from the pantry, thrown or laid down for her; the mice's decoy (A3); a warm lap, for a hero brave enough to sit still and be sat on (that hero loses ten minutes and makes no check). A Handle Animal or Persuasion check also works (difficulty 10 on Easy, 13 on Normal, 15 on Hard). A cat settled with the kipper or the warm lap is **won over**: she follows the party to the bedside door and watches with interest, and takes no part in any fight.
 
+**Traps:** 2, a puddle of hot dripping by the stove (Heron D2), and a giant's fork balanced on the counter edge, ready to drop (Raven A4).
+
 **Ways on:**
 
 - The door crack at Heron C5, into the bedside.
@@ -351,6 +359,8 @@ A kitchen floor like a town square. A table leg stands like a tree trunk, and th
 **Lay:** Wren below Heron.
 
 A bedroom the size of a barn. Grumbold's bed fills the whole south wall, above and beyond the tile: he is far too big for a token. His snores shake the floor. By the bed is a low stool, and on it the stone glows like a little moon (the Special token on Wren C4). **F2 happens here.**
+
+**Traps:** 1, a mousetrap set under the bed (Wren B2).
 
 **Ways on:**
 
