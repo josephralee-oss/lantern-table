@@ -251,7 +251,7 @@ Flowers, pews and a nervous groom. The cake table is on the dais (Swan C1). Gett
 
 Long grass, a stream with a footbridge, ducks, and the river beyond the jetty. If the cake reaches the deep water (Otter rows 4 and 5), it melts away. Gertrude the goose rules the jetty. **F3 can happen here.**
 
-**Traps:** 1, a rabbit snare in the long grass by the stream (Fox C1).
+**Traps:** 1, a rabbit snare on the trodden path down to the stream (Fox C1).
 
 **Ways on:**
 

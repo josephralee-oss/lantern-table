@@ -224,7 +224,7 @@ Bunting, a cake stall, a sausage stall, a brass band, and a ransom note pinned t
 
 The Saucy Spoon is moored mid-pond (a Special token on Fox D3), cannons out. Duchess is tied to its mast. **F1 happens here.**
 
-**Traps:** 1, a pea-cannon booby trap hidden in the reeds (Fox B2), tied to a tripwire.
+**Traps:** 1, a pea-cannon booby trap hidden in the reeds beside the path (Fox B2), tied to a tripwire across it.
 
 **Ways on:**
 

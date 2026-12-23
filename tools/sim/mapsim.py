@@ -105,7 +105,7 @@ class Mission:
             free = lambda: s.occupied()
             best = None
             for h in s.standing():
-                dist, _ = s.B.paths(h.pos, s.occupied() - {h.pos})
+                dist, _ = s.B.paths(h.pos, s.hero_pass() - {h.pos})
                 dd = min([dist[q] for q in c['squares'] if q in dist] or [99])
                 if best is None or dd < best[0]: best = (dd, h.name)
             c['runner'] = best[1] if best else None
@@ -151,7 +151,7 @@ class Mission:
             r = s.H.get(c.get('runner'))
             if r is not None and not r.down and not getattr(r, 'out', False): return False
             c['runner'] = h.name                                         # the runner is down: this hero goes instead
-        dist, prev = s.B.paths(h.pos, s.occupied() - {h.pos})
+        dist, prev = s.B.paths(h.pos, s.hero_pass() - {h.pos})
         open_t = [q for q in c['squares'] if q in dist and q not in s.occupied()]
         if not open_t: c['clear'] = True; return False                   # blocked: fight the foe in the way this turn
         goal = min(open_t, key=lambda q: dist[q])
@@ -159,7 +159,7 @@ class Mission:
             s.walk(h, goal, prev, s.alive_foes())
             if not h.down: c['done'] = True
             return True
-        back, _ = s.B.paths(goal, s.occupied() - {goal})
+        back, _ = s.B.paths(goal, s.hero_pass() - {goal})
         steps = [p for p in dist if dist[p] <= h.speed and p not in s.occupied() and p in back]
         if not steps: return False
         s.walk(h, min(steps, key=lambda p: back[p]), prev, s.alive_foes())
@@ -176,6 +176,10 @@ class Mission:
     def alive_foes(s): return [f for f in s.F if f.alive]
     def standing(s): return [h for h in s.H.values() if not h.down and not getattr(h, 'out', False)]
     def occupied(s): return {u.pos for u in s.H.values()} | {f.pos for f in s.alive_foes()}
+    def hero_pass(s):    # SRD 5.2: a hero may move through a friend's square (never end there); only foes block
+        return s.occupied() if OPT.get('oldmove') else {f.pos for f in s.alive_foes()}
+    def foe_pass(s):     # foes are blocked by each other unless OPT foepass (the DM file is silent; real play fits blocked better)
+        return {u.pos for u in s.standing()} if OPT.get('foepass') else s.foe_block()
     def foe_block(s):    # rule E: a foe may move onto and stop on a fallen hero's square, standing over them
         return {u.pos for u in s.standing()} | {f.pos for f in s.alive_foes()}
     def stand_up(s, h):  # a hero getting up under a foe moves to the nearest free square next to it
@@ -255,21 +259,21 @@ class Mission:
         st = s.standing()
         if not st: return
         if OPT.get('soft'):    # goes for the softest hero it can reach this turn
-            dist0, _ = s.B.paths(f.pos, s.foe_block() - {f.pos})
+            dist0, _ = s.B.paths(f.pos, s.foe_pass() - {f.pos})
             reach = lambda h: min([dist0.get(p, 99) for p in dist0 if s.B.adjacent(p, h.pos)] + [0 if s.B.adjacent(f.pos, h.pos) else 99])
             heroes_by = sorted(st, key=lambda h: (reach(h) > f.speed, h.ac, cheb(f.pos, h.pos)))
         elif OPT.get('tie_ac'): heroes_by = sorted(st, key=lambda h: (cheb(f.pos, h.pos), h.ac))
         else: heroes_by = sorted(st, key=lambda h: (cheb(f.pos, h.pos), R.random()))
         if f.range > 1:      # ranged: step out of reach if a hero is next to it, then shoot the nearest in range
             if any(s.B.adjacent(f.pos, h.pos) for h in st):
-                dist, prev = s.B.paths(f.pos, s.foe_block() - {f.pos})
-                spots = [p for p in dist if dist[p] <= f.speed and not any(cheb(p, h.pos) <= 1 for h in st)]
+                dist, prev = s.B.paths(f.pos, s.foe_pass() - {f.pos})
+                spots = [p for p in dist if dist[p] <= f.speed and p not in s.foe_block() and not any(cheb(p, h.pos) <= 1 for h in st)]
                 if spots: s.walk(f, min(spots, key=lambda p: dist[p]), prev, st)
             if not f.alive or f.incap: return
             tg = [h for h in s.standing() if cheb(f.pos, h.pos) <= f.range]
             if not tg:
-                dist, prev = s.B.paths(f.pos, s.foe_block() - {f.pos})
-                near = min(dist, key=lambda p: (min(cheb(p, h.pos) for h in s.standing()), dist[p]))
+                dist, prev = s.B.paths(f.pos, s.foe_pass() - {f.pos})
+                near = min([p for p in dist if p not in s.foe_block() or p == f.pos], key=lambda p: (min(cheb(p, h.pos) for h in s.standing()), dist[p]))
                 if dist.get(near, 99) <= f.speed: s.walk(f, near, prev, st)
                 tg = [h for h in s.standing() if cheb(f.pos, h.pos) <= f.range]
             if f.incap: return
@@ -281,14 +285,14 @@ class Mission:
         for h in heroes_by:
             if s.B.adjacent(f.pos, h.pos): target = h; break
         if target is None:
-            dist, prev = s.B.paths(f.pos, s.foe_block() - {f.pos})
+            dist, prev = s.B.paths(f.pos, s.foe_pass() - {f.pos})
             for h in heroes_by:
                 spots = [(dist[p], p) for p in dist if s.B.adjacent(p, h.pos) and p not in s.foe_block()]
                 if not spots: continue
                 dd, p = min(spots)
                 if dd <= f.speed: s.walk(f, p, prev, s.standing()); target = h if not h.down else None
                 else:
-                    back, _ = s.B.paths(p, s.foe_block() - {f.pos})
+                    back, _ = s.B.paths(p, s.foe_pass() - {f.pos})
                     cands = [q for q in dist if dist[q] <= f.speed and q not in s.foe_block() and q in back]
                     if cands: s.walk(f, min(cands, key=lambda q: (back[q], dist[q])), prev, s.standing())
                 break
@@ -334,6 +338,7 @@ class Mission:
             inway = [f for f in pool if f.pos in c['squares']]
             if inway: return min(inway, key=lambda f: f.hp)
         if OPT.get('sleeperslast'): return min(pool, key=lambda f: (f.asleep, f.hp, f.num)) if pool else None
+        if OPT.get('leaderfirst'): return min(pool, key=lambda f: (0 if (f.asleep and f.hp <= 7) else (2 if f.asleep else 1), 0 if f.num == 1 else 1, f.hp, f.num)) if pool else None
         return min(pool, key=lambda f: (0 if (f.asleep and f.hp <= 7) else (2 if f.asleep else 1), f.hp, f.num)) if pool else None
     def adj_foes(s, h): return [f for f in s.alive_foes() if s.B.adjacent(h.pos, f.pos)]
     def hero_melee(s, h, f, adv=0):
@@ -356,7 +361,7 @@ class Mission:
         else: h.hp = min(h.max, h.hp + n)
         s.healed.add(h.name)
     def move_to_engage(s, h, prefer):
-        dist, prev = s.B.paths(h.pos, s.occupied() - {h.pos})
+        dist, prev = s.B.paths(h.pos, s.hero_pass() - {h.pos})
         for f in prefer:
             spots = [(dist[p], p) for p in dist if dist[p] <= h.speed and s.B.adjacent(p, f.pos) and p not in s.occupied()]
             if spots:

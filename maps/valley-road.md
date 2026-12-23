@@ -209,7 +209,7 @@ Each area of this map is laid on its own: when the party moves on, clear the boa
 
 The first morning. A little river village of thatched cottages, a goose pond and a well on the green. Every door is shut and every shutter barred, in broad daylight. Wenna, a girl with a goose under each arm, peeps over the fence. Yesterday, she says, it went dark at three in the afternoon, and the moths came. **F1 happens here.**
 
-**Traps:** 1, an old rusty mantrap lost in the long grass by the green (Stag D4).
+**Traps:** 1, an old rusty mantrap in the long grass where the path meets the green (Stag D4).
 
 **Ways on:**
 
@@ -249,7 +249,7 @@ What the heroes can do with him, all without a fight:
 - The grey cloak, only if he was grabbed: a black candle stub in the pocket, and a scrap of paper with three words: "Valley road. Lamp Lane." It tells the party where they will be waited for.
 - A fallen log: woodlice.
 
-**Traps:** 1, a poacher's snare under the leaves (Hare C2).
+**Traps:** 1, a poacher's snare across the path, under the leaves (Hare C2).
 
 **Ways on:**
 

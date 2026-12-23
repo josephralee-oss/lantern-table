@@ -222,7 +222,7 @@ The road runs north through Lynx. Farmer Pennick is tied to his own pump in the 
 
 - **People:** M3, Farmer Pennick, on Stag C3.
 
-**Traps:** 1, a rake left tines-up under the straw in the farmyard (Stag B4).
+**Traps:** 1, a rake left tines-up under the straw in the barn doorway (Stag B4).
 
 **Ways on:**
 
