@@ -27,7 +27,7 @@ Lantern explains how to talk to it, then helps each player choose a loadout and 
 Then the main rules, a short story opening, and the first turn.
 Next time
 Stopping partway through an adventure? Just leave the chat and come back to the same chat next time. At the end of each adventure Lantern gives you a short written save. For the next adventure, start a new chat, choose Existing game on the setup screen and paste the save in.
-Lantern Table kit 10 · Getting started
+Lantern Table kit 11 · Getting started
 Print at 100% on A4.
 
 
@@ -63,7 +63,7 @@ Fate tokens
 You start with 4 on Easy, 3 on Normal, 2 on Hard. A token buys three extra, bolder options before you move, or two after. They don’t come back during a session.
 Abilities and spells
 Say the name written on your card, with a target if it needs one: “Lantern, Rally Pip” Abilities that change a roll are said with the roll: “Lantern, Lucky, I rolled 4 and 17”
-Lantern Table kit 10 · How to play, page 1
+Lantern Table kit 11 · How to play, page 1
 Print at 100% on A4.
 
 
@@ -97,7 +97,7 @@ At the end, Lantern puts a save on the screen. Copy it, and paste it into a new 
 Next time you start at the Lantern Tavern: rest, level up if you’ve earned it, trade with Mrs Bramble (your trader card has her prices), then choose where to go next as a group.
 Handy controls
 “Lantern, repeat” “Lantern, resume from…” “Lantern, status, everyone” “Lantern, where is everyone” “Lantern, correction” “Lantern, pause” “Lantern, quit”
-Lantern Table kit 10 · How to play, page 2
+Lantern Table kit 11 · How to play, page 2
 Print at 100% on A4.
 
 
@@ -153,12 +153,12 @@ S52 Hypnotic Pattern. Level 3 · slot · Action · 24 squares · Concentration, 
 S53 Pass without Trace. Level 2 · slot · Action · Self, 6 squares · Concentration, 1 hour. You and friends within 6 squares get plus 10 to Stealth and leave no tracks.
 S54 Revivify. Level 3 · slot · Action · Touch. A friend who is out cold gets up on 1 hit point. Their injuries stay.
 Blank cards
-Found weapons, magic items and anything unusual go on blank cards (40 and up; spells S20 to S39). Lantern tells you the number, exactly what to write and its value. Write in pencil. Some finds are unknown: write only what it looks like until it’s identified.
+Cards that aren’t printed go on blank cards: the rarer potions and scrolls (25 to 31), the spells heroes gain at levels 4 and 5, found weapons, magic items and anything unusual (40 and up; spells from scrolls S20 to S39). Lantern tells you the number, exactly what to write and its value. Write in pencil. Some finds are unknown: write only what it looks like until it’s identified.
 Your character card
 Grey numbers are where you start. Pencil over them when Lantern tells you.
 New traits go in Traits: always on. New abilities go in Abilities you gain, word for word as Lantern reads them.
 Lantern keeps the official record. If in doubt, ask “Lantern, status”
-Lantern Table kit 10 · Cards guide
+Lantern Table kit 11 · Cards guide
 Print at 100% on A4.
 
 
@@ -199,7 +199,7 @@ Attack with dexterity
 +4
 Spell attack / difficulty
 —
-Spell slotslevel 1 / 2
+Spell slotslevel 1 / 2 / 3
 —
 Carry limitcards
 9
@@ -302,7 +302,7 @@ Attack with dexterity
 +3
 Spell attack / difficulty
 —
-Spell slotslevel 1 / 2
+Spell slotslevel 1 / 2 / 3
 —
 Carry limitcards
 13
@@ -405,7 +405,7 @@ Attack with dexterity
 +3
 Spell attack / difficulty
 +5 / 13
-Spell slotslevel 1 / 2
+Spell slotslevel 1 / 2 / 3
 2 / 0
 Carry limitcards
 11
@@ -503,7 +503,7 @@ Attack with dexterity
 +4
 Spell attack / difficulty
 +5 / 13
-Spell slotslevel 1 / 2
+Spell slotslevel 1 / 2 / 3
 2 / 0
 Carry limitcards
 9
@@ -601,7 +601,7 @@ Attack with dexterity
 +5
 Spell attack / difficulty
 +4 / 12
-Spell slotslevel 1 / 2
+Spell slotslevel 1 / 2 / 3
 2 / 0
 Carry limitcards
 11
@@ -707,7 +707,7 @@ Attack with dexterity
 +4
 Spell attack / difficulty
 +5 / 13
-Spell slotslevel 1 / 2
+Spell slotslevel 1 / 2 / 3
 2 / 0
 Carry limitcards
 9
@@ -791,11 +791,11 @@ No.ItemWhat it doesPrice
  | 31 | Scroll: Invisibility | One friend turns invisible until they attack | 20
  | 26 | Potion of resistance | Half damage from one type for a fight | 24
  | 27 | Potion of heroism | 10 temporary hit points, plus 1d4 to attacks and saves | 30
- | 30 | Fire breath | For an hour, up to 3 times, bonus action: a target 6 squares away makes a DEX save (13); 4d6 fire, half if it passes | 40
+ | 30 | Fire breath | For an hour, 3 times, bonus action: DEX save (13) or 4d6 fire, half on a pass; 6 squares | 40
  | 17 | Greater healing | Heal 4d4 + 4 | 50
  | 35 | Scroll of Revival | Wakes a friend who is out cold, on 1 hit point | 50
  | 36 | Mending salve | Cures one lasting injury, anywhere | 50
-Mrs Bramble also reads out two specials each visit, and anything you lost on your last adventure that found its way back to her.
+Cards 25 to 31 aren’t printed: write the one you buy on a blank item card with its number. Mrs Bramble also reads out two specials each visit, and anything you lost on your last adventure that found its way back to her.
 The Trader
 Mrs Bramble’s shop at the Lantern Tavern, or the trader at camp. Prices in gold. Front.
 Potions and flasks
@@ -815,12 +815,12 @@ No.ItemWhat it doesPrice
  | 31 | Scroll: Invisibility | One friend turns invisible until they attack | 20
  | 26 | Potion of resistance | Half damage from one type for a fight | 24
  | 27 | Potion of heroism | 10 temporary hit points, plus 1d4 to attacks and saves | 30
- | 30 | Fire breath | For an hour, up to 3 times, bonus action: a target 6 squares away makes a DEX save (13); 4d6 fire, half if it passes | 40
+ | 30 | Fire breath | For an hour, 3 times, bonus action: DEX save (13) or 4d6 fire, half on a pass; 6 squares | 40
  | 17 | Greater healing | Heal 4d4 + 4 | 50
  | 35 | Scroll of Revival | Wakes a friend who is out cold, on 1 hit point | 50
  | 36 | Mending salve | Cures one lasting injury, anywhere | 50
-Mrs Bramble also reads out two specials each visit, and anything you lost on your last adventure that found its way back to her.
-Lantern Table kit 10 · Trader cards, fronts
+Cards 25 to 31 aren’t printed: write the one you buy on a blank item card with its number. Mrs Bramble also reads out two specials each visit, and anything you lost on your last adventure that found its way back to her.
+Lantern Table kit 11 · Trader cards, fronts
 Print fronts and backs on one sheet, flipping on the long edge. Twice, for four cards. Cut on the dashed line.
 
 
@@ -866,5 +866,5 @@ ServiceWhat you getPrice
 Lantern, Hilda, buy a healing potion.
 Lantern, Brannoc, sell my carried handaxe and smoke pellet.
 Remember you can transfer gold as well as selling items.
-Lantern Table kit 10 · Trader cards, backs
+Lantern Table kit 11 · Trader cards, backs
 Sell any carried card for the value printed in its corner. Story items and spell cards can’t be sold.
