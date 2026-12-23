@@ -135,6 +135,15 @@ An optional fight (one lone beast) is sized to cost about as much as the main fi
 - **The fight tables** in the map file: the Easy, Normal and Hard columns are the rows at 600, 1000 and 1450, and the map's Combat difficulty says what was sized and when.
 - **A check:** heroes down at 600, 1000 and 1450 against the target, and the hit points lost in each fight as a share of the party's. A map is ready when every setting lands within about a tenth of its target.
 
+**Challenges inside a fight.** A fight may hold one challenge besides beating the foes, and the simulator plays it the way real players do, so the fight is sized with it in:
+
+- **Reach and act:** a hero must stand on given squares and spend an action by the end of a given round (the Dragon's burning box). The best-placed hero goes for it, fighting through any foe in the way; if that hero drops, the next goes.
+- **Beat a named foe in time:** a named foe must be beaten by the end of a given round (the Library's page). The party turns on that foe first.
+
+Write the squares, the action and the deadline in the fight's special rules, and what failing it does to the exits. The deadline is the dial for how hard the challenge is, never the foes: aim for it failing about 1 game in 20 on Easy, 1 in 6 on Normal and 1 in 3 on Hard (the simulator reports it), and give Easy and Hard their own deadlines if one round does not suit all three. The squares must be reachable in time from where the heroes start.
+
+**Hazards on the way.** Damage that is not a trap (a smoke-filled vent, a fall, freezing water) counts like a trap: give it in the area's text with its save and damage, and the simulator takes the expected damage off the heroes before the next fight, by how likely the party is to meet it (a side route half the time, the only way always) and the chance of failing the save. Traps and hazards land before the party patches up, so they can be healed like any other damage.
+
 **Re-size whenever anything a fight depends on changes:** a foe's type, a starting square, a board, a trap count, or a rule in the DM file that changes how fights play (Sleep and high ground did, in December 2026). Never change a foe's numbers by hand afterwards.
 
 **Building a mission on the spot (a Lantern, mid-game).** There is no simulator to hand. Use a sized map of the same level as the template: fetch its rating page for the number of heroes, and take its F1 row at the party rating for the main fight and its F2 row for the climax, with that map's foe counts, hit points and damage, renamed for your story. An optional beast is three times a follower's hit points with two attacks, at the base damage for the level. Keep foes on plain squares, 2 to 3 squares from the heroes, as the sized maps do.
