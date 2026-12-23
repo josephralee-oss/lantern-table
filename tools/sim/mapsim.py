@@ -456,17 +456,12 @@ class Mission:
     PASSIVE = {1: dict(Hilda=11, Pip=13, Tamsin=14, Sereth=11), 2: dict(Hilda=11, Pip=13, Tamsin=14, Sereth=11), 3: dict(Hilda=11, Pip=13, Tamsin=14, Sereth=11)}
     DEXSAVE = dict(Hilda=1, Pip=1, Tamsin=5, Sereth=2)
     def traps(s, n=0, dmg=(1, 6, 2), spot=14, save=11):
+        # DM 10.42 traps: found only by an active check; each trap counts as a flat 25% of the most it can do, to one hero.
         if OPT.get('notraps'): return
-        easy = s.mode == 'Easy'
-        if easy: spot -= 2; save -= 2
-        can_spot = max(s.PASSIVE[s.level][k] for k in s.H) >= spot
         for _ in range(n):
-            p_avoid = 0.9 if easy else (0.6 if can_spot else 0) + 0.25 * (0.4 if can_spot else 1)
-            if R.random() < p_avoid: continue
             alive = [x for x in s.H.values() if x.hp > 0]
             if not alive: return
-            h = R.choice(alive); dd = d(dmg[0], dmg[1]) + dmg[2]
-            if R.randint(1, 20) + s.DEXSAVE.get(h.name, 0) >= save: dd //= 2
+            h = R.choice(alive); dd = round(0.25 * (dmg[0] * dmg[1] + dmg[2]))
             h.hp = max(1, h.hp - dd)     # a trap alone never drops a hero in the simulator
             s.log.append(('trap', h.name, dd))
     def hazards(s, hz):

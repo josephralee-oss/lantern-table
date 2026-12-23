@@ -55,6 +55,7 @@ Attack: attack a foe in reach with a weapon you hold.
 Inventory: use an item, equip or swap, drop, pick up, or give a card to a friend next to you.
 Help a friend: a friend next to you gets advantage on their next roll.
 Status: hear your hit points, armour and cards.
+Check for traps: outside a fight, look over everything you can see within 4 squares. Takes 5 minutes.
 Cast a spell: hear what you can cast, or say the spell name.
 List all choices: hear everything you could do right now.
 Use a Fate token: hand in a coin for more options.
@@ -226,6 +227,7 @@ Say “Lantern, …”
 … Inventory
 … Help a friend
 … Status
+… Check for traps
 … Cast a spell
 … List all choices
 … Use a Fate token
@@ -328,6 +330,7 @@ Say “Lantern, …”
 … Inventory
 … Help a friend
 … Status
+… Check for traps
 … Cast a spell
 … List all choices
 … Use a Fate token
@@ -430,6 +433,7 @@ Say “Lantern, …”
 … Inventory
 … Help a friend
 … Status
+… Check for traps
 … Cast a spell
 … List all choices
 … Use a Fate token
@@ -527,6 +531,7 @@ Say “Lantern, …”
 … Inventory
 … Help a friend
 … Status
+… Check for traps
 … Cast a spell
 … List all choices
 … Use a Fate token
@@ -624,6 +629,7 @@ Say “Lantern, …”
 … Inventory
 … Help a friend
 … Status
+… Check for traps
 … Cast a spell
 … List all choices
 … Use a Fate token
@@ -729,6 +735,7 @@ Say “Lantern, …”
 … Inventory
 … Help a friend
 … Status
+… Check for traps
 … Cast a spell
 … List all choices
 … Use a Fate token
