@@ -20,3 +20,9 @@ def job(h):
 if __name__ == '__main__':
     with Pool(2) as p:
         for h, c, rep in p.imap(job, [4, 3]): print(f"Dragon's Tax Bill, level 1, {h} heroes: anchor factor {c:.3f}\n{rep}", flush=True)
+# 23 Dec: starts. F2 down the ladder (written) or along the water tunnel from Toad (both B tests came by the tunnel). F3 lizard asleep.
+b2t = M.Board([('Newt', 1, 1), ('Toad', 1, 6)], F, blocked='v', open_joins=True)
+n2t = lambda q: b2t.name({'Newt': (1, 1), 'Toad': (1, 6)}, q)
+MAP['F2']['variants'] = [(0.6, b2t, [n2t(q) for q in ('Toad B2', 'Toad C2', 'Toad D2', 'Toad A2')], [n2t(q) for q in ('Newt A2', 'Newt B2', 'Newt B3', 'Newt B4', 'Newt C4', 'Newt A4', 'Newt B5')],
+                          dict(MAP['F2']['challenge'], squares=[n2t(q) for q in ('Newt A2', 'Newt B1', 'Newt B2')]))]
+MAP['F3']['asleep'] = True

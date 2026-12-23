@@ -12,3 +12,5 @@ MAP = {'F1': dict(title='Captain Nibblesworth comes ashore', role='main', leader
                   heroes=[n2(q) for q in ('Heron A2', 'Heron A3', 'Heron A4', 'Heron B2')]),
        'F3': dict(title='Mangle, the mill dog', role='optional', leader='Mangle', minion=None, board=b3, traps=1,
                   foes=[n3('Hawk C4')], heroes=[n3(q) for q in ('Hawk B1', 'Hawk C1', 'Hawk D1', 'Hawk C2')])}
+# 23 Dec: F3 Mangle asleep on the hatch.
+MAP['F3']['asleep'] = True

@@ -1,6 +1,6 @@
 # The Talking Map Shop
 
-Map file: `talking-map-shop` · Slot: Locate · Level 3 (levels 4 and 5 to follow) · Audience: Young family · Puzzle and comedy, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7, fights sized by the fight simulator
+Map file: `talking-map-shop` · Slot: Locate · Level 3 (levels 4 and 5 to follow) · Audience: Young family · Puzzle and comedy, about 60 minutes · Map version 1 · Status: Ready · Traps added 23 December 2026, not yet play-tested · Built on map guide v7, fights sized by the fight simulator
 
 ## Synopsis
 
@@ -88,7 +88,7 @@ Anyone else who fights (a moth nobody mentioned): use the scribble's numbers.
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 14 and +5 to hit at level 3, one more of each from level 5). A scribble or golem is the base; a leader (the Big Scribble, Sister Smudge) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 3 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the painted sea serpent, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (level 2 hit points, gear bought by the second mission); the 3-hero tables are from 18 December, before traps; 17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 14 and +5 to hit at level 3, one more of each from level 5). A scribble or golem is the base; a leader (the Big Scribble, Sister Smudge) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 3 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the painted sea serpent, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|
@@ -211,6 +211,8 @@ Times: a fight, ten minutes. Searching an area, ten minutes. A proper conversati
 
 A narrow street at dusk. A crooked shop with a sign of a compass and the words "QUILL AND DAUGHTER, MAPS OF EVERYWHERE" stands on the east side. The door is unlocked and a candle is burning in the window. Voices inside are arguing loudly. A very small grey cat is sitting on the step, looking fed up.
 
+**Traps:** 1, a lid of sticky ink balanced over the shop step (Ram E3), that tips onto whoever opens the door without looking.
+
 **Ways on:**
 
 - East, into the shop (Ram's east edge, into Owl).
@@ -230,6 +232,8 @@ Shelves of rolled maps from floor to ceiling, a counter (Owl D3) with a magnifyi
 
 - **People:** the Sea Chart is on the wall at Owl D1 (it has no token).
 - **Furnishings:** Crate on Owl B4, a box of rolled maps.
+
+**Traps:** 2, a rolled map on the rug that springs open and wraps round whoever treads on it (Owl B2), and a pot of ink rigged to spill from the counter drawer when it is pulled (Owl D3).
 
 **Ways on:**
 
@@ -251,6 +255,8 @@ A big table covered in half-drawn maps, pots of coloured ink, and a waste-paper 
 
 - **People:** the Mountain Map is on the wall at Hawk C1 (it has no token).
 
+**Traps:** 1, a tripwire of drawing string across the doorway from the shop (Hawk A3), tied to a falling tray of pencils.
+
 **Ways on:**
 
 - Up the stairs in the corner (Stairs 1 up on Hawk E1) to the attic.
@@ -269,6 +275,8 @@ A big table covered in half-drawn maps, pots of coloured ink, and a waste-paper 
 A long attic under the roof, with two chimney stacks (Swan B3 and D3) and a raised platform at the far end where maps hang drying on a rack. A skylight stands open, and the candles flicker. Pinned on the rack, its edges curling with fright, is **the Forest Map**, a green and nervous map who speaks very fast. **F2 happens here.**
 
 - **People:** the Forest Map on the rack at Swan C1 (it has no token). Mistress Quill's bedroom is through a door off the attic: she is fast asleep and snoring.
+
+**Traps:** 2, a loose board at the top of the stairs (Swan C4), and a bag of chalk dust tied to the tube on the drying rack (Swan C1), that bursts when the tube is pulled.
 
 **Ways on:**
 
@@ -292,6 +300,8 @@ A low cellar where the oldest maps are kept. The whole floor is painted as a sea
 - **Sneak:** tiptoe round the serpent and open the chest. One hero makes a dexterity (Stealth) check, difficulty 10 on Easy, 12 on Normal, 14 on Hard. One try only. Pass: they get the chest open and the serpent sleeps on. Fail: it wakes, and **F3** starts.
 - **Lure:** draw a little painted ship on any scroll card or spell card and float it across the painted sea (the card goes back in the box). The serpent follows it into the far corner, and the chest is free for ten minutes. No check.
 - **Fight:** wake it on purpose and beat it (**F3**).
+
+**Traps:** 1, a rotten rung on the trapdoor ladder (Mole C3).
 
 **Ways on:**
 

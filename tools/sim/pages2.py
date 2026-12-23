@@ -65,7 +65,7 @@ def check(args):
         res.append(line)
     return mod, level, h, "\n".join(res)
 if __name__ == '__main__':
-    jobs = [(m, l, h) for m, l in RS.JOBS for h in (4, 3)]
+    jobs = [(m, l, h) for m, l in RS.JOBS for h in ((4,) if os.environ.get('ONLY4') else (4, 3))]
     if len(sys.argv) > 2: jobs = [j for j in jobs if j[0] in sys.argv[2:]]
     if 'curves' in sys.argv:
         cur = {}

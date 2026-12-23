@@ -146,6 +146,12 @@ Write the squares, the action and the deadline in the fight's special rules, and
 
 **How the simulator's heroes play (23 December 2026).** They play as the AI-to-AI tests showed real tables play: the party goes for the leader first, Hilda steps into the front line next to as many foes as she can, heroes walk through each other's squares (never foes'), and initiative is one roll for the leader and one for all the followers, with no bonus, as Lantern rolls it. Tamsin has Steady aim only once she takes it at level 2. Replayed with the real dice from the tests, the simulator matched the real fights.
 
+**How fights start, in the simulator and at the table (from the 49 recorded test fights, 23 December 2026).** Foes always start on their written squares. Heroes start by the kind of fight:
+- **Foes waiting, or a timed event** (the party walks in, reaches a square, or a time comes): on the written start. Write one start for every way in to the fight's area, with Player 1 to 4 squares, and say which is the main way; the simulator plays each way in about as often as parties use it (an equal share unless one is hidden or out of the way).
+- **Started by talk or a choice** (refusing a price, an accusation, the stone leaving the throne): the written start about two times in three, otherwise the heroes are wherever they were in the area, within about 3 squares of it.
+- **An optional beast, asleep or guarding**: the party picks its ground. A sleeping beast gives one free first strike before initiative (DM file 4g); an awake one does not.
+A fight that can happen in a second place (Pell in the taproom or the vault, Crake at the gallows or Fenn Hall) writes both layouts in full, and the simulator sizes against both.
+
 
 **Re-size whenever anything a fight depends on changes:** a foe's type, a starting square, a board, a trap count, or a rule in the DM file that changes how fights play (Sleep and high ground did, in December 2026). Never change a foe's numbers by hand afterwards.
 

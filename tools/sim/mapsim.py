@@ -60,10 +60,10 @@ class U:
 # Level tables for the baseline parties (agreed kit): hit points, armour, weapon (bonus, dice, sides, flat), slots and abilities.
 LV = {
  1: dict(Hilda=dict(hp=15, ac=18, w=(5, 1, 8, 3)), Pip=dict(hp=10, ac=17, w=(3, 1, 6, 1), flame=(1, 8, 0), frange=12, slots=2, pots=2),
-         Tamsin=dict(hp=12, ac=14, bow=(5, 1, 8, 3), w=(5, 1, 6, 3), slots=2, init=5), Sereth=dict(hp=10, ac=15, bolt=(5, 1, 10, 0), slots=1),
+         Tamsin=dict(hp=12, ac=14, bow=(5, 1, 8, 3), w=(5, 1, 6, 3), slots=2), Sereth=dict(hp=10, ac=15, bolt=(5, 1, 10, 0), slots=1),
          surge=False, spark=False, arcane=False),
- 2: dict(Hilda=dict(hp=20, ac=18, w=(6, 1, 8, 3)), Pip=dict(hp=17, ac=17, w=(3, 1, 6, 1), flame=(1, 8, 1), frange=18, slots=4),
-         Tamsin=dict(hp=20, ac=15, bow=(7, 1, 8, 4), w=(5, 1, 6, 3), slots=2), Sereth=dict(hp=12, ac=15, bolt=(5, 1, 10, 1), slots=2),
+ 2: dict(Hilda=dict(hp=28, ac=18, w=(6, 1, 8, 3)), Pip=dict(hp=17, ac=17, w=(3, 1, 6, 1), flame=(1, 8, 1), frange=18, slots=4),
+         Tamsin=dict(hp=24, ac=15, bow=(7, 1, 8, 4), w=(5, 1, 6, 3), slots=2), Sereth=dict(hp=16, ac=15, bolt=(5, 1, 10, 2), slots=2),
          surge=True, spark=True, arcane=True),
  # Level 3 (agreed 17 Dec): +1 warhammer and Hardy (Hilda); Life Domain and Hearty (Pip); masterwork longbow, Hunter
  # (about 1d8 once a turn on a hurt foe, taken as +2 on every arrow) and Hardy (Tamsin); fine robes, Ring of Protection
@@ -71,7 +71,7 @@ LV = {
  3: dict(Hilda=dict(hp=32, ac=18, w=(6, 1, 8, 4)), Pip=dict(hp=28, ac=17, w=(4, 1, 6, 1), flame=(1, 8, 1), frange=18, slots=7),
          Tamsin=dict(hp=32, ac=15, bow=(8, 1, 8, 6), w=(5, 1, 6, 3), slots=3), Sereth=dict(hp=17, ac=17, bolt=(5, 1, 10, 1), slots=6),
          surge=True, spark=True, arcane=True)}
-INIT = dict(Hilda=1, Pip=1, Tamsin=3, Sereth=4); SPEED = dict(Hilda=5, Pip=5, Tamsin=6, Sereth=6); CONS = dict(Hilda=4, Pip=2, Tamsin=2, Sereth=1)
+INIT = dict(Hilda=1, Pip=1, Tamsin=3, Sereth=2); SPEED = dict(Hilda=5, Pip=5, Tamsin=6, Sereth=6); CONS = dict(Hilda=4, Pip=2, Tamsin=2, Sereth=1)
 ORDER = ('Hilda', 'Pip', 'Tamsin', 'Sereth')
 
 def heroes(level=2, n=4):
@@ -82,6 +82,12 @@ def heroes(level=2, n=4):
 class Mission:
     def __init__(s, mode='Easy', level=2, n=4):
         s.mode = mode; s.level = level; s.L = LV[level]; s.H = heroes(level, n)
+        if level == 1 and not OPT.get('nogear'):
+            import copy as _c; s.L = _c.deepcopy(LV[1]); second = R.random() < 0.5
+            barbed, holy, studded = (0.67, 0.83, 0.83) if second else (0.5, 0.17, 0.0)
+            if R.random() < barbed: b, n_, sd, fl = s.L['Tamsin']['bow']; s.L['Tamsin']['bow'] = (b, n_, sd, fl + 1)
+            if R.random() < holy: n_, sd, fl = s.L['Pip']['flame']; s.L['Pip']['flame'] = (n_, sd, fl + 1); s.L['Pip']['frange'] = 18
+            if R.random() < studded and 'Tamsin' in s.H: s.H['Tamsin'].ac = 15
         s.slots = {nm: s.L[nm].get('slots', 0) for nm in ORDER}          # Sereth's slots are after Mage Armor
         if n < 4: s.slots['Sereth'] = 0
         s.pots = {k: s.L[k].get('pots', 1) for k in s.H}; s.dropcount = {k: 0 for k in s.H}; s.failed = False; s.used = set(); s.healer = set(); s.marks = 2; s.arcane = False; s.fightno = 0
@@ -98,6 +104,11 @@ class Mission:
         s.bless = False; s.mark = None; s.hm = False; s.sleep_conc = False; s.wall = False; s.shield = False; s.healed = set()
         st = dict(taken=0, drops=0, wipes=0, rounds=0, contact=None)
         s.st = st; s.first = {k: True for k in s.H}
+        if getattr(s, 'prestrike', False) and s.F:
+            s.prestrike = False; t = s.H.get('Tamsin')
+            if t and t.hp > 0:
+                b, n_, sd, fl = s.L['Tamsin']['bow']; r = s.roll(b, s.F[0].ac, 1, bless=False)
+                if r: s.hurt_foe(s.F[0], d(n_ * r, sd) + fl)
         if not OPT.get('nogroupinit'):     # Lantern: one roll for the leader, one for all followers, no bonus
             gl, gf = R.randint(1, 20), R.randint(1, 20)
             order = [(R.randint(1, 20) + u.init, R.random(), u) for u in s.H.values()] + [((gl if f.num == 1 else gf) + getattr(f, 'ginit', 0), R.random(), f) for f in s.F]
@@ -420,7 +431,7 @@ class Mission:
         adj = s.adj_foes(h)
         if adj:
             t = s.target(adj); s.hero_melee(h, t); return
-        adv = 0 if (bonus_used or (s.level < 2 and not OPT.get('oldaim'))) else 1     # Steady aim is a level 2 pick
+        adv = 1 if (OPT.get('steadyaim') and s.level >= 2 and not bonus_used) else 0     # Steady aim is a pick few parties take
         t = s.target()
         if not t: return
         b, n, sd, fl = s.L['Tamsin']['bow']
@@ -527,6 +538,15 @@ def pantry_lab(faces):
     H2 = [n2(q) for q in ('Wren C1', 'Wren B1', 'Wren D1', 'Wren A1')]
     return [(b1, H1, F1), (b2, H2, F2)]
 
+def spread(b, hs, fs):
+    # heroes caught mid-search or mid-talk: each within 3 squares of their written square, on free squares
+    taken = {q for _, q in fs}; out = []
+    for q in hs:
+        opts = [p for p in b.sq if cheb(p, q) <= 3 and p not in taken and p not in out and b.sq[p] not in BLOCK and not any(cheb(p, f) <= 1 for f in taken)]
+        p = R.choice(opts) if opts else q
+        out.append(p)
+    return out
+
 def run(fights, n=3000, mode='Easy', seed=1, level=2, heroes_n=4):
     R.seed(seed); rows = []
     for _ in range(n):
@@ -536,6 +556,15 @@ def run(fights, n=3000, mode='Easy', seed=1, level=2, heroes_n=4):
             if m.failed: break
             extra = dict(fx[3]) if len(fx) > 3 and fx[3] else {}
             haz = extra.pop('hazards', None); chal = extra.pop('challenge', None)
+            var = extra.pop('variants', None); kind = extra.pop('kind', None); asleep = extra.pop('asleep', False)
+            if var and not OPT.get('onestart'):
+                x = R.random(); acc = 0
+                for w, vb, vh, vf, vc in var:
+                    acc += w
+                    if x < acc: b, hs, fs = vb, vh, vf; chal = vc if vc is not None else chal; break
+            if kind in ('talk', 'spread') and not OPT.get('onestart') and R.random() < (1 / 3 if kind == 'talk' else 1 / 2):
+                hs = spread(b, hs, fs)
+            m.prestrike = bool(asleep) and not OPT.get('noprestrike')
             if OPT.get('oldorder'):
                 if i: m.patch_up()
                 if extra: m.traps(**extra)

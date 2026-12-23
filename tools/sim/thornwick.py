@@ -19,3 +19,8 @@ def job(h):
 if __name__ == '__main__':
     with Pool(2) as p:
         for h, c, rep in p.imap(job, [4, 3]): print(f"Thornwick Mill, level 1, {h} heroes: anchor factor {c:.3f}\n{rep}", flush=True)
+# 23 Dec: starts. F2 at the gallows (written) or at Fenn Hall; talk-triggered. F3 hound asleep.
+bf = M.Board([('Swan', 1, 1)], F); nf = lambda q: bf.name({'Swan': (1, 1)}, q)
+MAP['F2']['kind'] = 'talk'
+MAP['F2']['variants'] = [(0.25, bf, [nf(q) for q in ('Swan B5', 'Swan C5', 'Swan D5', 'Swan C4')], [nf(q) for q in ('Swan B2', 'Swan C2', 'Swan D2', 'Swan B4', 'Swan D4', 'Swan A2', 'Swan E2')], None)]
+MAP['F3']['asleep'] = True

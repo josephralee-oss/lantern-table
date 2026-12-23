@@ -11,3 +11,5 @@ b3 = M.Board([('Heron', 1, 1)], F); n3 = lambda q: b3.name({'Heron': (1, 1)}, q)
 MAP['F3'].update(board=b3, foes=[n3('Heron B2')], heroes=[n3(q) for q in ('Heron C4', 'Heron D4', 'Heron C5', 'Heron D3')])
 # traps (map file, 22 December 2026): A1 1 + A2 2 before the rats; A3 (half the routes) and A4 2 + A5 1 before the bedside
 MAP['F1']['traps'] = 3; MAP['F2']['traps'] = 3; MAP['F3']['traps'] = 0
+# 23 Dec: F3 Marmalade asleep by the stove.
+MAP['F3']['asleep'] = True

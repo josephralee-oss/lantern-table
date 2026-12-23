@@ -12,3 +12,7 @@ MAP = {'F1': dict(title='Grabbit and the snatch gang', role='main', leader='Grab
                   heroes=[n2(q) for q in ('Eel B1', 'Eel C1', 'Eel D1', 'Eel C2')]),
        'F3': dict(title='Old Gobblechops in the pit', role='optional', leader='Old Gobblechops', minion=None, board=b3, traps=1,
                   foes=[n3('Hawk C4')], heroes=[n3(q) for q in ('Hawk B1', 'Hawk C1', 'Hawk D1', 'Hawk C2')])}
+# 23 Dec: starts. F2 by the cave mouth or up the ladder from the tunnel; talk-triggered. F3 toad asleep.
+MAP['F2']['kind'] = 'talk'
+MAP['F2']['variants'] = [(0.5, b2, [n2(q) for q in ('Eel A2', 'Eel B2', 'Eel A3', 'Eel B3')], None, None)]
+MAP['F3']['asleep'] = True

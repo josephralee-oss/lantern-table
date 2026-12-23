@@ -15,23 +15,28 @@ def build(MAP, G, level, h, s, fids=('F1', 'F2')):
         if F.get('traps'):
             p0 = [p for p in parts if p[0] != 'leader'] or parts; die = p0[0][3][3]; tr = dict(n=F['traps'], dmg=(int(die[0]), int(die[2:]), p0[0][3][4]), spot=F.get('trap_spot', 14), save=F.get('trap_save', 11))
         tr = dict(tr or {}); tr.update({k: F[k] for k in ('hazards', 'challenge') if F.get(k)})
+        foes = C.foes_from(parts, extra, F['foes'], F['minion'][0] if F['minion'] else '', F.get('leader_range', 1), F.get('minion_kind'))
+        if F.get('variants'):
+            tr['variants'] = [(w, vb, vh[:h], [(sp, q) for (sp, _), q in zip(foes, vf)] if vf else foes, vc) for w, vb, vh, vf, vc in F['variants']]
+        for k in ('kind', 'asleep'):
+            if F.get(k): tr[k] = F[k]
         out.append((F['board'], F['heroes'][:h], C.foes_from(parts, extra, F['foes'], F['minion'][0] if F['minion'] else '', F.get('leader_range', 1), F.get('minion_kind')), tr))
     return out
 def sim(MAP, c, level, h, s, mode, n=1500, seed=7, fids=('F1', 'F2')):
     G = G3(MAP, *c); rows = M.run(build(MAP, G, level, h, s, fids), n, mode=mode, seed=seed, level=level, heroes_n=h)
     return rows
-def bis(f, target):
-    lo, hi = 0.05, 8.0
-    for _ in range(10):
+def bis(f, target, start=None):
+    lo, hi = (0.05, 8.0) if not start else (start * 0.6, start * 1.6)
+    for _ in range(10 if not start else 6):
         mid = (lo + hi) / 2
         if f(mid) > target: hi = mid
         else: lo = mid
     return (lo + hi) / 2
 def solve(args):
-    mod, level, h = args; MAP = importlib.import_module(mod).MAP
-    c1 = bis(lambda x: P.fight_drops(sim(MAP, (x, 1, 1), level, h, 1000, 'Normal'), 0), 0.5)
-    c2 = bis(lambda x: P.fight_drops(sim(MAP, (c1, x, 1), level, h, 1000, 'Normal'), 1), 1.0)
-    c3 = bis(lambda x: P.fight_drops(sim(MAP, (c1, c2, x), level, h, 1000, 'Normal', fids=('F1', 'F3')), 1), 0.5) if 'board' in MAP.get('F3', {}) else None
+    mod, level, h = args[:3]; w = args[3] if len(args) > 3 else [None, None, None]; MAP = importlib.import_module(mod).MAP
+    c1 = bis(lambda x: P.fight_drops(sim(MAP, (x, 1, 1), level, h, 1000, 'Normal'), 0), 0.5, w[0])
+    c2 = bis(lambda x: P.fight_drops(sim(MAP, (c1, x, 1), level, h, 1000, 'Normal'), 1), 1.0, w[1])
+    c3 = bis(lambda x: P.fight_drops(sim(MAP, (c1, c2, x), level, h, 1000, 'Normal', fids=('F1', 'F3')), 1), 0.5, w[2]) if 'board' in MAP.get('F3', {}) else None
     return mod, level, h, [c1, c2, c3]
 if __name__ == '__main__':
     jobs = [(m, l, h) for m, l in JOBS for h in (4, 3)]

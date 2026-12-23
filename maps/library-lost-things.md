@@ -1,6 +1,6 @@
 # The Library of Lost Things
 
-Map file: `library-lost-things` · Slot: Locate · Spooky puzzle, about 60 minutes · Map version 4 · Status: Ready · Built on map guide v7 (fight numbers unchanged from version 3; rules brought up to date)
+Map file: `library-lost-things` · Slot: Locate · Spooky puzzle, about 60 minutes · Map version 4 · Status: Ready · Traps added 23 December 2026 · Built on map guide v7 (fight numbers unchanged from version 3; rules brought up to date)
 
 ## Synopsis
 
@@ -82,7 +82,7 @@ Anyone else who fights (a bystander, a guard dog nobody mentioned): use the ink 
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 14 and +5 to hit at level 3). An imp or moth swarm is the base; a leader (the big imp, Brother Ashe) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 3 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the Bookworm, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Brother Ashe shoots from range. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (level 2 hit points, gear bought by the second mission); the 3-hero tables are from 18 December, before traps; 17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 14 and +5 to hit at level 3). An imp or moth swarm is the base; a leader (the big imp, Brother Ashe) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 3 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the Bookworm, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Brother Ashe shoots from range. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 | Setting | Rank |
 |---|---|
@@ -262,6 +262,8 @@ At first light, seven in the morning, the lost books fly south for the winter, a
 
 A crooked old library at the end of Quill Street, every window lit. Loose pages flutter over the rooftops like bats. Mister Hobb the night porter waits on the steps with a lamp, very glad to see the heroes.
 
+**Traps:** 1, a loose stone on the great steps (Wolf C2), that tips whoever steps on it down the steps.
+
 **Ways on:**
 
 - The great doors (Wolf C1) into the reading room.
@@ -278,6 +280,8 @@ A crooked old library at the end of Quill Street, every window lit. Loose pages 
 **Lay:** Swan as the great reading room, with the librarian's desk on its dais. Raven to the right of Swan, as the fireside reading corner.
 
 Rows of reading tables, a roaring fire, and books flapping round the ceiling like starlings. Mistress Inkwell, the librarian, stands on her desk swatting at them with a ruler.
+
+**Traps:** 2, a catalogue drawer that snaps shut on the fingers of whoever searches it, and a spilt-ink slick on the bottom stair to the bindery (Raven E4).
 
 **Ways on:**
 
@@ -298,6 +302,8 @@ Rows of reading tables, a roaring fire, and books flapping round the ceiling lik
 
 Shelves taller than a house, with books shuffling along them by themselves into the wrong order. A trapdoor in the sorting-room floor leads down to lost property.
 
+**Traps:** 2, a heavy dictionary balanced on top of the returns trolley, that falls when the trolley is moved, and the trapdoor's loose hinge (Hawk B4), that drops the trapdoor on whoever opens it.
+
 **Ways on:**
 
 - Back through the archway to the reading room.
@@ -315,6 +321,8 @@ Shelves taller than a house, with books shuffling along them by themselves into 
 
 Glue pots, presses and half-sewn books, with spilt ink everywhere, and some of it moving. Through the far door is the flat roof, where Old Mappa flaps on the parapet, too frightened to fly any further.
 
+**Traps:** 2, a glue pot tipped over the top step (Heron A3), and a loose slate by the roof door (Seal A3).
+
 **Ways on:**
 
 - Down the stairs (Stairs 1 down on Heron A2).
@@ -331,6 +339,8 @@ Glue pots, presses and half-sewn books, with spilt ink everywhere, and some of i
 **Lay:** Mole on the Cellar level card, as the lost-property cages. Toad to the right of Mole, as the old drain.
 
 Cages of umbrellas, single gloves, walking sticks and unclaimed books, and something large rustling behind the far shelves.
+
+**Traps:** 1, an umbrella in the lost-umbrella basket rigged to spring open in the face of whoever lifts it out.
 
 **Ways on:**
 

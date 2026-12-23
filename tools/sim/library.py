@@ -13,3 +13,5 @@ MAP = {'F1': dict(title='Ink imps in the bindery', role='main', leader='the big 
        'F3': dict(title='The Bookworm', role='optional', leader='the Bookworm', minion=None)}
 b3 = M.Board([('Mole', 1, 1)], F); n3 = lambda q: b3.name({'Mole': (1, 1)}, q)
 MAP['F3'].update(board=b3, foes=[n3('Mole D3')], heroes=[n3(q) for q in ('Mole C2', 'Mole C1', 'Mole D1', 'Mole B2')])
+# traps (map file, 23 December 2026): A1 1 + A2 2 + the bindery step before the imps; the roof slate before Ashe; the umbrella basket in the cellar. Bookworm asleep.
+MAP['F1']['traps'] = 4; MAP['F2']['traps'] = 1; MAP['F3']['traps'] = 1; MAP['F3']['asleep'] = True
