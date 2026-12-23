@@ -180,6 +180,8 @@ The King's guard are camped at the foot of Ember Peak, an hour below the cave, w
 
 To win, the receipt must be in the Assessor's hand or the guard captain's before the guard attack. The captain's camp is an hour's walk down from the cave mouth.
 
+**When the goal is met (for closing the mission, DM file section 9).** The goal is met the moment a hero holds the receipt, or, if it burned, the moment Corvin is beaten and tied up. From then on option A is always "Take the receipt (or Corvin) down to the guard camp, and finish the adventure". The walk down and the handover are the closing scene: play them in the closing, with the clock, and never as more choices.
+
 Times: a fight, ten minutes. Searching an area, ten minutes (a thorough search of the hoard, half an hour). A proper conversation, fifteen minutes. Town to Pennick's farm, two hours. The farm to the cave mouth, eight hours by the road or four by the goat track. The smoke vent, ten minutes to climb down. The crack and the water tunnel, twenty minutes. The cave mouth down to the guard's camp, one hour. Played straight by the road, the party reaches the cave at about eight in the evening.
 
 ## Start (for the setup sheet)

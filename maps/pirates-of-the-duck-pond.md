@@ -122,9 +122,9 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 ### F2. Miller Grout at the sluice (on every route)
 
-**Where and when:** A4, in the mill workshop (Heron), when the party comes to open the sluice. Grout stands at the sluice lever (Heron E3) with his mill hands, and will not let anyone touch it. Talking does not move him: he has a ledger full of money to protect.
+**Where and when:** A4, in the mill workshop (Heron), when the party comes to open the sluice. Grout stands guard in front of the sluice lever (Heron E1) with his mill hands, and will not let anyone touch it. Talking does not move him: he has a ledger full of money to protect.
 
-**Placing tokens:** Miller Grout on Heron E3, beside the lever, then his mill hands on Heron D2, Heron D4, Heron E2, Heron E4, Heron D5, Heron C4, in that order. All hand to hand. Heroes, coming in from the grain store: Player 1 on Heron A2, Player 2 on Heron A3, Player 3 on Heron A4, Player 4 on Heron B2.
+**Placing tokens:** Miller Grout on Heron E3, in front of the lever, then his mill hands on Heron D2, Heron D4, Heron E2, Heron E4, Heron D5, Heron C4, in that order. All hand to hand. Heroes, coming in from the grain store: Player 1 on Heron A2, Player 2 on Heron A3, Player 3 on Heron A4, Player 4 on Heron B2.
 
 **Special rules for this fight:**
 
@@ -141,12 +141,12 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 ### F3. Mangle, the mill dog (optional)
 
-**Where and when:** A4, in the grain store (Hawk). Mangle sleeps across the hatch down to the culvert (Hawk C5), lying on top of it. He wakes if a hero comes within 2 squares of the hatch, attacks him, or makes a loud noise in the store. **This fight is optional.** The party never has to open the hatch: the mill's main door goes straight through to the workshop. There are also two ways past him without a fight, and Lantern offers them as choices once the party sees him:
+**Where and when:** A4, in the grain store (Hawk). Mangle sleeps across the hatch down to the culvert (Hawk C5), lying on top of it. He wakes if a hero touches the hatch or him, attacks him, or makes a loud noise in the store. Walking quietly through to the workshop does not wake him. **This fight is optional.** The party never has to open the hatch: the way to the workshop is through the archway at Hawk E3, well away from him. There are also two ways past him without a fight, and Lantern offers them as choices once the party sees him:
 
 - **Give him a sausage.** The fete's sausage stall, a hero's rations, any meat. Put down where he can smell it, he wakes gently, takes it under the mill and does not come back.
 - **Calm him.** A hero who knows animals can soothe him with an Animal Handling check, difficulty 10, as an action. On a fail he wakes cross, and the fight begins. Caltrops scattered between him and the party keep him off as long as they lie there.
 
-**Placing tokens:** Mangle (boss token B1) covering Hawk C4, D4, C5 and D5, the hatch under him. Heroes, coming in from the yard door: Player 1 on Hawk B1, Player 2 on Hawk C1, Player 3 on Hawk D1, Player 4 on Hawk C2.
+**Placing tokens:** Mangle (boss token B1) covering Hawk C4, D4, C5 and D5, the hatch under him. Heroes, coming in at the mill door: Player 1 on Hawk B1, Player 2 on Hawk C1, Player 3 on Hawk D1, Player 4 on Hawk C2.
 
 **Special rules for this fight:**
 
@@ -263,9 +263,9 @@ The pirates' hideout in the old culvert: hammocks made of handkerchiefs, and the
 
 **Lay:** Laid on its own, upstream: Heron as the mill workshop, with Hawk to its left as the grain store.
 
-Miller Grout dammed the stream to sell the water by the bucket. The sluice gate lever is at Heron E3 (a Special token). The mill's main door opens into the workshop; the yard door opens into the grain store, where Mangle sleeps on the hatch. **F2 happens in the workshop. F3 can happen in the grain store.**
+Miller Grout dammed the stream to sell the water by the bucket. The sluice gate lever is at Heron E1, on the east wall over the race (a Special token). The mill door (Hawk's north doorway) opens into the grain store, where Mangle sleeps on the hatch in the far corner; an open archway (Hawk's east doorway, Hawk E3) leads straight on into the workshop. The party can walk through the grain store without waking him. **F2 happens in the workshop. F3 can happen in the grain store.**
 
-**Traps:** 1, a rusty man-trap for thieves under a sack by the sluice lever (Heron E2), set by Grout.
+**Traps:** 1, a rusty man-trap for thieves under a sack by the sluice lever (Heron D1), set by Grout.
 
 **Ways on:**
 
@@ -274,7 +274,7 @@ Miller Grout dammed the stream to sell the water by the bucket. The sluice gate 
 
 **To find** (offer these as search options, mixed with red herrings of your own):
 
-- The sluice lever (Heron E3): opening it sends the stream rushing back, and the Saucy Spoon sails for home.
+- The sluice lever (Heron E1): opening it sends the stream rushing back, and the Saucy Spoon sails for home.
 - Grout's cash box, on the workbench: 12 gold, and his ledger: 40 gold charged for water. Proof for the mayor.
 - The lamp shelf: card 19, Alchemist's fire.
 - The flour bins: card 23, Flash powder.
