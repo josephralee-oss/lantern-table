@@ -244,7 +244,7 @@ Kit finds are lasting equipment the heroes find on missions, on top of gold and 
 | Plus 1 weapon | Anyone | A weapon the hero uses, "plus 1 to hit and damage, magic" | 80 | 20 |
 | Plus 1 shield | Hilda, Pip | Shield, magic. 1 more armour class than a shield | 80 | 20 |
 | Ring of Protection | Anyone | Worn, magic. Plus 1 armour class and plus 1 to every save | 80 | 20 |
-| Plate armour | Hilda | Armour. Armour class 18 | 100 | 25 |
+| Plate armour | Hilda | Armour. Armour class 18 | 160 | 40 |
 | Wand of magic missiles | Sereth | Magic. Three charges, back each mission: Magic Missile without a slot | 100 | 25 |
 
 **Great kit**

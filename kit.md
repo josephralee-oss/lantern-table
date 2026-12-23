@@ -828,8 +828,8 @@ ItemWhat it doesPrice
  | LongbowHilda, Tamsin | 1d8 + DEX, range 30, both hands | 40
  | GreataxeHilda | 1d12 + STR, both hands (no shield) | 40
  | Studded leatherBrannoc, Tamsin, Corin | Armour class 12 + DEX | 50
- | Plate armourHilda | Armour class 18 | 100
- | Masterwork upgradeanyone | Plus 1 to hit with one of your weapons | 80
+ | Plate armourHilda, level 3 and up | Armour class 18 | 160
+ | Masterwork upgradeanyone, level 2 and up | Plus 1 to hit with one of your weapons | 80
 Services
 ServiceWhat you getPrice
  | Identify an item | Learn what an unknown find is and what it is worth | 10
@@ -848,8 +848,8 @@ ItemWhat it doesPrice
  | LongbowHilda, Tamsin | 1d8 + DEX, range 30, both hands | 40
  | GreataxeHilda | 1d12 + STR, both hands (no shield) | 40
  | Studded leatherBrannoc, Tamsin, Corin | Armour class 12 + DEX | 50
- | Plate armourHilda | Armour class 18 | 100
- | Masterwork upgradeanyone | Plus 1 to hit with one of your weapons | 80
+ | Plate armourHilda, level 3 and up | Armour class 18 | 160
+ | Masterwork upgradeanyone, level 2 and up | Plus 1 to hit with one of your weapons | 80
 Services
 ServiceWhat you getPrice
  | Identify an item | Learn what an unknown find is and what it is worth | 10
