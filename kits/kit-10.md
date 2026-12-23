@@ -261,7 +261,7 @@ Every spell a hero can cast is a numbered **spell card**. Every spell the six he
 | S10 | Mage Armor | Level 1, action | Sereth: a willing creature touched, wearing no armour, has armour class 13 plus its dexterity modifier for 8 hours |
 | S11 | Magic Missile | Level 1, action | Sereth: three darts at targets within 24 squares, each 1d4 + 1 force. They never miss. One target or several |
 | S12 | Shield | Level 1, reaction when hit | Sereth: plus 5 armour class until the start of his next turn, including against the attack that hit him |
-| S13 | Sleep | Level 1, action, concentration | Sereth: pick a corner where four squares meet, within 12 squares; creatures you choose in those 4 squares make a wisdom save or are incapacitated. At the end of their next turn they save again, or fall asleep for up to 1 minute (attacks on a sleeper have advantage, and a hit from next to it is a critical hit; damage, or a shake from next to it, wakes it) |
+| S13 | Sleep | Level 1, action, concentration | Sereth: pick a corner where four squares meet, within 12 squares; creatures you choose in those 4 squares make a wisdom save or are incapacitated. At the end of their next turn they save again, or fall asleep for up to 1 minute (attacks on a sleeper have advantage; damage, or a shake from next to it, wakes it) |
 | S14 | Aid | Level 2, action | Pip, level 3: up to 3 creatures within 6 squares gain 5 hit points and 5 maximum hit points for 8 hours |
 | S15 | Misty Step | Level 2, bonus action | Sereth, level 3: he teleports up to 6 squares to a space he can see |
 | S16 | Scorching Ray | Level 2, action | Sereth, level 3: three rays at targets within 24 squares. A spell attack for each one: 2d6 fire on a hit |
@@ -279,7 +279,7 @@ Every spell a hero can cast is a numbered **spell card**. Every spell the six he
 | S48 | Dissonant Whispers | Level 1 | Corin: a creature within 12 squares makes a wisdom save or takes 3d6 psychic and runs from him; half and no running on a pass |
 | S49 | Charm Person | Level 1 | Corin: a humanoid within 6 squares makes a wisdom save or treats him as a friend for an hour |
 | S50 | Faerie Fire | Level 1, concentration | Corin, level 2: everything in a 4-square block makes a dexterity save or glows; attacks against it have advantage |
-| S51 | Hold Person | Level 2, concentration | Corin, level 3: a humanoid within 12 squares makes a wisdom save or is paralysed; it saves again at the end of each of its turns |
+| S51 | Hold Person | Level 2, concentration | Corin, level 3: a humanoid within 12 squares makes a wisdom save or is paralysed (attacks on it have advantage); it saves again at the end of each of its turns |
 | S52 | Hypnotic Pattern | Level 3, concentration | Corin, level 5: everything in a 6-square block makes a wisdom save or stands dazed until hurt or shaken |
 | S53 | Pass without Trace | Level 2, concentration | Tamsin, level 5: for an hour, friends within 6 squares get plus 10 to Stealth and leave no tracks |
 | S54 | Revivify | Level 3, action | Pip, level 5: touch a friend who is out cold; they get up on 1 hit point. Their injuries stay |

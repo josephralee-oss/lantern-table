@@ -128,7 +128,7 @@ S9 Healing Word. Level 1 · slot · Bonus action · 12 squares. A creature you c
 S10 Mage Armor. Level 1 · slot · Action · Touch · 8 hours. A willing creature wearing no armour has armour class 13 + DEX.
 S11 Magic Missile. Level 1 · slot · Action · 24 squares. Three glowing darts, each 1d4 + 1 force. They never miss. Aim them at one target or several.
 S12 Shield. Level 1 · slot · Reaction, when hit · Self. Plus 5 armour class until the start of your next turn, including against the attack that hit you.
-S13 Sleep. Level 1 · slot · Action · 12 squares · Concentration, 1 minute. Pick a corner where four squares meet. Creatures you choose in those 4 squares make a WIS save or are incapacitated. At the end of their next turn they save again, or fall asleep (attacks on a sleeper have advantage; a hit from next to it is a critical hit). Damage, or a shake from next to it, wakes it.
+S13 Sleep. Level 1 · slot · Action · 12 squares · Concentration, 1 minute. Pick a corner where four squares meet. Creatures you choose in those 4 squares make a WIS save or are incapacitated. At the end of their next turn they save again, or fall asleep (attacks on a sleeper have advantage). Damage, or a shake from next to it, wakes it.
 S14 Aid. Level 2 · slot · Action · 6 squares · 8 hours. Up to 3 creatures gain 5 hit points and 5 max hit points.
 S15 Misty Step. Level 2 · slot · Bonus action · Self. Teleport up to 6 squares to a space you can see.
 S16 Scorching Ray. Level 2 · slot · Action · 24 squares. Three rays of fire. Make a spell attack for each one: 2d6 fire on a hit.
@@ -146,7 +146,7 @@ S47 Goodberry. Level 1 · slot · Action · Touch. Four magic berries that last 
 S48 Dissonant Whispers. Level 1 · slot · Action · 12 squares. A creature makes a WIS save or takes 3d6 psychic and runs from you. Half damage and no running on a pass.
 S49 Charm Person. Level 1 · slot · Action · 6 squares. A humanoid makes a WIS save or treats you as a friend for an hour. It knows afterwards.
 S50 Faerie Fire. Level 1 · slot · Action · 12 squares · Concentration, 1 minute. Everything in a 4-square block makes a DEX save or glows. Attacks against it have advantage.
-S51 Hold Person. Level 2 · slot · Action · 12 squares · Concentration, 1 minute. A humanoid makes a WIS save or is paralysed. It saves again at the end of each of its turns.
+S51 Hold Person. Level 2 · slot · Action · 12 squares · Concentration, 1 minute. A humanoid makes a WIS save or is paralysed (attacks on it have advantage). It saves again at the end of each of its turns.
 S52 Hypnotic Pattern. Level 3 · slot · Action · 24 squares · Concentration, 1 minute. Everything in a 6-square block makes a WIS save or stands dazed until it is hurt or shaken.
 S53 Pass without Trace. Level 2 · slot · Action · Self, 6 squares · Concentration, 1 hour. You and friends within 6 squares get plus 10 to Stealth and leave no tracks.
 S54 Revivify. Level 3 · slot · Action · Touch. A friend who is out cold gets up on 1 hit point. Their injuries stay.
