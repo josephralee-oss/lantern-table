@@ -1,6 +1,6 @@
 # Lantern Table: making a map
 
-Version 7, 10 December 2026 (optional fights and the fanatic example changed 16 December 2026; foe targeting added 17 December 2026). For anyone building a map file, and for a Lantern who has to build a mission on the spot because the table wants one that has no map yet. A finished map file follows the shape of the ready map files (fetch one, such as `maps/library-lost-things.md`, to see a complete example).
+Version 8, 23 December 2026: fights are sized by the fight simulator (sections 3, 5, 6, 8 and 9 rewritten). Version 7 was 10 December 2026 (optional fights and the fanatic example changed 16 December 2026; foe targeting added 17 December 2026). For anyone building a map file, and for a Lantern who has to build a mission on the spot because the table wants one that has no map yet. A finished map file follows the shape of the ready map files (fetch one, such as `maps/library-lost-things.md`, to see a complete example).
 
 ## 1. If you are a Lantern building a map in the middle of a game
 
@@ -8,8 +8,8 @@ Do this quietly, then play it as if the map had always existed. Never show the p
 
 1. Choose the mission's story from the mission pool in `campaign.md` (its synopsis, opponent and clock), or make a short one that fits the campaign stage.
 2. Choose 3 to 5 areas, each one or two map tiles, joined by doors, stairs or ladders. Give each area two or three things to find and one way onward.
-3. Choose 2 to 4 kinds of opponent (section 3) and write their numbers at the heroes' level.
-4. Set two fights on every route (a **main** fight, then the **climax**) and at most one **optional** fight (section 4), using the recipe in section 6 for the heroes' number and the difficulty.
+3. Choose 2 to 4 kinds of opponent (section 3), on the plain base for the heroes' level.
+4. Set two fights on every route (a **main** fight, then the **climax**) and at most one **optional** fight (section 4), sized from a ready map's rating page as section 6 says (Building a mission on the spot).
 5. Give every opponent a Nature line (section 3) and every fight a "where and when" and a list of squares for the tokens.
 6. Set a clock (section 7), three exits (win, partial, lose) and the loot (section 11).
 7. Keep it in your head as a map file, and play.
@@ -24,18 +24,18 @@ In this order: Synopsis, Hook, Opponent, Opponent numbers (with a Nature line fo
 
 ## 3. Opponents
 
-**Numbers.** Write each opponent at level 1 on Normal, then scale to the heroes' level:
+**Numbers: the plain base.** Every foe starts from the plain base for the heroes' level, and the fight simulator then sizes each fight (section 6). Write the base into the map's Opponent numbers; the rating rows replace it in play.
 
-| What | How it grows with the heroes' level |
-|---|---|
-| Armour class, to hit, saves | +1 at level 3, +1 more at level 5 |
-| Hit points | level 1 hit points x (1 + 0.6 for each level above 1), rounded |
-| Damage | the dice stay the same; the flat bonus goes up by 1 for each level above 1 |
-| Attacks | one a turn; a **leader** makes two a turn from level 4 |
+| Level | Armour class | Hit points (follower) | To hit | Damage (average) |
+|---|---|---|---|---|
+| 1 | 12 | 8 | +4 | 1d6+1 (4.5) |
+| 2 | 13 | 13 | +4 | 1d6+2 (5.5) |
+| 3 | 14 | 18 | +5 | 1d6+3 (6.5) |
+| 4 | 14 | 22 | +5 | 1d6+4 (7.5) |
 
-Good level 1 starting points: a weak minion has armour class 12 to 13, 7 to 9 hit points, +4 to hit and 1d4+1 to 1d6+1 damage. A sturdy one has 10 to 12 hit points. A leader has 20 to 25 hit points and 1d8+2. A brute has 30 to 35 hit points and 2d6+1.
+Levels 5 and 6 are not set yet. Saves: followers +0, leaders +1 or +2.
 
-**Big ones.** A **big** minion has half as many hit points again and does 1 more damage. Use it to fine-tune a fight without adding a token.
+**Sizes.** A **follower** is the base, one attack a turn. A **leader** has twice a follower's hit points and two attacks a turn. A **beast** (a lone optional foe) has three times a follower's hit points and two attacks a turn, and uses a boss token on four squares. Nothing else changes a foe's numbers: shape a fight with its types (below), its squares and its story, and let the simulator do the sizing.
 
 **Range, speed and abilities.** Say in the attack whether it is melee or has a range ("shortbow, range 16"), give its Move, and say if it flies, burrows or swims. Write any special ability plainly in its note, with a difficulty for any save. These all count towards how hard it is (section 6).
 
@@ -51,7 +51,7 @@ Both are sized in the fight simulator like everything else, so never add one to 
 - A fanatic leader: "Never surrenders, never falters and never flees. He fights until he is beaten."
 - A summoned or mindless swarm: "Never flees or surrenders. If its master falls, it falters for one round, then fights on."
 - A selfish minion: "Paid, not loyal. Badly hurt (a quarter of its hit points or less), it flees on its turn, within the limits on fleeing in the DM file. Nothing else makes it run."
-- A hungry beast: "Badly hurt, or fed, it flees on its turn."
+- A hungry beast (an optional fight): "Fed, it wanders off. Once it fights, it fights until it is beaten." A lone beast never flees once the fight has begun (the DM file's limits on fleeing).
 
 **Targeting.** Every foe's Nature line ends by saying it attacks the nearest hero every turn ("It attacks the nearest hero every turn."). Fights are sized in the fight simulator with foes going for the nearest hero, so a foe left to pick its own target plays harder or easier than its rating. An optional beast can say it from the moment it wakes ("Woken, it attacks the nearest hero every turn."). A shooter shoots the nearest hero it can see, stepping away first if a hero is next to it.
 
@@ -100,105 +100,44 @@ Maps are balanced for **3 or 4 heroes**. For 3 heroes, set the fights so the **p
 
 **Kit.** Normal kit is what heroes have after the opening missions: their level's cards, a healing potion or two, a few picks. A party with less will see more heroes down; a party with more, fewer.
 
-**Rank.** Each map file gives a rank for each setting and level. It comes from the size of the must-do fights (their adjusted XP added together, section 6) compared with the Normal size for that party and level (the anchor, section 6, step 5):
+**Rank.** Each map file gives a rank for each setting, from the party rating the fights are sized for:
 
-| Rank | Name | Size compared with Normal | Expected heroes down, 4 heroes |
+| Rank | Name | Party rating | Expected heroes down, 4 heroes |
 |---|---|---|---|
-| 1 | Gentle | up to 0.65 times (Easy is 0.6) | half a hero or fewer |
-| 2 | Light | 0.65 to 0.85 | up to 1 |
-| 3 | Steady | 0.85 to 1.15 (Normal is 1.0) | 1 to 2 |
-| 4 | Tough | 1.15 to 1.35 | 2 to 3 |
-| 5 | Hard | 1.35 to 1.7 (Hard is 1.45) | 3 to 6 |
-| 6 | Brutal | more than 1.7 | more than 6 |
+| 1 | Gentle | up to 650 (Easy is 600) | half a hero or fewer |
+| 2 | Light | 650 to 850 | up to 1 |
+| 3 | Steady | 850 to 1150 (Normal is 1000) | 1 to 2 |
+| 4 | Tough | 1150 to 1350 | 2 to 3 |
+| 5 | Hard | 1350 to 1700 (Hard is 1450) | 3 to 6 |
+| 6 | Brutal | more than 1700 | more than 6 |
 
 The heroes-down column is what each rank should feel like; play tests check it.
 
-## 6. Setting the fights: the numbers
+## 6. Setting the fights: the fight simulator
 
-These are the D&D 2014 encounter rules, which matched our play tests best of the methods tried. No simulation is used: fights are sized by these sums alone. They give a fight's size in **adjusted XP**, to compare with the party's thresholds.
+Since December 2026 every fight is sized by the **fight simulator**, not by a table. (Earlier versions of this guide used the D&D 2014 encounter sums: challenge ratings, XP and multipliers. They are no longer used.) The simulator plays each fight thousands of times by the SRD 5.2 rules and the DM file, on the map's own boards and starting squares, with the standard party (Hilda, Pip, Tamsin and Sereth, at the map's level), foes going for the nearest hero, and each area's traps taken off the heroes before the fight that follows them. It then sets the foes' numbers so the mission costs the target number of heroes down.
 
-**Step 1: each opponent's XP.** Work out a challenge rating from its numbers at the heroes' level. Find the row for its hit points (add any temporary hit points) and the row for its damage per round (average damage x attacks). Move the hit point row up one for every 2 points of armour class above the row's armour class (down one for every 2 below), and the damage row likewise for to hit. Average the two rows.
+**The target.** Heroes down over the main and climax fights together, counting only each hero's first two drops, for 4 heroes:
 
-**Read the table smoothly, not in whole rows.** A foe with hit points a third of the way from one row's top to the next sits a third of the way between the two rows, and the same for damage; armour class and to-hit shift the row by the difference divided by 2, without rounding. Its XP is read the same way between the two rows' XP. So every extra hit point or point of damage adds a little XP: there are no jumps, and a fight can always be made a little harder or easier. (balance/model.py does this as adjusted_xp_c.)
+| Party rating | Heroes down (4 heroes) | With 3 heroes |
+|---|---|---|
+| 600 (Easy) | about 0.5 | three quarters of that |
+| 1000 (Normal) | about 1.5 | three quarters of that |
+| 1450 (Hard) | about 3 | three quarters of that |
 
-Special abilities count before you look up the rows:
+An optional fight (one lone beast) is sized to cost about as much as the main fight, whenever the party chooses it.
 
-| Ability | Counts as |
-|---|---|
-| Damage it deals once a fight (a breath, a thrown lantern, burning squares) | the average total damage to everyone it's likely to hit (about 2 heroes; three quarters of that if a save halves it), divided by 3, added to damage per round |
-| Flies and attacks at range | +2 armour class |
-| A defensive trick (hides, slips away, a minion takes a hit, a cloud that blinds attackers) | +1 armour class |
-| Holds a hero who fails a save (they lose their turn) | +1 armour class, +2 if it also attacks |
-| Blinds or inks a hero it hits (disadvantage on their next attack) | +1 armour class |
-| A shove or knock prone on a hit | +half a point of armour class |
-| Gives every foe advantage for a round (like Ashe's black lantern) | a third of the whole group's damage per round, divided by 3, added to its own damage per round |
-| Takes double damage from fire or areas | no change (the heroes have to have and use the right spell) |
+**What the simulator needs from a map.** For each fight: its board (tiles and faces), every foe's starting square in order, the four heroes' starting squares, the leader's name, the followers' kind and types (Ranged with its range, Pack hunter with its minimum of 3), and how many traps the party passes on the way in. Write all of these in the map file first (Placing tokens, Traps); the simulator reads them from the map's own module.
 
-| CR | XP | Hit points | Armour class | Damage per round | To hit |
-|---|---|---|---|---|---|
-| 0 | 10 | 1 to 6 | 13 | 0 to 1 | +3 |
-| 1/8 | 25 | 7 to 35 | 13 | 2 to 3 | +3 |
-| 1/4 | 50 | 36 to 49 | 13 | 4 to 5 | +3 |
-| 1/2 | 100 | 50 to 70 | 13 | 6 to 8 | +3 |
-| 1 | 200 | 71 to 85 | 13 | 9 to 14 | +3 |
-| 2 | 450 | 86 to 100 | 13 | 15 to 20 | +3 |
-| 3 | 700 | 101 to 115 | 13 | 21 to 26 | +4 |
-| 4 | 1100 | 116 to 130 | 14 | 27 to 32 | +5 |
-| 5 | 1800 | 131 to 145 | 15 | 33 to 38 | +6 |
-| 6 | 2300 | 146 to 160 | 15 | 39 to 44 | +6 |
+**What it gives back.** For each level and for 3 and 4 heroes:
 
-**Step 2: reinforcements and summons.** They come on a timetable of rounds (section 7). Count each wave's XP at a share set by the round it first acts:
+- **The rating pages** (`maps/[map]-rating-[level]-[heroes].md`): for each fight, rows that climb in small steps, each a complete fight (every foe's hit points, damage and attacks), with the rating it is sized for and the rating per extra hit point for fine tuning. Lantern takes the row at or below the party rating and adds the extra hit points (the map's Party rating section says how).
+- **The fight tables** in the map file: the Easy, Normal and Hard columns are the rows at 600, 1000 and 1450, and the map's Combat difficulty says what was sized and when.
+- **A check:** heroes down at 600, 1000 and 1450 against the target, and the hit points lost in each fight as a share of the party's. A map is ready when every setting lands within about a tenth of its target.
 
-| First acts in round | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-|---|---|---|---|---|---|---|---|
-| Can't be stopped | 100% | 80% | 64% | 51% | 41% | 33% | 26% |
-| Can be stopped | 100% | 80% | 60% | 40% | 20% | 0% | 0% |
+**Re-size whenever anything a fight depends on changes:** a foe's type, a starting square, a board, a trap count, or a rule in the DM file that changes how fights play (Sleep and high ground did, in December 2026). Never change a foe's numbers by hand afterwards.
 
-A leader's summons can be stopped (by felling the leader). Assume a fight lasts about 6 rounds.
-
-**Step 3: the multiplier.** Multiply the total by the number for the size of the **starting group** (not counting later waves): 1 foe x1, 2 foes x1.5, 3 to 6 foes x2, 7 to 10 foes x2.5. For 1 or 2 heroes use the next number up (so 1 foe x1.5, 2 foes x2, 3 to 6 foes x2.5).
-
-**Step 4: compare with the party.** Each hero's thresholds, by level (multiply by the number of heroes):
-
-| Level | Easy | Medium | Hard | Deadly |
-|---|---|---|---|---|
-| 1 | 25 | 50 | 75 | 100 |
-| 2 | 50 | 100 | 150 | 200 |
-| 3 | 75 | 150 | 225 | 400 |
-| 4 | 125 | 250 | 375 | 500 |
-| 5 | 250 | 500 | 750 | 1100 |
-| 6 | 300 | 600 | 900 | 1400 |
-
-A fight below the Easy line is Trivial; from the Deadly line up it is Deadly.
-
-**Step 5: set each fight's size (the anchor).** The anchor comes from the Library of Lost Things: Joe's hand-set Hard fights, played in tests 8 to 10, priced smoothly (2709 adjusted XP for 4 level 3 heroes).
-
-- **Normal:** the main fight's size is 0.87 times the Hard line; the climax's is 0.87 times halfway between the Hard and Deadly lines. The optional fight sits halfway between the two.
-- **Easy:** 0.6 times the Normal sizes. **Hard:** 1.45 times. Any party rating is the same sum: the Normal size times the rating over 1000.
-- The climax is always the bigger one.
-
-Adjusted XP per hero (multiply by the number of heroes):
-
-| Level | Easy main | Easy climax | Normal main | Normal climax | Hard main | Hard climax |
-|---|---|---|---|---|---|---|
-| 1 | 40 | 45 | 65 | 75 | 95 | 110 |
-| 2 | 80 | 90 | 130 | 150 | 190 | 220 |
-| 3 | 115 | 165 | 195 | 270 | 285 | 395 |
-| 4 | 195 | 230 | 325 | 380 | 470 | 550 |
-| 5 | 390 | 480 | 650 | 805 | 945 | 1165 |
-| 6 | 470 | 600 | 780 | 1000 | 1135 | 1450 |
-
-**Step 6: build the fight to its size, big changes first, then small ones.**
-
-1. **Big changes** set the shape of the fight. Each map lists, for each fight, the big changes that suit its story, in the order to use them: adding or removing a foe, making minions big or plain, the leader a level up or down, a wave or summons that can be stopped, the Lantern's blessing, a hazard (section 8). Start from the plainest lineup and apply big changes, in the map's order, while the fight is still more than about 10% below its size. Stop at the lineup nearest the size.
-2. **Small changes** close the rest exactly: raise or lower every foe's hit points and damage together by the same share, until the fight's adjusted XP equals its size. Damage moves by its flat bonus (round to the nearest whole number); hit points to the nearest whole number. Both move together so a harder fight hits harder rather than just lasting longer.
-A wave or summons is a big change only in rows rated 1400 or more (section 7).
-
-3. **Easier works the same way in reverse:** take big changes away first (the last added goes first), then lower hit points and damage.
-
-There is no top or bottom: a party rating of any size is the same two steps. Keep the Normal lineup plain (no more than 5 foes on the board for 4 heroes, no tool at its limit), so there is room both ways.
-
-Build each fight this way for every level the map can be played at (get missions: levels 2, 3 and 4; locate missions: levels 3, 4 and 5; the campaign tables' Level played at column) and for 3 and 4 heroes. Each level gets its own table: opponents' numbers grow more slowly than the heroes, so one table scaled up does not work. The optional fight costs about the same as the main fight (17 December 2026).
+**Building a mission on the spot (a Lantern, mid-game).** There is no simulator to hand. Use a sized map of the same level as the template: fetch its rating page for the number of heroes, and take its F1 row at the party rating for the main fight and its F2 row for the climax, with that map's foe counts, hit points and damage, renamed for your story. An optional beast is three times a follower's hit points with two attacks, at the base damage for the level. Keep foes on plain squares, 2 to 3 squares from the heroes, as the sized maps do.
 
 The numbers are a guide, not a promise: the same fight played three times has cost a party anything from a tenth of its hit points to nearly everything, depending on dice and tactics. Aim for the band, then trust the play tests.
 
@@ -218,41 +157,26 @@ The numbers are a guide, not a promise: the same fight played three times has co
 
 ## 8. Tools for a tougher climax
 
-Use these instead of piling on more foes:
+Use these instead of piling on more foes. Each one changes how the fight plays, so the simulator has to know about it before the fight is sized (section 6):
 
-- **Next level up:** the leader uses the next level's row of its numbers, or two levels up (at level 4 it gains a second attack).
 - **The Lantern's blessing:** the leader gains 20 to 40 temporary hit points that never heal back.
 - **Summons** on a timetable (section 7).
-- **The fall of the leader** makes its followers falter for one round (their Nature line), giving the party a moment to turn the fight.
 - **Terrain:** something heavy to topple (2d6 damage at level 3, 3d6 at level 5), a narrow door to hold, a ledge to fall from.
 
-**Anchor lineups for the party rating** (agreed, not yet in play). Each must-do fight gets lineups built to these sizes (the Normal anchor times the share below), for 3 and 4 heroes and each playable level. Between two neighbouring lineups, scale every foe's hit points by the rating played divided by the lower lineup's rating, never by more than about 1.2 times: beyond that a fight stops feeling bigger and just becomes a slog. Spend the extra in this order:
-
-| Anchor rating | Share of baseline XP | Typical lineup changes from the baseline |
-|---|---|---|
-| 600 | 0.6 | fewer minions, no waves, leader with fewer hit points |
-| 800 | 0.8 | one minion fewer, or the big ones made plain |
-| 1000 | 1.0 | the Normal table as balanced |
-| 1200 | 1.2 | minions made big, or a wave that can be stopped |
-| 1450 | 1.45 | the Hard table as balanced |
-| 1700 | 1.7 | leader one level up, a second wave |
-| 2000 | 2.0 | the Lantern's blessing, summons |
-| 2500 | 2.5 | a tougher opponent type or a second leader |
-
-Above 2500, build from the XP sums in section 6: the baseline adjusted XP times the rating over 1000, spent in the same order. The most foes on the board at once still applies.
+The party rating needs no special lineups: the rating pages climb in small steps for any rating (section 6).
 
 ## 9. Checking a map
 
-There is no simulation. A map is checked in two ways:
+A map is checked in two ways:
 
-1. **The sums:** every must-do fight lands close to its anchor size (section 6, step 5) for each playable level, for 3 and 4 heroes, on all three settings, and the rank in the Combat difficulty section matches.
-2. **Play tests:** AI play tests (and Joe's tests at the table) show whether the setting feels right: heroes down and losses as in section 5. If several play tests disagree with the sums in the same direction, change the anchor for every map, not just that map.
+1. **The simulator's check** (section 6): heroes down at 600, 1000 and 1450 within about a tenth of the target, for 3 and 4 heroes, and the expected hit points lost in each fight.
+2. **Play tests:** AI play tests (and Joe's tests at the table) show whether the setting feels right. Compare the **hit points lost in each fight**, as a share of the party's, with the simulator's figure: it is far steadier than counting heroes down, which one lucky round can swing. If several play tests disagree with the simulator in the same direction, the simulator is playing the heroes differently from real players: fix how it plays and re-size every map, never just one.
 
 **Reading a play test.** For each must-do fight, write down how many rounds it lasted, how much damage the heroes took, how many foes left without being beaten, and the round in which each group of foes first attacked. A must-do fight that is over in 2 rounds, or costs the heroes less than about a tenth of their hit points, was too easy whatever the sums say. Before touching any number, look for the rule that took turns away (the list in section 4): a leader who hid, foes who fled or stood aside, a wave that never came. Fix the rule first and test again. Change the anchors only when a fight that was played as written still misses.
 
 **One change at a time.** Between two play tests of the same map, change either the rating or the design, never both, or the result cannot be read. Test a map at the setting it will mostly be played at: a map tested only on Hard says nothing yet about Normal.
 
-**What has been tested so far.** The Library of Lost Things: Hard only, at level 3. Ashes at Thornwick Mill: Normal at level 1, at ratings of 900 and 1150. The level 1 anchors are an extrapolation, and nothing below Hard has been tested at level 3.
+**What has been tested so far (23 December 2026).** The six level 1 openings, each played once as step 1.1 and once as 1.2 in six chain tests on Normal with 4 heroes: main fights cost 29% of the party's hit points on average, against the simulator's 37%, because real players kill a sleeping leader at once and the simulator's heroes did not. Older tests: the Library of Lost Things on Hard at level 3, and the Giant's Pantry and the Valley Road on the earlier rules.
 
 Each map file says which version of the method it was built on (see the mission pool's Built on column).
 
