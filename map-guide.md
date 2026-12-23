@@ -183,7 +183,9 @@ Each map file says which version of the method it was built on (see the mission 
 ## 10. Checklist
 
 - Every route reaches a main fight and the climax; the optional fight is clearly optional, and it guards something worth having.
-- Every must-do fight equals its anchor size for each playable level (get missions: levels 2, 3 and 4; locate missions: levels 3, 4 and 5), big changes first, then hit points and damage.
+- Every fight is sized by the simulator for each playable level (get missions: levels 2, 3 and 4; locate missions: levels 3, 4 and 5), for 3 and 4 heroes, its check is within about a tenth of the target, and the rating pages and fight tables come from that run.
+- Every area has its traps (section 3), with a square for each, none on a foe's or hero's starting square.
+- An optional beast is on four squares, offers its peaceful ways, and fights until beaten.
 - Every opponent has numbers at the heroes' level, a range, a Move, its abilities with any save difficulty, and a Nature line.
 - Every fight has where and when, token squares in order, and a full table for 1 to 4 heroes on all three settings (3 and 4 balanced, 1 and 2 a rough guide).
 - Reinforcements give a round, a warning and an entry point; summons give a timetable. No row rated below 1400 has either.
