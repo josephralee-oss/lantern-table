@@ -202,7 +202,7 @@ Black crepe over the lamps, Edwin in an open coffin on the big table, and a doze
 **To find** (offer these as search options, mixed with red herrings of your own):
 
 - The will on the coffin: "the one who poisoned me is", then a ragged tear. The tear is fresh, with a smear of red sealing wax on the edge, the same red as the solicitor's seal.
-- Edwin's cup, still by the coffin: it smells of bitter almonds. A Medicine check (difficulty 12) says arsenic, given slowly, over weeks: someone close to him.
+- Edwin's cup, still by the coffin: it smells faintly of garlic. A Medicine check (difficulty 12) says arsenic, given slowly, over weeks: someone close to him.
 - Joan, the widow (a proper conversation): Edwin hid his papers "where Martha can keep them". Martha was his first wife, in the family vault under the chapel.
 - The kitchen dresser: card 18, Antitoxin, and Edwin's rent ledger, written in another hand for the last six years.
 - Joan's sickroom basket in the kitchen: card 14, Healing potion.

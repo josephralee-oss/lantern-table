@@ -295,11 +295,11 @@ Lantern notes, in one sentence of its own, that the days are growing unnaturally
 
 **To find** (offer these as search options, mixed with red herrings of your own):
 
-- An old shepherd's cairn: 5 gold and card 24, Smoke pellet, tucked under the top stone.
+- An old shepherd's cairn (Badger E2): 5 gold and card 24, Smoke pellet, tucked under the top stone.
 - The burned grass on the far hill (only if the party goes): a black candle stub, like the pilgrim's.
 - The view: the river, the valley, and far away to the south, the lights of a town.
 
-**Traps:** 2, a loose boulder on the slope above the camp (Badger B3), and a snare by the cairn (Badger C4).
+**Traps:** 2, a loose boulder on the slope above the camp (Badger B3), and a snare by the cairn (Badger D2). Neither is on a hero's or the campfire's square.
 
 **Ways on:**
 

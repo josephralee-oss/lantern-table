@@ -311,7 +311,7 @@ Every map file's full address is in the Addresses list at the top of this page a
 | Locate | The Troll Bridge Market | Young family | Bridge trolls trade secrets for riddles and silly hats | - | No map yet | - | trade riddles with the bridge trolls |
 | Get | The Hollow Moon Circus | All ages | Steal the shard from the circus's star act | - | No map yet | - | steal the shard from a circus act |
 | Get | The Bell Beneath the Lake | Grown-up | Dive the drowned bell tower where the shard rings | - | No map yet | - | dive to a drowned bell tower |
-| Get | The Gilded Hand Job | Grown-up | A city heist on the vault where the shard is kept | - | No map yet | - | break into a city vault |
+| Get | The Gilded Hand Heist | Grown-up | A city heist on the vault where the shard is kept | - | No map yet | - | break into a city vault |
 | Get | The Lighthouse at World's End | Grown-up | The keeper uses the shard as his light, and something hunts it | - | No map yet | - | reach the lighthouse at the world's end |
 | Get | The Giant's Pantry | Young family | A giant called Grumbold found a glowing stone in his turnip field, and he keeps it by his bed as a nightlight. In his house the heroes are no bigger than mice. They must creep past the pantry rats and a very large cat to reach his bedside, and they are not the only ones who have come for the stone tonight. Likely reward: 25 gold each, and the shard. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/giants-pantry.md> | Ready | v7, levels 2 to 4, not yet play-tested | creep through a sleeping giant's pantry |
 | Get | The Sunken Chapel | Grown-up | A flooded temple of the god of light, guarded by its own traps | - | No map yet | - | brave the traps of a sunken chapel |

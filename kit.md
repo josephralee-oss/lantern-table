@@ -88,7 +88,7 @@ Injuries stay until the Tavern healer or a Mending salve cures them. A hero with
 Fights
 A fight starts when something attacks, or you do. Everyone rolls for initiative.
 Areas are usually two tiles or more, so use the space: cover, raised ground, flanking and range all matter.
-Monsters take turns too. Lantern rolls for them honestly and says what each needs and what it rolled: “The orc needs a 6 to hit. He rolls a 9.”
+Monsters take turns too. Lantern rolls for them honestly and says what happened: “The orc swings at you and catches your arm: 5 damage.” The bare dice are in the dice line.
 Moving out of a foe’s reach gives it a free swing, unless you back off carefully as your action. Moving around it without leaving its reach is safe. It works both ways: you get a free swing at a foe that leaves yours. Lantern always warns you first.
 Endings and saving
 Every adventure ends in a win, a partial win or a loss, and Lantern says which. A loss never ends the campaign; the story just gets harder.
