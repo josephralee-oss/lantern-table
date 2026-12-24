@@ -1,6 +1,6 @@
 # The Mole King's Mine
 
-Map file: `mole-kings-mine` · Slot: Get (steps 2.1, 2.3, 2.4b and 2.6) · Level 2 (levels 3 and 4 to follow) · Audience: Young family · Bargaining and comedy, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7, fights sized by the fight simulator
+Map file: `mole-kings-mine` · Slot: Get (steps 2.1, 2.3, 2.4b and 2.6) · Levels 2 and 3 (level 4 to follow) · Audience: Young family · Bargaining and comedy, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7, fights sized by the fight simulator
 
 ## Synopsis
 
@@ -30,6 +30,7 @@ Attack: pincers, melee. Move 6 squares.
 |---|---|---|---|---|---|---|
 | 2 | 13 | 13 | +4 | 1d6+2 | one attack | +1 |
 | 3 | 14 | 18 | +5 | 1d6+3 | one attack | +1 |
+| 3 | 14 | 18 | +5 | 1d6+3 | one attack | +1 |
 | 4 | 14 | 22 | +5 | 1d6+4 | one attack | +2 |
 
 ### Old Clatter, the big rock beetle
@@ -41,6 +42,7 @@ Attack: pincers, melee, two nips a turn. Move 6 squares. Leader. As big as a whe
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
 | 2 | 13 | 26 | +4 | 1d6+2 | two attacks | +1 |
+| 3 | 14 | 36 | +5 | 1d6+3 | two attacks | +1 |
 | 3 | 14 | 36 | +5 | 1d6+3 | two attacks | +1 |
 | 4 | 14 | 44 | +5 | 1d6+4 | two attacks | +2 |
 
@@ -54,6 +56,7 @@ Attack: a short pick, melee. Move 6 squares.
 |---|---|---|---|---|---|---|
 | 2 | 13 | 13 | +4 | 1d6+2 | one attack | +1 |
 | 3 | 14 | 18 | +5 | 1d6+3 | one attack | +1 |
+| 3 | 14 | 18 | +5 | 1d6+3 | one attack | +1 |
 | 4 | 14 | 22 | +5 | 1d6+4 | one attack | +2 |
 
 ### Brother Cinder
@@ -66,6 +69,7 @@ Attack: an iron pick, melee, two blows a turn. Move 6 squares. Leader. **The bla
 |---|---|---|---|---|---|---|
 | 2 | 13 | 26 | +4 | 1d6+2 | two attacks | +1 |
 | 3 | 14 | 36 | +5 | 1d6+3 | two attacks | +1 |
+| 3 | 14 | 36 | +5 | 1d6+3 | two attacks | +1 |
 | 4 | 14 | 44 | +5 | 1d6+4 | two attacks | +2 |
 
 ### Old Slurp, the water worm (boss token B1)
@@ -77,6 +81,7 @@ Attack: a great sucking mouth, melee, two gulps a turn. Move 6 squares. Swims as
 | Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|
 | 2 | 13 | 39 | +4 | 1d6+2 | two attacks | +1 |
+| 3 | 14 | 54 | +5 | 1d6+3 | two attacks | +1 |
 | 3 | 14 | 54 | +5 | 1d6+3 | two attacks | +1 |
 | 4 | 14 | 66 | +5 | 1d6+4 | two attacks | +2 |
 
@@ -98,7 +103,7 @@ The 4-hero tables were corrected the same evening from the baseline play tests: 
 | Normal | 3 of 6, Steady (rating 1000) |
 | Hard | 5 of 6, Hard (rating 1450) |
 
-This build has not been play-tested. Only level 2 is sized so far; the other levels will be added when their parties are agreed.
+This build has not been play-tested. Levels 2 and 3 are sized; level 4 will be added when its party is agreed. Level 3 (24 December 2026, late) uses the same correction as level 2 for 4 heroes (F2 sized to 1.75 times its usual target, from the level 2 play tests), and the plain target for 3 heroes; it has not been play-tested.
 
 
 ## Fights
@@ -126,6 +131,13 @@ Use the row for the number of heroes and the column for your difficulty: that is
 |---|---|---|---|
 | 3 | Old Clatter: 34 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 rock beetles: 15 hit points, armour class 13, +4 to hit, 2d4+1 | Old Clatter: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 rock beetles: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Old Clatter: 38 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 rock beetles: 15 hit points, armour class 13, +4 to hit, 1d6+3 |
 | 4 | Old Clatter: 32 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 4 rock beetles: 15 hit points, armour class 13, +4 to hit, 2d4+1 | Old Clatter: 33 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 5 rock beetles: 16 hit points, armour class 13, +4 to hit, 1d6+3 | Old Clatter: 44 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn; 5 rock beetles: 20 hit points, armour class 13, +4 to hit, 2d6+1 |
+
+**Level 3**
+
+| Heroes | Easy | Normal | Hard |
+|---|---|---|---|
+| 3 | Old Clatter: 42 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 rock beetles: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Old Clatter: 48 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 rock beetles: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Clatter: 54 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 rock beetles: 21 hit points, armour class 14, +5 to hit, 1d6+4 |
+| 4 | Old Clatter: 47 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 rock beetles: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Clatter: 49 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 5 rock beetles: 22 hit points, armour class 14, +5 to hit, 2d6+1 | Old Clatter: 58 hit points, armour class 14, +5 to hit, 2d6+3, two attacks a turn; 5 rock beetles: 27 hit points, armour class 14, +5 to hit, 2d6+3 |
 ### F2. Brother Cinder in the Mole King's hall (on every route)
 
 **Where and when:** A4, on Eel. The moment the stone leaves the throne (given by the King or taken), or when the party has been in the hall for thirty minutes, whichever comes first, the floor at the south end of the hall cracks open and the hooded diggers climb out, with Brother Cinder behind them. They go for the stone.
@@ -149,6 +161,13 @@ Use the row for the number of heroes and the column for your difficulty: that is
 |---|---|---|---|
 | 3 | Brother Cinder: 33 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 1 hooded digger: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Brother Cinder: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 hooded diggers: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Brother Cinder: 30 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 hooded diggers: 14 hit points, armour class 13, +4 to hit, 2d4+1 |
 | 4 | Brother Cinder: 32 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 hooded diggers: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Brother Cinder: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 4 hooded diggers: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Brother Cinder: 34 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 5 hooded diggers: 15 hit points, armour class 13, +4 to hit, 1d6+3 |
+
+**Level 3**
+
+| Heroes | Easy | Normal | Hard |
+|---|---|---|---|
+| 3 | Brother Cinder: 38 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 1 hooded digger: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Brother Cinder: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 2 hooded diggers: 19 hit points, armour class 14, +5 to hit, 2d6 | Brother Cinder: 38 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 hooded diggers: 19 hit points, armour class 14, +5 to hit, 1d6+3 |
+| 4 | Brother Cinder: 40 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 hooded diggers: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Brother Cinder: 43 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 hooded diggers: 19 hit points, armour class 14, +5 to hit, 2d6 | Brother Cinder: 43 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 5 hooded diggers: 19 hit points, armour class 14, +5 to hit, 2d6 |
 ### F3. Old Slurp (only if the party chooses it)
 
 **Where and when:** A3, on Toad. Old Slurp sleeps in the deep water (Toad row 3), and the King's crown lies on the bottom under the plank. The fight starts only if a hero attacks him, dives for the crown without sneaking, or fails the sneak (see The crown, in A3). A party that crosses the plank and leaves the water alone never meets Old Slurp.
@@ -168,6 +187,13 @@ Use the row for the number of heroes and the column for your difficulty: that is
 |---|---|---|---|
 | 3 | Old Slurp: 44 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn | Old Slurp: 57 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn | Old Slurp: 67 hit points, armour class 13, +4 to hit, 2d6+2, two attacks a turn |
 | 4 | Old Slurp: 59 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn | Old Slurp: 70 hit points, armour class 13, +4 to hit, 2d6+3, two attacks a turn | Old Slurp: 90 hit points, armour class 13, +4 to hit, 1d6+9, two attacks a turn |
+
+**Level 3**
+
+| Heroes | Easy | Normal | Hard |
+|---|---|---|---|
+| 3 | Old Slurp: 56 hit points, armour class 14, +5 to hit, 2d4+1, two attacks a turn | Old Slurp: 73 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn | Old Slurp: 86 hit points, armour class 14, +5 to hit, 1d6+7, two attacks a turn |
+| 4 | Old Slurp: 71 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn | Old Slurp: 85 hit points, armour class 14, +5 to hit, 2d6+3, two attacks a turn | Old Slurp: 102 hit points, armour class 14, +5 to hit, 2d6+5, two attacks a turn |
 ## Party rating (3 or 4 heroes)
 
 When the save has a **party rating** and there are 3 or 4 heroes, build the fights from the party rating instead of the Easy, Normal and Hard columns (DM file section 9c). The rating played is the party rating.
@@ -178,6 +204,8 @@ When the save has a **party rating** and there are 3 or 4 heroes, build the figh
 
    - Level 2, 3 heroes: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/mole-kings-mine-rating-2-3.md>
    - Level 2, 4 heroes: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/mole-kings-mine-rating-2-4.md>
+   - Level 3, 3 heroes: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/mole-kings-mine-rating-3-3.md>
+   - Level 3, 4 heroes: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/mole-kings-mine-rating-3-4.md>
 
 2. In the fight's table, take the row with the **highest rating at or below the rating played**. If the rating played is below the first row, use the first row as it is.
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.

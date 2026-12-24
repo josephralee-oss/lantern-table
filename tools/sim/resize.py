@@ -2,7 +2,7 @@
 import json, importlib, sys
 from multiprocessing import Pool
 import mapsim as M, plainmap as P, calib as C
-JOBS = [('crowfoot', 1), ('pirates', 1), ('cake', 1), ('goblin', 1), ('pantry_mixed', 2), ('library_mixed', 3), ('dragon', 1), ('dragon_mixed', 1), ('thornwick', 1), ('pantrymap', 2), ('pantrymap', 3), ('mine', 2), ('library', 3), ('mapshop', 3), ('valley', 2), ('ridge', 2)]
+JOBS = [('crowfoot', 1), ('pirates', 1), ('cake', 1), ('goblin', 1), ('pantry_mixed', 2), ('library_mixed', 3), ('dragon', 1), ('dragon_mixed', 1), ('thornwick', 1), ('pantrymap', 2), ('pantrymap', 3), ('mine', 2), ('mine', 3), ('library', 3), ('mapshop', 3), ('valley', 2), ('ridge', 2)]
 def G3(MAP, c1, c2, c3):
     G = P.G2(MAP, c1, c2); orig = G['anchor']
     G['anchor'] = lambda l, role, h: P.ANCH_ALL[l][0] * c3 * h if role == 'optional' else orig(l, role, h)
