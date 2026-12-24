@@ -4,7 +4,7 @@ Map file: `siege-lantern-tavern` · Slot: Defence (step 2.4) · Level 4 · Audie
 
 ## Synopsis
 
-The party comes home to the Lantern Tavern at dusk with shard 3, and finds the hooded ones already at the gate. After a short scrap at the south gate, a shout from the watchtower warns that more are coming. The whole night is one long defence of the Tavern: three waves of attackers, with a few turns between each to rally the town folk, move the defenders to the right wall, lay traps and loot the fallen. In the last wave the attackers come from both gates at once, a great slow thing made of lamp-smoke rolls over the wall, and four shard-hounds race for the lantern. Catch three of the hounds and their noses will lead the party straight to the next shard. Likely reward: 25 gold each, and maybe a shortcut to shard 4.
+The party comes home to the Lantern Tavern at dusk with shard 3, and finds the hooded ones already at the gate. After a short scrap outside the west gate, a shout from the watchtower warns that more are coming. The whole night is one long defence of the Tavern: three waves of attackers, with a few turns between each to rally the town folk, move the defenders to the right wall, lay traps and loot the fallen. In the last wave the attackers come from everywhere, through both gates and over the wall, a great slow thing made of lamp-smoke rolls over the wall, and four shard-hounds race for the lantern. Catch three of the hounds and their noses will lead the party straight to the next shard. Likely reward: 25 gold each, and maybe a shortcut to shard 4.
 
 ## Hook
 
@@ -20,22 +20,22 @@ The hooded ones, in force: Ash-Captain Varn and her acolytes, Brother Wick and h
 
 ## The map in one picture
 
-The whole Tavern is laid at the start and stays on the table all night: nine tiles in a square, 15 by 15 squares. Lay them on the Ground level card, each tile touching its neighbours along the whole edge:
+The whole map is laid at the start and stays on the table all night: nine tiles in a square, 15 by 15 squares. Lay them on the Ground level card, each tile touching its neighbours along the whole edge. The top row and the left column are **outside** the Tavern's wall; the four tiles in the bottom right are **inside** it.
 
 | | West | Middle | East |
 |---|---|---|---|
-| **North** | Hare: the orchard | **Wolf: the north gate yard** | Stag: the stable yard |
-| **Middle** | Swan: the old hall | **Raven: the taproom, with the lantern** | Seal: the watchtower roof |
-| **South** | Hawk: the storehouse | **Ram: the south gate street** | Heron: the kitchen |
+| **North** | Hare: the wood (outside) | Lynx: the north road (outside) | Stag: the field (outside) |
+| **Middle** | Boar: the marsh (outside) | **Seal: the corner watchtower (inside)** | **Wolf: the north gate yard (inside)** |
+| **South** | Ram: the west road (outside) | **Swan: the old hall (inside)** | **Raven: the taproom, with the lantern (inside)** |
 
 - **Squares.** A square's name is the tile and its square on that tile, as usual ("Raven C3"), so the same letters repeat on every tile.
-- **The outer wall.** The outside edge of the square is the Tavern's wall: nobody crosses it, except the Smother (see the final wave). There are only two ways in or out: **the north gate** (Wolf C1) and **the south gate** (Ram C5). They are 14 squares apart, so defenders at one gate do not get drawn into a fight at the other unless somebody sends them.
-- **Inside the wall** every tile joins its neighbours openly: the doors of the Tavern stand open all night.
-- **The lantern** hangs from its iron frame over the big table in the middle of the taproom (Raven C3). It is the middle of the map: 7 squares from each gate.
-- **High ground (Raised, DM file 6i):** the watchtower roof (Seal B1, C1, D1), the hall's dais (Swan B1, D1) and the kitchen's hayloft steps (Heron D5, E5). Climbing up costs 2. Anyone shooting from a Raised square at someone below gets plus 2 to hit.
-- **Rough ground:** the long grass in the orchard and the stable yard (Hare D1, D3, C5; Stag D4, E4). Blocked: trees, the fences, the wells (Stag B3, Wolf B3), the pillars (Swan B3, D3), the bar (Raven A4, B4, C4).
-
-Every area of this map is the same area: there is nowhere else to go.
+- **The wall** runs along the top edge of Seal and Wolf and the left edge of Seal and Swan: the line between the outside tiles and the inside ones. Say plainly where it is when the map is laid.
+- **The gates** are each 3 squares wide: **the north gate** is Wolf B1, C1 and D1 (the old gateposts are long gone), opening onto the field; **the west gate** is Swan A2, A3 and A4, opening onto the west road. Walking from one gate to the other inside takes about 14 squares, round the tower and the hall, so defenders at one gate do not get drawn into a fight at the other unless somebody sends them.
+- **Climbing the wall.** Anyone can climb over the wall anywhere, but it takes their whole move for the turn: they start the turn next to the wall on one side and end it on the square just over it on the other. Shard-hounds never climb: they always use a gate. The Smother pours over the wall without stopping.
+- **The lantern** hangs from its iron frame over the big table in the middle of the taproom (Raven C3), 7 squares from each gate.
+- **The way off the map** is the outer edge of the board: the north edge (the top of Hare, Lynx and Stag) and the west edge (the left of Hare, Boar and Ram). The south and east edges are the Tavern's back walls and the river: nobody leaves that way.
+- **High ground (Raised, DM file 6i):** the watchtower roof (Seal B1, C1, D1), which looks out over both the north and the west approaches, and the hall's dais (Swan B1, D1). Climbing up costs 2. Anyone shooting from a Raised square at someone below gets plus 2 to hit.
+- **Rough ground:** the long grass (Hare D1, D3, C5; Stag D4, E4) and the marsh (every bog and reed square on Boar). Blocked: trees, hedges (every hedge square on Lynx), fences, the wells (Stag B3, Wolf B3), the pillars (Swan B3, D3, Seal C3), the bar (Raven A4, B4, C4).
 
 ## Opponent numbers
 
@@ -75,7 +75,7 @@ Attack: Varn, a long hooked knife, melee, two cuts a turn. Wick, a smoking whip,
 
 A lean grey hound made of lamp-smoke and ash, with a collar of ash beads. Move 6 squares. **It never attacks.**
 
-**Nature:** Mindless. It runs straight for the lantern by the shortest way, ignoring everyone and every blow. It goes round anyone in its way, and never stops to fight. See The shard-hounds for what it does at the lantern.
+**Nature:** Mindless. It runs straight for the lantern by the shortest way through a gate (it never climbs the wall), ignoring everyone and every blow. It goes round anyone in its way, and never stops to fight. See The shard-hounds for what it does at the lantern.
 
 | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|
@@ -83,7 +83,7 @@ A lean grey hound made of lamp-smoke and ash, with a collar of ash beads. Move 6
 
 ### The Smother (boss token B1)
 
-A huge, slow shape made of lamp-smoke, twice the height of a man, with two dim lights where its eyes should be. It covers 2 by 2 squares (boss token B1). Move 3 squares. It can pass over the outer wall and through anything, and it can't be knocked over, held or pushed.
+A huge, slow shape made of lamp-smoke, twice the height of a man, with two dim lights where its eyes should be. It covers 2 by 2 squares (boss token B1). Move 3 squares. It pours over the wall and through anything else in its way without slowing, and it can't be knocked over, held or pushed.
 
 **Each turn it casts one of two spells** (it never attacks with its hands):
 
@@ -111,9 +111,9 @@ The town comes to help. Each defender is a person token (DM file section 4, peop
 | Defender | Where at the start | Armour class | Hit points | To hit | Damage | Nature, and anything special |
 |---|---|---|---|---|---|---|
 | **Sergeant Holt**, the town guard | North gate yard, Wolf C2 | 18 | 60 | +4 | 1d6+1 (spear) | A wall of a man who hits softly. Holds his square, attacks the nearest foe next to him. Can't drop below 1 hit point in the intro |
-| **Wenna**, the watch archer | North gate yard, Wolf C4 | 13 | 18 | +4 | 1d8+1 (longbow, range 15) | Shoots the nearest foe she can see. Not as good a shot as Tamsin, but on high ground she gets plus 2 like anyone else |
-| **Farmer Dunn**, with his pitchfork | South gate street, Ram C3 | 15 | 45 | +4 | 1d8+1 (pitchfork, reach 2) | Stubborn as a gatepost. Holds his square, attacks the nearest foe within reach |
-| **Mistress Pell**, the hedge mage | South gate street, Ram A3 | 12 | 16 | +5 | 1d10 (Spark, range 12) | Casts Spark at the nearest foe each turn. **Once a wave:** Tangle, a block of 2 by 2 squares within 8: each foe in it makes a DEX save, difficulty 13, or can't move until the end of its next turn |
+| **Wenna**, the watch archer | North gate yard, Wolf C4 | 13 | 18 | +4 | 1d8+1 (longbow, range 15) | Shoots the nearest foe she can see. Not as good a shot as Tamsin, but on high ground (the watchtower is two moves away) she gets plus 2 like anyone else |
+| **Farmer Dunn**, with his pitchfork | West gate, in the hall, Swan B2 | 15 | 45 | +4 | 1d8+1 (pitchfork, reach 2) | Stubborn as a gatepost. Holds his square, attacks the nearest foe within reach |
+| **Mistress Pell**, the hedge mage | West gate, in the hall, Swan C4 | 12 | 16 | +5 | 1d10 (Spark, range 12) | Casts Spark at the nearest foe each turn. **Once a wave:** Tangle, a block of 2 by 2 squares within 8: each foe in it makes a DEX save, difficulty 13, or can't move until the end of its next turn |
 | **Big Ned**, a regular (only if persuaded) | At the bar, Raven B5 | 12 | 22 | +4 | 1d6+2 (a chair leg) | Brave until he is hurt: at half his hit points or below, he hides behind the bar and won't come out until the next build-up |
 | **Tallow**, the lamplighter (only if persuaded) | By the fire, Raven D3 | 11 | 14 | +3 | 1d4+1 (lamp pole, reach 2) | Old but quick. **He can leash a fallen shard-hound** as his action, just like a hero |
 | **Mrs Bramble**, the innkeeper | By the lantern, Raven C2 | 11 | 10 | - | - | Never fights and never leaves the taproom. See below |
@@ -126,8 +126,8 @@ The town comes to help. Each defender is a person token (DM file section 4, peop
 
 The last wave brings four shard-hounds (see The final wave). They are what the heroes must catch.
 
-1. **At the lantern.** A hound that ends its move next to the lantern spends **its next turn** climbing onto the big table, unhooking the lantern from its frame and taking it in its jaws. Mrs Bramble makes that one turn longer (see The defenders). Then it runs for the nearer gate by the shortest way, at its full move.
-2. **If it gets off the map** through either gate with the lantern, the lantern is stolen: the mission is lost (see Exits and rewards).
+1. **At the lantern.** A hound that ends its move next to the lantern spends **its next turn** climbing onto the big table, unhooking the lantern from its frame and taking it in its jaws. Mrs Bramble makes that one turn longer (see The defenders). Then it runs for the nearer gate by the shortest way, at its full move, and on through it towards the nearest outer edge of the board.
+2. **If it gets off the map** across the north or west edge with the lantern, the lantern is stolen: the mission is lost (see Exits and rewards).
 3. **Bringing one down.** A hound that drops to 0 hit points falls senseless on its square. It drops the lantern there if it had it: any hero next to the lantern can pick it up as part of their move, and hang it back on its frame as their action. Say plainly: **"Its ash collar starts to smoke."**
 4. **Leashing it.** A hero (or Tallow) next to a fallen hound can spend their action to snap off its collar and leash it. It is now a **captive**: take its token off the board and note it. A leashed hound is harmless and stays leashed.
 5. **Too slow.** At the end of the round after it fell, a hound nobody leashed vanishes in a puff of grey smoke, collar and all. Take its token away.
@@ -148,32 +148,32 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 **This map breaks one rule on purpose.** Foes arrive during the final wave (the shard-hounds and the Smother), at rating 1000 and below. That is allowed on this map only.
 
-### The intro: the scrap at the south gate
+### The intro: the scrap outside the west gate
 
-**Where and when:** the start. The party comes up the road to the south gate at dusk with shard 3, and finds Sergeant Holt with his back to the taproom door (Ram C1), holding off some wounded shard-hunters.
+**Where and when:** the start. The party comes along the west road at dusk with shard 3, and finds Sergeant Holt standing in the west gate (Swan A3), holding off some wounded shard-hunters on the road.
 
-**Placing tokens:** Sergeant Holt on Ram C1. The shard-hunters on Ram B2, C2, D2, then B3, in that order (2 for 3 heroes, 3 for 4 heroes). Heroes: just inside the south gate, Player 1 on Ram C5, Player 2 on Ram B4, Player 3 on Ram D4, Player 4 on Ram C4. Wenna is on the watchtower roof (Seal C1), Mrs Bramble by the lantern, and Big Ned and Tallow inside. Farmer Dunn and Mistress Pell come running in from the street when the intro is over, and take their places.
+**Placing tokens:** Sergeant Holt on Swan A3. The shard-hunters on Ram E3, E2, E4, then D3, in that order (2 for 3 heroes, 3 for 4 heroes). Heroes: behind them on the road, Player 1 on Ram B3, Player 2 on Ram A2, Player 3 on Ram A4, Player 4 on Ram B4. Wenna is on the watchtower roof (Seal C1), Mrs Bramble by the lantern, and Big Ned and Tallow inside. Farmer Dunn and Mistress Pell come running in from the hall when the intro is over, and take their places; Holt goes back to the north gate yard (Wolf C2).
 
 **How it plays:** the hunters have their backs to the heroes. Play it quickly: this is a scene, not a hard fight. Holt can't drop below 1 hit point in it. Let the hunters snarl a line or two at the heroes ("You're too late. They're coming for all of it.").
 
 **After the intro:**
 
-1. A shout from the watchtower roof: Wenna, on Seal C1, with her bow. **"North gate! Torches on the north road! Three turns, maybe less!"** Then she climbs down to her post (Wolf C4), unless a player tells her to stay on the roof.
-2. **The shard goes in.** Mrs Bramble meets the party at the taproom door: "Put it in the frame with the others, quickly. It's safer there than in any pocket." The heroes must hang shard 3 in the lantern's iron frame now, before anything else: the lantern glows brighter than ever, and every shard in it sings. That is why the hounds will smell it.
+1. **Roll for the first wave:** 1 to 3 on a d6, the north gate; 4 to 6, the west gate. Wave 2 comes at the other one. Then Wenna shouts from the watchtower roof: **"North gate! Torches on the north road! Three turns, maybe less!"** (or "West gate! Torches on the west road!"). Then she climbs down to her post (Wolf C4), unless a player tells her to stay on the roof.
+2. **The shard goes in.** Mrs Bramble meets the party at the hall door: "Put it in the frame with the others, quickly. It's safer there than in any pocket." The heroes must hang shard 3 in the lantern's iron frame now, before anything else: the lantern glows brighter than ever, and every shard in it sings. That is why the hounds will smell it.
 3. Go straight to Build-up 1.
 
 ### The build-ups
 
-Before each wave there are a few **build-up turns**: 3 before wave 1, 4 before wave 2, 5 before the final wave. In each build-up turn, every hero gets a move and one action, in any order the players like. Lantern tells them, before the first build-up turn, exactly where the next wave is coming from.
+Before each wave there are a few **build-up turns**: 3 before wave 1, 4 before wave 2, 5 before the final wave. In each build-up turn, every hero gets a move and one action, in any order the players like. Lantern tells them, before the first build-up turn, exactly where the next wave is coming from. Heroes and defenders may go outside the wall in a build-up, to meet a wave on the road or lay traps there.
 
 Things a hero can do with their action (anything else sensible is fine too):
 
 - **Persuade a regular to fight.** CHA (Persuasion), difficulty 12. On a pass, Big Ned or Tallow joins in (one each pass), and goes where that hero says. On a fail, they need more talking: try again next turn.
-- **Give a defender orders.** Tell one defender where to stand (anywhere they can reach in two turns) and what to do: hold there, guard the lantern, shoot from the tower, keep the gate. They go at once. Orders last until changed.
-- **Ask Mrs Bramble about the hooded ones** (Build-up 1 or later, once). Read her answer, below.
-- **Find something to use as a trap.** Searching takes the action; no check. Each can be found once, wherever the hero is in the Tavern: a barrel of lamp oil (the kitchen, Heron), an old bear trap (the stable yard, Stag), a coil of rope for a tripwire (the storehouse, Hawk), the hay cart (the stable yard, Stag).
+- **Give a defender orders.** Tell one defender where to stand (anywhere they can reach in two turns, inside or outside the wall) and what to do: hold there, guard the lantern, shoot from the tower, keep the gate. They go at once. Orders last until changed.
+- **Ask Mrs Bramble about the hooded ones** (once). Read her answer, below.
+- **Find something to use as a trap.** Searching takes the action; no check. Each can be found once, wherever the hero is: a barrel of lamp oil (the taproom, Raven), an old bear trap (the gate yard, Wolf), a coil of rope for a tripwire (the hall, Swan), the hay cart (the field, Stag, outside the north gate).
 - **Lay a trap.** The hero must be on or next to the square. A laid trap goes off on the first foe to step on it: DEX save, difficulty 13, or 2d6 damage, and a shard-hound caught in it loses its next turn. The party's own cards work too: a Flask of oil, Caltrops or Alchemist's fire laid on a square is a trap like this. Up to 6 traps at once.
-- **Barricade a gate** (two actions, from two heroes or a hero and a defender, both next to the gate). Push the hay cart into the gate (Wolf C1 or Ram C5). Foes must break it before they can pass: it has armour class 10 and 20 hit points. Each shard-hound coming that way loses one turn at it.
+- **Barricade a gate** (two actions, from two heroes or a hero and a defender, both next to the gate). Push the hay cart into a gate: it blocks all 3 squares. Foes must break it (armour class 10, 20 hit points) or climb the wall instead. Each shard-hound coming that way loses one turn at it.
 - **Loot the fallen** (Build-ups 2 and 3 only). See the loot for each build-up.
 - **Get ready.** Drink a potion, cast a spell (healing, or one that lasts), climb to high ground.
 
@@ -181,43 +181,52 @@ Things a hero can do with their action (anything else sensible is fine too):
 
 > "They'll come with their hounds, mark my words. And if they send the hounds, don't just beat them off. Those beasts can smell a shard from three valleys away. Get the ash collar off one before it smokes away, and it'll be yours, nose and all. Catch enough of them, three I'd say, and they'll lead you to the next shard."
 
-### Build-up 1 (3 turns) and Wave 1: the north gate
+### Build-up 1 (3 turns) and Wave 1: one gate only
 
-**Before:** Lantern says the attack will come through the north gate.
+**Before:** Lantern says which gate the attack will come through (the roll after the intro).
 
-**Placing tokens (when the third build-up turn is over):** Ash-Captain Varn in the gate, on Wolf C1. Her acolytes come through the gate and go on Wolf B2, D2, A2, E2, C3, then Hare E2, Stag A2, Hare D2, in that order. Defenders and heroes stay where they are.
+**Placing tokens (when the third build-up turn is over):**
 
-**The fight ends** when no foe is left.
+- **At the north gate:** Ash-Captain Varn on Stag C4. Her acolytes on Stag B4, D4, A4, E4, B5, C5, D5, E5, in that order. They form up in the field and come for the gate.
+- **At the west gate:** Ash-Captain Varn on Ram C3. Her acolytes on Ram B2, B4, C2, C4, B3, A2, A3, A4, in that order. They form up on the road and come for the gate.
 
-### Build-up 2 (4 turns) and Wave 2: the south gate
-
-**Before:** a shout from the tower (or from whoever is on it, or from Mrs Bramble if nobody is): "South gate! Wolves on the south road!"
-
-**Loot the fallen** (one action each, anywhere on the north gate tiles): card 14, Healing potion; another card 14, Healing potion; card 22, Flask of oil; 8 gold.
-
-**Placing tokens (when the fourth build-up turn is over):** Brother Wick on Ram C4 (or the nearest free square inside the gate). His smoke-wolves go on Ram B4, D4, A4, E4, B3, D3, then Hawk E4, Heron A4, in that order.
+**How they come:** through their gate by the shortest way. A foe that can't get into the gate (blocked, or barricaded) climbs the wall nearest it instead. Defenders and heroes stay where they are.
 
 **The fight ends** when no foe is left.
 
-### Build-up 3 (5 turns) and the final wave: both gates
+### Build-up 2 (4 turns) and Wave 2: the other gate
 
-**Before:** Wenna's shout, or Mrs Bramble's: "Both roads! They're coming from both sides! And there's something else, something big!" The party can defend outwards at the gates, pull everyone back round the lantern, or split.
+**Before:** a shout from the tower (or from whoever is on it, or from Mrs Bramble if nobody is): "The other gate! Wolves on the road!"
 
-**Loot the fallen** (one action each, anywhere on the south gate tiles): card 20, Holy water; card 14, Healing potion; 10 gold.
+**Loot the fallen** (one action each, anywhere wave 1 fought): card 14, Healing potion; another card 14, Healing potion; card 22, Flask of oil; 8 gold.
 
-**Placing tokens (when the fifth build-up turn is over):** Ash-Captain Varn again, now with a new scar, in the north gate on Wolf C1, with her acolytes on Wolf B2, D2, A2, E2, in that order. Brother Wick again on Ram C4, with his acolytes on Ram B4, D4, A4, E4, in that order. (The ash comes back together: that is what the ash tokens are for.)
+**Placing tokens (when the fourth build-up turn is over):** Brother Wick and his smoke-wolves, at the gate wave 1 did not hit, on the same squares as wave 1 used there (Wick on Varn's square, the wolves on the acolytes' squares, in the same order).
+
+**The fight ends** when no foe is left.
+
+### Build-up 3 (5 turns) and the final wave: from everywhere
+
+**Before:** Wenna's shout, or Mrs Bramble's: "Both roads! They're coming from everywhere! And there's something else, something big!" The party can defend outwards at the gates, pull everyone back round the lantern, or split.
+
+**Loot the fallen** (one action each, anywhere wave 2 fought): card 20, Holy water; card 14, Healing potion; 10 gold.
+
+**Placing tokens (when the fifth build-up turn is over):**
+
+- **North:** Ash-Captain Varn again, with a new scar, on Stag C4, with her acolytes on Stag B4, D4, A4, E4, in that order.
+- **West:** Brother Wick again on Ram C3, with his acolytes on Ram B2, B4, C2, C4, in that order. (The ash comes back together: that is what the ash tokens are for.)
+- **Over the wall:** the wall-climbers, on Lynx C4, then Boar C4, then Lynx B4, then Boar D2, in that order. Each one makes for the wall by the shortest way and climbs over it into the tower (Seal) as soon as it reaches it.
 
 **Arrivals during the fight** (this map's exception to the rule):
 
 | Round | What arrives | Where |
 |---|---|---|
-| 2 | Shard-hound 1 | North gate (Wolf C1) |
-| 4 | Shard-hound 2 | South gate (Ram C5) |
-| 4 | **The Smother** (boss token B1) | Over the north-west wall, on Hare A1, B1, A2, B2 |
-| 6 | Shard-hound 3 | North gate (Wolf C1) |
-| 8 | Shard-hound 4 | South gate (Ram C5) |
+| 2 | Shard-hound 1 | The field's north edge (Stag C1), making for the north gate |
+| 4 | Shard-hound 2 | The west road's west edge (Ram A3), making for the west gate |
+| 4 | **The Smother** (boss token B1) | In the far corner of the wood, on Hare A1, B1, A2, B2 |
+| 6 | Shard-hound 3 | Stag C1 |
+| 8 | Shard-hound 4 | Ram A3 |
 
-A hound arrives at the start of its round and moves on its turn. Left alone, each one reaches the lantern about a round later (rounds 3, 5, 7 and 9), takes a turn to unhook it, and then runs for the nearer gate. If a gate is blocked by a foe or a barricade, the hound uses the other one.
+A hound arrives at the start of its round and moves on its turn. Left alone, each one reaches the lantern about a round later (rounds 3, 5, 7 and 9), takes a turn to unhook it, and then runs for the nearer gate and the edge of the board beyond it. If its gate is blocked by a barricade, it loses a turn there; if a foe or defender stands in the way, it goes round.
 
 **The fight ends** when the Smother is beaten and no foe or loose hound is left on the board, or when a hound gets the lantern off the map.
 
@@ -227,12 +236,12 @@ The numbers of ordinary foes in each wave (acolytes or smoke-wolves), not counti
 
 | Heroes | Wave | Easy | Normal | Hard |
 |---|---|---|---|---|
-| 3 | Wave 1 (north) | 4 | 6 | 7 |
-| 3 | Wave 2 (south) | 4 | 6 | 7 |
-| 3 | Final wave | 2 at each gate | 3 at each gate | 3 at each gate |
-| 4 | Wave 1 (north) | 6 | 8 | 9 |
-| 4 | Wave 2 (south) | 6 | 8 | 9 |
-| 4 | Final wave | 3 at each gate | 4 at each gate | 5 at each gate |
+| 3 | Wave 1 (one gate) | 4 | 6 | 7 |
+| 3 | Wave 2 (the other gate) | 4 | 6 | 7 |
+| 3 | Final wave | 2 at each gate, 1 over the wall | 3 at each gate, 1 over the wall | 3 at each gate, 2 over the wall |
+| 4 | Wave 1 (one gate) | 6 | 8 | 9 |
+| 4 | Wave 2 (the other gate) | 6 | 8 | 9 |
+| 4 | Final wave | 3 at each gate, 1 over the wall | 3 at each gate, 2 over the wall | 4 at each gate, 2 over the wall |
 
 The leaders, the four shard-hounds and the Smother are the same on every setting and every party size. On Easy, the Smother has 90 hit points; on Hard, 150.
 
@@ -244,7 +253,7 @@ The leaders, the four shard-hounds and the Smother are the same on every setting
 | Partial | The lantern is still on its frame at the end and the Smother is beaten, but fewer than 3 hounds are leashed. The Tavern held. | 12 gold each (campaign table: go to 2.5) |
 | Lose | A shard-hound gets the lantern off the map, or the party is beaten. | Nothing (campaign table: go to 2.4b) |
 
-On a loss, tell it like this: the last hound bounds through the gate with the lantern in its jaws, its light swinging away down the dark road. The Smother sinks into the ground like mist at sunrise, and the acolytes melt away after it. The Tavern still stands, and nobody is hurt, but the frame over the table is empty. Then follow the campaign table for 2.4b.
+On a loss, tell it like this: the hound bounds off into the dark with the lantern in its jaws, its light swinging away down the road. The Smother sinks into the ground like mist at sunrise, and the acolytes melt away after it. The Tavern still stands, and nobody is hurt, but the frame over the table is empty. Then follow the campaign table for 2.4b.
 
 Example win speech: "Congratulations! You held the Lantern Tavern through the whole night, beat the Smother, and caught three of the shard-hounds before their collars smoked away. Their noses are already pointing east. That's a win."
 
@@ -274,7 +283,7 @@ Four pieces of information about this mission, sold by the trader for 10 gold ea
 
 ## Kit check
 
-Tiles used: Hare (tile 2), Wolf (tile 10), Stag (tile 3), Swan (tile 4), Raven (tile 1), Seal (tile 8), Hawk (tile 6), Ram (tile 12), Heron (tile 5). All nine are laid at once, each from a different tile.
+Tiles used: Hare (tile 2), Lynx (tile 6), Stag (tile 3), Boar (tile 5), Seal (tile 8), Wolf (tile 10), Ram (tile 12), Swan (tile 4), Raven (tile 1). All nine are laid at once, each from a different tile.
 
 Levels: Ground only. Links: none.
 
