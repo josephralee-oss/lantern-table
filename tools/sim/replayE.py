@@ -1,4 +1,4 @@
-import json, sys, copy, random, statistics as ST, importlib, re
+import json, sys, copy, random, statistics as ST, importlib, re, os
 import mapsim as M
 _orig = M.Board.__init__
 def _init(s, tiles, faces, *a, **k):
@@ -10,7 +10,7 @@ def _hurt(s, h, n, crit=False):
     return _hh(s, h, n, crit)
 M.Mission.hurt_hero = _hurt
 import resize as RS, pages2 as PG2
-cal = json.load(open('cal2.json')); cur = json.load(open('curves2.json'))
+cal = json.load(open(os.environ.get('CAL', 'cal2_before_ds1.json'))); cur = json.load(open(os.environ.get('CUR', 'curves2_before_ds1.json')))
 MODS = {'library':'Library','mapshop':'Map Shop','pantrymap':'Pantry','dragon':'Dragon','goblin':'Goblin','cake':'Cake','pirates':'Pirates','crowfoot':'Crowfoot','thornwick':'Thornwick','valley':'Valley','mine':'Mole'}
 def mod_of(name):
     n=name.lower().replace('-',' ')
@@ -95,7 +95,7 @@ def setup(f):
         return dict(b=bb, H=H, fs=fs, tr=tr, lvl=lvl, nsim=len(ff), nreal=len(fsqs), foesq_ok=sum(1 for q in Fq if q)), None
     return dict(b=b, H=list(hs), fs=list(foes), tr=tr, lvl=lvl, nsim=len(foes), nreal=len(fsqs), foesq_ok=0, default=True), None
 def sim(f, S, N=600, seed=5):
-    r = f['r']; random.seed(seed); M.OPT.clear(); out = []
+    r = f['r']; random.seed(seed); M.OPT.clear(); M.OPT.update({k: True for k in os.environ.get('SIMOPT','').split(',') if k}); out = []
     gear = f['bought'] + ' ' + json.dumps(r['heroes']).lower()
     for _ in range(N):
         m = M.Mission('Normal', S['lvl'], 4)
@@ -103,6 +103,13 @@ def sim(f, S, N=600, seed=5):
             m.L = copy.deepcopy(M.LV[1])
             if 'barbed' in gear: w = list(m.L['Tamsin']['bow']); w[3] += 1; m.L['Tamsin']['bow'] = tuple(w)
             if 'holy symbol' in gear: w = list(m.L['Pip']['flame']); w[2] += 1; m.L['Pip']['flame'] = tuple(w); m.L['Pip']['frange'] = 18
+        if os.environ.get('WEAP'):
+            m.L = copy.deepcopy(m.L); gt = lambda n: ' '.join(json.dumps(h) for h in r['heroes'] if isinstance(h, dict) and h.get('name') == n).lower()
+            up = lambda g: bool(re.search(r'masterwork|\+1 (to )?hit|plus 1 to hit|\+1/\+1', g))
+            k = int(os.environ['WEAP'])
+            if S['lvl'] == 2 and up(gt('Tamsin')): w = list(m.L['Tamsin']['bow']); w[0] += k; m.L['Tamsin']['bow'] = tuple(w)
+            if up(gt('Hilda')) and S['lvl'] == 2: w = list(m.L['Hilda']['w']); w[0] += k; m.L['Hilda']['w'] = tuple(w)
+            if S['lvl'] == 3 and 'wand of magic missiles' in gt('Sereth'): m.L['Sereth'] = dict(m.L['Sereth']); m.L['Sereth']['bolt'] = (m.L['Sereth']['bolt'][0], 1, 10, m.L['Sereth']['bolt'][3] + 2)
         for h in r['heroes']:
             nm = h['name']
             if nm not in m.H: continue

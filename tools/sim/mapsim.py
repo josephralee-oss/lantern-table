@@ -455,9 +455,9 @@ class Mission:
         if (down or low) and s.slots['Pip'] > 0:
             x = down[0] if down else min(low, key=lambda x: x.hp / x.max)
             if cheb(x.pos, h.pos) <= 12: s.slots['Pip'] -= 1; s.heal(x, d(2, 4) + 3 + (2 if s.level >= 3 and not OPT.get('nolife') else 0)); bonus_spell = True
-        if not bonus_spell and not OPT.get('oldpip') and s.slots['Pip'] <= 0 and (down or [x for x in s.standing() if x.hp * 3 < x.max]):
+        if not bonus_spell and not OPT.get('oldpip') and s.slots['Pip'] <= 0 and (down or [x for x in s.standing() if x.hp * (2 if OPT.get('pipearly') else 3) < x.max]):
             # 24 Dec: with no slots left, real Pips heal in the fight with Divine Spark (1d8+3) or the Healer feat (1d6+4, once a hero)
-            pool = down or [x for x in s.standing() if x.hp * 3 < x.max]
+            pool = down or [x for x in s.standing() if x.hp * (2 if OPT.get('pipearly') else 3) < x.max]
             x = min(pool, key=lambda x: (not x.down, x.hp / x.max))
             if s.L['spark'] and 'spark' not in s.used and cheb(x.pos, h.pos) <= 6:
                 s.used.add('spark'); s.heal(x, d(1, 8) + 3); return
@@ -478,7 +478,7 @@ class Mission:
         if not bonus_spell:
             l3 = s.level >= 3 and not OPT.get('nolife')
             # Level 3 Pips at real tables cast Cure Wounds on a friend under half (Life Domain: 2 more), walking up to them first
-            vlow = [x for x in s.standing() if x is not h and ((x.hp * 2 < x.max and cheb(x.pos, h.pos) <= 6) if l3 else (x.hp * 3 < x.max and cheb(x.pos, h.pos) <= 2))]
+            vlow = [x for x in s.standing() if x is not h and ((x.hp * 2 < x.max and cheb(x.pos, h.pos) <= 6) if (l3 or OPT.get('pipearly')) else (x.hp * 3 < x.max and cheb(x.pos, h.pos) <= 2))]
             if vlow and s.slots['Pip'] > 0:
                 s.slots['Pip'] -= 1; s.heal(min(vlow, key=lambda x: x.hp / x.max), d(2, 8) + 3 + (2 if l3 else 0)); return
         t = s.target([f for f in s.alive_foes() if cheb(f.pos, h.pos) <= s.L['Pip']['frange']])
