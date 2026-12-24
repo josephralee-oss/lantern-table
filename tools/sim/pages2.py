@@ -5,7 +5,7 @@ import mapsim as M, plainmap as P, calib as C, pages as PG, resize as RS
 cal = json.load(open('cal2.json'))
 TITLE = {'crowfoot': ('The Wake at Crowfoot Inn', 'wake-at-crowfoot'), 'pirates': ('Pirates of the Duck Pond', 'pirates-of-the-duck-pond'), 'cake': ('The Runaway Wedding Cake', 'runaway-wedding-cake'), 'goblin': ('Goblin Market', 'goblin-market'), 'dragon': ("The Dragon's Tax Bill", 'dragons-tax-bill'), 'thornwick': ('Ashes at Thornwick Mill', 'thornwick-mill'),
          'pantrymap': ("The Giant's Pantry", 'giants-pantry'), 'library': ('The Library of Lost Things', 'library-lost-things'),
-         'mine': ("The Mole King's Mine", 'mole-kings-mine'), 'mapshop': ('The Talking Map Shop', 'talking-map-shop'), 'valley': ('The Valley Road', 'valley-road'), 'dragon_mixed': ("The Dragon's Tax Bill", 'dragons-tax-bill-mixed'), 'pantry_mixed': ("The Giant's Pantry", 'giants-pantry-mixed'), 'library_mixed': ('The Library of Lost Things', 'library-lost-things-mixed')}
+         'mine': ("The Mole King's Mine", 'mole-kings-mine'), 'mapshop': ('The Talking Map Shop', 'talking-map-shop'), 'valley': ('The Valley Road', 'valley-road'), 'ridge': ('The Ridge', 'the-ridge'), 'dragon_mixed': ("The Dragon's Tax Bill", 'dragons-tax-bill-mixed'), 'pantry_mixed': ("The Giant's Pantry", 'giants-pantry-mixed'), 'library_mixed': ('The Library of Lost Things', 'library-lost-things-mixed')}
 def key(mod, level): return f"{mod}@{level}"
 def curve(args):
     mod, level, h = args; MAP = importlib.import_module(mod).MAP; c = cal[key(mod, level)][str(h)]

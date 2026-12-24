@@ -104,7 +104,7 @@ class Mission:
                          save=spec.get('save', 1), init=spec.get('init', 1), flee=spec.get('flee', False), pack=spec.get('pack', False), pos=sq, side='f', alive=True, incap=False, asleep=False, fresh=False, num=i + 1, react=True))
         for nm, sq in zip([x for x in ORDER if x in s.H], hero_sq):
             h = s.H[nm]; h.pos = sq; h.down = h.hp <= 0 or getattr(h, 'out', False); h.react = True; h.moved = False
-        s.bless = False; s.mark = None; s.hm = False; s.sleep_conc = False; s.wall = False; s.shield = False; s.healed = set(); s.sw = False
+        s.bless = False; s.mark = None; s.hm = bool(getattr(s, 'hm_keep', False)) and not OPT.get('oldtamsin'); s.sleep_conc = False; s.wall = False; s.shield = False; s.healed = set(); s.sw = False
         st = dict(taken=0, drops=0, wipes=0, rounds=0, contact=None)
         s.st = st; s.first = {k: True for k in s.H}
         if getattr(s, 'prestrike', False) and s.F:
@@ -210,14 +210,14 @@ class Mission:
         lost = min(h.hp, n); h.hp -= lost; s.st['taken'] += lost
         if h.hp <= 0:
             h.down = True; s.st['drops'] += 1; s.dropcount[h.name] += 1; h.fails = h.succ = 0
-            if h.name == 'Tamsin': s.mark = None; s.hm = False
+            if h.name == 'Tamsin': s.mark = None; s.hm = False; s.hm_keep = False
             if h.name == 'Pip': s.bless = False
             if h.name == 'Sereth' and s.sleep_conc: s.end_sleep()
             return
         if h.name in ('Pip', 'Tamsin', 'Sereth'):
             if R.randint(1, 20) + h.cons + (d(1, 4) if s.bless and h.name in ('Pip', 'Tamsin') else 0) < max(10, n // 2):
                 if h.name == 'Pip': s.bless = False
-                if h.name == 'Tamsin': s.mark = None; s.hm = False
+                if h.name == 'Tamsin': s.mark = None; s.hm = False; s.hm_keep = False
                 if h.name == 'Sereth' and s.sleep_conc: s.end_sleep()
     def end_sleep(s):
         s.sleep_conc = False
@@ -427,18 +427,25 @@ class Mission:
             if t: s.hero_melee(h, t)
     def act_Tamsin(s, h):
         bonus_used = s.potion(h)
-        if not bonus_used and s.first['Tamsin'] and s.marks > 0 and s.fightno <= 2:
+        old = OPT.get('oldtamsin')
+        if old and not bonus_used and s.first['Tamsin'] and s.marks > 0 and s.fightno <= 2:
             s.marks -= 1; s.hm = True; s.mark = s.target(); bonus_used = True
+        elif not old and not bonus_used and not s.hm and s.first['Tamsin'] and (s.marks > 0 or s.slots.get('Tamsin', 0) > 0):
+            # 24 Dec: Hunter's Mark from a free use, else a slot; it lasts an hour, so it carries into the next fight
+            if s.marks > 0: s.marks -= 1
+            else: s.slots['Tamsin'] -= 1
+            s.hm = True; s.hm_keep = True; s.mark = s.target(); bonus_used = True
         elif not bonus_used and s.hm and (s.mark is None or not s.mark.alive) and s.alive_foes():
             s.mark = s.target(); bonus_used = True
         adj = s.adj_foes(h)
-        if adj:
+        if adj and old:
             t = s.target(adj); s.hero_melee(h, t); return
         adv = 1 if (OPT.get('steadyaim') and s.level >= 2 and not bonus_used) else 0     # Steady aim is a pick few parties take
+        if adj: adv -= 1     # 24 Dec: real Tamsins keep shooting with a foe next to them, at disadvantage
         t = s.target()
         if not t: return
         b, n, sd, fl = s.L['Tamsin']['bow']
-        if t.asleep and not OPT.get('oldsleep'): adv = 1
+        if t.asleep and not OPT.get('oldsleep'): adv = min(1, adv + 1)
         r = s.roll(b - 0 + s.up(h.pos, t.pos), t.ac + s.cover(h.pos, t.pos), adv, bless=s.bless)
         if r: s.hurt_foe(t, d(n * r, sd) + fl + (d(r, 6) if s.mark is t else 0))
     def act_Pip(s, h):
@@ -448,6 +455,14 @@ class Mission:
         if (down or low) and s.slots['Pip'] > 0:
             x = down[0] if down else min(low, key=lambda x: x.hp / x.max)
             if cheb(x.pos, h.pos) <= 12: s.slots['Pip'] -= 1; s.heal(x, d(2, 4) + 3 + (2 if s.level >= 3 and not OPT.get('nolife') else 0)); bonus_spell = True
+        if not bonus_spell and not OPT.get('oldpip') and s.slots['Pip'] <= 0 and (down or [x for x in s.standing() if x.hp * 3 < x.max]):
+            # 24 Dec: with no slots left, real Pips heal in the fight with Divine Spark (1d8+3) or the Healer feat (1d6+4, once a hero)
+            pool = down or [x for x in s.standing() if x.hp * 3 < x.max]
+            x = min(pool, key=lambda x: (not x.down, x.hp / x.max))
+            if s.L['spark'] and 'spark' not in s.used and cheb(x.pos, h.pos) <= 6:
+                s.used.add('spark'); s.heal(x, d(1, 8) + 3); return
+            if x is not h and x.name not in s.healer and cheb(x.pos, h.pos) <= 5:
+                s.healer.add(x.name); s.heal(x, d(1, 6) + 4); return
         if not bonus_spell and s.level >= 3 and not OPT.get('nol3') and s.alive_foes():
             if s.sw:
                 t0 = s.target(); r = s.roll(5, t0.ac) if t0 else 0

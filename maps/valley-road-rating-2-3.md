@@ -8,94 +8,87 @@ Sized by the fight simulator on this map's own boards and starting squares (17 D
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | Old Dusk: 25 hit points, armour class 13, +4 to hit, 2d4, two attacks a turn; 2 dusk moths: 12 hit points, armour class 13, +4 to hit, 2d4 | Old Dusk | 27.1 |
-| 537 | Old Dusk: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 dusk moths: 12 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 13.8 |
-| 553 | Old Dusk: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 dusk moths: 13 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 13.8 |
-| 570 | Old Dusk: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 dusk moths: 13 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 13.8 |
-| 587 | Old Dusk: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 dusk moths: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 12.3 |
-| 605 | Old Dusk: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 dusk moths: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk | 10.4 |
-| 661 | Old Dusk: 28 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 dusk moths: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk | 10.4 |
-| 681 | Old Dusk: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 dusk moths: 15 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk | 13.1 |
-| 722 | Old Dusk: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk | 18.5 |
-| 813 | Old Dusk: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk | 20.5 |
-| 862 | Old Dusk: 25 hit points, armour class 13, +4 to hit, 2d4, two attacks a turn; 3 dusk moths: 12 hit points, armour class 13, +4 to hit, 2d4 | Old Dusk | 19.7 |
-| 888 | Old Dusk: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 dusk moths: 12 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 18.1 |
-| 942 | Old Dusk: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 dusk moths: 13 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 17.3 |
-| 970 | Old Dusk: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 dusk moths: 13 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 17.3 |
-| 1000 | Old Dusk: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 dusk moths: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 7.4 |
-| 1030 | Old Dusk: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 dusk moths: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk | 8.1 |
-| 1060 | Old Dusk: 28 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 dusk moths: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk | 8.1 |
-| 1092 | Old Dusk: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 dusk moths: 15 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk | 15.3 |
-| 1125 | Old Dusk: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 3 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk | 20.5 |
-| 1266 | Old Dusk: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 3 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk | 18.1 |
-| 1343 | Old Dusk: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 dusk moths: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 23.5 |
-| 1425 | Old Dusk: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 4 dusk moths: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk | 19.6 |
-| 1604 | Old Dusk: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 4 dusk moths: 15 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk | 7.1 |
-| 1652 | Old Dusk: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk | 7.9 |
-| 1702 | Old Dusk: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk | 26.1 |
-| 1805 | Old Dusk: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 dusk moths: 16 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk | 26.0 |
-| 1915 | Old Dusk: 32 hit points, armour class 13, +4 to hit, 2d6, two attacks a turn; 4 dusk moths: 16 hit points, armour class 13, +4 to hit, 2d6 | Old Dusk | 5.4 |
-| 1973 | Old Dusk: 34 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn; 4 dusk moths: 17 hit points, armour class 13, +4 to hit, 1d6+4 | Old Dusk | 11.3 |
+| 450 | Old Dusk: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 dusk moths: 13 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 93.3 |
+| 522 | Old Dusk: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 dusk moths: 13 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 42.7 |
+| 570 | Old Dusk: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 dusk moths: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 17.7 |
+| 623 | Old Dusk: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 dusk moths: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk | 11.0 |
+| 661 | Old Dusk: 28 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 dusk moths: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk | 11.0 |
+| 681 | Old Dusk: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 dusk moths: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk | 11.4 |
+| 701 | Old Dusk: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 dusk moths: 15 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk | 42.6 |
+| 766 | Old Dusk: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk | 14.8 |
+| 862 | Old Dusk: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk | 10.7 |
+| 888 | Old Dusk: 25 hit points, armour class 13, +4 to hit, 2d4, two attacks a turn; 3 dusk moths: 12 hit points, armour class 13, +4 to hit, 2d4 | Old Dusk | 15.6 |
+| 915 | Old Dusk: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 dusk moths: 12 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 29.1 |
+| 970 | Old Dusk: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 dusk moths: 13 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 29.1 |
+| 1000 | Old Dusk: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 dusk moths: 13 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 7.0 |
+| 1030 | Old Dusk: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 dusk moths: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk | 7.6 |
+| 1092 | Old Dusk: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 dusk moths: 15 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk | 21.8 |
+| 1229 | Old Dusk: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 3 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk | 9.3 |
+| 1266 | Old Dusk: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 3 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk | 10.1 |
+| 1304 | Old Dusk: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 dusk moths: 13 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 32.3 |
+| 1343 | Old Dusk: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 dusk moths: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Old Dusk | 18.0 |
+| 1425 | Old Dusk: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 4 dusk moths: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk | 10.4 |
+| 1512 | Old Dusk: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 4 dusk moths: 15 hit points, armour class 13, +4 to hit, 2d4+1 | Old Dusk | 18.1 |
+| 1604 | Old Dusk: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk | 12.6 |
+| 1702 | Old Dusk: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk | 28.2 |
+| 1805 | Old Dusk: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 dusk moths: 16 hit points, armour class 13, +4 to hit, 1d6+3 | Old Dusk | 26.6 |
+| 1860 | Old Dusk: 32 hit points, armour class 13, +4 to hit, 2d6, two attacks a turn; 4 dusk moths: 16 hit points, armour class 13, +4 to hit, 2d6 | Old Dusk | 9.8 |
+| 1973 | Old Dusk: 34 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn; 4 dusk moths: 17 hit points, armour class 13, +4 to hit, 1d6+4 | Old Dusk | 9.1 |
 
 ## F2. The hounds in Lamp Lane
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | the hound-keeper: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 1 shadow hound: 15 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 41.9 |
-| 522 | the hound-keeper: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 1 shadow hound: 15 hit points, armour class 13, +4 to hit, 1d6+3 | the hound-keeper | 15.9 |
-| 587 | the hound-keeper: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 1 shadow hound: 15 hit points, armour class 13, +4 to hit, 1d6+3 | the hound-keeper | 14.2 |
-| 605 | the hound-keeper: 23 hit points, armour class 13, +4 to hit, 2d4, two attacks a turn; 2 shadow hounds: 11 hit points, armour class 13, +4 to hit, 2d4 | the hound-keeper | 11.3 |
-| 623 | the hound-keeper: 24 hit points, armour class 13, +4 to hit, 2d4, two attacks a turn; 2 shadow hounds: 12 hit points, armour class 13, +4 to hit, 2d4 | the hound-keeper | 11.3 |
-| 642 | the hound-keeper: 25 hit points, armour class 13, +4 to hit, 2d4, two attacks a turn; 2 shadow hounds: 12 hit points, armour class 13, +4 to hit, 2d4 | the hound-keeper | 11.4 |
-| 701 | the hound-keeper: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 shadow hounds: 12 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper | 20.0 |
-| 722 | the hound-keeper: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 shadow hounds: 13 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper | 20.0 |
-| 744 | the hound-keeper: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 shadow hounds: 13 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper | 20.0 |
-| 766 | the hound-keeper: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 shadow hounds: 14 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper | 20.7 |
-| 813 | the hound-keeper: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 shadow hounds: 14 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 23.8 |
-| 915 | the hound-keeper: 28 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 shadow hounds: 14 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 19.7 |
-| 942 | the hound-keeper: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 shadow hounds: 14 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 19.7 |
-| 970 | the hound-keeper: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 shadow hounds: 15 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 11.8 |
-| 1030 | the hound-keeper: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 shadow hounds: 15 hit points, armour class 13, +4 to hit, 1d6+3 | the hound-keeper | 9.1 |
-| 1060 | the hound-keeper: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 shadow hounds: 15 hit points, armour class 13, +4 to hit, 1d6+3 | the hound-keeper | 9.1 |
-| 1092 | the hound-keeper: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 shadow hounds: 12 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper | 21.4 |
-| 1159 | the hound-keeper: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 shadow hounds: 13 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper | 25.7 |
-| 1194 | the hound-keeper: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 shadow hounds: 13 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper | 20.6 |
-| 1229 | the hound-keeper: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 shadow hounds: 14 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper | 19.8 |
-| 1266 | the hound-keeper: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 shadow hounds: 14 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 21.9 |
-| 1384 | the hound-keeper: 28 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 shadow hounds: 14 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 37.9 |
-| 1425 | the hound-keeper: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 shadow hounds: 14 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 46.3 |
-| 1512 | the hound-keeper: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 shadow hounds: 15 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 14.6 |
-| 1557 | the hound-keeper: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 3 shadow hounds: 15 hit points, armour class 13, +4 to hit, 1d6+3 | the hound-keeper | 10.6 |
-| 1652 | the hound-keeper: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 3 shadow hounds: 15 hit points, armour class 13, +4 to hit, 1d6+3 | the hound-keeper | 8.6 |
-| 1702 | the hound-keeper: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 shadow hounds: 14 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper | 27.8 |
-| 1753 | the hound-keeper: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 4 shadow hounds: 14 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 15.0 |
-| 1973 | the hound-keeper: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 shadow hounds: 15 hit points, armour class 13, +4 to hit, 1d6+3 | the hound-keeper | 12.8 |
+| 450 | the hound-keeper: 23 hit points, armour class 13, +4 to hit, 2d4, two attacks a turn; 2 shadow hounds: 12 hit points, armour class 13, +4 to hit, 2d4 | the hound-keeper | 210.1 |
+| 492 | the hound-keeper: 24 hit points, armour class 13, +4 to hit, 2d4, two attacks a turn; 2 shadow hounds: 12 hit points, armour class 13, +4 to hit, 2d4 | the hound-keeper | 51.2 |
+| 553 | the hound-keeper: 25 hit points, armour class 13, +4 to hit, 2d4, two attacks a turn; 2 shadow hounds: 12 hit points, armour class 13, +4 to hit, 2d4 | the hound-keeper | 18.1 |
+| 642 | the hound-keeper: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 shadow hounds: 12 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper | 11.9 |
+| 681 | the hound-keeper: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 shadow hounds: 13 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper | 12.4 |
+| 701 | the hound-keeper: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 2 shadow hounds: 14 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper | 46.2 |
+| 744 | the hound-keeper: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 shadow hounds: 14 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 18.5 |
+| 862 | the hound-keeper: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 shadow hounds: 14 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 11.7 |
+| 888 | the hound-keeper: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 shadow hounds: 15 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 17.7 |
+| 915 | the hound-keeper: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 shadow hounds: 15 hit points, armour class 13, +4 to hit, 1d6+3 | the hound-keeper | 17.8 |
+| 1030 | the hound-keeper: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 shadow hounds: 15 hit points, armour class 13, +4 to hit, 1d6+3 | the hound-keeper | 7.8 |
+| 1060 | the hound-keeper: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 shadow hounds: 12 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper | 8.2 |
+| 1092 | the hound-keeper: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 shadow hounds: 14 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper | 39.2 |
+| 1194 | the hound-keeper: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 shadow hounds: 14 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 11.0 |
+| 1266 | the hound-keeper: 28 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 shadow hounds: 14 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 11.0 |
+| 1304 | the hound-keeper: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 shadow hounds: 15 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 34.7 |
+| 1384 | the hound-keeper: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 3 shadow hounds: 15 hit points, armour class 13, +4 to hit, 1d6+3 | the hound-keeper | 12.1 |
+| 1468 | the hound-keeper: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 3 shadow hounds: 15 hit points, armour class 13, +4 to hit, 1d6+3 | the hound-keeper | 12.0 |
+| 1512 | the hound-keeper: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 shadow hounds: 14 hit points, armour class 13, +4 to hit, 1d6+2 | the hound-keeper | 19.6 |
+| 1604 | the hound-keeper: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 4 shadow hounds: 14 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 13.8 |
+| 1702 | the hound-keeper: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 4 shadow hounds: 14 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 30.9 |
+| 1753 | the hound-keeper: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 4 shadow hounds: 15 hit points, armour class 13, +4 to hit, 2d4+1 | the hound-keeper | 23.1 |
+| 1915 | the hound-keeper: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 shadow hounds: 15 hit points, armour class 13, +4 to hit, 1d6+3 | the hound-keeper | 7.9 |
+| 1973 | the hound-keeper: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 shadow hounds: 15 hit points, armour class 13, +4 to hit, 1d6+3 | the hound-keeper | 9.3 |
 
 ## F3. Mossback the bridge troll
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | Mossback: 37 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn | Mossback | 104.3 |
-| 506 | Mossback: 39 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn | Mossback | 17.2 |
-| 537 | Mossback: 41 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn | Mossback | 17.2 |
-| 553 | Mossback: 41 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn | Mossback | 15.5 |
-| 642 | Mossback: 44 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn | Mossback | 13.0 |
-| 661 | Mossback: 44 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn | Mossback | 16.3 |
-| 722 | Mossback: 46 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn | Mossback | 22.7 |
-| 766 | Mossback: 48 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn | Mossback | 22.7 |
-| 789 | Mossback: 48 hit points, armour class 13, +4 to hit, 2d6, two attacks a turn | Mossback | 26.4 |
-| 915 | Mossback: 50 hit points, armour class 13, +4 to hit, 2d6, two attacks a turn | Mossback | 22.0 |
-| 970 | Mossback: 51 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn | Mossback | 14.1 |
-| 1030 | Mossback: 53 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn | Mossback | 10.1 |
-| 1060 | Mossback: 55 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn | Mossback | 14.1 |
-| 1125 | Mossback: 57 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn | Mossback | 28.6 |
-| 1194 | Mossback: 58 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn | Mossback | 22.4 |
-| 1304 | Mossback: 60 hit points, armour class 13, +4 to hit, 1d6+5, two attacks a turn | Mossback | 23.8 |
-| 1343 | Mossback: 62 hit points, armour class 13, +4 to hit, 1d6+5, two attacks a turn | Mossback | 38.0 |
-| 1512 | Mossback: 62 hit points, armour class 13, +4 to hit, 2d6+2, two attacks a turn | Mossback | 16.7 |
-| 1557 | Mossback: 66 hit points, armour class 13, +4 to hit, 2d6+2, two attacks a turn | Mossback | 11.3 |
-| 1652 | Mossback: 69 hit points, armour class 13, +4 to hit, 1d6+6, two attacks a turn | Mossback | 9.6 |
-| 1702 | Mossback: 71 hit points, armour class 13, +4 to hit, 2d6+3, two attacks a turn | Mossback | 32.2 |
-| 1753 | Mossback: 73 hit points, armour class 13, +4 to hit, 2d6+3, two attacks a turn | Mossback | 33.6 |
-| 1915 | Mossback: 74 hit points, armour class 13, +4 to hit, 1d6+7, two attacks a turn | Mossback | 6.8 |
-| 1973 | Mossback: 78 hit points, armour class 13, +4 to hit, 2d6+4, two attacks a turn | Mossback | 13.8 |
+| 450 | Mossback: 37 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn | Mossback | 192.6 |
+| 506 | Mossback: 39 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn | Mossback | 35.5 |
+| 623 | Mossback: 41 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn | Mossback | 15.1 |
+| 701 | Mossback: 44 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn | Mossback | 58.1 |
+| 766 | Mossback: 44 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn | Mossback | 20.1 |
+| 862 | Mossback: 46 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn | Mossback | 14.7 |
+| 888 | Mossback: 48 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn | Mossback | 22.2 |
+| 915 | Mossback: 48 hit points, armour class 13, +4 to hit, 2d6, two attacks a turn | Mossback | 22.1 |
+| 1030 | Mossback: 50 hit points, armour class 13, +4 to hit, 2d6, two attacks a turn | Mossback | 9.7 |
+| 1060 | Mossback: 51 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn | Mossback | 10.3 |
+| 1092 | Mossback: 53 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn | Mossback | 29.5 |
+| 1125 | Mossback: 55 hit points, armour class 13, +4 to hit, 1d6+4, two attacks a turn | Mossback | 29.7 |
+| 1229 | Mossback: 55 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn | Mossback | 12.5 |
+| 1266 | Mossback: 57 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn | Mossback | 13.5 |
+| 1304 | Mossback: 58 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn | Mossback | 27.7 |
+| 1425 | Mossback: 60 hit points, armour class 13, +4 to hit, 1d6+5, two attacks a turn | Mossback | 12.6 |
+| 1468 | Mossback: 62 hit points, armour class 13, +4 to hit, 1d6+5, two attacks a turn | Mossback | 14.4 |
+| 1512 | Mossback: 64 hit points, armour class 13, +4 to hit, 2d6+2, two attacks a turn | Mossback | 24.6 |
+| 1604 | Mossback: 66 hit points, armour class 13, +4 to hit, 2d6+2, two attacks a turn | Mossback | 15.7 |
+| 1652 | Mossback: 67 hit points, armour class 13, +4 to hit, 1d6+6, two attacks a turn | Mossback | 17.0 |
+| 1702 | Mossback: 69 hit points, armour class 13, +4 to hit, 1d6+6, two attacks a turn | Mossback | 36.7 |
+| 1860 | Mossback: 69 hit points, armour class 13, +4 to hit, 2d6+3, two attacks a turn | Mossback | 20.6 |
+| 1915 | Mossback: 73 hit points, armour class 13, +4 to hit, 2d6+3, two attacks a turn | Mossback | 9.4 |
+| 1973 | Mossback: 74 hit points, armour class 13, +4 to hit, 1d6+7, two attacks a turn | Mossback | 11.5 |
