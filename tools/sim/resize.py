@@ -32,11 +32,13 @@ def bis(f, target, start=None):
         if f(mid) > target: hi = mid
         else: lo = mid
     return (lo + hi) / 2
+import os as _os
+DS = float(_os.environ.get('DSCALE', 1))
 def solve(args):
     mod, level, h = args[:3]; w = args[3] if len(args) > 3 else [None, None, None]; MAP = importlib.import_module(mod).MAP
-    c1 = bis(lambda x: P.fight_drops(sim(MAP, (x, 1, 1), level, h, 1000, 'Normal'), 0), 0.5, w[0])
-    c2 = bis(lambda x: P.fight_drops(sim(MAP, (c1, x, 1), level, h, 1000, 'Normal'), 1), 1.0, w[1])
-    c3 = bis(lambda x: P.fight_drops(sim(MAP, (c1, c2, x), level, h, 1000, 'Normal', fids=('F1', 'F3')), 1), 0.5, w[2]) if 'board' in MAP.get('F3', {}) else None
+    c1 = bis(lambda x: P.fight_drops(sim(MAP, (x, 1, 1), level, h, 1000, 'Normal'), 0), 0.5 * DS, w[0])
+    c2 = bis(lambda x: P.fight_drops(sim(MAP, (c1, x, 1), level, h, 1000, 'Normal'), 1), 1.0 * DS, w[1])
+    c3 = bis(lambda x: P.fight_drops(sim(MAP, (c1, c2, x), level, h, 1000, 'Normal', fids=('F1', 'F3')), 1), 0.5 * DS, w[2]) if 'board' in MAP.get('F3', {}) else None
     return mod, level, h, [c1, c2, c3]
 if __name__ == '__main__':
     jobs = [(m, l, h) for m, l in JOBS for h in (4, 3)]
