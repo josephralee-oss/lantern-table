@@ -18,6 +18,7 @@
 - Map file, The Talking Map Shop: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/talking-map-shop.md>
 - Map file, The Valley Road: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/valley-road.md>
 - Map file, The Ridge: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/the-ridge.md>
+- Map file, The Siege of the Lantern Tavern: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/siege-lantern-tavern.md>
 
 ## The story
 
@@ -321,7 +322,7 @@ Every map file's full address is in the Addresses list at the top of this page a
 | Get | The Glass Maze | All ages | The shard hides among a thousand reflections | - | No map yet | - | find your way through the glass maze |
 | Get | The Frozen Windmill | All ages | An ice wizard spins the shard in his windmill to freeze the valley | - | No map yet | - | stop an ice wizard's windmill |
 | Get | The Mole King's Mine | Young family | The Mole King's miners dug a glowing stone out of the deep seam, and he has set it in his throne. He won't give it away, but he does love a swap. Get past the rock beetles, strike a deal, and keep it from the hooded ones digging up from below. Likely reward: 25 gold each, and the shard. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/mole-kings-mine.md> | Ready | v7 and the fight simulator, level 2, not yet play-tested | bargain with the Mole King |
-| 2.4 | The Siege of the Lantern Tavern | All ages | Hold the Tavern against the acolytes through the night | - | No map yet | - | defend the Lantern Tavern |
+| 2.4 | The Siege of the Lantern Tavern | All ages | Hold the Tavern against the acolytes through the night: three waves, build-up turns between them to rally the town and lay traps, and four shard-hounds racing for the lantern in the last. Catch three hounds and they'll lead you to shard 4. Likely reward: 25 gold each. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/siege-lantern-tavern.md> | Draft | v8, hand-set numbers (not sized by the simulator), level 4, not yet play-tested | defend the Lantern Tavern |
 | 3.1 | The Ashen Pass | All ages | The short hard road: straight across the dead land in one push, with no camp and the acolytes in the way. Ends at the mender | - | No map yet | - | cross the Ashen Pass in one push |
 | 3.1 | The Grey Shore | All ages | The long easy road: round by the coast with two night camps, in near-permanent dusk. Ends at the mender | - | No map yet | - | take the long road round the Grey Shore |
 | 3.2 | The Acolytes' Gate | All ages | The quest, part 1: break through the defences of the acolytes' stronghold, which stands over the god's shrine | - | No map yet | - | break through the acolytes' gate |
