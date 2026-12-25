@@ -1,10 +1,10 @@
 # The Siege of the Lantern Tavern
 
-Map file: `siege-lantern-tavern` · Slot: Defence (step 2.4) · Level 4 · Audience: All ages · Siege, combat only, about 90 minutes · Map version 1 · Status: Draft, not yet play-tested · Built on map guide v8 with hand-set numbers (not sized by the fight simulator, see Combat difficulty)
+Map file: `siege-lantern-tavern` · Slot: Defence (step 2.4) · Level 4 · Audience: All ages · Siege, combat only, about 90 minutes · Map version 2 · Status: Draft, play-tested once (G1, version 1) · Built on map guide v8 with hand-set numbers (not sized by the fight simulator, see Combat difficulty)
 
 ## Synopsis
 
-The party comes home to the Lantern Tavern at dusk with shard 3, and finds the hooded ones already at the gate. After a short scrap outside the west gate, a shout from the watchtower warns that more are coming. The whole night is one long defence of the Tavern: three waves of attackers, with a few turns between each to rally the town folk, move the defenders to the right wall, lay traps and loot the fallen. In the last wave the attackers come from everywhere, through both gates and over the wall, a great slow thing made of lamp-smoke rolls over the wall, and four shard-hounds race for the lantern. Catch three of the hounds and their noses will lead the party straight to the next shard. Likely reward: 25 gold each, and maybe a shortcut to shard 4.
+The party comes home to the Lantern Tavern at dusk with shard 3, and finds the hooded ones already at the gate. After a short scrap outside the west gate, a shout from the watchtower warns that more are coming. The whole night is one long defence of the Tavern: three waves of attackers, with a few turns between each to rally the town folk, move the defenders to the right wall, lay traps and loot the fallen. In the last wave a great slow thing made of lamp-smoke, the Smother, rolls out of the wood towards the lantern, kept alive by two ash-chanters, while four shard-hounds race for the lantern. Catch three of the hounds and their noses will lead the party straight to the next shard. Likely reward: 25 gold each, and maybe a shortcut to shard 4.
 
 ## Hook
 
@@ -16,7 +16,7 @@ The hooded ones, in force: Ash-Captain Varn and her acolytes, Brother Wick and h
 
 **Tone.** This is an All ages map: a siege, with the whole town helping out. Nobody dies on this map. A beaten acolyte or smoke-wolf crumbles into grey ash and blows away. A beaten shard-hound falls senseless, and its ash collar starts to smoke (see The shard-hounds). The Smother, beaten, blows apart into wisps, and every lamp in the Tavern lights again by itself. A defender who drops to 0 hit points is knocked out, not killed, and is back on their feet once the wave is over.
 
-**This map is played at level 4, but its numbers are level 3 numbers, with about twice as many foes as a usual fight.** The heroes should feel strong here: lots of ordinary foes to cut through, and a town at their backs.
+**This map is played at level 4.** The heroes should feel strong here: lots of ordinary foes to cut through in the first two waves, a town at their backs, and one terrible enemy to beat at the end.
 
 ## The map in one picture
 
@@ -37,6 +37,15 @@ The whole map is laid at the start and stays on the table all night: nine tiles 
 - **High ground (Raised, DM file 6i):** the watchtower roof (Seal B1, C1, D1), which looks out over both the north and the west approaches, and the hall's dais (Swan B1, D1). Climbing up costs 2. Anyone shooting from a Raised square at someone below gets plus 2 to hit.
 - **Rough ground:** the long grass (Hare D1, D3, C5; Stag D4, E4) and the marsh (every bog and reed square on Boar). Blocked: trees, hedges (every hedge square on Lynx), fences, the wells (Stag B3, Wolf B3), the pillars (Swan B3, D3, Seal C3), the bar (Raven A4, B4, C4).
 
+## Turns on this map: by side, and short
+
+This map has its own turn order, for every fight on it (the intro and all three waves). It replaces initiative (DM file section 4g) here only.
+
+- **No initiative rolls.** Each round goes: **all the foes, then all the defenders, then all the heroes.**
+- **Foes and defenders:** play every one of them in one reply, one short line each, in this form: "The acolyte on Stag C4 moves to Wolf B1 and hits Sergeant Holt for 6. Holt is on 29." Say each hit and miss and the hit points left; no more narration than that. Ask for a hero's reaction (Shield and the like) in one line when it comes up, then carry on.
+- **Heroes:** give every hero's options in the same reply, then ask once: "Heroes, what do you all do?" The players answer for all their heroes together; resolve them in the order the players gave, again one short line each, asking for d20 rolls as you go.
+- **No clock.** This map has no clock and no time limit: the siege lasts the night. Never say how long a fight took or how long is left.
+
 ## Opponent numbers
 
 These are this map's own numbers. There are no rating tables: see Combat difficulty. To hit means its attack bonus: it needs the hero's armour class minus that bonus (never less than 2). Saves is its bonus on every saving throw. Damage is per attack, with the dice rolled honestly.
@@ -49,7 +58,7 @@ Attack: alternately (the first acolyte placed, the third, the fifth...) a sling,
 
 | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|
-| 14 | 18 | +5 | 1d6+3 | one attack | +1 |
+| 14 | 27 | +5 | 1d6+5 | one attack | +1 |
 
 ### Smoke-wolf (each is one token)
 
@@ -59,17 +68,17 @@ Attack: a bite, melee. Move 8 squares. A lean grey wolf with eyes like coals.
 
 | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|
-| 14 | 18 | +5 | 1d6+3 | one attack | +1 |
+| 14 | 27 | +5 | 1d6+5 | one attack | +1 |
 
 ### Ash-Captain Varn, and Brother Wick (leaders)
 
 Attack: Varn, a long hooked knife, melee, two cuts a turn. Wick, a smoking whip, melee with reach 2, two lashes a turn. Move 6 squares. Leaders.
 
-**Nature:** They attack the nearest hero every turn, and never flee or give up. Beaten, they crumble into ash, cursing.
+**Nature:** They attack the nearest hero or defender every turn, and never flee or give up. Beaten, they crumble into ash, cursing.
 
 | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|
-| 14 | 36 | +5 | 1d6+3 | two attacks | +3 |
+| 14 | 54 | +5 | 1d6+5 | two attacks | +3 |
 
 ### Shard-hound (each is one token)
 
@@ -83,18 +92,40 @@ A lean grey hound made of lamp-smoke and ash, with a collar of ash beads. Move 6
 
 ### The Smother (boss token B1)
 
-A huge, slow shape made of lamp-smoke, twice the height of a man, with two dim lights where its eyes should be. It covers 2 by 2 squares (boss token B1). Move 3 squares. It pours over the wall and through anything else in its way without slowing, and it can't be knocked over, held or pushed.
+A huge, slow shape made of lamp-smoke, twice the height of a man, with two dim lights where its eyes should be. It covers 2 by 2 squares (boss token B1). Move 3 squares. It pours over the wall and through anything else in its way without slowing, and it can't be knocked over, held or pushed. **Its reach** is every square next to its 2 by 2 block, over the wall too.
 
-**Each turn it casts one of two spells** (it never attacks with its hands):
+**Each turn it moves, then takes three actions: Gaze (its bonus action) and two of Smothering grasp and Draining fog, in any mix.**
 
-- **Choking cloud.** Pick a block of 3 by 3 squares, all of it within 8 squares of the Smother. Everyone in the block (heroes, defenders, even its own side) makes a CON save, difficulty 13, or takes 2d6 damage, half on a pass.
-- **Snuff.** One hero or defender within 8 squares makes a WIS save, difficulty 13, or has disadvantage on attacks and checks until the end of their next turn. Their light goes out.
+- **Gaze** (bonus action). It turns its blank face on **the closest creature**, defender or hero, and holds their gaze. Say plainly who: "The Smother's eyes fix on Pell." A creature that steps into its reach takes the gaze from whoever had it. A gaze can only be crushed once it has been held through one whole Smother turn: a fresh gaze, or one just taken by stepping in, is safe until its next turn.
+- **Smothering grasp** (action, melee, plus 7 to hit, 2d8+4). It wraps a creature in its reach in smoke. **On the creature that has held its gaze since its last turn, if they are still in its reach, it does not roll: it crushes them.** A defender takes 40 damage (Easy 30, Hard 50) and drops. A hero takes 40 (Easy 30, Hard 50), or half with a DEX save, difficulty 14. If the gazed creature got out of its reach, there is no crush that turn. This is also its attack when someone leaves its reach (a free swing, at 2d8+4).
+- **Draining fog** (action). A block of 3 by 3 squares, all of it within 8 squares of the Smother, fills with grey fog until the Smother's next turn. Everyone in it except the Smother makes a CON save, difficulty 13, or takes 2d6 damage, half on a pass. **Any attack made from, into or through the fog is at disadvantage**, except the Smother's: it is not hurt by its own fog and sees straight through it. It may put the fog on its own squares, but not two turns running.
+- **It drinks.** The Smother gets back **half of all the damage it deals**, counting the full damage rolled or dealt (a crush of 40 gives it back 20, even if the target had less left).
 
-**Nature:** It casts Choking cloud whenever it can catch two or more heroes or defenders in one block; otherwise it casts Snuff on the hero who hurt it most since its last turn. It moves towards the lantern every turn, as far as it can, then casts. It never flees. **For its first two turns on the board it only moves**: it is gathering itself, and says so with a low, rushing noise.
+**Nature:** It moves towards the lantern every turn, as far as it can, by the shortest way. Then: Gaze; a crush if it can make one; Draining fog on the block that catches the most heroes and defenders (two or more), or on itself if heroes are next to it; otherwise Smothering grasp on a creature in its reach. It never flees and can't be talked to. At the lantern it reaches for it: see The final wave.
+
+**What stops a crush** (Lantern never lists these; the players find them): get out of its reach before its turn; step a different creature into its reach, which takes the gaze (that one's gaze is fresh, so safe for a turn); Hilda's Taunt, which moves the gaze to her (also fresh); Invisibility (spell S43 or card 31) on the gazed creature, which breaks the gaze; and Holy water (card 20), which on this map hurts the Smother (2d6) and breaks its gaze.
+
+| | Armour class | Hit points | To hit | Damage | Actions a turn | Saves |
+|---|---|---|---|---|---|---|
+| Easy | 13 | 90 | +7 | 2d8+4, crush 30 | Gaze and two actions | +3 |
+| Normal | 13 | 120 | +7 | 2d8+4, crush 40 | Gaze and two actions | +3 |
+| Hard | 13 | 150 | +7 | 2d8+4, crush 50 | Gaze and two actions | +3 |
+
+### Ash-chanter (two of them, the final wave only)
+
+A thin hooded figure in grey, singing to the Smother in a voice like wind in a chimney. Move 6 squares.
+
+**Each turn it does one of these, in this order of choice:**
+
+1. **Mend smoke.** If the Smother is 10 or more hit points down and within 12 squares, it gets back 2d8+4 hit points.
+2. **Ash ward.** If the Smother has no ward on it and is within 12 squares, the next hit on the Smother does half damage.
+3. **Ash bolt.** Otherwise, the nearest hero within 12 squares takes 1d8 (plus 5 to hit).
+
+**Nature:** It keeps 8 squares or more from every hero, moving first if it must, and stays within 12 squares of the Smother. If a hero is next to it, it steps away first (giving that hero a free swing). It never flees the fight. Beaten, it crumbles into ash and the song stops. On its first turn it only moves.
 
 | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|
-| 13 | 120 | spells only | spells only | one spell | +3 |
+| 12 | 18 | +5 | 1d8 (ash bolt) | one spell | +2 |
 
 ### Wounded shard-hunter (the intro only)
 
@@ -106,11 +137,11 @@ Attack: a short spear, melee. Move 6 squares. Already hurt from a long fight at 
 
 ## The defenders
 
-The town comes to help. Each defender is a person token (DM file section 4, people use monster tokens). **Lantern plays the defenders in the fights**, following the last order a player gave them, and their Nature when they have no order. Players give orders only in build-up turns (see The build-ups). A defender who drops to 0 hit points is knocked out, and is back on their feet at the end of the wave, with full hit points.
+The town comes to help. Each defender is a person token (DM file section 4, people use monster tokens). **Lantern plays the defenders in the fights**, following the last order a player gave them, and their Nature when they have no order. **Foes attack defenders as readily as heroes** (the nearest one, hero or defender), so a defender left alone at a gate will fall. Defender hit points depend on the difficulty: on Easy, one and a half times the table below; on Hard, two thirds of it (round down). Players give orders only in build-up turns (see The build-ups). A defender who drops to 0 hit points is knocked out, and is back on their feet at the end of the wave, with full hit points.
 
 | Defender | Where at the start | Armour class | Hit points | To hit | Damage | Nature, and anything special |
 |---|---|---|---|---|---|---|
-| **Sergeant Holt**, the town guard | North gate yard, Wolf C2 | 18 | 60 | +4 | 1d6+1 (spear) | A wall of a man who hits softly. Holds his square, attacks the nearest foe next to him. Can't drop below 1 hit point in the intro |
+| **Sergeant Holt**, the town guard | North gate yard, Wolf C2 | 18 | 35 | +4 | 1d6+1 (spear) | A wall of a man who hits softly. Holds his square, attacks the nearest foe next to him. Can't drop below 1 hit point in the intro |
 | **Wenna**, the watch archer | North gate yard, Wolf C4 | 13 | 18 | +4 | 1d8+1 (longbow, range 15) | Shoots the nearest foe she can see. Not as good a shot as Tamsin, but on high ground (the watchtower is two moves away) she gets plus 2 like anyone else |
 | **Farmer Dunn**, with his pitchfork | West gate, in the hall, Swan B2 | 15 | 45 | +4 | 1d8+1 (pitchfork, reach 2) | Stubborn as a gatepost. Holds his square, attacks the nearest foe within reach |
 | **Mistress Pell**, the hedge mage | West gate, in the hall, Swan C4 | 12 | 16 | +5 | 1d10 (Spark, range 12) | Casts Spark at the nearest foe each turn. **Once a wave:** Tangle, a block of 2 by 2 squares within 8: each foe in it makes a DEX save, difficulty 13, or can't move until the end of its next turn |
@@ -124,7 +155,7 @@ The town comes to help. Each defender is a person token (DM file section 4, peop
 
 ## The shard-hounds
 
-The last wave brings four shard-hounds (see The final wave). They are what the heroes must catch.
+The last wave brings four shard-hounds (see The final wave), while the Smother comes for the lantern. They are what the heroes must catch.
 
 1. **At the lantern.** A hound that ends its move next to the lantern spends **its next turn** climbing onto the big table, unhooking the lantern from its frame and taking it in its jaws. Mrs Bramble makes that one turn longer (see The defenders). Then it runs for the nearer gate by the shortest way, at its full move, and on through it towards the nearest outer edge of the board.
 2. **If it gets off the map** across the north or west edge with the lantern, the lantern is stolen: the mission is lost (see Exits and rewards).
@@ -136,7 +167,7 @@ The last wave brings four shard-hounds (see The final wave). They are what the h
 
 ## Combat difficulty
 
-**Hand-set numbers, not sized by the fight simulator.** This draft uses the plain level 3 numbers (armour 14, plus 5 to hit, 18 hit points, two-attack leaders with 36), with about twice as many ordinary foes as a usual level 3 fight, and plays them against level 4 heroes with the town's help. It is meant to feel harder than any other map, made fair again by the defenders, the build-ups and the traps. It has not been play-tested, and the simulator cannot size it yet (it has no level 4 party, no defenders on the heroes' side, and no foes that go for an object). Its numbers should be checked after the first play tests.
+**Hand-set numbers, not sized by the fight simulator.** Version 2 (25 December 2026, after the first play test, where no hero dropped and the waves cost only 9 to 14% of the party's hit points): the ordinary foes and leaders have half as many hit points again and 2 more damage, foes go for defenders as readily as heroes, turns go by side, and the final wave is the Smother with its two ash-chanters and the four hounds. The numbers are plain level 3 ones (armour 14, plus 5 to hit), with about twice as many ordinary foes as a usual level 3 fight, played against level 4 heroes with the town's help. It is meant to feel harder than any other map, made fair again by the defenders, the build-ups and the traps. It has not been play-tested, and the simulator cannot size it yet (it has no level 4 party, no defenders on the heroes' side, and no foes that go for an object). Its numbers should be checked after the first play tests.
 
 **There are no rating tables for this map.** Use the Fights table for the heroes' number and the difficulty, whatever the save's party rating. After the mission, leave the party rating as it is.
 
@@ -204,17 +235,30 @@ Things a hero can do with their action (anything else sensible is fine too):
 
 **The fight ends** when no foe is left.
 
-### Build-up 3 (5 turns) and the final wave: from everywhere
+### Build-up 3 (5 turns) and the final wave: the Smother
 
-**Before:** Wenna's shout, or Mrs Bramble's: "Both roads! They're coming from everywhere! And there's something else, something big!" The party can defend outwards at the gates, pull everyone back round the lantern, or split.
+**Before:** Wenna's shout from the tower: "Something's moving in the wood! Something big!"
 
-**Loot the fallen** (one action each, anywhere wave 2 fought): card 20, Holy water; card 14, Healing potion; 10 gold.
+**Loot the fallen** (one action each, anywhere wave 2 fought): card 14, Healing potion; 10 gold.
 
-**Placing tokens (when the fifth build-up turn is over):**
+**The crate of holy water.** In the first build-up turn, Farmer Dunn says: "Old Father Amos left a crate of holy water in the hall, under the dais, years back. Can't hurt." A hero who searches the dais (Swan B1 or D1, as their action) finds **card 20, Holy water**, one flask. Nobody says what it is for.
 
-- **North:** Ash-Captain Varn again, with a new scar, on Stag C4, with her acolytes on Stag B4, D4, A4, E4, in that order.
-- **West:** Brother Wick again on Ram C3, with his acolytes on Ram B2, B4, C2, C4, in that order. (The ash comes back together: that is what the ash tokens are for.)
-- **Over the wall:** the wall-climbers, on Lynx C4, then Boar C4, then Lynx B4, then Boar D2, in that order. Each one makes for the wall by the shortest way and climbs over it into the tower (Seal) as soon as it reaches it.
+**Pell goes up the tower.** At the start of build-up 3, Mistress Pell climbs to the corner of the watchtower roof, **Seal A1**, "to see what's coming out of the wood", and stays there whatever she is told: she is brave and stubborn. (This is the one order on this map a player can't change.)
+
+**The lantern calls** (when the fifth build-up turn is over). The lantern flares white, and every hero feels it pull at them like a hand on the collar. They can't resist it: move every hero onto the squares round the table, Raven B2, D2, B3 and D3 (Mrs Bramble stays on Raven C2). Then the lantern speaks, for the first time ever, in a voice like many small bells. Read it exactly:
+
+> "The Smother comes out of the wood. It looks before it takes: when it holds your gaze, it will crush you. Keep it from me."
+
+Mrs Bramble, white as flour: "It's never done that before. Not once in forty years."
+
+**Placing tokens:** the Smother on Hare A1, B1, A2 and B2, in the far corner of the wood. Its two ash-chanters on Hare A4 and Hare D1. The defenders stay where their last orders put them (Pell on Seal A1).
+
+**How the first two rounds go.** Play them by the rules; they come out like this, and they show the players how the Smother works:
+
+1. **Round 1.** The Smother moves 3 squares towards the lantern, which brings Pell into its reach, and its **Gaze** falls on her: she is the closest creature. The chanters only move. On the defenders' turn, Pell stands her ground and hits it with her strongest spell, **Starfire: 20 damage, no roll.** The heroes are far away across the Tavern.
+2. **Round 2.** Before the Smother acts, Pell cries out: **"It's the gaze... I can't hold its gaze!"** Then the Smother crushes her (40 on Normal: she drops) and **drinks** 20 hit points back, all that she did to it. Straight away the lantern speaks again: **"Don't let it hold your gaze!"**
+
+Pell is knocked out for the rest of the night, like any defender who drops.
 
 **Arrivals during the fight** (this map's exception to the rule):
 
@@ -222,28 +266,27 @@ Things a hero can do with their action (anything else sensible is fine too):
 |---|---|---|
 | 2 | Shard-hound 1 | The field's north edge (Stag C1), making for the north gate |
 | 4 | Shard-hound 2 | The west road's west edge (Ram A3), making for the west gate |
-| 4 | **The Smother** (boss token B1) | In the far corner of the wood, on Hare A1, B1, A2, B2 |
 | 6 | Shard-hound 3 | Stag C1 |
 | 8 | Shard-hound 4 | Ram A3 |
 
 A hound arrives at the start of its round and moves on its turn. Left alone, each one reaches the lantern about a round later (rounds 3, 5, 7 and 9), takes a turn to unhook it, and then runs for the nearer gate and the edge of the board beyond it. If its gate is blocked by a barricade, it loses a turn there; if a foe or defender stands in the way, it goes round.
 
-**The fight ends** when the Smother is beaten and no foe or loose hound is left on the board, or when a hound gets the lantern off the map.
+**The Smother at the lantern.** If the Smother ends its move next to the lantern, its next turn's actions go on the lantern instead: it wraps the frame in smoke, and the lantern dims. If it does that two turns running, it puts the lantern out: the mission is lost.
+
+**The fight ends** when the Smother is beaten and no loose hound is left on the board (beaten ash-chanters crumble; any still standing fade away with it), or when the lantern is lost.
 
 **Fights**
 
-The numbers of ordinary foes in each wave (acolytes or smoke-wolves), not counting the leaders, the hounds or the Smother:
+The numbers of ordinary foes in waves 1 and 2 (acolytes or smoke-wolves), not counting the leaders:
 
 | Heroes | Wave | Easy | Normal | Hard |
 |---|---|---|---|---|
 | 3 | Wave 1 (one gate) | 4 | 6 | 7 |
 | 3 | Wave 2 (the other gate) | 4 | 6 | 7 |
-| 3 | Final wave | 2 at each gate, 1 over the wall | 3 at each gate, 1 over the wall | 3 at each gate, 2 over the wall |
 | 4 | Wave 1 (one gate) | 6 | 8 | 9 |
 | 4 | Wave 2 (the other gate) | 6 | 8 | 9 |
-| 4 | Final wave | 3 at each gate, 1 over the wall | 3 at each gate, 2 over the wall | 4 at each gate, 2 over the wall |
 
-The leaders, the four shard-hounds and the Smother are the same on every setting and every party size. On Easy, the Smother has 90 hit points; on Hard, 150.
+The final wave is the same for 3 and 4 heroes: the Smother (Easy 90 hit points, Normal 120, Hard 150; crush 30, 40, 50), the two ash-chanters and the four shard-hounds. The leaders are the same on every setting.
 
 ## Exits and rewards
 
@@ -251,7 +294,7 @@ The leaders, the four shard-hounds and the Smother are the same on every setting
 |---|---|---|
 | Win | The lantern is still on its frame at the end, the Smother is beaten, **and at least 3 of the 4 shard-hounds are leashed.** The hounds pull at their leashes towards the east: they have the scent of shard 4. | 25 gold each (campaign table: go to 2.6) |
 | Partial | The lantern is still on its frame at the end and the Smother is beaten, but fewer than 3 hounds are leashed. The Tavern held. | 12 gold each (campaign table: go to 2.5) |
-| Lose | A shard-hound gets the lantern off the map, or the party is beaten. | Nothing (campaign table: go to 2.4b) |
+| Lose | A shard-hound gets the lantern off the map, the Smother puts the lantern out, or the party is beaten. | Nothing (campaign table: go to 2.4b) |
 
 On a loss, tell it like this: the hound bounds off into the dark with the lantern in its jaws, its light swinging away down the road. The Smother sinks into the ground like mist at sunrise, and the acolytes melt away after it. The Tavern still stands, and nobody is hurt, but the frame over the table is empty. Then follow the campaign table for 2.4b.
 
@@ -266,7 +309,7 @@ Everything worth carrying on this map comes from the build-ups. Values are what 
 | Build-up 2 | Card 14, Healing potion (two of them) | 5 each |
 | Build-up 2 | Card 22, Flask of oil | 1 |
 | Build-up 2 | 8 gold | - |
-| Build-up 3 | Card 20, Holy water | 3 |
+| Build-up 3 | Card 20, Holy water (the crate under the dais) | 3 |
 | Build-up 3 | Card 14, Healing potion | 5 |
 | Build-up 3 | 10 gold | - |
 
@@ -276,7 +319,7 @@ There is no kit find on this map.
 
 Four pieces of information about this mission, sold by the trader for 10 gold each. The party can buy at most three of the four. Read the line as written, in the trader's voice.
 
-1. **The opponent.** They're coming for your lantern, the lot of them. Acolytes, wolves, and something worse at the back.
+1. **The opponent.** They're coming for your lantern, the lot of them. Acolytes, wolves, and something worse at the back, out of the wood.
 2. **The challenge.** It'll be a long night, and you'll not get to sleep through any of it. Make every quiet moment count.
 3. **A hint.** Don't fight it alone. Half the town owes Mrs Bramble a favour, and some of them can still swing a stick.
 4. **The rarest find.** The hounds they breed can smell a shard a long way off. Catch one alive, and you'd have a nose worth more than any map.
