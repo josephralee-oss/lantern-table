@@ -1,6 +1,6 @@
 # The Siege of the Lantern Tavern
 
-Map file: `siege-lantern-tavern` · Slot: Defence (step 2.4) · Level 4 · Audience: All ages · Siege, combat only, about 90 minutes · Map version 2 · Status: Draft, play-tested once (G1, version 1) · Built on map guide v8 with hand-set numbers (not sized by the fight simulator, see Combat difficulty)
+Map file: `siege-lantern-tavern` · Slot: Defence (step 2.4) · Level 4 · Audience: All ages · Siege, combat only, about 90 minutes · Map version 3 · Status: Draft, play-tested twice (G1 on version 1, G2 on version 2) · Built on map guide v8 with hand-set numbers (not sized by the fight simulator, see Combat difficulty)
 
 ## Synopsis
 
@@ -92,24 +92,25 @@ A lean grey hound made of lamp-smoke and ash, with a collar of ash beads. Move 6
 
 ### The Smother (boss token B1)
 
-A huge, slow shape made of lamp-smoke, twice the height of a man, with two dim lights where its eyes should be. It covers 2 by 2 squares (boss token B1). Move 3 squares. It pours over the wall and through anything else in its way without slowing, and it can't be knocked over, held or pushed. **Its reach** is every square next to its 2 by 2 block, over the wall too.
+A huge, slow shape made of lamp-smoke, twice the height of a man, with two dim lights where its eyes should be. It covers 2 by 2 squares (boss token B1). Move 3 squares. It pours over the wall and through anything else in its way without slowing, and it can't be knocked over, held or pushed. **Its reach** is every square next to its 2 by 2 block, over the wall too, but **not up onto the watchtower roof** (Seal A1 to C1): it can't grasp anyone up there, though its gaze and fog reach them.
 
-**Each turn it moves, then takes three actions: Gaze (its bonus action) and two of Smothering grasp and Draining fog, in any mix.**
+**Each turn it moves, then takes three actions: Gaze (its bonus action) and two actions from Smothering grasp, Crush and Draining fog.** Draining fog only every other turn (never two turns running).
 
-- **Gaze** (bonus action). It turns its blank face on **the closest creature**, defender or hero, and holds their gaze. Say plainly who: "The Smother's eyes fix on Pell." A creature that steps into its reach takes the gaze from whoever had it. A gaze can only be crushed once it has been held through one whole Smother turn: a fresh gaze, or one just taken by stepping in, is safe until its next turn.
-- **Smothering grasp** (action, melee, plus 7 to hit, 2d8+4). It wraps a creature in its reach in smoke. **On the creature that has held its gaze since its last turn, if they are still in its reach, it does not roll: it crushes them.** A defender takes 40 damage (Easy 30, Hard 50) and drops. A hero takes 40 (Easy 30, Hard 50), or half with a DEX save, difficulty 14. If the gazed creature got out of its reach, there is no crush that turn. This is also its attack when someone leaves its reach (a free swing, at 2d8+4).
-- **Draining fog** (action). A block of 3 by 3 squares, all of it within 8 squares of the Smother, fills with grey fog until the Smother's next turn. Everyone in it except the Smother makes a CON save, difficulty 13, or takes 2d6 damage, half on a pass. **Any attack made from, into or through the fog is at disadvantage**, except the Smother's: it is not hurt by its own fog and sees straight through it. It may put the fog on its own squares, but not two turns running.
+- **Gaze** (bonus action, range 8). It turns its blank face on **the closest creature within 8 squares**, defender or hero, and holds their gaze. Say plainly who: "The Smother's eyes fix on Pell." If someone else comes closer to it than the gazed creature, the gaze moves to them on its next Gaze. A gaze can only be crushed once it has been held through one whole Smother turn: a fresh gaze, or one that has just moved, is safe until its next turn.
+- **Crush** (action, range 8, no roll). **On the creature that has held its gaze since its last turn, if they are still within 8 squares,** the gaze crushes them. A defender takes 40 damage (Easy 30, Hard 50) and drops. A hero takes 40 (Easy 30, Hard 50), or half with a DEX save, difficulty 14. If the gazed creature got more than 8 squares away, or broke the gaze, there is no crush that turn.
+- **Smothering grasp** (action, melee, plus 7 to hit, 1d8+4). It wraps a creature in its reach in smoke. This is also its attack when someone leaves its reach (a free swing, at 1d8+4).
+- **Draining fog** (action, every other turn). A block of 3 by 3 squares, all of it within 8 squares of the Smother, fills with grey fog. **It lasts two turns:** until the end of the Smother's next turn, when it fades. Everyone in it when it comes, and anyone who starts their turn in it, makes a CON save, difficulty 13, or takes 2d6 damage, half on a pass. **Any attack made from, into or through the fog is at disadvantage**, except the Smother's: it is not hurt by its own fog and sees straight through it. **Defenders move out of the fog** on their turn, before they act, by the shortest way (Pell on the tower roof is the one who won't). Heroes choose for themselves.
 - **It drinks.** The Smother gets back **half of all the damage it deals**, counting the full damage rolled or dealt (a crush of 40 gives it back 20, even if the target had less left).
 
-**Nature:** It moves towards the lantern every turn, as far as it can, by the shortest way. Then: Gaze; a crush if it can make one; Draining fog on the block that catches the most heroes and defenders (two or more), or on itself if heroes are next to it; otherwise Smothering grasp on a creature in its reach. It never flees and can't be talked to. At the lantern it reaches for it: see The final wave.
+**Nature:** It moves towards the lantern every turn, as far as it can, by the shortest way. Then: Gaze; a Crush if it can make one; Draining fog, if it did not use it last turn, on the block that catches the most heroes and defenders (two or more), or on itself if heroes are next to it; otherwise Smothering grasp on a creature in its reach. It never flees and can't be talked to. At the lantern it reaches for it: see The final wave.
 
-**What stops a crush** (Lantern never lists these; the players find them): get out of its reach before its turn; step a different creature into its reach, which takes the gaze (that one's gaze is fresh, so safe for a turn); Hilda's Taunt, which moves the gaze to her (also fresh); Invisibility (spell S43 or card 31) on the gazed creature, which breaks the gaze; and Holy water (card 20), which on this map hurts the Smother (2d6) and breaks its gaze.
+**What stops a crush** (Lantern never lists these; the players find them): get more than 8 squares from it before its turn; have a different creature come closer to it, which takes the gaze (that one's gaze is fresh, so safe for a turn); Hilda's Taunt, which moves the gaze to her (also fresh); Invisibility (spell S43 or card 31) on the gazed creature, which breaks the gaze; and Holy water (card 20), which on this map hurts the Smother (2d6) and breaks its gaze.
 
 | | Armour class | Hit points | To hit | Damage | Actions a turn | Saves |
 |---|---|---|---|---|---|---|
-| Easy | 13 | 90 | +7 | 2d8+4, crush 30 | Gaze and two actions | +3 |
-| Normal | 13 | 120 | +7 | 2d8+4, crush 40 | Gaze and two actions | +3 |
-| Hard | 13 | 150 | +7 | 2d8+4, crush 50 | Gaze and two actions | +3 |
+| Easy | 13 | 90 | +7 | 1d8+4, crush 30 | Gaze and two actions | +3 |
+| Normal | 13 | 120 | +7 | 1d8+4, crush 40 | Gaze and two actions | +3 |
+| Hard | 13 | 150 | +7 | 1d8+4, crush 50 | Gaze and two actions | +3 |
 
 ### Ash-chanter (two of them, the final wave only)
 
@@ -167,7 +168,7 @@ The last wave brings four shard-hounds (see The final wave), while the Smother c
 
 ## Combat difficulty
 
-**Hand-set numbers, not sized by the fight simulator.** Version 2 (25 December 2026, after the first play test, where no hero dropped and the waves cost only 9 to 14% of the party's hit points): the ordinary foes and leaders have half as many hit points again and 2 more damage, foes go for defenders as readily as heroes, turns go by side, and the final wave is the Smother with its two ash-chanters and the four hounds. The numbers are plain level 3 ones (armour 14, plus 5 to hit), with about twice as many ordinary foes as a usual level 3 fight, played against level 4 heroes with the town's help. It is meant to feel harder than any other map, made fair again by the defenders, the build-ups and the traps. It has not been play-tested, and the simulator cannot size it yet (it has no level 4 party, no defenders on the heroes' side, and no foes that go for an object). Its numbers should be checked after the first play tests.
+**Hand-set numbers, not sized by the fight simulator.** Version 2 (25 December 2026, after the first play test, where no hero dropped and the waves cost only 9 to 14% of the party's hit points): the ordinary foes and leaders have half as many hit points again and 2 more damage, foes go for defenders as readily as heroes, turns go by side, and the final wave is the Smother with its two ash-chanters and the four hounds. The numbers are plain level 3 ones (armour 14, plus 5 to hit), with about twice as many ordinary foes as a usual level 3 fight, played against level 4 heroes with the town's help. It is meant to feel harder than any other map, made fair again by the defenders, the build-ups and the traps. Version 3 (25 December 2026, after G2, where the final wave was lost: the fog and the grasp dropped Pell before her script could play, and the Smother healed to full every round): the first two rounds of the final wave are scripted (no fog or grasp), the gaze and its crush work at range 8 while the grasp is weaker (1d8+4) and can't reach the tower roof, the fog comes every other turn and lasts two turns, defenders step out of it, the Smother's hit points are said after every change, and the lantern goes out after three turns of it, not two. Waves 1 and 2 are unchanged. The simulator cannot size it yet (it has no level 4 party, no defenders on the heroes' side, and no foes that go for an object). Its numbers should be checked after the first play tests.
 
 **There are no rating tables for this map.** Use the Fights table for the heroes' number and the difficulty, whatever the save's party rating. After the mission, leave the party rating as it is.
 
@@ -253,10 +254,12 @@ Mrs Bramble, white as flour: "It's never done that before. Not once in forty yea
 
 **Placing tokens:** the Smother on Hare A1, B1, A2 and B2, in the far corner of the wood. Its two ash-chanters on Hare A4 and Hare D1. The defenders stay where their last orders put them (Pell on Seal A1).
 
-**How the first two rounds go.** Play them by the rules; they come out like this, and they show the players how the Smother works:
+**The first two rounds are scripted.** Play them exactly as written here, not by the Smother's rules: **no fog and no grasp in rounds 1 and 2**, and no ward or mend from the chanters. They show the players how the Smother works. From round 3 on, play it by its rules.
 
-1. **Round 1.** The Smother moves 3 squares towards the lantern, which brings Pell into its reach, and its **Gaze** falls on her: she is the closest creature. The chanters only move. On the defenders' turn, Pell stands her ground and hits it with her strongest spell, **Starfire: 20 damage, no roll.** The heroes are far away across the Tavern.
-2. **Round 2.** Before the Smother acts, Pell cries out: **"It's the gaze... I can't hold its gaze!"** Then the Smother crushes her (40 on Normal: she drops) and **drinks** 20 hit points back, all that she did to it. Straight away the lantern speaks again: **"Don't let it hold your gaze!"**
+1. **Round 1.** The Smother moves 3 squares towards the lantern, and its **Gaze** falls on Pell on the tower roof: she is the closest creature. It does nothing else. The chanters only move. On the defenders' turn, Pell stands her ground and hits it with her strongest spell, **Starfire: 20 damage, no roll.** Say its hit points: "The Smother: 100 of 120." The heroes are far away across the Tavern.
+2. **Round 2.** The Smother moves. Before it acts, Pell cries out: **"It's the gaze... I can't hold its gaze!"** Then the gaze crushes her (40 on Normal: she drops) and the Smother **drinks** 20 hit points back. Say its hit points again: "The Smother: 120 of 120." Straight away the lantern speaks again: **"Don't let it hold your gaze!"** The heroes then take their turns as usual.
+
+**Keep the Smother's hit points in view.** After every change to them (a hit, a ward halving a hit, a drink, a mend), say the new total out loud, "The Smother: 87 of 120", and write it in your record. It is never "whole again" without a number.
 
 Pell is knocked out for the rest of the night, like any defender who drops.
 
@@ -271,7 +274,7 @@ Pell is knocked out for the rest of the night, like any defender who drops.
 
 A hound arrives at the start of its round and moves on its turn. Left alone, each one reaches the lantern about a round later (rounds 3, 5, 7 and 9), takes a turn to unhook it, and then runs for the nearer gate and the edge of the board beyond it. If its gate is blocked by a barricade, it loses a turn there; if a foe or defender stands in the way, it goes round.
 
-**The Smother at the lantern.** If the Smother ends its move next to the lantern, its next turn's actions go on the lantern instead: it wraps the frame in smoke, and the lantern dims. If it does that two turns running, it puts the lantern out: the mission is lost.
+**The Smother at the lantern.** If the Smother ends its move next to the lantern, its next turn's actions go on the lantern instead: it wraps the frame in smoke, and the lantern dims. If it does that three turns running, it puts the lantern out: the mission is lost. Say how many turns it has had: "The lantern dims: one turn of three."
 
 **The fight ends** when the Smother is beaten and no loose hound is left on the board (beaten ash-chanters crumble; any still standing fade away with it), or when the lantern is lost.
 
