@@ -118,6 +118,12 @@ class Mission:
         else:
             order = [(R.randint(1, 20) + u.init, R.random(), u) for u in list(s.H.values()) + s.F]
         order.sort(key=lambda t: (-t[0], t[1]))
+        fo_ = getattr(s, 'force_order', None)
+        if fo_:      # mirror replays: the turn order the real table used
+            def rank(u):
+                k = u.name if u.side != 'f' else ('leader' if u.num == 1 else 'followers')
+                return fo_.index(k) if k in fo_ else (fo_.index('followers') if u.side == 'f' and 'followers' in fo_ else 99)
+            order.sort(key=lambda t: (rank(t[2]), -t[0], t[1]))
         c = getattr(s, 'chal', None)
         if c is not None and c['kind'] == 'reach':             # the hero best placed goes for the objective
             free = lambda: s.occupied()
@@ -302,10 +308,37 @@ class Mission:
         target = None
         for h in heroes_by:
             if s.B.adjacent(f.pos, h.pos): target = h; break
-        if target is None:
+        if target is None and OPT.get('greedy'):
+            # 25 Dec test: Lantern moves a foe straight at the nearest hero, a square at a time, each step closer;
+            # no detours round blockers. It stops when next to a hero or when no step gets it closer.
+            h0 = heroes_by[0]; left = f.speed; blk = s.foe_pass() - {f.pos}
+            while left > 0 and not s.B.adjacent(f.pos, h0.pos):
+                best = None
+                for dx in (-1, 0, 1):
+                    for dy in (-1, 0, 1):
+                        n = (f.pos[0] + dx, f.pos[1] + dy)
+                        if n == f.pos or not s.B.step_ok(f.pos, n) or n in blk or n in s.foe_block(): continue
+                        if s.B.cost(n) > left: continue
+                        k = (cheb(n, h0.pos), abs(n[0] - h0.pos[0]) + abs(n[1] - h0.pos[1]))
+                        if k[0] < cheb(f.pos, h0.pos) and (best is None or k < best[0]): best = (k, n)
+                if best is None: break
+                frm = f.pos; left -= s.B.cost(best[1]); s.free_swings(f, frm, best[1], s.standing()); f.pos = best[1]
+                if not f.alive: return
+            adj = [h for h in s.standing() if s.B.adjacent(f.pos, h.pos)]
+            target = min(adj, key=lambda h: (h is not h0, R.random())) if adj else None
+        if target is None and not OPT.get('greedy'):
             dist, prev = s.B.paths(f.pos, s.foe_pass() - {f.pos})
-            for h in heroes_by:
+            for h in (heroes_by[:1] if OPT.get('lock') else heroes_by):
                 spots = [(dist[p], p) for p in dist if s.B.adjacent(p, h.pos) and p not in s.foe_block()]
+                if not spots and OPT.get('lock'):
+                    # 25 Dec test: Lantern keeps to the nearest hero; with no free square next to them it gets as close as it can
+                    near = [p for p in dist if dist[p] <= f.speed and p not in s.foe_block()]
+                    if near:
+                        p = min(near, key=lambda q: (cheb(q, h.pos), dist[q]))
+                        if cheb(p, h.pos) < cheb(f.pos, h.pos): s.walk(f, p, prev, s.standing())
+                    adj = [x for x in s.standing() if s.B.adjacent(f.pos, x.pos)]
+                    target = adj[0] if adj else None
+                    break
                 if not spots: continue
                 dd, p = min(spots)
                 if dd <= f.speed: s.walk(f, p, prev, s.standing()); target = h if not h.down else None
@@ -400,7 +433,8 @@ class Mission:
         for f in prefer:
             spots = [(dist[p], p) for p in dist if dist[p] <= h.speed and s.B.adjacent(p, f.pos) and p not in s.occupied()]
             if spots:
-                s.walk(h, min(spots)[1], prev, s.alive_foes()); h.moved = True; return True
+                pick = min(spots, key=lambda t: (t[0], (t[1][0] - h.pos[0]) ** 2 + (t[1][1] - h.pos[1]) ** 2)) if OPT.get('straight') else min(spots)
+                s.walk(h, pick[1], prev, s.alive_foes()); h.moved = True; return True
         return False
     def act_Hilda(s, h):
         bonus = False
@@ -426,6 +460,7 @@ class Mission:
             t = s.target(s.adj_foes(h))
             if t: s.hero_melee(h, t)
     def act_Tamsin(s, h):
+        if OPT.get('rescue') and s.rescue(h): return
         bonus_used = s.potion(h)
         old = OPT.get('oldtamsin')
         if old and not bonus_used and s.first['Tamsin'] and s.marks > 0 and s.fightno <= 2:
@@ -450,7 +485,7 @@ class Mission:
         if r: s.hurt_foe(t, d(n * r, sd) + fl + (d(r, 6) if s.mark is t else 0))
     def act_Pip(s, h):
         down = [x for x in s.H.values() if x.down and not getattr(x, 'out', False)]
-        low = [x for x in s.standing() if x.hp * 2 < x.max]
+        low = [x for x in s.standing() if x.hp * (3 if OPT.get('pipthird') else 2) < x.max]
         bonus_spell = False
         if (down or low) and s.slots['Pip'] > 0:
             x = down[0] if down else min(low, key=lambda x: x.hp / x.max)
@@ -494,6 +529,20 @@ class Mission:
             spots = [c for c in s.B.sq if c not in occ and cheb(c, h.pos) <= 6 and all(cheb(c, f.pos) > 2 for f in fo)]
             if spots:
                 s.used.add('misty%d' % s.fightno); s.slots['Sereth'] -= 1; h.pos = min(spots, key=lambda c: cheb(c, h.pos)); misty = True
+        if not misty and not OPT.get('oldcarry') and not OPT.get('nostep') and s.awake_adj(h.pos, s.alive_foes()):
+            # 24 Dec (fixed 25 Dec): the players' script steps Sereth away before she casts. Only if there is a square she can
+            # walk to (6 squares, real paths) that is next to no foe; each awake foe next to her then gets a free swing.
+            fo = s.alive_foes(); dist, _ = s.B.paths(h.pos, s.hero_pass() - {h.pos}); occ = s.occupied()
+            cx = sum(f.pos[0] for f in fo) / len(fo); cy = sum(f.pos[1] for f in fo) / len(fo)
+            away = lambda c: (c[0] - cx) ** 2 + (c[1] - cy) ** 2
+            # only back, away from the foes: never up a side lane into their half of the room
+            spots = [c for c, dd in dist.items() if dd <= 6 and c not in occ and all(cheb(c, f.pos) > 1 for f in fo) and away(c) >= away(h.pos)]
+            if spots:
+                to = min(spots, key=lambda c: (-min(cheb(c, f.pos) for f in fo), dist[c]))
+                for f in [f for f in fo if s.B.adjacent(h.pos, f.pos) and not getattr(f, 'asleep', False) and not getattr(f, 'incap', False)]:
+                    s.foe_attack(f, h)
+                    if h.down or h.hp <= 0: return
+                h.pos = to
         if not misty: s.potion(h)
         if ('sleep%d' % s.fightno) not in s.used and ('sleep' not in s.used or not OPT.get('sleeponce')) and s.slots['Sereth'] > 0 and not OPT.get('nosleep'):
             best = None; hs = [x.pos for x in s.H.values()]
@@ -545,11 +594,19 @@ class Mission:
     DEXSAVE = dict(Hilda=1, Pip=1, Tamsin=5, Sereth=2)
     def traps(s, n=0, dmg=(1, 6, 2), spot=14, save=11):
         # DM 10.42 traps: found only by an active check; each trap counts as a flat 25% of the most it can do, to one hero.
+        # 24 Dec (carry-over fix): in play about half the traps were found and never went off; one that goes off asks a DEX save
+        # (no damage on a pass) and rolls its damage. It still never drops a hero on its own.
         if OPT.get('notraps'): return
         for _ in range(n):
             alive = [x for x in s.H.values() if x.hp > 0]
             if not alive: return
-            h = R.choice(alive); dd = round(0.25 * (dmg[0] * dmg[1] + dmg[2]))
+            h = R.choice(alive)
+            if OPT.get('oldcarry'):
+                dd = round(0.25 * (dmg[0] * dmg[1] + dmg[2]))
+            else:
+                if R.random() < 0.5: continue
+                if d(1, 20) + s.DEXSAVE.get(h.name, 0) >= save: continue
+                dd = d(dmg[0], dmg[1]) + dmg[2]
             h.hp = max(1, h.hp - dd)     # a trap alone never drops a hero in the simulator
             s.log.append(('trap', h.name, dd))
     def hazards(s, hz):
@@ -562,12 +619,42 @@ class Mission:
                 bonus = getattr(h, 'cons', 0) if z.get('ability', 'con') == 'con' else s.DEXSAVE.get(h.name, 0)
                 if R.randint(1, 20) + bonus >= dc: continue
                 dd = d(z['dmg'][0], z['dmg'][1]) + z['dmg'][2]; h.hp = max(1, h.hp - dd); s.log.append(('hazard', h.name, dd))
+    def rescue(s, h):
+        # 24 Dec: in real play Tamsin gets a downed friend up with a Goodberry (level 2+) or Cure Wounds (a slot), moving next to them first.
+        down = [x for x in s.H.values() if x.down and not getattr(x, 'out', False) and x is not h]
+        if not down or h.down: return False
+        if not hasattr(s, 'berries'): s.berries = 10 if s.level >= 2 else 0
+        x = min(down, key=lambda x: cheb(x.pos, h.pos))
+        if cheb(x.pos, h.pos) > 7: return False
+        if s.berries > 0: n = 1; s.berries -= 1
+        elif s.slots.get('Tamsin', 0) > 0: n = d(1, 8) + 3; s.slots['Tamsin'] -= 1
+        else: return False
+        if cheb(x.pos, h.pos) > 1:
+            occ = s.occupied()
+            spots = [c for c in s.B.sq if c not in occ and s.B.sq[c] not in BLOCK and cheb(c, x.pos) == 1 and cheb(c, h.pos) <= 6]
+            if not spots: return False
+            h.pos = min(spots, key=lambda c: cheb(c, h.pos))
+        s.heal(x, n); return True
     def patch_up(s):
         for x in s.H.values():
             if x.hp * 2 < x.max and x.name != 'Pip' and x.name not in s.healer and not getattr(x, 'out', False) and not getattr(s.H['Pip'], 'out', False):
                 s.healer.add(x.name); x.hp = min(x.max, x.hp + d(1, 6) + 4)
+        if not OPT.get('oldcarry'):
+            # 24 Dec (carry-over fix): what real parties do between fights. Tamsin's Goodberries (10 a mission from level 2,
+            # 1 hit point each, eaten by whoever is lowest), Divine Spark on the most hurt hero if it is still unused and the
+            # party has fought at least once, and potions at half hit points rather than a third.
+            if 'Tamsin' in s.H and s.level >= 2:
+                if not hasattr(s, 'berries'): s.berries = 10
+                while s.berries > (2 if OPT.get('rescue') else 0):
+                    low = [x for x in s.H.values() if x.hp > 0 and x.hp < x.max]
+                    if not low: break
+                    x = min(low, key=lambda x: x.hp / x.max); x.hp += 1; s.berries -= 1
+            if s.fightno >= 1 and s.L.get('spark') and 'spark' not in s.used:
+                low = [x for x in s.H.values() if x.hp * 2 < x.max]
+                if low: s.used.add('spark'); x = min(low, key=lambda x: x.hp / x.max); x.hp = min(x.max, x.hp + d(1, 8) + 3)
+        lim = 3 if OPT.get('oldcarry') else 2
         for x in s.H.values():
-            if x.hp * 3 < x.max and s.pots[x.name]: s.pots[x.name] -= 1; x.hp = min(x.max, x.hp + d(2, 4) + 2)
+            if x.hp * lim < x.max and s.pots[x.name]: s.pots[x.name] -= 1; x.hp = min(x.max, x.hp + d(2, 4) + 2)
         if 'Sereth' in s.H and s.L['arcane'] and not s.arcane and s.slots['Sereth'] < s.L['Sereth']['slots']: s.arcane = True; s.slots['Sereth'] += 1
 
 def pantry_lab(faces):

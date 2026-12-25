@@ -16,7 +16,7 @@ if __name__ == '__main__':
         json.dump(obj, open(path + '.tmp', 'w'), indent=0); os.replace(path + '.tmp', path)
     cal = json.load(open('cal2.json'))
     with Pool(2) as p:
-        for mod, lv, c, dt in p.imap_unordered(job, [(m, l, cal.get(f'{m}@{l}', {}).get(str(H), [None, None, None])) for m, l in maps]):
+        for mod, lv, c, dt in p.imap_unordered(job, [(m, l, (lambda w: [w[0], w[1], None] if os.environ.get('NOWARM3') else w)(list(cal.get(f'{m}@{l}', {}).get(str(H), [None, None, None])))) for m, l in maps]):
             cal.setdefault(f'{mod}@{lv}', {})[str(H)] = c; save('cal2.json', cal)
             print(f'size h{H} {mod} {lv} {[round(x, 3) if x else x for x in c]} {dt:.0f}s', flush=True)
         cur = json.load(open('curves2.json'))

@@ -8,87 +8,98 @@ Sized by the fight simulator on this map's own boards and starting squares (17 D
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | Old Gnash: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 3 rats: 19 hit points, armour class 14, +5 to hit, 2d6 | Old Gnash | 10.0 |
-| 522 | Old Gnash: 39 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 3 rats: 19 hit points, armour class 14, +5 to hit, 2d6 | Old Gnash | 3.3 |
-| 537 | Old Gnash: 40 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 rats: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 3.5 |
-| 553 | Old Gnash: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 rats: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 3.5 |
-| 570 | Old Gnash: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 3.5 |
-| 587 | Old Gnash: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 13.2 |
-| 681 | Old Gnash: 37 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 4 rats: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Old Gnash | 16.5 |
-| 701 | Old Gnash: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 rats: 19 hit points, armour class 14, +5 to hit, 2d6 | Old Gnash | 2.4 |
-| 722 | Old Gnash: 39 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 rats: 19 hit points, armour class 14, +5 to hit, 2d6 | Old Gnash | 2.4 |
-| 744 | Old Gnash: 40 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 rats: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 2.6 |
-| 766 | Old Gnash: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 2.6 |
-| 789 | Old Gnash: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 13.5 |
-| 888 | Old Gnash: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 5 rats: 19 hit points, armour class 14, +5 to hit, 2d6 | Old Gnash | 23.4 |
-| 1125 | Old Gnash: 39 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 5 rats: 19 hit points, armour class 14, +5 to hit, 2d6 | Old Gnash | 3.8 |
-| 1159 | Old Gnash: 40 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 5 rats: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 4.1 |
-| 1194 | Old Gnash: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 5 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 6.1 |
-| 1229 | Old Gnash: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 5 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 9.7 |
-| 1343 | Old Gnash: 44 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 5 rats: 22 hit points, armour class 14, +5 to hit, 2d6+1 | Old Gnash | 35.5 |
-| 1384 | Old Gnash: 45 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 5 rats: 22 hit points, armour class 14, +5 to hit, 2d6+1 | Old Gnash | 26.1 |
-| 1557 | Old Gnash: 46 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 5 rats: 23 hit points, armour class 14, +5 to hit, 1d6+5 | Old Gnash | 15.2 |
-| 1753 | Old Gnash: 47 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 5 rats: 24 hit points, armour class 14, +5 to hit, 1d6+5 | Old Gnash | 19.8 |
-| 1805 | Old Gnash: 48 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 5 rats: 24 hit points, armour class 14, +5 to hit, 1d6+5 | Old Gnash | 37.7 |
-| 1860 | Old Gnash: 49 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn; 5 rats: 24 hit points, armour class 14, +5 to hit, 2d6+2 | Old Gnash | 4.0 |
-| 1973 | Old Gnash: 51 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn; 5 rats: 26 hit points, armour class 14, +5 to hit, 2d6+2 | Old Gnash | 3.7 |
+| 450 | Old Gnash: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 3 rats: 19 hit points, armour class 14, +5 to hit, 2d6 | Old Gnash | 8.6 |
+| 522 | Old Gnash: 40 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 3 rats: 20 hit points, armour class 14, +5 to hit, 2d6 | Old Gnash | 2.9 |
+| 537 | Old Gnash: 40 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 rats: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 3.1 |
+| 553 | Old Gnash: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 3.1 |
+| 570 | Old Gnash: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 3.4 |
+| 605 | Old Gnash: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 rats: 19 hit points, armour class 14, +5 to hit, 2d6 | Old Gnash | 6.7 |
+| 661 | Old Gnash: 39 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 rats: 19 hit points, armour class 14, +5 to hit, 2d6 | Old Gnash | 6.7 |
+| 701 | Old Gnash: 40 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 rats: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 7.6 |
+| 766 | Old Gnash: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 rats: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 7.6 |
+| 789 | Old Gnash: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 8.2 |
+| 813 | Old Gnash: 42 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 8.8 |
+| 837 | Old Gnash: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 15.3 |
+| 1000 | Old Gnash: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 5 rats: 19 hit points, armour class 14, +5 to hit, 2d6 | Old Gnash | 5.0 |
+| 1030 | Old Gnash: 39 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 5 rats: 19 hit points, armour class 14, +5 to hit, 2d6 | Old Gnash | 5.0 |
+| 1060 | Old Gnash: 40 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 5 rats: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 11.2 |
+| 1159 | Old Gnash: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 5 rats: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 38.9 |
+| 1229 | Old Gnash: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 5 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 11.6 |
+| 1343 | Old Gnash: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 5 rats: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Gnash | 10.2 |
+| 1468 | Old Gnash: 44 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 5 rats: 22 hit points, armour class 14, +5 to hit, 2d6+1 | Old Gnash | 29.9 |
+| 1512 | Old Gnash: 45 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 5 rats: 22 hit points, armour class 14, +5 to hit, 2d6+1 | Old Gnash | 18.8 |
+| 1604 | Old Gnash: 45 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 5 rats: 23 hit points, armour class 14, +5 to hit, 2d6+1 | Old Gnash | 5.6 |
+| 1652 | Old Gnash: 46 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 5 rats: 23 hit points, armour class 14, +5 to hit, 1d6+5 | Old Gnash | 6.2 |
+| 1702 | Old Gnash: 47 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 5 rats: 24 hit points, armour class 14, +5 to hit, 1d6+5 | Old Gnash | 37.8 |
+| 1753 | Old Gnash: 49 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn; 5 rats: 24 hit points, armour class 14, +5 to hit, 2d6+2 | Old Gnash | 10.3 |
+| 1915 | Old Gnash: 50 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn; 5 rats: 25 hit points, armour class 14, +5 to hit, 2d6+2 | Old Gnash | 8.2 |
+| 1973 | Old Gnash: 51 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn; 5 rats: 26 hit points, armour class 14, +5 to hit, 2d6+2 | Old Gnash | 4.9 |
 
 ## F2. The hooded ones at the bedside
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | Sister Gloam: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 1 hooded follower: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 32.7 |
-| 506 | Sister Gloam: 33 hit points, armour class 14, +5 to hit, 2d4+1, two attacks a turn; 2 hooded followers: 17 hit points, armour class 14, +5 to hit, 2d4+1 | Sister Gloam | 4.6 |
-| 522 | Sister Gloam: 35 hit points, armour class 14, +5 to hit, 2d4+1, two attacks a turn; 2 hooded followers: 17 hit points, armour class 14, +5 to hit, 2d4+1 | Sister Gloam | 4.6 |
-| 553 | Sister Gloam: 35 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 2 hooded followers: 17 hit points, armour class 14, +5 to hit, 1d6+3 | Sister Gloam | 5.0 |
-| 570 | Sister Gloam: 36 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 2 hooded followers: 18 hit points, armour class 14, +5 to hit, 1d6+3 | Sister Gloam | 5.0 |
-| 587 | Sister Gloam: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 2 hooded followers: 19 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam | 21.1 |
-| 701 | Sister Gloam: 39 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 2 hooded followers: 19 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam | 3.4 |
-| 722 | Sister Gloam: 40 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 hooded followers: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 3.6 |
-| 744 | Sister Gloam: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 hooded followers: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 3.6 |
-| 766 | Sister Gloam: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 hooded followers: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 3.6 |
-| 789 | Sister Gloam: 35 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 hooded followers: 17 hit points, armour class 14, +5 to hit, 1d6+3 | Sister Gloam | 7.7 |
-| 813 | Sister Gloam: 37 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 hooded followers: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Sister Gloam | 70.9 |
-| 1030 | Sister Gloam: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 3 hooded followers: 19 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam | 11.1 |
-| 1159 | Sister Gloam: 40 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 3 hooded followers: 20 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam | 5.7 |
-| 1194 | Sister Gloam: 40 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 hooded followers: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 9.1 |
-| 1229 | Sister Gloam: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 hooded followers: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 10.1 |
-| 1266 | Sister Gloam: 42 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 hooded followers: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 11.0 |
-| 1304 | Sister Gloam: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 hooded followers: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 36.3 |
-| 1604 | Sister Gloam: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 hooded followers: 19 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam | 25.8 |
-| 1860 | Sister Gloam: 39 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 hooded followers: 19 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam | 11.5 |
-| 1915 | Sister Gloam: 40 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 hooded followers: 20 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam | 3.7 |
-| 1973 | Sister Gloam: 42 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 hooded followers: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 5.4 |
+| 450 | Sister Gloam: 36 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 2 hooded followers: 18 hit points, armour class 14, +5 to hit, 1d6+3 | Sister Gloam | 72.0 |
+| 477 | Sister Gloam: 37 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 2 hooded followers: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Sister Gloam | 14.8 |
+| 506 | Sister Gloam: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 2 hooded followers: 19 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam | 3.9 |
+| 537 | Sister Gloam: 39 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 2 hooded followers: 19 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam | 3.9 |
+| 553 | Sister Gloam: 40 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 hooded followers: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 4.2 |
+| 570 | Sister Gloam: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 hooded followers: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 4.2 |
+| 587 | Sister Gloam: 42 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 hooded followers: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 4.8 |
+| 605 | Sister Gloam: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 hooded followers: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 8.0 |
+| 661 | Sister Gloam: 35 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 hooded followers: 17 hit points, armour class 14, +5 to hit, 1d6+3 | Sister Gloam | 8.7 |
+| 681 | Sister Gloam: 36 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 hooded followers: 18 hit points, armour class 14, +5 to hit, 1d6+3 | Sister Gloam | 8.7 |
+| 701 | Sister Gloam: 37 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 hooded followers: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Sister Gloam | 9.2 |
+| 722 | Sister Gloam: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 3 hooded followers: 19 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam | 10.1 |
+| 813 | Sister Gloam: 39 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 3 hooded followers: 19 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam | 11.6 |
+| 862 | Sister Gloam: 40 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 hooded followers: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 16.4 |
+| 1030 | Sister Gloam: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 hooded followers: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 6.4 |
+| 1060 | Sister Gloam: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 hooded followers: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 13.5 |
+| 1159 | Sister Gloam: 37 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 4 hooded followers: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Sister Gloam | 48.6 |
+| 1229 | Sister Gloam: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 hooded followers: 19 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam | 12.1 |
+| 1384 | Sister Gloam: 39 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 hooded followers: 19 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam | 15.2 |
+| 1425 | Sister Gloam: 40 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 hooded followers: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 19.1 |
+| 1652 | Sister Gloam: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 hooded followers: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 7.9 |
+| 1702 | Sister Gloam: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 hooded followers: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Gloam | 15.1 |
+| 1915 | Sister Gloam: 39 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 5 hooded followers: 19 hit points, armour class 14, +5 to hit, 2d6 | Sister Gloam | 9.3 |
 
 ## F3. Marmalade the cat
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|
-| 450 | Marmalade: 56 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn | Marmalade | 40.3 |
-| 506 | Marmalade: 57 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn | Marmalade | 5.4 |
-| 522 | Marmalade: 59 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn | Marmalade | 5.4 |
-| 537 | Marmalade: 60 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn | Marmalade | 5.8 |
-| 570 | Marmalade: 64 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn | Marmalade | 9.1 |
-| 623 | Marmalade: 65 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn | Marmalade | 41.8 |
-| 661 | Marmalade: 66 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn | Marmalade | 33.4 |
-| 701 | Marmalade: 68 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn | Marmalade | 3.8 |
-| 722 | Marmalade: 69 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn | Marmalade | 4.0 |
-| 744 | Marmalade: 73 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn | Marmalade | 4.3 |
-| 766 | Marmalade: 76 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn | Marmalade | 4.3 |
-| 789 | Marmalade: 77 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn | Marmalade | 8.4 |
-| 813 | Marmalade: 78 hit points, armour class 14, +5 to hit, 1d6+6, two attacks a turn | Marmalade | 49.6 |
-| 837 | Marmalade: 79 hit points, armour class 14, +5 to hit, 1d6+6, two attacks a turn | Marmalade | 49.6 |
-| 888 | Marmalade: 80 hit points, armour class 14, +5 to hit, 1d6+6, two attacks a turn | Marmalade | 173.7 |
-| 1000 | Marmalade: 81 hit points, armour class 14, +5 to hit, 2d6+3, two attacks a turn | Marmalade | 23.1 |
-| 1125 | Marmalade: 83 hit points, armour class 14, +5 to hit, 2d6+3, two attacks a turn | Marmalade | 6.4 |
-| 1159 | Marmalade: 85 hit points, armour class 14, +5 to hit, 1d6+7, two attacks a turn | Marmalade | 6.8 |
-| 1194 | Marmalade: 89 hit points, armour class 14, +5 to hit, 1d6+7, two attacks a turn | Marmalade | 10.6 |
-| 1266 | Marmalade: 91 hit points, armour class 14, +5 to hit, 2d6+4, two attacks a turn | Marmalade | 12.8 |
-| 1304 | Marmalade: 93 hit points, armour class 14, +5 to hit, 2d6+4, two attacks a turn | Marmalade | 46.1 |
-| 1557 | Marmalade: 96 hit points, armour class 14, +5 to hit, 1d6+8, two attacks a turn | Marmalade | 30.5 |
-| 1604 | Marmalade: 97 hit points, armour class 14, +5 to hit, 1d6+8, two attacks a turn | Marmalade | 20.0 |
-| 1652 | Marmalade: 98 hit points, armour class 14, +5 to hit, 2d6+5, two attacks a turn | Marmalade | 25.3 |
-| 1753 | Marmalade: 99 hit points, armour class 14, +5 to hit, 2d6+5, two attacks a turn | Marmalade | 32.9 |
-| 1805 | Marmalade: 100 hit points, armour class 14, +5 to hit, 2d6+5, two attacks a turn | Marmalade | 62.7 |
-| 1860 | Marmalade: 102 hit points, armour class 14, +5 to hit, 2d6+5, two attacks a turn | Marmalade | 6.2 |
-| 1973 | Marmalade: 110 hit points, armour class 14, +5 to hit, 1d6+10, two attacks a turn | Marmalade | 6.5 |
+| 450 | Marmalade: 98 hit points, armour class 14, +5 to hit, 2d6+5, two attacks a turn | Marmalade | 8.2 |
+| 522 | Marmalade: 102 hit points, armour class 14, +5 to hit, 2d6+5, two attacks a turn | Marmalade | 2.8 |
+| 537 | Marmalade: 105 hit points, armour class 14, +5 to hit, 1d6+9, two attacks a turn | Marmalade | 2.9 |
+| 553 | Marmalade: 106 hit points, armour class 14, +5 to hit, 2d6+6, two attacks a turn | Marmalade | 3.0 |
+| 570 | Marmalade: 110 hit points, armour class 14, +5 to hit, 1d6+10, two attacks a turn | Marmalade | 3.1 |
+| 587 | Marmalade: 112 hit points, armour class 14, +5 to hit, 1d6+10, two attacks a turn | Marmalade | 3.6 |
+| 605 | Marmalade: 114 hit points, armour class 14, +5 to hit, 2d6+7, two attacks a turn | Marmalade | 6.2 |
+| 623 | Marmalade: 117 hit points, armour class 14, +5 to hit, 2d6+7, two attacks a turn | Marmalade | 6.2 |
+| 642 | Marmalade: 118 hit points, armour class 14, +5 to hit, 2d6+7, two attacks a turn | Marmalade | 6.2 |
+| 681 | Marmalade: 122 hit points, armour class 14, +5 to hit, 1d6+11, two attacks a turn | Marmalade | 6.4 |
+| 701 | Marmalade: 123 hit points, armour class 14, +5 to hit, 2d6+8, two attacks a turn | Marmalade | 7.0 |
+| 722 | Marmalade: 124 hit points, armour class 14, +5 to hit, 2d6+8, two attacks a turn | Marmalade | 7.0 |
+| 744 | Marmalade: 126 hit points, armour class 14, +5 to hit, 2d6+8, two attacks a turn | Marmalade | 7.0 |
+| 766 | Marmalade: 127 hit points, armour class 14, +5 to hit, 1d6+12, two attacks a turn | Marmalade | 7.3 |
+| 789 | Marmalade: 129 hit points, armour class 14, +5 to hit, 1d6+12, two attacks a turn | Marmalade | 7.9 |
+| 813 | Marmalade: 131 hit points, armour class 14, +5 to hit, 1d6+12, two attacks a turn | Marmalade | 8.5 |
+| 862 | Marmalade: 133 hit points, armour class 14, +5 to hit, 2d6+9, two attacks a turn | Marmalade | 8.8 |
+| 888 | Marmalade: 135 hit points, armour class 14, +5 to hit, 2d6+9, two attacks a turn | Marmalade | 21.3 |
+| 970 | Marmalade: 136 hit points, armour class 14, +5 to hit, 1d6+13, two attacks a turn | Marmalade | 29.0 |
+| 1000 | Marmalade: 137 hit points, armour class 14, +5 to hit, 1d6+13, two attacks a turn | Marmalade | 4.7 |
+| 1030 | Marmalade: 139 hit points, armour class 14, +5 to hit, 2d6+10, two attacks a turn | Marmalade | 4.8 |
+| 1060 | Marmalade: 143 hit points, armour class 14, +5 to hit, 2d6+10, two attacks a turn | Marmalade | 4.8 |
+| 1092 | Marmalade: 147 hit points, armour class 14, +5 to hit, 1d6+14, two attacks a turn | Marmalade | 27.5 |
+| 1229 | Marmalade: 148 hit points, armour class 14, +5 to hit, 2d6+11, two attacks a turn | Marmalade | 31.9 |
+| 1266 | Marmalade: 150 hit points, armour class 14, +5 to hit, 2d6+11, two attacks a turn | Marmalade | 20.9 |
+| 1304 | Marmalade: 152 hit points, armour class 14, +5 to hit, 1d6+15, two attacks a turn | Marmalade | 5.5 |
+| 1343 | Marmalade: 154 hit points, armour class 14, +5 to hit, 1d6+15, two attacks a turn | Marmalade | 5.5 |
+| 1384 | Marmalade: 158 hit points, armour class 14, +5 to hit, 2d6+12, two attacks a turn | Marmalade | 11.4 |
+| 1425 | Marmalade: 160 hit points, armour class 14, +5 to hit, 2d6+12, two attacks a turn | Marmalade | 25.9 |
+| 1557 | Marmalade: 163 hit points, armour class 14, +5 to hit, 1d6+16, two attacks a turn | Marmalade | 16.6 |
+| 1604 | Marmalade: 164 hit points, armour class 14, +5 to hit, 2d6+13, two attacks a turn | Marmalade | 5.6 |
+| 1652 | Marmalade: 168 hit points, armour class 14, +5 to hit, 1d6+17, two attacks a turn | Marmalade | 6.0 |
+| 1702 | Marmalade: 172 hit points, armour class 14, +5 to hit, 1d6+17, two attacks a turn | Marmalade | 14.2 |
+| 1860 | Marmalade: 177 hit points, armour class 14, +5 to hit, 1d6+18, two attacks a turn | Marmalade | 7.6 |
+| 1915 | Marmalade: 181 hit points, armour class 14, +5 to hit, 2d6+15, two attacks a turn | Marmalade | 8.0 |
+| 1973 | Marmalade: 185 hit points, armour class 14, +5 to hit, 2d6+15, two attacks a turn | Marmalade | 4.7 |

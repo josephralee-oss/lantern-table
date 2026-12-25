@@ -93,9 +93,9 @@ Anyone else who fights (a stray bat nobody mentioned): use the rock beetle's num
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (re-sized for 3 and 4 heroes on 24 December 2026, with the simulator corrected from the Act 2 play tests (level 3 spells, Pip’s Life Domain healing, Sereth’s third slot at level 2, Shield wall only when picked) and re-sized again on 24 December 2026, evening, at the usual drop target, with Hunter's Mark kept up between fights and recast from a slot, Tamsin shooting with a foe next to her, and Pip healing with Divine Spark or the Healer feat when out of slots (with those fixed, the simulator's count of heroes going down matched the baseline play tests, so the 1.4 stopgap was dropped). Earlier: re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (level 2 hit points, gear bought by the second mission); the 3-hero tables are from earlier that day; re-sized 23 December 2026 with its traps, traps found only by checking, no automatic critical hits on sleepers, heroes passing through friends and heroes playing as real tables do; 17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 13 and +4 to hit at level 2, one more of each from level 3). A beetle or digger is the base; a leader (Old Clatter, Brother Cinder) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 2 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Old Slurp, is optional: three times a follower's hit points and two attacks, sized by the simulator to cost about as much as F1, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (re-sized for 3 and 4 heroes on 24 December 2026, with the simulator corrected from the Act 2 play tests (level 3 spells, Pip’s Life Domain healing, Sereth’s third slot at level 2, Shield wall only when picked) and re-sized again on 24 December 2026, evening, at the usual drop target, with Hunter's Mark kept up between fights and recast from a slot, Tamsin shooting with a foe next to her, and Pip healing with Divine Spark or the Healer feat when out of slots (with those fixed, the simulator's count of heroes going down matched the baseline play tests, so the 1.4 stopgap was dropped). Earlier: re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (level 2 hit points, gear bought by the second mission); the 3-hero tables are from earlier that day; re-sized 23 December 2026 with its traps, traps found only by checking, no automatic critical hits on sleepers, heroes passing through friends and heroes playing as real tables do; 17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 13 and +4 to hit at level 2, one more of each from level 3). A beetle or digger is the base; a leader (Old Clatter, Brother Cinder) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 2 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Old Slurp, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
-The 4-hero tables were corrected the same evening from the baseline play tests: real tables took about 0.57 times the simulator's damage in F2 (Brother Cinder), so F2 was sized to 1.75 times its usual target.
+**25 December 2026: the 4-hero tables re-sized at the plain target, with no hand corrections.** The simulator was first checked turn by turn against the real play tests (same start, same squares, same turn order) and corrected; it now matches them on average. The earlier F2 correction is gone.
 
 | Setting | Rank |
 |---|---|
@@ -103,7 +103,7 @@ The 4-hero tables were corrected the same evening from the baseline play tests: 
 | Normal | 3 of 6, Steady (rating 1000) |
 | Hard | 5 of 6, Hard (rating 1450) |
 
-This build has not been play-tested. Levels 2 and 3 are sized; level 4 will be added when its party is agreed. Level 3 (24 December 2026, late) uses the same correction as level 2 for 4 heroes (F2 sized to 1.75 times its usual target, from the level 2 play tests), and the plain target for 3 heroes; it has not been play-tested.
+This build has not been play-tested. Levels 2 and 3 are sized; level 4 will be added when its party is agreed. Level 3 uses the plain target too; it has not been play-tested.
 
 
 ## Fights
@@ -130,14 +130,14 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Old Clatter: 34 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 2 rock beetles: 15 hit points, armour class 13, +4 to hit, 2d4+1 | Old Clatter: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 rock beetles: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Old Clatter: 38 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 rock beetles: 15 hit points, armour class 13, +4 to hit, 1d6+3 |
-| 4 | Old Clatter: 32 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 4 rock beetles: 15 hit points, armour class 13, +4 to hit, 2d4+1 | Old Clatter: 33 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 5 rock beetles: 16 hit points, armour class 13, +4 to hit, 1d6+3 | Old Clatter: 44 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn; 5 rock beetles: 20 hit points, armour class 13, +4 to hit, 2d6+1 |
+| 4 | Old Clatter: 31 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 4 rock beetles: 15 hit points, armour class 13, +4 to hit, 2d4+1 | Old Clatter: 35 hit points, armour class 13, +4 to hit, 2d6, two attacks a turn; 5 rock beetles: 16 hit points, armour class 13, +4 to hit, 2d6 | Old Clatter: 38 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn; 5 rock beetles: 18 hit points, armour class 13, +4 to hit, 2d6+1 |
 
 **Level 3**
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Old Clatter: 42 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 rock beetles: 20 hit points, armour class 14, +5 to hit, 1d6+4 | Old Clatter: 48 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 rock beetles: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Clatter: 54 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 rock beetles: 21 hit points, armour class 14, +5 to hit, 1d6+4 |
-| 4 | Old Clatter: 47 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 rock beetles: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Clatter: 49 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 5 rock beetles: 22 hit points, armour class 14, +5 to hit, 2d6+1 | Old Clatter: 58 hit points, armour class 14, +5 to hit, 2d6+3, two attacks a turn; 5 rock beetles: 27 hit points, armour class 14, +5 to hit, 2d6+3 |
+| 4 | Old Clatter: 44 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 rock beetles: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Old Clatter: 49 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 5 rock beetles: 22 hit points, armour class 14, +5 to hit, 2d6+1 | Old Clatter: 59 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn; 5 rock beetles: 24 hit points, armour class 14, +5 to hit, 2d6+2 |
 ### F2. Brother Cinder in the Mole King's hall (on every route)
 
 **Where and when:** A4, on Eel. The moment the stone leaves the throne (given by the King or taken), or when the party has been in the hall for thirty minutes, whichever comes first, the floor at the south end of the hall cracks open and the hooded diggers climb out, with Brother Cinder behind them. They go for the stone.
@@ -160,14 +160,14 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Brother Cinder: 33 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 1 hooded digger: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Brother Cinder: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 hooded diggers: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Brother Cinder: 30 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 hooded diggers: 14 hit points, armour class 13, +4 to hit, 2d4+1 |
-| 4 | Brother Cinder: 32 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 3 hooded diggers: 14 hit points, armour class 13, +4 to hit, 1d6+2 | Brother Cinder: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 4 hooded diggers: 14 hit points, armour class 13, +4 to hit, 2d4+1 | Brother Cinder: 34 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 5 hooded diggers: 15 hit points, armour class 13, +4 to hit, 1d6+3 |
+| 4 | Brother Cinder: 36 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 2 hooded diggers: 15 hit points, armour class 13, +4 to hit, 1d6+3 | Brother Cinder: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 hooded diggers: 13 hit points, armour class 13, +4 to hit, 1d6+2 | Brother Cinder: 35 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 hooded diggers: 15 hit points, armour class 13, +4 to hit, 1d6+3 |
 
 **Level 3**
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Brother Cinder: 38 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 1 hooded digger: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Brother Cinder: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 2 hooded diggers: 19 hit points, armour class 14, +5 to hit, 2d6 | Brother Cinder: 38 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 hooded diggers: 19 hit points, armour class 14, +5 to hit, 1d6+3 |
-| 4 | Brother Cinder: 40 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 3 hooded diggers: 19 hit points, armour class 14, +5 to hit, 1d6+3 | Brother Cinder: 43 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 hooded diggers: 19 hit points, armour class 14, +5 to hit, 2d6 | Brother Cinder: 43 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 5 hooded diggers: 19 hit points, armour class 14, +5 to hit, 2d6 |
+| 4 | Brother Cinder: 51 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 2 hooded diggers: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Brother Cinder: 48 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 hooded diggers: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Brother Cinder: 41 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 hooded diggers: 20 hit points, armour class 14, +5 to hit, 2d6 |
 ### F3. Old Slurp (only if the party chooses it)
 
 **Where and when:** A3, on Toad. Old Slurp sleeps in the deep water (Toad row 3), and the King's crown lies on the bottom under the plank. The fight starts only if a hero attacks him, dives for the crown without sneaking, or fails the sneak (see The crown, in A3). A party that crosses the plank and leaves the water alone never meets Old Slurp.
@@ -186,14 +186,14 @@ Use the row for the number of heroes and the column for your difficulty: that is
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Old Slurp: 44 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn | Old Slurp: 57 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn | Old Slurp: 67 hit points, armour class 13, +4 to hit, 2d6+2, two attacks a turn |
-| 4 | Old Slurp: 59 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn | Old Slurp: 70 hit points, armour class 13, +4 to hit, 2d6+3, two attacks a turn | Old Slurp: 90 hit points, armour class 13, +4 to hit, 1d6+9, two attacks a turn |
+| 4 | Old Slurp: 92 hit points, armour class 13, +4 to hit, 2d6+6, two attacks a turn | Old Slurp: 117 hit points, armour class 13, +4 to hit, 2d6+9, two attacks a turn | Old Slurp: 133 hit points, armour class 13, +4 to hit, 1d6+15, two attacks a turn |
 
 **Level 3**
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
 | 3 | Old Slurp: 56 hit points, armour class 14, +5 to hit, 2d4+1, two attacks a turn | Old Slurp: 73 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn | Old Slurp: 86 hit points, armour class 14, +5 to hit, 1d6+7, two attacks a turn |
-| 4 | Old Slurp: 71 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn | Old Slurp: 85 hit points, armour class 14, +5 to hit, 2d6+3, two attacks a turn | Old Slurp: 102 hit points, armour class 14, +5 to hit, 2d6+5, two attacks a turn |
+| 4 | Old Slurp: 118 hit points, armour class 14, +5 to hit, 2d6+7, two attacks a turn | Old Slurp: 143 hit points, armour class 14, +5 to hit, 2d6+10, two attacks a turn | Old Slurp: 158 hit points, armour class 14, +5 to hit, 1d6+15, two attacks a turn |
 ## Party rating (3 or 4 heroes)
 
 When the save has a **party rating** and there are 3 or 4 heroes, build the fights from the party rating instead of the Easy, Normal and Hard columns (DM file section 9c). The rating played is the party rating.
@@ -211,7 +211,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build the figh
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row.
 
-Example: 4 heroes at level 2, rating played 1080, F2. On the level 2, 4 heroes page, the row at or below 1080 is rated 1030: Brother Cinder: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 4 hooded diggers: 15 hit points, armour class 13, +4 to hit, 2d4+1. Extra hit points = (1080 - 1030) / 13.2 = 4, added to Brother Cinder.
+Example: 4 heroes at level 2, rating played 1080, F2. On the level 2, 4 heroes page, the row at or below 1080 is rated 1030: Brother Cinder: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 hooded diggers: 13 hit points, armour class 13, +4 to hit, 1d6+2. Extra hit points = (1080 - 1030) / 64.5 = 1, added to Brother Cinder.
 
 ## Clock
 
