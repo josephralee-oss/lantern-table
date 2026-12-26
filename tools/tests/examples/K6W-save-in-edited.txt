@@ -1,0 +1,107 @@
+LANTERN TABLE SAVE
+Kit: 10 | DM file: version 10.44
+Difficulty: Normal (Challenge mode)
+Group: Adults and older children
+Dice: players roll their heroes
+Next campaign step: 2.3 | Week: 7
+Missions played: 1.1 The Dragon's Tax Bill (maps/dragons-tax-bill.md) - win; 1.2 Goblin Market (maps/goblin-market.md) - win; 1.3 The Valley Road (maps/valley-road.md) - lose; 2.1 The Mole King's Mine (maps/mole-kings-mine.md) - lose; 2.1 The Hollow Moon Circus (no map file, built from the pool synopsis) - win; 2.2 The Talking Map Shop (maps/talking-map-shop.md) - win
+Shards home: 2 | Lantern held: no | Half clue: none
+Raids done: 0
+Kit finds: 1.1 studded leather (Tamsin), found, Spectacles of true accounts (map's own), found | 1.2 greataxe (Hilda), found, Cloak of Elvenkind (map's own, the queen's grey cloak), found | 1.3 breastplate (Pip), found, fine robes (Sereth), found | 2.1 (The Mole King's Mine) longbow (Hilda), found, masterwork weapon (anyone), missed | 2.1 (The Hollow Moon Circus) barbed arrows (Tamsin), found, spell scroll level 1, Burning Hands (Sereth), missed | 2.2 masterwork weapon (Hilda's warhammer), found, spell scroll level 2, Misty Step (Sereth), found, plus 1 shield (Hilda, Pip), missed
+Specials: 1.1 barbed arrows (Tamsin), blessed holy symbol (Pip) | 1.2 focusing wand (Sereth), Cloak of Elvenkind (anyone) | 1.3 Bag of Holding (anyone), Boots of striding (anyone) | 2.1 barbed arrows (Tamsin), blessed holy symbol (Pip) | 2.1 (second visit) focusing wand (Sereth), Boots of striding (anyone) | 2.2 visit - Ring of Protection (anyone), Wand of magic missiles (Sereth)
+Party rating: 790 | Starting rating: 1000
+Last map scores: The Talking Map Shop: strain 30 against 30 (downed 25, spells 80, hit points 30, supplies 10, Fate 0), kit +2; The Hollow Moon Circus: strain 43 against 30 (downed 40, spells 100, hit points 50, supplies 5, Fate 0), kit +1; The Mole King's Mine: strain 65 against 30 (downed 65, spells 90, hit points 100, supplies 45, Fate 0), kit +0.5, injuries -4, lost, capped at -20%
+Lantern Tavern introduced: yes
+Level-up still to apply: yes, to level 3
+
+HEROES
+
+Hilda Stonebrow (Dwarf Fighter; Hilda's card, token H) - level 2 (level 3 written, to apply) - Player 1
+  HP 2 / max 24 | AC 18 | Move 4 | Carry limit 14
+  Numbers: attack with strength +5, with dexterity +3; saves STR +5, DEX +1, CON +4, INT -1, WIS +1, CHA +0; skills Athletics +5, Intimidation +2
+  Gold 74 | Fate tokens: 3
+  Starting loadout: Hammer and shield
+  Picks: kit - card 14 Healing potion and 15 gold; Choice 2 - Tough; Choice 3 - Great weapon training; Level 2 - Battle cry
+  Traits: Dwarf - sees in the dark, shrugs off poison
+          Tough. Always on. Plus 3 max hit points, plus 1 each level.
+          Great weapon training. Always on. Reroll 1s and 2s on two-handed damage.
+  Abilities: Second Wind. Once a mission, bonus action: heal 1d10 plus your level. Say: Lantern, Second Wind.
+             Action Surge. Once a mission, on your turn. Say: Lantern, Action Surge.
+             Battle cry. Once a fight, bonus action. Say: Lantern, Battle cry.
+  Spell slots: none
+  Equipment: 6 Warhammer, written on it: plus 1 to hit. Value 24 (main hand); 7 Shield (off hand); 8 Chain mail (armour); 9 Handaxe x2 (carried); 24 Smoke pellet (carried); 30 Potion of fire breath (carried); 41 Caltrops (carried, blank); 49 Smoke pellet (carried, blank); 53 Smoke pellet (carried, blank); 54 Potion of climbing (carried, blank); 56 Flask of oil (carried, blank)
+  Blank cards: 41 Caltrops. As card 21. Value 1 | 49 Smoke pellet. As card 24. Value 2 | 53 Smoke pellet. As card 24. Value 2 | 54 Potion of climbing. As card 25. Value 3 | 56 Flask of oil. As card 22. Value 1
+  Spell cards: none
+  Story items: a black candle stub (from the burned grass on the far hill)
+  Lasting injuries and curses: Bruised shoulder. Minus 1 to strength checks and saves. | Twisted ankle. Move 1 less.
+
+Pip Willowmere (Halfling Cleric; Pip's card, token P) - level 2 (level 3 written, to apply) - Player 1
+  HP 12 / max 17 | AC 17 | Move 5 | Carry limit 12
+  Numbers: attack with strength +3, with dexterity +3; spell attack +5, difficulty 13; saves STR +1, DEX +1, CON +2, INT -1, WIS +5, CHA +2; skills Medicine +5, Insight +5
+  Gold 84 | Fate tokens: 3
+  Starting loadout: fixed (no choice)
+  Picks: kit - card 14 Healing potion and 15 gold; Choice 2 - Healer; Choice 3 - Heavy armour training; Level 2 - Prayer of mending
+  Traits: Halfling luck - roll a natural 1? Roll again.
+          Heavy armour training. Always on. You can wear heavy armour.
+  Abilities: Healer. Your action, with a healer's kit, once per friend per mission. Say: Lantern, Healer on, and the friend.
+             Channel Divinity. Once a mission, action. Say: Lantern, Turn Undead. Or: Lantern, Divine Spark on, and the target.
+             Prayer of mending. Once a mission, outside a fight. Say: Lantern, Prayer of mending.
+  Spell slots: level 1, 3 in all, 2 left
+  Equipment: 10 Mace (main hand); 7 Shield (off hand); 11 Scale mail (armour); 48 Cloak of Elvenkind (worn, blank); 12 Holy symbol (carried); 13 Healer's kit (carried); 14 Healing potion (carried); 28 Potion of water breathing (carried); 25 Potion of climbing (carried); 19 Alchemist's fire (carried); 43 Smoke pellet (carried, blank); 45 Greataxe (carried, blank); 50 Longbow (carried, blank)
+  Blank cards: 43 Smoke pellet. As card 24. Value 2 | 45 Greataxe. Two hands. 1d12 plus strength. Value 10 | 48 Cloak of Elvenkind. Worn, magic. Advantage on Stealth, and foes have disadvantage to spot you. Value 18 | 50 Longbow. Two hands. 1d8 plus dexterity. Range 30 squares. Value 10
+  Spell cards: S5 Sacred Flame, S6 Bless, S8 Cure Wounds, S9 Healing Word
+  Story items: none
+  Lasting injuries and curses: Cracked ribs. Minus 1 to attack rolls. | Sprained wrist. Minus 1 damage with weapons.
+
+Tamsin Greaves (Human Ranger; Tamsin's card, token T) - level 2 (level 3 written, to apply) - Player 2
+  HP 11 / max 18 | AC 15 | Move 6 | Carry limit 12
+  Numbers: attack with strength +3, with dexterity +5; spell attack +4, difficulty 12; saves STR +3, DEX +5, CON +2, INT +0, WIS +2, CHA -1; skills Survival +4, Perception +4, Stealth +5, Nature +2
+  Gold 107 | Fate tokens: 3
+  Starting loadout: Bow
+  Picks: kit - card 14 Healing potion and 15 gold; Choice 2 - Alert; Choice 3 - Swimmer and climber; Level 2 - Trap setter
+  Traits: Natural explorer (never lost outdoors, can always find and follow a trail).
+          Alert. Always on. Plus 2 to initiative.
+          Swimmer and climber. Always on. Swim and climb at full speed.
+          Archer's eye. Always on. Plus 2 to hit with bows and crossbows.
+  Abilities: Favoured enemy. Twice a mission, Hunter's Mark with no slot. Say: Lantern, Hunter's Mark on, and the foe.
+             Trap setter. Outside a fight, ten minutes. Say: Lantern, set a snare on, and the square.
+  Spell slots: level 1, 2 in all, 0 left
+  Equipment: 32 Longbow (both hands); 40 Studded leather (armour, blank); 42 Spectacles of true accounts (worn, blank); 1 Shortsword x2 (carried); 26 Potion of resistance x2 (carried); 27 Potion of heroism (carried); 21 Caltrops (carried); 22 Flask of oil (carried); 20 Holy water (carried); 18 Antitoxin (carried); 51 Flask of oil (carried, blank); 52 Breastplate (carried, blank); 55 Caltrops (carried, blank)
+  Blank cards: 40 Studded leather. Armour. Armour class 12 plus dexterity. Value 13 | 42 Spectacles of true accounts. Worn, magic. Once a mission, an action: look at a room, a chest, a pile or a person, and learn how much coin is there and where the most valuable thing in sight is hidden. Value 18 | 51 Flask of oil. As card 22. Value 1 | 52 Breastplate. Armour. Armour class 14 plus dexterity, max 2. No Stealth penalty. Value 20 | 55 Caltrops. As card 21. Value 1
+  Upgrades written on cards: 32 Longbow - Barbed arrows. Plus 1 damage (kit find, Velvet Vance's quiver), value 25
+  Spell cards: S18 Hunter's Mark, S46 Ensnaring Strike, S47 Goodberry
+  Story items: none
+  Lasting injuries and curses: Black eye. Minus 1 to Perception and to ranged attacks. | Deep cut. 2 fewer max hit points.
+
+Sereth Vael (Elf Wizard; Sereth's card, token S) - level 2 (level 3 written, to apply) - Player 2
+  HP 12 / max 16 | AC 13 | Move 6 | Carry limit 10
+  Numbers: attack with strength +1, with dexterity +4; spell attack +5, difficulty 13; saves STR -1, DEX +2, CON +1, INT +5, WIS +3, CHA +0; skills Arcana +7, History +5
+  Gold 94 | Fate tokens: 3
+  Starting loadout: fixed (no choice)
+  Picks: kit - card 14 Healing potion and 15 gold; Choice 2 - Tough; Choice 3 - Light armour training; Level 2 - Empowered fire
+  Traits: Elf (sees in the dark).
+          Tough. Always on. Plus 3 max hit points, plus 1 each level.
+          Light armour training. Always on. You can wear light armour.
+          Scholar. Always on. Arcana plus 7.
+          Empowered fire. Always on. Fire Bolt plus 2 damage.
+  Abilities: none
+  Spell slots: level 1, 3 in all, 0 left
+  Equipment: 15 Wand (main hand); 2 Dagger (off hand); 16 Robes (worn; written on it: Plus 1 armour; value 20); 29 Oil of slipperiness (carried); 23 Flash powder (carried); 31 Scroll: Invisibility (carried); 44 Flask of oil (carried, blank); 46 Caltrops (carried, blank); 47 Potion of climbing (carried, blank); 57 Potion of water breathing (carried, blank); 58 Spell scroll, level 2: Misty Step (carried, blank)
+  Blank cards: 44 Flask of oil. As card 22. Value 1 | 46 Caltrops. As card 21. Value 1 | 47 Potion of climbing. As card 25. Value 3 | 57 Potion of water breathing. As card 28. Value 3 | 58 Spell scroll, level 2: Misty Step. Cast it once, or copy it into the spellbook. Value 10
+  Upgrades written on cards: 16 Robes - Plus 1 armour (fine robes from Mossback's stash), value 20
+  Spell cards: S1 Fire Bolt, S11 Magic Missile, S13 Sleep, S12 Shield, S10 Mage Armor
+  Story items: the hooded one's letter from Gleam's wagon ("Midnight. The jetty below the mill. Bring the light, and you will be paid in full. Fail us, and every lamp you own goes out. C.")
+  Lasting injuries and curses: Concussion. Minus 1 to intelligence and wisdom checks and saves. | Shaken nerves. Minus 1 to wisdom saves and initiative.
+
+Party story items: none
+Retired heroes: none
+Lost cards: 3 Leather armour, 10 gold to buy back, Tamsin's, left in the wagon yard of the Hollow Moon Circus
+Companions and friends: Scorchmaw the dragon (Ember Peak, owes the party a favour); Pim Snitterby (junior clerk, now treasurer at the Counting House); Farmer Pennick and his dog Biter; the cake-stall goblin at the Goblin Market (thinks Tamsin is lovely); Wenna the goose-girl and the baker of Brackwater; Mossback the troll of the Weir Bridge (friend for life, the party lit his lamp); Tallow the lamplighter; Mrs Bramble of the Lantern Tavern; Nell the mole (lookout at the Mole King's Mine); Digby the miner; King Grubb the Ninth, the Mole King (grateful: the party brought back his crown and won his blessing); the toad at the mine mouth; Lunette the acrobat (freed from the Hollow Moon Circus, came home with the party to the Lantern Tavern); Pegg the ticket-seller and the stilt-walker of the Hollow Moon Circus
+Opponents met: Master Corvin Snitterby (beaten and arrested); the big thug and Corvin's hired thugs (beaten); Grumblegut the cave lizard (lured away, not fought); Queen Nettlequick and her courtiers (beaten and tied up); Grabbit and the snatch gang (beaten and tied up); Old Gobblechops the pit toad (fed, not fought); the grey-cloaked hunter (met, slipped away, buying for an unnamed master); Old Dusk and the dusk moths (beaten at Brackwater); the grey pilgrim (fooled with the "glowing cheese", sent off); the hound-keeper and her shadow hounds (beat the party in Lamp Lane, then fled when the street lamps lit); Old Clatter and the rock beetles (beaten in the digging chamber); Old Slurp the water worm (slept through it, not fought); Brother Cinder and his hooded diggers (beat the party in the Mole King's hall and took the second shard down their tunnel); Velvet Vance and five roustabouts (beaten in the wagon yard); Ringmaster Mortimer Gleam, Coco the clown and Bruno the strongman (beaten in the big top); Big Ted the strongman (talked out of the fight, went home)
+Acolyte sightings: the grey pilgrim at the first camp (black candle, frightened of the shard's glow); a tall hooded figure with a black lantern, watching from the hills on the second night and in Lamp Lane; the hound-keeper in Lamp Lane ("A light that should have stayed in the dark"); Brother Cinder in the Mole King's hall, with a black iron lantern that dimmed the glow-worms ("You can't keep the light. Not for ever."); a black-cord tripwire across the hall doorway; a gentleman in a long grey hood asking Pegg when the circus's last show ended; a black lantern waiting on the jetty below the mill at midnight, for a handover that never came
+Darkness clues: Scorchmaw's fire burns cooler every winter, and the nights on Ember Peak are longer than he remembers; at the Goblin Market a grey-cloaked woman pays in bottled daylight and buys happy memories for a master who wants warmth and light; on the valley road dusk came earlier every day, the moths came for any light, campfire shadows leaned towards the shard, and the pilgrim and the tall figure carried black candles and a black lantern that give no light; in the Mole King's Mine the deep seam has gone cold, the glow-worms dim earlier every evening, and the King says it's darker than it used to be; Brother Cinder's black lantern dimmed the glow-worms, and the shard's light went out in his black cloth; at the Hollow Moon Circus every lamp burned low and blue, pressed small by the dark, and burned brighter near the shard; the hooded ones' letter, signed C, paid the Ringmaster to hand the shard over so it could be put out
+Blank card numbers used: 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58 (58 was first used for the barbed arrows and wiped when they were written on card 32; it now holds the Misty Step scroll)
+Retired tips: 1 Move first; 2 Ask anything; 3 Repeat; 4 Roll for me; 5 Fate tokens; 6 Status; 7 All choices; 8 Abilities; 9 Spells; 10 Items; 11 Help; 12 Inventory; 13 Where is everyone; 14 Corrections
+Adventures offered: The Dragon's Tax Bill; Goblin Market; The Wake at Crowfoot Inn; Ashes at Thornwick Mill; The Ridge; The Valley Road; The Glass Maze; The Frozen Windmill; The Sunken Chapel; The Mole King's Mine; The Bell Beneath the Lake; The Hollow Moon Circus; The Hooded Hall; The Talking Map Shop; The Library of Lost Things; Night Train to Vellmoor; Millbrook
+Next adventures: The Library of Lost Things; Night Train to Vellmoor; Millbrook
+Game: Campaign test weak table

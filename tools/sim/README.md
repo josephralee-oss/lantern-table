@@ -27,3 +27,15 @@ Result after the fixes: single fights 0.88 drops in the simulator against 0.91 r
 Switches tested and left off: `rescue` (Tamsin raising downed friends), `greedy` and `lock` (foe movement), `pipthird`, `notank` and `straight` (Hilda's first move).
 
 Re-size (4 heroes only, `NOWARM3=1 DSCALE=1 F1X=F2X=1`): main fights at the plain target; optional fights sized on their own, on top of the mission: 2.5 drops at rating 1000 Normal when they guard a reward (`F3X=5`), 1 drop when not (`F3X=2`, the Duck Pond's Mangle).
+
+## 26 December 2026: hero level 4, expected kit, and the mirror fixes
+
+The step-by-step guide to all of this is `tools/GUIDE.md`.
+
+- **Mirror fixes:** potions, the one-letter turn order, and the chain letter. A record's chain picks the printed page it is checked against, so set `MI.PLAYED[letter]` to the commit the test read (the K6 check uses `Z` = `0305a8d`, in `k6mirror.py`).
+- **New switches, left off:** `save` and `hwlate` (Pip's healing timing), `incapsafe` (foes ignore a downed hero), plus Pip's counters.
+- **Hero level 4 party** in `mapsim.LV[4]`: hero level 3 plus `rules/level-up.md`, the same kit, hero level 4 picks not modelled.
+- **Hero level 4 calibration** (`fastsize.py`, warm-started from `@3`): Pantry, Map Shop, Library and Mine. Plain check at 600, 1000 and 1450 within about a tenth of 0.5, 1.5 and 3.
+- **Expected kit:** `kitpages.py MOD HEROLEVEL KIT` builds the pages for the step's expected kit (the one kit figure, GUIDE section 5). Inside, it tops the simulator's party up as rating (43 for each 75 gold, from `kitstudy.py`). `off=N` rebuilds the 26 December pages exactly (Pantry L3 262, hero level 4 415 and 485).
+- **The L1 Mine fight test** (`l1sim.py`, `l1k.py`): the simulator reaches all three real outcomes; Sereth's Sleep concentration breaks in round 1 in 79% of simulated runs. No map bug.
+- `plainmap.py` rewrites `sys.argv` when it builds a fight, so scripts that import it must read their arguments first (as `kitpages.py` does).

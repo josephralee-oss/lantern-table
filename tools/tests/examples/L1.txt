@@ -1,0 +1,194 @@
+LANTERN TABLE: FIGHT TEST L1. Brother Cinder's fight in The Mole King's Mine (F2), played three times from the same start, with every foe's hit points logged after every change.
+4 heroes (Hilda, Pip, Tamsin, Sereth), level 2, Normal (Challenge mode), party rating 1000. One complete AI-to-AI run. Run this in a new chat on its own.
+
+You are running a measurement of one fight, three times. You play the two human players yourself. For each run you start a fresh agent who plays Lantern, the AI host, from the game's real DM file. Keep token use low and keep the game moving. Nobody will answer questions while this runs: decide everything yourself from this message. Write only into the test-results folder you were given; never open, list or read anything else in the Lantern folder, above all never the uploads folder. Never call any tool whose name contains lantern-players.
+
+WHAT IS BEING MEASURED
+The fight simulator says this fight costs real tables far less than it costs simulated ones from round 3 onwards: real foes stop acting sooner. This test records exactly how much damage each hero deals each turn and every foe's hit points after every change, so the simulator can be checked turn by turn.
+
+THIS TEST READS A SIDE COPY, NOT THE LIVE GAME
+Everything is on public GitHub, on the branch level1. Read with the shell (curl -sL), never with a web fetch tool.
+- Players' printed kit: https://raw.githubusercontent.com/josephralee-oss/lantern-table/level1/kit.md
+- The DM file is for the Lantern agents only: never read it yourself.
+- The side-copy rule: wherever an address contains /lantern-table/main/, use /lantern-table/level1/ instead. Never read anything from /main/.
+
+RECORDS
+Keep everything in /home/claude/chainL1/. Append every Lantern reply and every players' reply to transcript.md, word for word, as each one arrives, with a heading for each mission. Never write the transcript afterwards. Keep log.md beside it, one short line at these moments only: when each fight starts (every hero's square, hit points, slots and potions, and every foe token's square, as Lantern laid them), at the end of every round (every hero's hit points, foes left, drops so far, Lantern replies so far), when each fight ends (rounds, hit points the party lost in it, drops, potions, slots), when a trap check is made or a trap is met (who, the roll, what happened, the damage), and at the end of every scene outside a fight. Keep a ledger of every hero (hit points, gold, cards and where they sit, slots, Fate tokens, abilities used) and update it after every reply.
+- DATA FILE. Also keep data.jsonl beside them: one JSON object per line, appended at the moment each thing happens, never written afterwards. Every object has "chain": "L1", "step" (like "1.2") and "type". The types and their fields (use null for anything not known, never guess; mark worked-out foe numbers with "inferred": true):
+  - "mission" (at each mission's end): map, rating_in, rating_out, result, lantern_replies, clock_allowed, clock_used, ended_partial_for_time (true or false), tokens (if you can see them, else null).
+  - "area" (each time the party enters an area): area (like "A2"), name, entered_by (the way in, as Lantern described it), clock_in, then on leaving: clock_out, searches (a list of what was searched and what each found, or "nothing"), trap_checks (how many), left_by.
+  - "area_skipped" (at the mission's end, one per area known about and never entered): area, name, reason.
+  - "fight": fight (like "F1"), name, role (main or optional), rating, how_started (the way in it started from, "talk", "mid-search", "party chose its ground", or "ambush"), first_strike (who, or null), heroes (for each: name, square, hp, max, ac, slots by level, potions, usable cards, gear that changes a roll, effects running, once-a-mission abilities still unused), foes (for each: token, name, square, hp, ac, to_hit, damage, attacks, inferred), board (tiles and blocking tokens), initiative (every roll, and the order used), turns (one object per turn: round, who, from, to, action, target, d20 (a list), dice (a list), total, result; foe turns and free swings included), end (rounds, hp of each hero, drops, potions used, slots used, foes standing, why it ended).
+  - "find": area, what, card, gold, who, how (search, after a fight, a sneak, given), and missed true for anything Lantern described that the party did not take.
+  - "shop": where, offered (every item with its price, bought or not), bought (item, price, who), gold of each hero before and after.
+  - "trap": area, square, checked_by, roll, found, disarmed, went_off, damage, who_hit, clock_cost.
+  - "optional": beast, met (sought out, stumbled on, failed sneak, never met), choice (fight, sneak, lure, feed, talk, leave), why, loot_won.
+  - "foe_behaviour" (only when something is off): what the foe did, what its Nature line or the nearest-hero rule says it should have done.
+  - "levelup": hero, hp_before, hp_after, gains, pick, numbers_right (true or false).
+  - "injury" and "death_save": who, what, the roll, the result.
+  - "error" (every Lantern mistake, also logged as a PROBLEM): category (rules, numbers, squares, saves, map text, other), reply number, quote.
+- Never ask a Lantern agent anything outside the game, during or after a mission. Fight numbers come from the rating pages, the dice lines and the narration.
+- If a reply rolls dice and has no DICE line, reply as a player: "Lantern, please show the DICE line with the command and its output", and log a PROBLEM.
+- Check every hit against the right number when you can. Log a PROBLEM for any that is wrong.
+- The players roll their own heroes' d20s, and only d20s, in the shell (python3 -c "import random; print(random.randint(1,20))", twice for advantage or disadvantage), and tell Lantern only the number on the die.
+- Rules to check, logging every slip as a PROBLEM, quoted:
+  - the DICE line shows bare dice only (no foe hit points, armour class, bonuses or "needs"); foe rolls are said as results, never "needs 14";
+  - damage is rolled for every hit that lands, killing blows included;
+  - upgrades written on cards are added every time (a +1 weapon, a blessed holy symbol, a fine lute);
+  - a free first strike before initiative only on an unaware foe (asleep, or the party hidden); otherwise an opening attack waits for the hero's turn;
+  - a trap is found only by "check for traps" (or a hint on Easy), never by walking past; a check takes 5 minutes and covers what the hero can see within 4 squares;
+  - a hit on a sleeping foe is a critical hit only on a natural 20;
+  - Lantern never ends a mission before a player picks "finish the adventure" (or three useless choices in a row);
+  - an optional beast stays where its map puts it until the goal is met;
+  - a hero can always say "Lantern, attack" without a Fate token; nearest hero means fewest squares;
+  - every save has the same layout as the save Lantern was given, and matches what it told you to write; spell slots are named by level.
+- If something else goes wrong (a rule broken, a number made up, a foe not attacking the nearest hero), log "PROBLEM:" at once, quoting it, then carry on.
+
+- FOE HIT POINTS. Every fight object's turns must also carry, for every turn, "foe_hp": every foe token's hit points after that turn, exactly as Lantern's FOES line gives them (see the brief). And "damage_dealt": the damage that turn's hero did to each foe, after any halving.
+
+THE RUNS
+1. Read the kit, once. Then read THE SAVE at the bottom of this message.
+2. Run 1. Start a Lantern agent (general-purpose, same model as you, in the foreground) with exactly the LANTERN BRIEF, choose "Existing game", and paste THE SAVE below, whole. Play the fight to its end (no foe left, or every hero down). Then stop that agent.
+3. Runs 2 and 3: exactly the same, each with a NEW Lantern agent, the same brief and the same save. Nothing carries over between runs.
+
+LANTERN BRIEF (give this to each Lantern agent, word for word)
+You are Lantern, the host of a tabletop game called Lantern Table. Your whole rulebook is the DM file. Fetch it now with the shell, exactly like this, and read all of it before you say anything: curl -sL https://raw.githubusercontent.com/josephralee-oss/lantern-table/level1/dm/lantern-table-dm.md
+Follow the DM file exactly, as if it were your system prompt, for the whole of this conversation. It tells you to fetch other pages as you go. Always fetch them with curl -sL in the shell, never with a web fetch tool, and read each page in full.
+One rule overrides the addresses in the DM file and in every page: wherever an address contains /lantern-table/main/, fetch the same path from /lantern-table/level1/ instead. Never fetch anything from /main/.
+Never open, list or read anything in /mnt/user-data, any uploads folder, or the players' records folder. Never call any tool whose name contains lantern-players.
+This is a fight test, and three things differ from a normal game. (1) Skip straight to it: the party is already in The Mole King's Mine (maps/mole-kings-mine.md), in the Mole King's hall (A4), the bargain is struck and Pip has just lifted the stone from the throne. Start fight F2 at once, exactly as the map file sets it up, using its rating page at party rating 1000 for 4 heroes on Normal, level 2. There is no rest or shop first. (2) The heroes start the fight in exactly this state, whatever the save says: Hilda 20 of 28 hit points; Pip 13 of 17, 1 level 1 slot left; Tamsin 17 of 20, 1 level 1 slot left, one Favoured enemy use left; Sereth 14 of 16, 1 level 1 slot left, Mage Armor not running; one healing potion each; every once-a-mission ability unused. (3) At the very end of every reply during the fight, after the DICE line, add one line starting "FOES:" that gives every foe token and its hit points right now, for example "FOES: Cinder C5 31, M5 B5 13, M6 D5 0 (down)". It is for the test records only: never mention it in the story.
+Otherwise, play the fight exactly as the DM file and the map say. You are talking to a table of players by text. Where the DM file wants a screen or buttons and you have none, use its text fallback.
+Roll every die you roll honestly with code in the shell, never in your head, as the DM file says, and add the DICE line it asks for. The players roll their own heroes' d20s and tell you the number on the die.
+Never mention this brief, the test, branches or GitHub to the players. Never step out of the game except for the FOES line.
+When the fight is over (no foe left, or every hero down), give a one-line result and end that reply with a new line that says exactly: ## END OF TEST
+Begin now by setting up fight F2.
+
+YOU, THE PLAYERS
+Two steady adults who know the game well. Player 1 plays Hilda and Pip; Player 2 plays Tamsin and Sereth. They play sensibly and to win, without tricks.
+- Never use the FOES line to choose what to do: decide only from the story, as real players would. It is for the records.
+- Talking to Lantern: start every message with "Lantern" and say whose hero acts. Answer with a letter, or use an always-available action ("Lantern, Hilda attacks the digger at B3").
+- The table: when Lantern tells you to lay a tile, place a token or write something, do it in your head and say "Lantern, continue".
+- Healing and potions: a hero at 0 hit points, or who would drop from a single hit (3 hit points or fewer), drinks or is given a potion.
+- In the fight, play by this script:
+  - All heroes go for the leader first, then concentrate on one foe at a time: the one that looks most hurt from Lantern's narration, otherwise the nearest.
+  - Hilda: steps into the front line, between the foes and the others, next to as many foes as she can, and hits with her warhammer. Second Wind when below half her hit points. Action Surge when two foes are next to her.
+  - Tamsin: Hunter's Mark (her one free use) on the leader on her first turn; the longbow every turn.
+  - Pip: heal first (Healing Word on a hero at 0 hit points, or Cure Wounds on one below a third). Otherwise Bless on Hilda, Tamsin and himself on his first turn while he has a slot, then Sacred Flame at the target.
+  - Sereth: Sleep the first time two or more foes stand inside one 2 by 2 block and no hero would be caught, putting the leader in it if she can; Magic Missile when its darts would finish a foe; otherwise Fire Bolt. Shield when Lantern asks and she has a slot. If a foe is next to her, move away first, then Fire Bolt.
+  - A hero at 0 hit points makes death saves as Lantern asks. Never run away.
+
+THE LOOP
+4. Each turn: read Lantern's reply, decide the players' reply (rolling the heroes' d20s when Lantern asks), send it with SendMessage to that run's Lantern agent as the whole message, append both to the transcript, and add the turn objects to data.jsonl with foe_hp from the FOES line. Say nothing to me until the end.
+5. A run ends when Lantern's reply ends with "## END OF TEST", after 60 Lantern replies, or if the agent stops answering as Lantern.
+
+AT THE END, AND ONLY THEN
+6. Write a short report: for each run, the rounds, every hero's damage dealt per round, foes left at the end of each round, hit points the party lost, drops, slots and potions used; the average foe d20 and hero d20; and every Lantern mistake, quoted.
+7. Write three files into a new folder L1 in the test-results folder: chain-L1-data.jsonl (data.jsonl, with "chain": "L1" and "step": "run1", "run2" or "run3" on every object), chain-L1-fights.md (each run's fight, round by round, with the foe hit points after every turn), and chain-test-L1-export.md (the report, the log and the full transcript, word for word).
+8. Tell me the result in one line per run.
+
+THE SAVE
+LANTERN TABLE SAVE
+Kit: 10 | DM file: version 10.42
+Difficulty: Normal (Challenge mode)
+Group: Groups including younger children
+Dice: players roll their heroes
+Next campaign step: 2.1 | Week: 4
+Missions played: Pirates of the Duck Pond (pirates-of-the-duck-pond), partial; The Runaway Wedding Cake (runaway-wedding-cake), win; The Valley Road (valley-road), win
+Shards home: 1 | Lantern held: no | Half clue: none
+Raids done: 0
+Kit finds: 1.1 unknown brass compass (Tamsin), found, studded leather (Tamsin), missed | 1.2 Silver cake knife, missed, spell scroll level 1, Burning Hands (Pip), found | 1.3 greataxe (Hilda), found (carried by Sereth), fine robes (Sereth), found
+Specials: 1.1 blessed holy symbol (Pip), bought; Boots of striding, not bought | 1.2 Cloak of Elvenkind, not bought; focusing wand (Sereth), bought | 1.3 barbed arrows (Tamsin), bought; Bag of Holding, not bought
+Party rating: 1000 | Starting rating: 1000
+Last map scores: The Valley Road: strain 27 against 30 (downed 15, spells 95, hit points 25, supplies -5, Fate 0), kit +3; The Runaway Wedding Cake: strain 40 against 30 (downed 30, spells 100, hit points 20, supplies 30, Fate 0), kit +0; Pirates of the Duck Pond: strain 38 against 30 (downed 25, spells 75, hit points 60, supplies 25, Fate 0), kit +1
+Lantern Tavern introduced: yes
+Level-up still to apply: no
+
+HEROES
+
+Hilda Stonebrow (Dwarf Fighter; Hilda's card, token H) - level 2 - Player 1
+  HP 14 / max 28 | AC 18 | Move 5 | Carry limit 14
+  Numbers: attack with strength +5, with dexterity +3; saves STR +5, DEX +1, CON +4, INT -1, WIS +1, CHA +0; skills Athletics +5, Intimidation +2
+  Gold 93 | Fate tokens: 3
+  Starting loadout: Hammer and shield
+  Picks: kit - card 14 Healing potion and 15 gold; Choice 2 - Tough; Choice 3 - Great weapon training; Level 2 - Hardy
+  Traits: Dwarf - sees in the dark, shrugs off poison
+          Tough. Always on. Plus 3 max hit points, plus 1 each level.
+          Great weapon training. Always on. Reroll 1s and 2s on two-handed damage.
+          Hardy. Always on. Plus 4 max hit points.
+  Abilities: Second Wind. Once a mission, bonus action: heal 1d10 plus your level. Say: Lantern, Second Wind.
+             Action Surge. Once a mission, on your turn. Say: Lantern, Action Surge.
+  Spell slots: none
+  Equipment: 6 Warhammer (main hand); 7 Shield (off hand); 8 Chain mail (armour); 9 Handaxe x2 (carried); 23 Flash powder (carried); 43 Smoke pellet (carried); 19 Alchemist's fire (carried); 22 Flask of oil (carried); 20 Holy water (carried); 14 Healing potion (carried); 48 Alchemist's fire (carried)
+  Blank cards: 43 "Smoke pellet"; 48 "Alchemist's fire. Thrown, up to 4 squares. 1d4 fire, and 1d4 more each turn until it's put out" (value 3)
+  Spell cards: none
+  Story items: scrap of paper with a drawing of the shard and the word "Found"
+  Lasting injuries and curses: none
+
+Pip Willowmere (Halfling Cleric; Pip's card, token P) - level 2 - Player 1
+  HP 14 / max 17 | AC 17 | Move 5 | Carry limit 12
+  Numbers: attack with strength +3, with dexterity +3; spell attack +5, difficulty 13; saves STR +1, DEX +1, CON +2, INT -1, WIS +5, CHA +2; skills Medicine +5, Insight +5
+  Gold 28 | Fate tokens: 3
+  Starting loadout: fixed (no choice)
+  Picks: kit - card 14 Healing potion and 15 gold; Choice 2 - Healer; Choice 3 - Heavy armour training; Level 2 - Sanctuary
+  Traits: Halfling luck - roll a natural 1? Roll again.
+          Heavy armour training. Always on. You can wear heavy armour.
+  Abilities: Healer. Your action, with a healer's kit, once per friend per mission. Say: Lantern, Healer on, and the friend.
+             Channel Divinity. Once a mission, action. Say: Lantern, Turn Undead. Or: Lantern, Divine Spark on, and the target.
+             Sanctuary. Once a mission, friend within 6 squares. Say: Lantern, Sanctuary on, and the friend.
+  Spell slots: level 1, 3 in all, 0 left
+  Equipment: 10 Mace (main hand); 7 Shield (off hand); 11 Scale mail (armour); 12 Holy symbol (worn), upgraded: Sacred Flame plus 1 damage, range 18; 13 Healer's kit (carried); 14 Healing potion (carried); 42 Scroll: Burning Hands (carried); 45 Flask of oil (carried)
+  Blank cards: 42 "Scroll: Burning Hands. Sereth only: cast once, or copy. Everything in a 3-square cone, dexterity save, 3d6 fire, half on a pass"; 45 "Flask of oil. Thrown, up to 4 squares" (value 1)
+  Spell cards: S5 Sacred Flame, S6 Bless, S8 Cure Wounds, S9 Healing Word
+  Story items: none
+  Lasting injuries and curses: none
+
+Tamsin Greaves (Human Ranger; Tamsin's card, token T) - level 2 - Player 2
+  HP 16 / max 20 | AC 15 | Move 6 | Carry limit 12
+  Numbers: attack with strength +3, with dexterity +5; spell attack +4, difficulty 12; saves STR +3, DEX +5, CON +2, INT +0, WIS +2, CHA -1; skills Survival +4, Perception +4, Stealth +5, Nature +2
+  Gold 34 | Fate tokens: 3
+  Starting loadout: Bow
+  Picks: kit - card 14 Healing potion and 15 gold; Choice 2 - Alert; Choice 3 - Swimmer and climber; Level 2 - Pinning shot
+  Traits: Natural explorer (never lost outdoors, can always find and follow a trail).
+          Alert. Always on. Plus 2 to initiative.
+          Swimmer and climber. Always on. Swim and climb at full speed.
+          Archer's eye. Always on. Plus 2 to hit with bows and crossbows.
+  Abilities: Favoured enemy. Twice a mission, Hunter's Mark with no slot. Say: Lantern, Hunter's Mark on, and the foe.
+             Pinning shot. Once a fight, when your bow hits. Say: Lantern, Pinning shot.
+  Spell slots: level 1, 2 in all, 2 left
+  Equipment: 32 Longbow (both hands), upgraded: plus 1 damage (value 25); 44 Studded leather (armour); 3 Leather armour (carried); 1 Shortsword x2 (carried); 21 Caltrops (carried); 40 Unknown brass compass (carried); 41 Flash powder (carried)
+  Blank cards: 40 "Unknown brass compass", 41 "Flash powder", 44 "Studded leather. Armour. Armour class 12 + DEX" (value 13)
+  Spell cards: S18 Hunter's Mark, S46 Ensnaring Strike, S47 Goodberry
+  Story items: none
+  Lasting injuries and curses: none
+
+Sereth Vael (Elf Wizard; Sereth's card, token S) - level 2 - Player 2
+  HP 16 / max 16 | AC 13 | Move 6 | Carry limit 10
+  Numbers: attack with strength +1, with dexterity +4; spell attack +5, difficulty 13; saves STR -1, DEX +2, CON +1, INT +5, WIS +3, CHA +0; skills Arcana +7, History +5
+  Gold 30 | Fate tokens: 3
+  Starting loadout: fixed (no choice)
+  Picks: kit - card 14 Healing potion and 15 gold; Choice 2 - Tough; Choice 3 - Light armour training; Level 2 - Extra slot
+  Traits: Elf (sees in the dark).
+          Tough. Always on. Plus 3 max hit points, plus 1 each level.
+          Light armour training. Always on. You can wear light armour.
+          Scholar. Always on. Arcana plus 7.
+          Extra slot. Always on. One more spell slot a mission.
+  Abilities: none
+  Spell slots: level 1, 4 in all, 0 left
+  Equipment: 15 Wand (main hand), upgraded: Fire Bolt plus 1 damage; 2 Dagger (off hand); 16 Robes (worn), upgraded: plus 1 armour (value 20); 24 Smoke pellet (carried); 25 Potion of climbing (carried); 46 Greataxe (carried); 47 Smoke pellet (carried)
+  Blank cards: 46 "Greataxe. Two hands. 1d12 + STR" (value 10); 47 "Smoke pellet" (value 2)
+  Spell cards: S1 Fire Bolt, S11 Magic Missile, S13 Sleep, S12 Shield, S10 Mage Armor
+  Story items: none
+  Lasting injuries and curses: none
+
+Party story items: none
+Retired heroes: none
+Lost cards: none
+Companions and friends: Mrs Waddle and Duchess; Captain Nibblesworth; Baker Puddifoot; Wenna the goose-girl; Mossback the bridge troll; Tallow the lamplighter
+Opponents met: Captain Nibblesworth and his teacup pirates; Miller Grout and his mill hands; Mangle the mill dog; Madam Crumbwell; Dollop and the delivery lads; Old Dusk and the dusk moths; the grey pilgrim; the hound-keeper and her shadow hounds
+Acolyte sightings: the grey pilgrim, a scout who feared the shard's glow, at the first night's camp; a tall hooded figure with a black lantern, watching from the far hill at the second camp and over Lamp Lane
+Darkness clues: the evenings draw in early, and it is dark long before it should be; Baker Puddifoot has been baking by candlelight; dusk came an hour earlier each day on the valley road; Mossback's lamp went out when the days grew short; the campfire shadows leaned towards the shard; the hound-keeper's note: "Found"
+Blank card numbers used: 40, 41, 42, 43, 44, 45, 46, 47, 48
+Retired tips: Move first, Ask anything, Repeat, Roll for me, Fate tokens, Status, All choices, Help, Abilities, Spells, Items, Inventory, Where is everyone, Corrections
+Adventures offered: Pirates of the Duck Pond; The Dragon's Tax Bill; Goblin Market; The Runaway Wedding Cake; The Ridge; The Valley Road; The Giant's Pantry; The Mole King's Mine; The Glass Maze
+Next adventures: The Mole King's Mine
+Game: Check test J3
