@@ -14,7 +14,7 @@ The shards in the Tavern's lantern have been calling out ever since shard 3 was 
 
 The hooded ones, in force: Ash-Captain Varn and her acolytes, Brother Wick and his smoke-wolves, and their shard-hounds, which can smell a shard from three valleys off. Behind them all comes the Smother, a huge, slow shape made of lamp-smoke that puts out every light it passes.
 
-**Tone.** This is an All ages map: a siege, with the whole town helping out. Nobody dies on this map. A beaten acolyte or smoke-wolf crumbles into grey ash and blows away. A beaten shard-hound falls senseless, and its ash collar starts to smoke (see The shard-hounds). The Smother, beaten, blows apart into wisps, and every lamp in the Tavern lights again by itself. A defender who drops to 0 hit points is knocked out, not killed, and is back on their feet once the wave is over.
+**Tone.** This is an All ages map: a siege, with the whole town helping out. Nobody dies on this map. A beaten acolyte or smoke-wolf crumbles into grey ash and blows away. A beaten shard-hound falls senseless, and its ash collar starts to smoke (see The shard-hounds). The Smother, beaten, blows apart into wisps, and every lamp in the Tavern lights again by itself. A defender who is beaten back is never killed: they retreat to the taproom to rest, and fight again once someone patches them up.
 
 **This map is played at level 4.** The heroes should feel strong here: lots of ordinary foes to cut through in the first two waves, a town at their backs, and one terrible enemy to beat at the end.
 
