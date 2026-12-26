@@ -50,7 +50,7 @@ for (c, st), fs in G.items():
             m.patch_up()
             share = sum(h.hp for h in m.H.values()) / sum(h.max for h in m.H.values())
             (php2 if f['fid'] == 'F2' else php1 if f['fid'] == 'F1' else []).append(share)
-            m.prestrike = False
+            m.prestrike = False; m.climax = (f['fid'] == 'F2')
             if os.environ.get('OLDX'): m.fight(S['b'], S['H'], S['fs'])
             else: m.force_order = MI.real_order(f, S); m.fight(S['b'], MI.hero_squares(f, S), S['fs'])
         tot += sum(min(2, v) for v in m.dropcount.values()) if os.environ.get('CAP') else sum(m.dropcount.values())

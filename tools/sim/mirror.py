@@ -13,9 +13,18 @@ def real_order(f, S):
         if str(t.get('round')) not in ('1', '1.0'): continue
         w = str(t.get('who', ''))
         k = next((h for h in HE if w.startswith(h)), None)
+        if k is None and w.strip(' ,') in ('H','P','T','S'): k = {'H':'Hilda','P':'Pip','T':'Tamsin','S':'Sereth'}[w.strip(' ,')]
         if k is None:
             k = 'leader' if lead and (lead.split()[-1] in w.lower() or (ltok and re.search(r'\b%s\b' % ltok, w))) else 'followers'
         if k not in out: out.append(k)
+    io = (f['r'].get('initiative') or {}).get('order') if isinstance(f['r'].get('initiative'), dict) else None
+    if (len([k for k in out if k in HE]) < 4) and io:
+        o2 = []
+        for w in io:
+            w = str(w); k = next((h for h in HE if w.startswith(h)), None)
+            if k is None: k = 'leader' if lead and lead.split()[-1] in w.lower() else 'followers'
+            if k not in o2: o2.append(k)
+        if len([k for k in o2 if k in HE]) == 4: out = o2
     return out
 def gear_of(f, nm):
     return ' '.join(json.dumps(h) for h in f['r']['heroes'] if isinstance(h, dict) and h.get('name') == nm).lower() + ' ' + (f['bought'] if nm == 'any' else '')
@@ -40,7 +49,9 @@ def start(f, S, m):
         u = m.H[h['name']]; u.max = R.num(h.get('max'), u.max); u.hp = max(1, R.num(h.get('hp'), u.max)); u.ac = R.num(h.get('ac'), u.ac)
         for a in ('succ', 'fail'): setattr(u, a, 0)
         sl = h.get('slots') or {}; m.slots[h['name']] = sum(R.num(v) for v in sl.values()) if isinstance(sl, dict) else R.num(sl)
-        m.pots[h['name']] = R.num(h.get('potions'), 0)
+        pv = h.get('potions')
+        if isinstance(pv, list): m.pots[h['name']] = sum((int(re.search(r'x\s*(\d+)', str(x)).group(1)) if re.search(r'x\s*(\d+)', str(x)) else 1) for x in pv if re.search(r'(?i)heal|^\s*14\b', str(x)))
+        else: m.pots[h['name']] = R.num(pv, 0)
     unl = ' '.join(json.dumps(h.get('abilities_unused') or h.get('unused') or h.get('unused_abilities') or '') for h in r['heroes'] if isinstance(h, dict)).lower()
     if len(unl.replace('"', '').strip()) > 4:
         if 'channel' not in unl and 'spark' not in unl: m.used.add('spark')
@@ -86,7 +97,7 @@ if __name__ == '__main__':
 
 # 25 Dec: the C and D batches played the tables of commit c1d2004 (scored against what the records say); replay those, not the E tables.
 import oldtab as _O, importlib as _il
-PLAYED = {'C': 'c1d2004', 'D': 'c1d2004', 'H': 'e3df8ae'}
+PLAYED = {'C': 'c1d2004', 'D': 'c1d2004', 'H': 'e3df8ae', 'J': '66546cc', 'K': 'd4ffd90'}
 def fix_foes(f, S):
     if S is None or f['c'][0] not in PLAYED or f['mod'] not in _O.SLUG: return S
     lv = 1 if f['step'] in ('1.1', '1.2') else (3 if f['step'] in ('2.2', '2.3') else 2)
