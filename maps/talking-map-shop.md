@@ -176,6 +176,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build the figh
 
    - Level 3, 3 heroes: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/talking-map-shop-rating-3-3.md>
    - Level 3, 4 heroes: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/talking-map-shop-rating-3-4.md>
+   - Level 4, 4 heroes: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/talking-map-shop-rating-4-4.md>
 
 2. In the fight's table, take the row with the **highest rating at or below the rating played**. If the rating played is below the first row, use the first row as it is.
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
