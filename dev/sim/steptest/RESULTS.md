@@ -71,6 +71,6 @@ With the step table these become plain pages again (rebuilt with no shift), and 
 | DM file section 9c | Take the kit and injury lines out of the scorecard; read every fight and trap at party rating + the step table |
 | Step table | The table above, in the DM file (or the campaign page) |
 | The five shifted pages from 26 December | Rebuilt plain |
-| Simulator | `loadout.py` (the expected party by step) and the raise measurement, kept in tools/sim |
+| Simulator | `loadout.py` (the expected party by step) and the raise measurement, kept in dev/sim |
 | GUIDE.md and ON-THE-FLY.md | Describe the step table; remove the kit formula and offsets |
 | Easy | Separate decision: whether to fix the Easy pages being a little too hard |
