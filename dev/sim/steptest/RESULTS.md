@@ -74,3 +74,22 @@ With the step table these become plain pages again (rebuilt with no shift), and 
 | Simulator | `loadout.py` (the expected party by step) and the raise measurement, kept in dev/sim |
 | GUIDE.md and ON-THE-FLY.md | Describe the step table; remove the kit formula and offsets |
 | Easy | Separate decision: whether to fix the Easy pages being a little too hard |
+
+## 27 December, night: re-measured with the save's party
+
+The simulator now plays the save's party at hero levels 2 to 4, `loadout.py` has one worn card each, and the 13 hero level 2 to 4 maps were re-sized (CHANGELOG). Hero level 1 (1.1, 1.2) is unchanged. The old measurements are in `before_saveparty/`.
+
+| Step | Hero level | Raise per map (Normal) | Step raise (Normal) | Was |
+|---|---|---|---|---|
+| 1.3 | 2 | Ridge +8, Valley +9 | +10 | +40 |
+| 2.1 | 2 | Mine +59, Pantry +79 | +70 | +80 |
+| 2.2 | 3 | Library +88, Map Shop +88 | +90 | +90 |
+| 2.3 | 3 | Mine +252, Pantry +220 | +240 | +240 |
+| 2.4b | 4 | Mine +306, Pantry +311 | +310 | +390 |
+| 2.5 | 4 | Clockwork +426, Library +260, Map Shop +391 | +360 | +400 |
+| 2.6 | 4 | Mine +306, Pantry +311 | +310 | +410 |
+
+2.4b and 2.6 are the same party now: the Spell focus is on Tamsin, and the simulator plays none of her spells.
+
+**Check, one raise per step at 1000 Normal (target 1.50, 2,000 missions):** 1.3 Valley 1.53, Ridge 1.40; 2.1 Mine 1.53, Pantry 1.66; 2.2 Library 1.34, Map Shop 1.67; 2.3 Pantry 1.50, Mine 1.62; 2.4b and 2.6 Pantry 1.48, Mine 1.62; 2.5 Library 1.95, Map Shop 1.82, Clockwork 1.54. Within about 0.17 everywhere but 2.5, where Library and Map Shop miss by 0.45 and 0.32. The raise at 2.5 spreads widely between maps, and the hero level 4 pages jump between neighbouring rows (follower and damage-die switches: JoeMasterOverview, smooth the follower switches), so a single number can't land on every map there.
+
