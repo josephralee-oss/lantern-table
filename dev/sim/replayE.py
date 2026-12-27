@@ -64,7 +64,7 @@ def num(x, d=0):
     try: return int(re.findall(r'\d+', str(x))[0])
     except Exception: return d
 def setup(f):
-    r = f['r']; lvl = 1 if f['step'] in ('1.1','1.2') else (3 if f['step'] in ('2.2','2.3') else 2)
+    r = f['r']; lvl = 1 if f['step'] in ('1.1','1.2') else 3 if f['step'] in ('2.2','2.3') else 4 if f['step'] in ('2.4','2.4b','2.5','2.6') else 2   # hero level by campaign step (campaign-normal.md)
     MAP = importlib.import_module(f['mod']).MAP
     if f['fid'] not in MAP or 'board' not in MAP[f['fid']]: return None, 'no such fight in sim'
     key = f"{f['mod']}@{lvl}"; c = [x if x is not None else 1 for x in cal[key]['4']]

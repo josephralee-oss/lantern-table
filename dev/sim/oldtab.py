@@ -1,7 +1,7 @@
 # Foes as the C and D tests really played them: the rating page row at the rating played, from the commit then in force.
 import re, subprocess, json, functools, collections
 REPO = __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', '..')
-SLUG = dict(mine='mole-kings-mine', valley='valley-road', library='library-lost-things', mapshop='talking-map-shop', pantrymap='giants-pantry',
+SLUG = dict(clockwork='clockwork-informant', mine='mole-kings-mine', valley='valley-road', library='library-lost-things', mapshop='talking-map-shop', pantrymap='giants-pantry',
             goblin='goblin-market', cake='runaway-wedding-cake', pirates='pirates-of-the-duck-pond', crowfoot='wake-at-crowfoot',
             thornwick='thornwick-mill', dragon='dragons-tax-bill', ridge='the-ridge')
 COMMITS = subprocess.run(['git', '-C', REPO, 'log', '--format=%h', 'level1', '--', 'maps/'], capture_output=True, text=True).stdout.split()

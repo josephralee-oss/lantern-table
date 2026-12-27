@@ -257,7 +257,7 @@ Shelves of clocks from floor to ceiling, every one ticking, a rug by the stove, 
 
 **To find** (offer these as search options, mixed with red herrings of your own):
 
-- **Mr Pendle** (a proper conversation, speaking up): see Mending Tock. He explains what Tock needs, and that his toy soldiers "have got very full of themselves since the brass bird came in".
+- **Mr Pendle** (a proper conversation, speaking up): see Mending Tock. He explains what Tock needs, and that his toy soldiers "have got very full of themselves since the brass bird came in". He also says his old strongbox is down in the furnace cellar, "if that beetle will let you near it".
 - **Tock's voice-box**, among the cuckoo clocks on the shelves: see Mending Tock.
 - The counter drawer: card 14, Healing potion (Mr Pendle's "tonic", which is the real thing).
 - The box of spare cogs: card 24, Smoke pellet (a tin of clock dust that makes a lovely cloud).
@@ -267,7 +267,7 @@ Shelves of clocks from floor to ceiling, every one ticking, a rug by the stove, 
 
 **Lay:** Heron to the right of Owl. The doorway joins Owl E3 and Heron A3.
 
-A long workshop with a forge in the corner (Heron A1), workbenches (Heron B1, C1 and B3), shelves of tin soldiers' boxes (Heron A5 and B5), and an iron gantry along the far wall (Heron D5 and E5) where the big clock weights hang. A narrow stair in the corner (Heron E1) climbs into the tower. **F1 happens here.**
+A long workshop with a forge in the corner (Heron A1), workbenches (Heron B1, C1 and B3), shelves of tin soldiers' boxes (Heron A5 and B5), and an iron gantry along the far wall (Heron D5 and E5) where the big clock weights hang. A narrow stair in the corner (Heron E1) climbs into the tower, and beside the gantry an open hatch (Heron E4) has a ladder going down into a red, warm glow: the furnace cellar. Say both ways on when the area is laid, and offer the ladder as an option once F1 is over. **F1 happens here.**
 
 **Traps:** 2, a bench vice that snaps shut on whoever searches the workbench at Heron B3, and a loose stair at the bottom of the tower stairs (Heron E1).
 
