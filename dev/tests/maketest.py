@@ -57,7 +57,7 @@ PLAYERS = {
 - Rest only if someone mentions it. Heal only when a hero is down.
 - In fights: each hero does what feels heroic or flashy, not what is best. Hilda charges whatever is nearest; Tamsin shoots whichever foe is most interesting; Pip uses Sacred Flame more than healing and heals only heroes at 0; Sereth prefers Fire Bolt and big flashy spells, and often forgets Sleep. Nobody coordinates. Never run away from a fight once it has started."""}
 def make(step, prof, save, n_round, slug=None, tid=None):
-    _m = json.load(open(os.path.join(HERE, 'memory.json'))).get(prof, []) if MEMORY and os.path.exists(os.path.join(HERE, 'memory.json')) else []
+    _m = json.load(open(os.path.join(HERE, 'memory.json'))).get(prof, []) if MEMORY and n_round and os.path.exists(os.path.join(HERE, 'memory.json')) else []   # a map test has no memory lines: they talk about shopping
     MEMO = ''.join(x + '\n' for x in _m)
     if slug: mapname = re.search(r'^# (.+)$', open(f'{REPO}/maps/{slug}.md').read(), re.M).group(1).split(':')[0].strip()
     else: slug, mapname = MAPS[step]
@@ -114,17 +114,30 @@ THE SAVE (the players give this to Lantern)
 {rep}"""
     if not n_round:   # single map test: say so, not a campaign round
         txt = txt.replace('CAMPAIGN TEST', 'MAP TEST', 1)
+        # Kit lock (M1, 27 Dec: the table bought plate in the shop): the party plays the map with the save's kit, card for card.
+        for line in PLAYERS[prof].splitlines():
+            if line.startswith(('- Shops', '- Use what you find', '- At the shop', '- Move it or sell it', '- Use your equipment')): txt = txt.replace(line + '\n', '', 1)
+        txt = txt.replace("- Your printed trader card is in kit.md (the Trader cards section). Look at it when the shop opens: it lists what can be bought and the services (a healer cures one lasting injury for 25 gold).\n",
+            "- KIT LOCK (this is a map test): keep every card exactly where the save has it. When the shop opens, buy nothing (no cards, no services, no mission information), sell nothing and trade nothing between heroes: say \"Lantern, we're done\" at once. Never move a card between equipped and carried. Cards found on the mission: take them, carried, and don't equip them. Potions, flasks and other one-use cards you carry can be used as normal.\n", 1)
+        if 'Level-up still to apply: yes, to level 4' in save:   # fixed hero level 4 picks: M1's draws on these heroes' pools give these offers
+            txt = txt.replace("- Roll your heroes' d20s yourself in the shell", "- LEVEL-UP (fixed for this map test): when Lantern asks for a hero's level-up draw, give these numbers instead of rolling: Hilda 4, Pip 9, Tamsin 18, Sereth 16. Then choose Second breath for Hilda, Wide blessing for Pip, Pinning shot for Tamsin and Arcane recovery for Sereth. If a named pick is not among the four Lantern offers, choose option A. This is the only roll you don't make yourself.\n- Roll your heroes' d20s yourself in the shell", 1)
+            txt = txt.replace("THE MISSION\n", "THE MISSION\n0b. FIXED PICKS: the players give fixed level-up draws (Hilda 4, Pip 9, Tamsin 18, Sereth 16) and take Second breath, Wide blessing, Pinning shot and Arcane recovery, so every map test has the same hero level 4 party. If Lantern does not offer a named pick, log a PROBLEM (category other, \"fixed picks\") with the four it offered.\n", 1)
+        txt = txt.replace("THE MISSION\n", "THE MISSION\n0. KIT LOCK: this is a map test, so the party keeps the save's kit card for card (THE PLAYERS BRIEF says so). Pass Lantern's shop and equip offers to the players as usual. If any card is bought, sold, traded or moved between equipped and carried, or a found card is equipped, log it as a PROBLEM (category other, \"kit lock\") and say in the report how it changed the party.\n", 1)
+        txt = txt.replace('How the same maps play for a strong, a middle and a weak table, as the party rating moves: hit points lost and heroes down in each fight, the result, the rating in and out, and every choice the players made.',
+            'How this map plays for a middle table with the standard kit for the step, kept as the save has it: hit points lost and heroes down in each fight, the result, the rating in and out, and every choice the players made.', 1)
         txt = re.sub(r'This is one step of a campaign test\..*?\n', 'This is a single map test: one table (the middle profile) plays one mission from the standard test save for the step, so that only the map is being tested.\n', txt, count=1, flags=re.S)
     return tid, txt
 if __name__ == '__main__':
     # Campaign round:  python3 maketest.py STEP ROUND S=save M=save W=save [out=DIR]
-    # Single map test: python3 maketest.py STEP ID M=save map=SLUG [out=DIR] [nomemory]
+    # Single map test: python3 maketest.py STEP ID M=save map=SLUG [branch=BRANCH] [out=DIR] [nomemory]   (kit locked, no memory lines)
     #   (one table, the middle profile with the standard test save: dev/tests/saves/standard-STEP.txt)
     step, second = sys.argv[1], sys.argv[2]; kv = dict(a.split('=', 1) for a in sys.argv[3:] if '=' in a)
     if 'nomemory' in sys.argv: MEMORY = False
     out = kv.pop('out', '/mnt/user-data/outputs/lt/tests'); slug = kv.pop('map', None); os.makedirs(out, exist_ok=True)
+    branch = kv.pop('branch', 'level1')   # the branch both agents read (a map still on its own branch: branch=map-clockwork)
     profs = [p for p in 'SMW' if p in kv]
     for prof in profs:
         if second.isdigit(): tid, txt = make(step, prof, open(kv[prof]).read(), int(second), slug)
         else: tid, txt = make(step, prof, open(kv[prof]).read(), 0, slug, second if len(profs) == 1 else second + prof)
+        if branch != 'level1': txt = txt.replace('/lantern-table/level1/', f'/lantern-table/{branch}/').replace('on level1', f'on {branch}').replace('on the level1 branch', f'on the {branch} branch')
         open(f'{out}/{tid}.txt', 'w').write(txt); print(tid, len(txt), f'{out}/{tid}.txt')
