@@ -51,6 +51,8 @@ Every fight is sized so that a party at its **party rating** loses, on average, 
 the row Lantern reads  =  party rating  +  step raise for the campaign step (section 5)
 ```
 
+**Live today vs planned.** The step raise is decided and measured but **not yet in the DM file**. Until it is, the game works as the K tables played it: Lantern reads the page at the party rating alone; the scorecard's kit line raises the rating as a table gains kit; and five pages (Pantry hero level 3, the four hero level 4 maps) have a step's kit built in, the rest plain. Everything below marked *planned* switches on with the DM file change.
+
 ---
 
 ## 2. The simulator
@@ -153,9 +155,9 @@ The plain curve must land within about a tenth of the target at each setting:
 
 `python3 kitpages.py pantrymap 4 0 check` writes the plain page to `/tmp/newpages` and runs this check (3,000 missions a setting, a few minutes). Run it again on 26 December: 0.56, 1.67, 2.86, so a few hundredths of scatter between runs is normal. (`pages2.py` does the same for the maps and hero levels listed in `resize.JOBS`, which doesn't include hero level 4.)
 
-### 3.4 The pages are plain
+### 3.4 The pages are plain (planned)
 
-Pages are always plain: one per map, hero level and party size, sized for the simulator's party, and used at every campaign step the map is played at. The campaign step is handled by the step raise (section 5), not by the page. `kitpages.py MOD HEROLEVEL 0` writes the plain page.
+With the step raise, pages are always plain: one per map, hero level and party size, sized for the simulator's party, and used at every campaign step the map is played at. The campaign step is handled by the step raise (section 5), not by the page. `kitpages.py MOD HEROLEVEL 0` writes the plain page.
 
 The five pages committed on 26 December (Pantry hero level 3; Map Shop, Library, Pantry and Mine hero level 4) have a step's kit built in, from before the step raise. They are to be rebuilt plain when the step table goes into the DM file. Until then `kitpages.py pantrymap 3 0 off=262` rebuilds the committed Pantry page row for row.
 
@@ -197,7 +199,7 @@ DM file section 9c. Starting rating Easy 500, Normal 900, Hard 1450; settled rat
 
 ---
 
-## 5. The expected party and the step raise
+## 5. The expected party and the step raise (planned: not yet in the DM file)
 
 ### 5.1 The rule
 
