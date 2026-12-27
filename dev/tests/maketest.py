@@ -106,12 +106,15 @@ You are the players at a Lantern Table game, a tabletop adventure run by an AI h
 {PLAYERS[prof]}
 - Your printed trader card is in kit.md (the Trader cards section). Look at it when the shop opens: it lists what can be bought and the services (a healer cures one lasting injury for 25 gold).
 {MEMO}{COMMON_PLAY.format(mapname=mapname)}
-Everything you need is on GitHub, read with the shell: curl -sL https://raw.githubusercontent.com/josephralee-oss/lantern-table/level1/<path>. Never read dm/ or maps/. Never open, list or read anything in /mnt/user-data or any uploads folder. Never call any tool whose name contains lantern-players.
+Everything you need is on GitHub, read with the shell: curl -sL https://raw.githubusercontent.com/josephralee-oss/lantern-table/level1/<path>. Never read dm/, maps/ or dev/. Never open, list or read anything in /mnt/user-data or any uploads folder. Never call any tool whose name contains lantern-players.
 {hint}
 THE SAVE (the players give this to Lantern)
 {save.strip()}
 
 {rep}"""
+    if not n_round:   # single map test: say so, not a campaign round
+        txt = txt.replace('CAMPAIGN TEST', 'MAP TEST', 1)
+        txt = re.sub(r'This is one step of a campaign test\..*?\n', 'This is a single map test: one table (the middle profile) plays one mission from the standard test save for the step, so that only the map is being tested.\n', txt, count=1, flags=re.S)
     return tid, txt
 if __name__ == '__main__':
     # Campaign round:  python3 maketest.py STEP ROUND S=save M=save W=save [out=DIR]
