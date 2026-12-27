@@ -66,3 +66,5 @@ The simulator's party now matches the standard test saves (the K6M path, which e
 
 Mirror, 20 real fights at hero levels 2 to 4: hero level 2 (K3, K4) 24 real drops against 22.7 (old party 27.2); hero level 4 (M1 to M4) 2 against 2.2 (old 4.0). 19 of 20 in range; K3W F1 (four foe natural 20s) is out. Not yet re-sized: the pages still come from the old party.
 
+Re-sized with the save's party (27 Dec, night; `F3X=5`, warm start): Valley Road, The Ridge, Pantry and Mine at hero level 2; Pantry, Mine, Library and Map Shop at 3; Pantry, Mine, Library, Map Shop and Clockwork at 4. Plain check at 1000 within about 0.2 of 1.5 on all 13 (most within 0.1); Easy about 0.6 on most. Hero level 2 pages barely move (the picks balance the lost hit points); hero level 3 a little; hero level 4 pages get harder (+2 to 8 hit points, +1 damage, a follower more on several fights). Rows old and new: `steptest/resize_saveparty_check.json`. Pages in `maps/` not rebuilt; the step raise not re-measured. Backups: `cal2_before_saveparty.json`, `curves2_before_saveparty.json`.
+

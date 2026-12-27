@@ -1,0 +1,197 @@
+{
+ "valley@2": {
+  "check": [
+   0.616,
+   1.5266666666666666,
+   3.304
+  ],
+  "old": {
+   "F1": "Old Dusk: 31 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3",
+   "F2": "the hound-keeper: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 shadow hounds: 13 hit points, armour class 13, +4 to hit, 1d6+2"
+  },
+  "new": {
+   "F1": "Old Dusk: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 dusk moths: 15 hit points, armour class 13, +4 to hit, 1d6+3",
+   "F2": "the hound-keeper: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 shadow hounds: 15 hit points, armour class 13, +4 to hit, 2d4+1"
+  }
+ },
+ "ridge@2": {
+  "check": [
+   0.5766666666666667,
+   1.4813333333333334,
+   3.054666666666667
+  ],
+  "old": {
+   "F1": "Old Flint: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 5 rock-hurlers: 14 hit points, armour class 13, +4 to hit, 2d4+1",
+   "F2": "the Hunt-Warden: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 hooded hunters: 15 hit points, armour class 13, +4 to hit, 1d6+3"
+  },
+  "new": {
+   "F1": "Old Flint: 30 hit points, armour class 13, +4 to hit, 1d6+3, two attacks a turn; 4 rock-hurlers: 15 hit points, armour class 13, +4 to hit, 1d6+3",
+   "F2": "the Hunt-Warden: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 4 hooded hunters: 15 hit points, armour class 13, +4 to hit, 2d4+1"
+  }
+ },
+ "pantrymap@2": {
+  "check": [
+   0.574,
+   1.438,
+   2.9093333333333335
+  ],
+  "old": {
+   "F1": "Old Gnash: 27 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 5 rats: 14 hit points, armour class 13, +4 to hit, 2d4+1",
+   "F2": "Sister Gloam: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 hooded followers: 14 hit points, armour class 13, +4 to hit, 1d6+2"
+  },
+  "new": {
+   "F1": "Old Gnash: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 5 rats: 15 hit points, armour class 13, +4 to hit, 2d4+1",
+   "F2": "Sister Gloam: 27 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 hooded followers: 14 hit points, armour class 13, +4 to hit, 1d6+2"
+  }
+ },
+ "mine@2": {
+  "check": [
+   0.6053333333333333,
+   1.5153333333333334,
+   2.974666666666667
+  ],
+  "old": {
+   "F1": "Old Clatter: 32 hit points, armour class 13, +4 to hit, 2d6, two attacks a turn; 5 rock beetles: 16 hit points, armour class 13, +4 to hit, 2d6",
+   "F2": "Brother Cinder: 25 hit points, armour class 13, +4 to hit, 1d6+2, two attacks a turn; 4 hooded diggers: 13 hit points, armour class 13, +4 to hit, 1d6+2"
+  },
+  "new": {
+   "F1": "Old Clatter: 32 hit points, armour class 13, +4 to hit, 2d6, two attacks a turn; 5 rock beetles: 16 hit points, armour class 13, +4 to hit, 2d6",
+   "F2": "Brother Cinder: 29 hit points, armour class 13, +4 to hit, 2d4+1, two attacks a turn; 3 hooded diggers: 14 hit points, armour class 13, +4 to hit, 2d4+1"
+  }
+ },
+ "pantrymap@3": {
+  "check": [
+   0.67,
+   1.4,
+   2.9953333333333334
+  ],
+  "old": {
+   "F1": "Old Gnash: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 5 rats: 19 hit points, armour class 14, +5 to hit, 2d6",
+   "F2": "Sister Gloam: 40 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 hooded followers: 20 hit points, armour class 14, +5 to hit, 1d6+4"
+  },
+  "new": {
+   "F1": "Old Gnash: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 5 rats: 19 hit points, armour class 14, +5 to hit, 2d6",
+   "F2": "Sister Gloam: 37 hit points, armour class 14, +5 to hit, 1d6+3, two attacks a turn; 4 hooded followers: 19 hit points, armour class 14, +5 to hit, 1d6+3"
+  }
+ },
+ "mine@3": {
+  "check": [
+   0.576,
+   1.518,
+   3.028
+  ],
+  "old": {
+   "F1": "Old Clatter: 45 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 5 rock beetles: 22 hit points, armour class 14, +5 to hit, 2d6+1",
+   "F2": "Brother Cinder: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 hooded diggers: 21 hit points, armour class 14, +5 to hit, 1d6+4"
+  },
+  "new": {
+   "F1": "Old Clatter: 49 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn; 5 rock beetles: 24 hit points, armour class 14, +5 to hit, 2d6+2",
+   "F2": "Brother Cinder: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 hooded diggers: 21 hit points, armour class 14, +5 to hit, 1d6+4"
+  }
+ },
+ "library@3": {
+  "check": [
+   0.572,
+   1.5906666666666667,
+   2.8553333333333333
+  ],
+  "old": {
+   "F1": "the big imp: 39 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 ink imps: 19 hit points, armour class 14, +5 to hit, 2d6",
+   "F2": "Brother Ashe: 39 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 moth swarms: 19 hit points, armour class 14, +5 to hit, 2d6"
+  },
+  "new": {
+   "F1": "the big imp: 39 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 5 ink imps: 19 hit points, armour class 14, +5 to hit, 2d6",
+   "F2": "Brother Ashe: 42 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 moth swarms: 21 hit points, armour class 14, +5 to hit, 1d6+4"
+  }
+ },
+ "mapshop@3": {
+  "check": [
+   0.7613333333333333,
+   1.63,
+   3.062
+  ],
+  "old": {
+   "F1": "the Big Scribble: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 scribbles: 21 hit points, armour class 14, +5 to hit, 1d6+4",
+   "F2": "Sister Smudge: 37 hit points, armour class 14, +5 to hit, 2d6, two attacks a turn; 4 wax golems: 19 hit points, armour class 14, +5 to hit, 2d6"
+  },
+  "new": {
+   "F1": "the Big Scribble: 42 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 5 scribbles: 21 hit points, armour class 14, +5 to hit, 1d6+4",
+   "F2": "Sister Smudge: 41 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 wax golems: 21 hit points, armour class 14, +5 to hit, 1d6+4"
+  }
+ },
+ "pantrymap@4": {
+  "check": [
+   0.43666666666666665,
+   1.7346666666666666,
+   3.0953333333333335
+  ],
+  "old": {
+   "F1": "Old Gnash: 47 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 5 rats: 24 hit points, armour class 14, +5 to hit, 2d6+1",
+   "F2": "Sister Gloam: 51 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn; 3 hooded followers: 26 hit points, armour class 14, +5 to hit, 2d6+2"
+  },
+  "new": {
+   "F1": "Old Gnash: 51 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn; 5 rats: 26 hit points, armour class 14, +5 to hit, 2d6+2",
+   "F2": "Sister Gloam: 51 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn; 4 hooded followers: 26 hit points, armour class 14, +5 to hit, 2d6+2"
+  }
+ },
+ "mine@4": {
+  "check": [
+   0.704,
+   1.5553333333333332,
+   2.937333333333333
+  ],
+  "old": {
+   "F1": "Old Clatter: 57 hit points, armour class 14, +5 to hit, 2d6+3, two attacks a turn; 5 rock beetles: 29 hit points, armour class 14, +5 to hit, 2d6+3",
+   "F2": "Brother Cinder: 47 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 3 hooded diggers: 24 hit points, armour class 14, +5 to hit, 2d6+1"
+  },
+  "new": {
+   "F1": "Old Clatter: 65 hit points, armour class 14, +5 to hit, 2d6+4, two attacks a turn; 5 rock beetles: 33 hit points, armour class 14, +5 to hit, 2d6+4",
+   "F2": "Brother Cinder: 47 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 4 hooded diggers: 24 hit points, armour class 14, +5 to hit, 2d6+1"
+  }
+ },
+ "library@4": {
+  "check": [
+   0.6626666666666666,
+   1.4406666666666668,
+   2.8713333333333333
+  ],
+  "old": {
+   "F1": "the big imp: 51 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 4 ink imps: 26 hit points, armour class 14, +5 to hit, 1d6+5",
+   "F2": "Brother Ashe: 49 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 4 moth swarms: 24 hit points, armour class 14, +5 to hit, 1d6+5"
+  },
+  "new": {
+   "F1": "the big imp: 51 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 5 ink imps: 26 hit points, armour class 14, +5 to hit, 1d6+5",
+   "F2": "Brother Ashe: 47 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 5 moth swarms: 24 hit points, armour class 14, +5 to hit, 2d6+1"
+  }
+ },
+ "mapshop@4": {
+  "check": [
+   0.646,
+   1.7033333333333334,
+   2.966666666666667
+  ],
+  "old": {
+   "F1": "the Big Scribble: 47 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 5 scribbles: 24 hit points, armour class 14, +5 to hit, 2d6+1",
+   "F2": "Sister Smudge: 47 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 4 wax golems: 24 hit points, armour class 14, +5 to hit, 2d6+1"
+  },
+  "new": {
+   "F1": "the Big Scribble: 51 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn; 5 scribbles: 26 hit points, armour class 14, +5 to hit, 2d6+2",
+   "F2": "Sister Smudge: 51 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn; 5 wax golems: 26 hit points, armour class 14, +5 to hit, 2d6+2"
+  }
+ },
+ "clockwork@4": {
+  "check": [
+   0.6306666666666667,
+   1.3446666666666667,
+   2.8406666666666665
+  ],
+  "old": {
+   "F1": "the Tin Captain: 51 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 4 tin soldiers: 26 hit points, armour class 14, +5 to hit, 1d6+5",
+   "F2": "Sister Verdigris: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 clockwork hounds: 21 hit points, armour class 14, +5 to hit, 1d6+4"
+  },
+  "new": {
+   "F1": "the Tin Captain: 51 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 5 tin soldiers: 25 hit points, armour class 14, +5 to hit, 1d6+5",
+   "F2": "Sister Verdigris: 51 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 3 clockwork hounds: 26 hit points, armour class 14, +5 to hit, 1d6+5"
+  }
+ }
+}
