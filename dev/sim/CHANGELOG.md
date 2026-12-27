@@ -51,3 +51,18 @@ How to use it all: `dev/GUIDE.md`.
 - `mapsim.py`: Pip's Sacred Flame save DC can be set (`fdc`, default 13) for the Spell focus.
 - Replaces the kit formula and offsets of 26 December; `kitpages.py` is now only for plain pages (KIT 0).
 - `clockwork.py`: The Clockwork Informant (locate, hero level 4, 4 heroes), the end-to-end check of route 1. Calibrated cold for F3 (`NOWARM3=1 F3X=5 H=4 fastsize.py clockwork:4`, warm start from `mapshop@4` with a rough climax factor): [2.574, 1.062, 2.593]. Plain check 0.63, 1.50, 2.94 (Easy on a step in the climax's damage: 1d6+2 to 2d4+1 on three pack hunters). The F2 bell (a reach challenge, deadline round 2) fails 7%, 14% and 22% at the plain rows. Page built as the step 2.5 pages are today, `kitpages.py clockwork 4 0 off=415`. The beetle is 2.43 drops at rating 1000 but 3.2 on the page, which reads F3 through the main fights' curve (s(1000) = 1175; the Map Shop's is 1.7 the same way). `cal2_before_clockwork.json` and `curves2_before_clockwork.json` are the backups.
+
+## 27 December 2026, evening: the save's party (hero levels 2 to 4)
+
+The simulator's party now matches the standard test saves (the K6M path, which every K table followed): `OPT['oldparty']` gives back the 17 December party (`LV_OLD`). Hero level 1 is unchanged.
+
+- Hit points from the hero pages and the path's picks: hero level 2 Hilda 24, Pip 17, Tamsin 20, Sereth 16; 3: 37, 24, 28, 22; 4: 46, 31, 36, 28 (was Hardy on Tamsin and Hearty on Pip, no Tough on Hilda or Sereth).
+- Picks: Cleave (Hilda, 2), Free blessing (Pip, 2), Steady aim (Tamsin, 2), Burning Hands (Sereth, 2; a 3-square cone, once a fight), Mark master (3 free marks from 3), Prayer of mending (Pip, 3), and at hero level 4 Second breath, Wide blessing (Sereth blessed too), Pinning shot (once a fight, a melee foe with no hero to reach can't move), Arcane recovery (now only from 4), Prayer of Healing.
+- Numbers by hero level: Second Wind 1d10 + hero level; Pip's heals, Spiritual Weapon and Divine Spark use his wisdom bonus (+4 at 4); Sleep and Sacred Flame difficulty 14 at 4; Tamsin's Alert (+2 initiative).
+- Reach challenges with `remote`: Pip's Spiritual Weapon or Sereth's Misty Step does it from range (the Clockwork Informant's bell, M1 and M2).
+- `loadout.py`: one worn card each, as the saves: the Amulet on Sereth (+3 hit points a level), robes carried, the Spell focus on Tamsin.
+- `rules/level-up.md`: hit points at a level-up count a worn Constitution card (the Amulet).
+- `mirror.py`: free Hunter's Marks start from the party's own count.
+
+Mirror, 20 real fights at hero levels 2 to 4: hero level 2 (K3, K4) 24 real drops against 22.7 (old party 27.2); hero level 4 (M1 to M4) 2 against 2.2 (old 4.0). 19 of 20 in range; K3W F1 (four foe natural 20s) is out. Not yet re-sized: the pages still come from the old party.
+

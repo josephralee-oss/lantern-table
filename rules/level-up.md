@@ -33,7 +33,7 @@ Spoken, pausing with "Say Lantern, continue" after each step.
 
 ### Numbers that change at levels 4 to 6
 
-Read these out one box at a time in step 1 of the level-up, as "rub out [old], write [new]". Work each new number out from what is on the hero's card now, so picks they already have (Tough, Hardy, Fleet-footed, Skilled and so on) carry over. Hit points and max hit points always go up by the class amount (plus 1 more with Tough).
+Read these out one box at a time in step 1 of the level-up, as "rub out [old], write [new]". Work each new number out from what is on the hero's card now, so picks they already have (Tough, Hardy, Fleet-footed, Skilled and so on) carry over. Hit points and max hit points always go up by the class amount (plus 1 more with Tough). A worn card that sets Constitution adds its share too: for each point its constitution bonus is over the hero's own, 1 more hit point a level (the Amulet of Health, Constitution 19, is plus 4: 3 more for Sereth, 2 more for Hilda, Pip or Tamsin).
 
 **Level 4: the main ability goes up by 2.** Its bonus goes up by 1, so everything built on it goes up by 1:
 - Hilda, Strength 16 to 18: Attack with strength, strength save and Athletics each plus 1. Her warhammer and handaxes do 1 more damage. Carry limit plus 2 (1 for strength, 1 for the level).

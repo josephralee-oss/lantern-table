@@ -12,7 +12,7 @@ MAP = {'F1': dict(title='The tin soldiers in the workshop', role='main', leader=
                   heroes=[n1(q) for q in ('Heron A3', 'Owl E3', 'Owl E2', 'Owl E4')]),
        'F2': dict(title='Sister Verdigris in the belfry', role='climax', leader='Sister Verdigris', minion=('clockwork hound', 'clockwork hounds'), board=b2,
                   minion_kind=dict(pack=True), min_followers=3,
-                  challenge=dict(kind='reach', squares=[n2(q) for q in ('Seal B1', 'Seal C1', 'Seal D1')], deadline=2),
+                  challenge=dict(kind='reach', squares=[n2(q) for q in ('Seal B1', 'Seal C1', 'Seal D1')], deadline=2, remote=6),   # remote: Pip's Spiritual Weapon or Sereth's Misty Step also jam it (map text: from up to 6 squares)
                   foes=[n2(q) for q in ('Seal C2', 'Hawk D2', 'Hawk D4', 'Seal B2', 'Seal D2', 'Seal B4', 'Seal D4', 'Seal C4')],
                   heroes=[n2(q) for q in ('Hawk B3', 'Hawk A3', 'Hawk B2', 'Hawk B4')]),
        'F3': dict(title='The Rust Beetle', role='optional', leader='the Rust Beetle', minion=None)}

@@ -76,17 +76,30 @@ LV = {
  4: dict(Hilda=dict(hp=40, ac=18, w=(7, 1, 8, 5)), Pip=dict(hp=35, ac=17, w=(4, 1, 6, 1), flame=(1, 8, 1), frange=18, slots=8),
          Tamsin=dict(hp=40, ac=16, bow=(9, 1, 8, 7), w=(6, 1, 6, 4), slots=3), Sereth=dict(hp=22, ac=17, bolt=(6, 1, 10, 1), slots=7),
          surge=True, spark=True, arcane=True)}
+# 27 Dec: the save's party (the K6M path, as in the standard test saves and every K table at hero levels 2 to 4): Hilda Tough and
+# Hardy, Sereth Tough, no Hardy on Tamsin, no Hearty on Pip; Arcane recovery only from hero level 4 (Sereth's level 4 pick).
+# OPT['oldparty'] gives back the 17 December party (LV_OLD).
+import copy as _copy
+LV_OLD = _copy.deepcopy(LV)
+for _lv, _hp in {2: dict(Hilda=24, Pip=17, Tamsin=20, Sereth=16), 3: dict(Hilda=37, Pip=24, Tamsin=28, Sereth=22), 4: dict(Hilda=46, Pip=31, Tamsin=36, Sereth=28)}.items():
+    for _h, _v in _hp.items(): LV[_lv][_h]['hp'] = _v
+for _lv in (2, 3): LV[_lv]['arcane'] = False
+WIS = {1: 3, 2: 3, 3: 3, 4: 4}          # Pip's wisdom bonus (Wisdom 18 at hero level 4): his heals, Spiritual Weapon, Divine Spark
+SPELL_DC = {1: 13, 2: 13, 3: 13, 4: 14}  # Sleep (Sereth, Intelligence 18 at 4) and Sacred Flame (Pip) difficulty
 INIT = dict(Hilda=1, Pip=1, Tamsin=3, Sereth=2); SPEED = dict(Hilda=5, Pip=5, Tamsin=6, Sereth=6); CONS = dict(Hilda=4, Pip=2, Tamsin=2, Sereth=1)
 ORDER = ('Hilda', 'Pip', 'Tamsin', 'Sereth')
 
-def heroes(level=2, n=4):
-    L = LV[level]
+def heroes(level=2, n=4, table=None):
+    L = (table or LV)[level]
     return {nm: U(name=nm, hp=L[nm]['hp'], max=L[nm]['hp'], ac=L[nm]['ac'], speed=SPEED[nm], init=L[nm].get('init', INIT[nm]), side='h', reach=1, cons=CONS[nm])
             for nm in ORDER[:n]}
 
 class Mission:
     def __init__(s, mode='Easy', level=2, n=4):
-        s.mode = mode; s.level = level; s.L = LV[level]; s.H = heroes(level, n)
+        s.mode = mode; s.level = level; s.sp = not OPT.get('oldparty') and level >= 2;   # hero level 1 (the openings) keeps its settled party
+        s.L = (LV if s.sp else LV_OLD)[level]; s.H = heroes(level, n, None if s.sp else LV_OLD)
+        s.wis = WIS[level] if s.sp else 3; s.dc = SPELL_DC[level] if s.sp else 13; s.wide = s.sp and level >= 4; s.winds = 0
+        if s.sp and 'Tamsin' in s.H: s.H['Tamsin'].init = 6 if level >= 4 else 5     # Alert: +2 to initiative
         if level == 1 and not OPT.get('nogear'):
             import copy as _c; s.L = _c.deepcopy(LV[1]); second = R.random() < 0.5
             barbed, holy, studded = (0.67, 0.83, 0.83) if second else (0.5, 0.17, 0.0)
@@ -96,7 +109,7 @@ class Mission:
         s.slots = {nm: s.L[nm].get('slots', 0) for nm in ORDER}
         if level == 2 and OPT.get('oldslots'): s.slots['Sereth'] = 2   # before 24 Dec: real Sereths go into level 2 with 3 slots          # Sereth's slots are after Mage Armor
         if n < 4: s.slots['Sereth'] = 0
-        s.pots = {k: s.L[k].get('pots', 1) for k in s.H}; s.dropcount = {k: 0 for k in s.H}; s.failed = False; s.used = set(); s.healer = set(); s.marks = 2; s.arcane = False; s.fightno = 0; s.climax = True
+        s.pots = {k: s.L[k].get('pots', 1) for k in s.H}; s.dropcount = {k: 0 for k in s.H}; s.failed = False; s.used = set(); s.healer = set(); s.marks = 3 if (s.sp and level >= 3) else 2; s.arcane = False; s.fightno = 0; s.climax = True
         s.log = []
         # Shield wall is a level-up pick for Hilda (one of three), not a given: about half the tables take it from level 2.
         s.wallpick = (level >= 2 and R.random() < 0.5) if 'wall' not in OPT else bool(OPT['wall'])
@@ -182,6 +195,14 @@ class Mission:
         c = getattr(s, 'chal', None)
         if c is None or c['kind'] != 'reach' or c.get('done') or c.get('over'): return False
         if h.pos in c['squares']: c['done'] = True; return True          # any hero already there takes it out
+        if c.get('remote') and s.sp and s.level >= 3 and s.slots.get(h.name, 0) > 0:
+            # 27 Dec (M1, M2): from range, as the map allows. Pip: Spiritual Weapon within the range after his move;
+            # Sereth: Misty Step (6 squares) onto a free challenge square, then the action
+            free = [q for q in c['squares'] if q not in s.occupied()]
+            if h.name == 'Pip' and not s.sw and min(cheb(q, h.pos) for q in c['squares']) <= c['remote'] + h.speed:
+                s.slots['Pip'] -= 1; s.sw = True; c['done'] = True; return True
+            if h.name == 'Sereth' and ('misty%d' % s.fightno) not in s.used and free and min(cheb(q, h.pos) for q in free) <= 6:
+                s.slots['Sereth'] -= 1; s.used.add('misty%d' % s.fightno); h.pos = min(free, key=lambda q: cheb(q, h.pos)); c['done'] = True; return True
         if c.get('runner') != h.name:
             r = s.H.get(c.get('runner'))
             if r is not None and not r.down and not getattr(r, 'out', False): return False
@@ -232,7 +253,7 @@ class Mission:
             if h.name == 'Sereth' and s.sleep_conc: s.end_sleep()
             return
         if h.name in ('Pip', 'Tamsin', 'Sereth'):
-            if R.randint(1, 20) + h.cons + (d(1, 4) if s.bless and h.name in ('Pip', 'Tamsin') else 0) < max(10, n // 2):
+            if R.randint(1, 20) + h.cons + (d(1, 4) if s.bless and (h.name in ('Pip', 'Tamsin') or (s.wide and h.name == 'Sereth')) else 0) < max(10, n // 2):
                 if h.name == 'Pip': s.bless = False
                 if h.name == 'Tamsin': s.mark = None; s.hm = False; s.hm_keep = False
                 if h.name == 'Sereth' and s.sleep_conc: s.end_sleep()
@@ -319,6 +340,9 @@ class Mission:
         target = None
         for h in heroes_by:
             if s.B.adjacent(f.pos, h.pos): target = h; break
+        if getattr(f, 'pinned', False):
+            f.pinned = False
+            if target is None: return
         if target is None and OPT.get('greedy'):
             # 25 Dec test: Lantern moves a foe straight at the nearest hero, a square at a time, each step closer;
             # no detours round blockers. It stops when next to a hero or when no step gets it closer.
@@ -367,7 +391,7 @@ class Mission:
             s.foe_attack(f, target)
     def sleep_end(s, f):
         f.incap = False
-        if s.sleep_conc and R.randint(1, 20) + f.save < 13: f.asleep = True
+        if s.sleep_conc and R.randint(1, 20) + f.save < s.dc: f.asleep = True
     # ------------------------------------------------------------------ heroes
     def cover(s, a, b):
         """Cover for a ranged attack from square a at square b (17 Dec, Joe): +2 for half cover, +5 for three-quarters.
@@ -451,7 +475,10 @@ class Mission:
         return False
     def act_Hilda(s, h):
         bonus = False
-        if h.hp * 2 < h.max and 'wind' not in s.used: s.used.add('wind'); s.heal(h, d(1, 10) + 2); bonus = True
+        if h.hp * 2 < h.max and 'wind' not in s.used:
+            s.winds += 1
+            if s.winds >= (2 if (s.sp and s.level >= 4) else 1): s.used.add('wind')      # Second breath: twice a mission
+            s.heal(h, d(1, 10) + (s.level if s.sp else 2)); bonus = True
         if not bonus: s.potion(h)
         adj = s.adj_foes(h)
         if not adj:
@@ -471,7 +498,11 @@ class Mission:
         if s.L['surge'] and 'surge' not in s.used and len(adj) >= 2 and not s.hold_back(): s.used.add('surge'); swings = 2
         for _ in range(swings):
             t = s.target(s.adj_foes(h))
-            if t: s.hero_melee(h, t)
+            if t:
+                s.hero_melee(h, t)
+                if s.sp and s.level >= 2 and not t.alive and ('cleave%d' % s.fightno) not in s.used:     # Cleave: swing on into a foe next to her
+                    t2 = s.target(s.adj_foes(h))
+                    if t2: s.used.add('cleave%d' % s.fightno); s.hero_melee(h, t2)
     def act_Tamsin(s, h):
         if OPT.get('rescue') and s.rescue(h): return
         bonus_used = s.potion(h)
@@ -488,7 +519,7 @@ class Mission:
         adj = s.adj_foes(h)
         if adj and old:
             t = s.target(adj); s.hero_melee(h, t); return
-        adv = 1 if (OPT.get('steadyaim') and s.level >= 2 and not bonus_used) else 0     # Steady aim is a pick few parties take
+        adv = 1 if ((OPT.get('steadyaim') or (s.sp and not getattr(h, 'moved', False))) and s.level >= 2 and not bonus_used) else 0     # Steady aim is a pick few parties take
         if adj: adv -= 1     # 24 Dec: real Tamsins keep shooting with a foe next to them, at disadvantage
         t = s.target()
         if not t: return
@@ -496,45 +527,51 @@ class Mission:
         if t.asleep and not OPT.get('oldsleep'): adv = min(1, adv + 1)
         r = s.roll(b - 0 + s.up(h.pos, t.pos), t.ac + s.cover(h.pos, t.pos), adv, bless=s.bless)
         if r: s.hurt_foe(t, d(n * r, sd) + fl + (d(r, 6) if s.mark is t else 0))
+        if r and s.sp and s.level >= 4 and t.alive and t.range <= 1 and ('pin%d' % s.fightno) not in s.used and not any(s.B.adjacent(t.pos, x.pos) for x in s.standing()):
+            s.used.add('pin%d' % s.fightno); t.pinned = True       # Pinning shot: it can't move on its next turn
     def act_Pip(s, h):
         down = [x for x in s.H.values() if x.down and not getattr(x, 'out', False)]
         low = [x for x in s.standing() if x.hp * (4 if OPT.get('hwlate') else 3 if OPT.get('pipthird') else 2) < x.max]
         bonus_spell = False
         if (down or low) and s.slots['Pip'] > 0:
             x = down[0] if down else min(low, key=lambda x: x.hp / x.max)
-            if cheb(x.pos, h.pos) <= 12: STATS['pipHW'] = STATS.get('pipHW', 0) + 1; s.slots['Pip'] -= 1; s.heal(x, d(2, 4) + 3 + (2 if s.level >= 3 and not OPT.get('nolife') else 0)); bonus_spell = True
+            if cheb(x.pos, h.pos) <= 12: STATS['pipHW'] = STATS.get('pipHW', 0) + 1; s.slots['Pip'] -= 1; s.heal(x, d(2, 4) + s.wis + (2 if s.level >= 3 and not OPT.get('nolife') else 0)); bonus_spell = True
         if not bonus_spell and not OPT.get('oldpip') and s.slots['Pip'] <= 0 and (down or [x for x in s.standing() if x.hp * (2 if OPT.get('pipearly') else 3) < x.max]):
             # 24 Dec: with no slots left, real Pips heal in the fight with Divine Spark (1d8+3) or the Healer feat (1d6+4, once a hero)
             pool = down or [x for x in s.standing() if x.hp * (2 if OPT.get('pipearly') else 3) < x.max]
             x = min(pool, key=lambda x: (not x.down, x.hp / x.max))
             if s.L['spark'] and 'spark' not in s.used and cheb(x.pos, h.pos) <= 6:
-                s.used.add('spark'); s.heal(x, d(1, 8) + 3); return
+                s.used.add('spark'); s.heal(x, d(1, 8) + s.wis); return
             if x is not h and x.name not in s.healer and cheb(x.pos, h.pos) <= 5:
                 s.healer.add(x.name); s.heal(x, d(1, 6) + 4); return
         if not bonus_spell and s.level >= 3 and not OPT.get('nol3') and s.alive_foes():
             if s.sw:
-                t0 = s.target(); r = s.roll(5, t0.ac) if t0 else 0
-                if r: s.hurt_foe(t0, d(r, 8) + 3)
+                t0 = s.target(); r = s.roll(2 + s.wis, t0.ac) if t0 else 0
+                if r: s.hurt_foe(t0, d(r, 8) + s.wis)
                 bonus_spell = True
             elif s.slots['Pip'] > 1 and not s.first['Pip']:
                 STATS['pipSW'] = STATS.get('pipSW', 0) + 1; s.slots['Pip'] -= 1; s.sw = True; bonus_spell = True
-                t0 = s.target(); r = s.roll(5, t0.ac) if t0 else 0
-                if r: s.hurt_foe(t0, d(r, 8) + 3)
+                t0 = s.target(); r = s.roll(2 + s.wis, t0.ac) if t0 else 0
+                if r: s.hurt_foe(t0, d(r, 8) + s.wis)
         if not bonus_spell: s.potion(h)
-        if s.first['Pip'] and not bonus_spell and s.slots['Pip'] > 0:
-            STATS['pipBless'] = STATS.get('pipBless', 0) + 1; s.slots['Pip'] -= 1; s.bless = True; return
+        free_b = s.sp and s.level >= 2 and 'freebless' not in s.used
+        if s.first['Pip'] and not bonus_spell and (s.slots['Pip'] > 0 or free_b):
+            STATS['pipBless'] = STATS.get('pipBless', 0) + 1
+            if free_b: s.used.add('freebless')
+            else: s.slots['Pip'] -= 1
+            s.bless = True; return
         if not bonus_spell:
             l3 = s.level >= 3 and not OPT.get('nolife')
             # Level 3 Pips at real tables cast Cure Wounds on a friend under half (Life Domain: 2 more), walking up to them first
             vlow = [x for x in s.standing() if x is not h and ((x.hp * 2 < x.max and cheb(x.pos, h.pos) <= 6) if (l3 or OPT.get('pipearly')) else (x.hp * 3 < x.max and cheb(x.pos, h.pos) <= 2))]
             if vlow and s.slots['Pip'] > 0:
-                STATS['pipCure'] = STATS.get('pipCure', 0) + 1; s.slots['Pip'] -= 1; s.heal(min(vlow, key=lambda x: x.hp / x.max), d(2, 8) + 3 + (2 if l3 else 0)); return
+                STATS['pipCure'] = STATS.get('pipCure', 0) + 1; s.slots['Pip'] -= 1; s.heal(min(vlow, key=lambda x: x.hp / x.max), d(2, 8) + s.wis + (2 if l3 else 0)); return
         t = s.target([f for f in s.alive_foes() if cheb(f.pos, h.pos) <= s.L['Pip']['frange']])
         if not t: return
         if s.L['spark'] and 'spark' not in s.used and (s.climax if OPT.get('save') else s.fightno == 1) and cheb(t.pos, h.pos) <= 6 and t.hp >= 4 and not bonus_spell:
-            s.used.add('spark'); s.hurt_foe(t, d(1, 8) + 3); return
+            s.used.add('spark'); s.hurt_foe(t, d(1, 8) + s.wis); return
         n, sd, fl = s.L['Pip']['flame']
-        if (t.asleep and not OPT.get('oldsleep')) or R.randint(1, 20) + t.save + s.cover(h.pos, t.pos) < s.L['Pip'].get('fdc', 13): s.hurt_foe(t, d(n, sd) + fl)
+        if (t.asleep and not OPT.get('oldsleep')) or R.randint(1, 20) + t.save + s.cover(h.pos, t.pos) < s.L['Pip'].get('fdc', s.dc): s.hurt_foe(t, d(n, sd) + fl)
     def act_Sereth(s, h):
         misty = False
         if s.level >= 3 and not OPT.get('nol3') and s.slots['Sereth'] > 0 and ('misty%d' % s.fightno) not in s.used and s.awake_adj(h.pos, s.alive_foes()):
@@ -575,8 +612,21 @@ class Mission:
                 s.used.add('sleep'); s.used.add('sleep%d' % s.fightno); s.slots['Sereth'] -= 1; s.sleep_conc = True
                 STATS['casts'] = STATS.get('casts', 0) + 1; STATS['targets'] = STATS.get('targets', 0) + len(best)
                 for f in best:
-                    if R.randint(1, 20) + f.save < 13: f.incap = True; f.fresh = True; STATS['caught'] = STATS.get('caught', 0) + 1
+                    if R.randint(1, 20) + f.save < s.dc: f.incap = True; f.fresh = True; STATS['caught'] = STATS.get('caught', 0) + 1
                 STATS['fight%d' % s.fightno] = STATS.get('fight%d' % s.fightno, 0) + 1
+                return
+        if s.sp and s.level >= 2 and s.slots['Sereth'] > 0 and ('burn%d' % s.fightno) not in s.used:
+            fo = [f for f in s.alive_foes() if cheb(f.pos, h.pos) <= 3 and not f.asleep]; best = []
+            for t in fo:
+                vx, vy = t.pos[0] - h.pos[0], t.pos[1] - h.pos[1]
+                cone = [f for f in fo if (f.pos[0] - h.pos[0]) * vx + (f.pos[1] - h.pos[1]) * vy > 0 and ((f.pos[0] - h.pos[0]) * vx + (f.pos[1] - h.pos[1]) * vy) ** 2 >= 0.5 * ((f.pos[0] - h.pos[0]) ** 2 + (f.pos[1] - h.pos[1]) ** 2) * (vx * vx + vy * vy)]
+                if len(cone) > len(best): best = cone
+            if len(best) >= 3 or (len(best) >= 2 and s.slots['Sereth'] > 2):
+                s.used.add('burn%d' % s.fightno); s.slots['Sereth'] -= 1
+                for f in best:
+                    dm = d(3, 6)
+                    if R.randint(1, 20) + f.save >= s.dc: dm //= 2
+                    s.hurt_foe(f, dm)
                 return
         big = [f for f in s.alive_foes() if f.hp >= 12 and not f.asleep and not f.incap]
         if s.level >= 3 and not OPT.get('nol3') and s.slots['Sereth'] > 1 and big and ('ray%d' % s.fightno) not in s.used:
@@ -586,7 +636,7 @@ class Mission:
             for _ in range(3):
                 if not t0 or not t0.alive: t0 = s.target(big) or s.target()
                 if not t0: break
-                r = s.roll(b0 + s.up(h.pos, t0.pos), t0.ac + s.cover(h.pos, t0.pos), adv0)
+                r = s.roll(b0 + s.up(h.pos, t0.pos), t0.ac + s.cover(h.pos, t0.pos), adv0, bless=s.bless and s.wide)
                 if r: s.hurt_foe(t0, d(2 * r, 6))
             return
         fin = [f for f in s.alive_foes() if f.hp <= 6]
@@ -600,7 +650,7 @@ class Mission:
         if t:
             b, n, sd, fl = s.L['Sereth']['bolt']
             adv = (-1 if s.awake_adj(h.pos, s.alive_foes()) else 0) + (1 if t.asleep and not OPT.get('oldsleep') else 0)
-            r = s.roll(b + s.up(h.pos, t.pos), t.ac + s.cover(h.pos, t.pos), max(-1, min(1, adv)))
+            r = s.roll(b + s.up(h.pos, t.pos), t.ac + s.cover(h.pos, t.pos), max(-1, min(1, adv)), bless=s.bless and s.wide)
             if r: s.hurt_foe(t, d(n * r, sd) + fl)
     # ------------------------------------------------------------------ between fights
     # DM 10.40 traps: n traps passed on the way to this fight, each doing dmg (a follower's hit) to one hero.
@@ -665,7 +715,17 @@ class Mission:
                     x = min(low, key=lambda x: x.hp / x.max); x.hp += 1; s.berries -= 1
             if s.fightno >= 1 and s.L.get('spark') and 'spark' not in s.used:
                 low = [x for x in s.H.values() if x.hp * 2 < x.max]
-                if low: s.used.add('spark'); x = min(low, key=lambda x: x.hp / x.max); x.hp = min(x.max, x.hp + d(1, 8) + 3)
+                if low: s.used.add('spark'); x = min(low, key=lambda x: x.hp / x.max); x.hp = min(x.max, x.hp + d(1, 8) + s.wis)
+        if s.sp and 'Pip' in s.H and not getattr(s.H['Pip'], 'out', False):
+            low = lambda: [x for x in s.H.values() if x.hp * 3 < x.max and not getattr(x, 'out', False)]
+            if s.level >= 3 and 'mending' not in s.used and low():
+                s.used.add('mending')
+                for x in s.H.values():
+                    if not getattr(x, 'out', False): x.hp = min(x.max, max(x.hp, 0) + d(1, 8))
+            if s.level >= 4 and 'prayer' not in s.used and low() and s.slots['Pip'] > 2:
+                s.used.add('prayer'); s.slots['Pip'] -= 1
+                for x in s.H.values():
+                    if not getattr(x, 'out', False): x.hp = min(x.max, max(x.hp, 0) + d(2, 8) + s.wis + 3)
         lim = 3 if OPT.get('oldcarry') else 2
         for x in s.H.values():
             if x.hp * lim < x.max and s.pots[x.name]: s.pots[x.name] -= 1; x.hp = min(x.max, x.hp + d(2, 4) + 2)

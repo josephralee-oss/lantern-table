@@ -59,7 +59,7 @@ def start(f, S, m):
         if 'surge' not in unl: m.used.add('surge')
         if 'healer' not in unl: m.healer.update(m.H)
     m.hm_keep = any(isinstance(h, dict) and h.get('name') == 'Tamsin' and 'mark' in json.dumps(h.get('effects') or '').lower() for h in r['heroes'])
-    m.marks = max(0, 2 - (f['nth'] - 1)); m.fightno = f['nth'] - 1
+    m.marks = max(0, m.marks - (f['nth'] - 1)); m.fightno = f['nth'] - 1
     m.prestrike = bool(r.get('first_strike')) and str(r.get('first_strike')) in HE
     m.chal = None; m.wallpick = 'shield wall' in json.dumps(r['heroes']).lower()
 def hero_squares(f, S):

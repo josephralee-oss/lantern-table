@@ -1,5 +1,7 @@
-# Sandbox (27 Dec): the expected party for each campaign step, built item by item from the standard test loadout
-# (JoeMasterOverview, Standard test party). Not in the repo.
+# The expected party for each campaign step, built item by item from the standard test loadout (JoeMasterOverview,
+# Standard test party). 27 Dec, evening: one worn card each (DM file, Where cards sit), placed as in the standard test saves:
+# the Ring on Hilda, the Amulet on Sereth (CON 13 to 19, +3 hit points a level) with his fine robes carried, the Spell focus
+# on Tamsin (no effect here: the simulator plays none of her spells).
 import copy, mapsim as M
 def bump(t, i, v): t = list(t); t[i] += v; return tuple(t)
 def bare(level):
@@ -25,6 +27,8 @@ def item(L, it, level):
     elif it == 'shield1': H['ac'] += 1
     elif it == 'ring_h': H['ac'] += 1
     elif it == 'amulet': H['hp'] += 2 * level
+    elif it == 'amulet_s': S['hp'] += 3 * level
+    elif it == 'focus_t': pass
     elif it == 'holy': P['flame'] = bump(P['flame'], 2, 1); P['frange'] = 18
     elif it == 'focus_p': P['fdc'] = 14 + (1 if level >= 4 else 0)
     elif it == 'barbed': T['bow'] = bump(T['bow'], 3, 1)
@@ -42,8 +46,8 @@ LOAD = {   # step: (hero level, items, potions Hilda/Pip/Tamsin/Sereth)
  '2.1': (2, ['mw_hammer', 'holy', 'barbed', 'studded', 'wand', 'robes'], (2, 2, 2, 1)),
  '2.2': (3, ['mw_hammer', 'shield1', 'holy', 'barbed', 'bow1', 'studded', 'wand', 'robes'], (2, 2, 2, 2)),
  '2.3': (3, ['mw_hammer', 'shield1', 'ring_h', 'holy', 'barbed', 'bow1', 'studded', 'wand', 'robes', 'wandmm'], (2, 2, 2, 2)),
- '2.5': (4, ['mw_hammer', 'shield1', 'ring_h', 'amulet', 'holy', 'barbed', 'bow1', 'studded1', 'wand', 'robes', 'wandmm'], (3, 2, 2, 2)),
- '2.6': (4, ['mw_hammer', 'shield1', 'ring_h', 'amulet', 'holy', 'focus_p', 'barbed', 'bow1', 'studded1', 'wand', 'robes', 'wandmm'], (3, 2, 2, 2)),
+ '2.5': (4, ['mw_hammer', 'shield1', 'ring_h', 'amulet_s', 'holy', 'barbed', 'bow1', 'studded1', 'wand', 'wandmm'], (3, 2, 2, 2)),
+ '2.6': (4, ['mw_hammer', 'shield1', 'ring_h', 'amulet_s', 'holy', 'focus_t', 'barbed', 'bow1', 'studded1', 'wand', 'wandmm'], (3, 2, 2, 2)),
 }
 LOAD['2.4b'] = LOAD['2.5']
 def party(step):
