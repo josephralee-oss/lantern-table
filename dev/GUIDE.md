@@ -4,20 +4,33 @@ Version 2, 27 December 2026. The master guide to how fights are sized, how a map
 
 Words: a **campaign step** is a mission's place in the campaign (1.1 to 3.3); a **hero level** is the heroes' level (1 to 6). The guide never says bare "level".
 
+**This is the how-to manual.** Decisions, current numbers, results and open items are in JoeMasterOverview, which is where to start. The DM file is how to play; this file is never linked from it.
+
 Where the rest lives:
 
 | What | Where |
 |---|---|
 | How to design a map (areas, foes, traps, loot) | `map-guide.md`; the whole process is section 8 here |
-| Maps built on the fly (design only) | `tools/ON-THE-FLY.md` |
-| The simulator's technical history (bugs fixed, mirror checks) | `tools/sim/README.md` |
+| Maps built on the fly (design only) | JoeMasterOverview (Maps on the fly) |
+| The simulator's technical history (bugs fixed, mirror checks) | `dev/sim/README.md` |
 | The rules Lantern plays by, including the party rating | `dm/lantern-table-dm.md` (section 9c) |
-| Rules for writing test files | `tests/test-file-rules.md` |
 | Results, decisions, the test index, the loadout table | JoeMasterOverview |
 
 ---
 
-## 0. House rules (read first)
+## 0. Starting fresh
+
+```
+git clone -b level1 https://github.com/josephralee-oss/lantern-table.git
+cd lantern-table/dev/sim && python3 -c "import mapsim, resize, pages2, mirror, loadout"   # checks the simulator runs
+```
+
+- Python 3 only, no packages. Everything runs from `dev/sim/`, with paths relative to the repo.
+- To push, the session needs write access to the repo (in a Claude session: add the repo with push access).
+- Test results live on Joe's computer (`C:\Users\josep\Desktop\Lantern\test-results\<ID>\`). To analyse one, stage that folder into the workspace through the device bridge; the scripts read it from `/mnt/user-data/uploads/Lantern/test-results/` (or set `RESULTS=` to wherever it is).
+- Joe's computer must be on, with the Lantern folder connected, for anything that reads or writes it.
+
+## 0a. House rules (read first)
 
 - **The API key:** it lives only in MCP Manager as ANTHROPIC_API_KEY on the lantern-players server. Never paste, read, move or write it anywhere (chat, documents, GitHub, the app). Never read MCP Manager's settings file. Never open `uploads\claudeAPIkey.txt`. The phone only ever talks to the game server.
 - **Test runners** (the scheduled tasks) work only inside `C:\Users\josep\Desktop\Lantern\test-results`. They never open, list or read anything else in the Lantern folder, above all the uploads folder, and never call a tool whose name contains `lantern-players`.
@@ -44,7 +57,7 @@ the row Lantern reads  =  party rating  +  step raise for the campaign step (sec
 
 ### 2.1 What it is
 
-Python in `tools/sim/`, kept in the repo so it is never lost. Claude's working copy is `/home/claude/work`, so copy changes back before committing. It plays whole fights and missions by the SRD 5.2 rules and the DM file, on each map's own boards and starting squares.
+Python in `dev/sim/`, kept in the repo so it is never lost. Claude's working copy is `/home/claude/work`, so copy changes back before committing. It plays whole fights and missions by the SRD 5.2 rules and the DM file, on each map's own boards and starting squares.
 
 | File | Job |
 |---|---|
@@ -57,7 +70,7 @@ Python in `tools/sim/`, kept in the repo so it is never lost. Claude's working c
 | `loadout.py` | The expected party for each campaign step, built item by item from the standard test loadout |
 | `stepcurve.py`, `stepraise.py`, `steptable.py`, `stepcheck.py` | Measure the step raise (section 5.2); results in `steptest/` |
 | `kitstudy.py` | The 26 December kit study (replaced by the step raise; kept for the record) |
-| `mirror.py`, `replayE.py`, `k6mirror.py`, `missionX.py` | Real fights and missions replayed from their real starts (section 7) |
+| `mirrortest.py` (use this), `mirror.py`, `replayE.py`, `k6mirror.py`, `missionX.py` | Real fights and missions replayed from their real starts (section 7) |
 | `lockstep.py`, `rounds_hp.py`, `burst.py`, `rulecheck.py`, `dicecheck.py` | Turn-by-turn and per-number checks |
 | `l1sim.py`, `l1k.py` | The Mine fight test (L1) analysis |
 | `pickcommit.py`, `oldtab.py` | Find which commit a test played, and read that commit's rating rows |
@@ -104,7 +117,7 @@ All off by default. They turn older rules back, or test ideas, for comparison on
 
 ### 3.1 The map module
 
-Each map needs a module in `tools/sim/` built from the map file's Placing tokens and Traps. The Pantry's (`pantrymap.py`):
+Each map needs a module in `dev/sim/` built from the map file's Placing tokens and Traps. The Pantry's (`pantrymap.py`):
 
 ```python
 MAP = {'F1': dict(title='The rats in the scullery', role='main', leader='Old Gnash', minion=('rat', 'rats'), board=B1, foes=SQ1, heroes=H1),
@@ -118,7 +131,7 @@ Add the map's title and slug to `TITLE` in `pages2.py`. Roles: one **main**, one
 ### 3.2 Calibrate (find the sizing factors)
 
 ```
-cd tools/sim
+cd dev/sim
 H=4 python3 fastsize.py pantrymap:4 mapshop:4 library:4 mine:4
 ```
 
@@ -151,7 +164,7 @@ The five pages committed on 26 December (Pantry hero level 3; Map Shop, Library,
 1. Copy the page to `maps/[slug]-rating-[hero level]-[heroes].md`.
 2. The map file's **Party rating** section must name the page for that hero level and party size, and give the **expected loot** for the scorecard (the Pantry: 155 for 4 heroes, 130 for 3).
 3. The map file's Easy, Normal and Hard columns are the rows at 600, 1000 and 1450 (for parties without a rating).
-4. Copy changed sim files to `tools/sim/`, show Joe, then commit to `level1` with a message saying what was sized (for example `0305a8d`, `1a1b23f`). Confirm the push with `git ls-remote` (the local tracking ref goes stale).
+4. Copy changed sim files to `dev/sim/`, show Joe, then commit to `level1` with a message saying what was sized (for example `0305a8d`, `1a1b23f`). Confirm the push with `git ls-remote` (the local tracking ref goes stale).
 
 ### 3.6 The Pantry's history, as the example
 
@@ -209,7 +222,7 @@ So the party rating carries only how the table has played (the difficulty and th
 
 Hero levels per campaign step are fixed by the campaign tables (`campaign-normal.md`, the Level played at column).
 
-**How it was measured (27 December):** for each map and step, `stepcurve.py` plays the step's expected party against the map's plain page at ratings 300 to 2,400; `stepraise.py` finds, at each party rating, the raise that brings that party to the target (0.5 at 600, 1.5 at 1000, 3 at 1450); `steptable.py` averages them. About 2 hours for all 25 pairs. The results and the check are in `tools/sim/steptest/RESULTS.md`.
+**How it was measured (27 December):** for each map and step, `stepcurve.py` plays the step's expected party against the map's plain page at ratings 300 to 2,400; `stepraise.py` finds, at each party rating, the raise that brings that party to the target (0.5 at 600, 1.5 at 1000, 3 at 1450); `steptable.py` averages them. About 2 hours for all 25 pairs. The results and the check are in `dev/sim/steptest/RESULTS.md`.
 
 - One raise per campaign step lands within about 0.15 of a hero of the target on every map tested (`stepcheck.py`). Bigger jumps are a page's own rows, where a follower is added.
 - Measured for Easy and Hard too (kit is worth less on Easy, a bit more on Hard). Only the Normal column is used for now, since Easy and Hard haven't been adjusted yet.
@@ -238,7 +251,7 @@ The table of each hero's loadout at every step (base kit, upgrades, disposables)
 | K | Campaign rounds: three tables (strong, middle, weak) on their own saves | K6S, K6M, K6W |
 | L | Fight tests: one fight replayed from a fixed start | L1: Mine F2 three times |
 
-Examples of each are in `tools/tests/examples/`.
+Examples of each are in `dev/tests/examples/`.
 
 ### 6.2 What a test file holds
 
@@ -255,23 +268,36 @@ One plain text file, run by one agent (the orchestrator) that starts two more: a
 9. **HEROES:** the printed hero sheets.
 10. **AT THE END, AND ONLY THEN:** the report (the list of what to report, including townsfolk HP lost on the Siege), the fights file, the full export, the one-line result.
 
-Always follow `tests/test-file-rules.md`. Also: never ask a Lantern agent anything outside the game; every DICE line must show the command and its output; append, never write afterwards.
+**Rules every test file follows** (learned from the tests so far):
 
-### 6.3 Making a campaign round (`tools/tests/make11.py`)
+- Lantern brief: "Never open, list or read anything in /mnt/user-data, the uploads folder or the players' records folder. Everything you need is on GitHub at the addresses the DM file gives." Keep the DICE line rule: bare dice only, never a foe's numbers.
+- Never ask a Lantern agent anything outside the game, during or after a mission. Fight numbers come from the rating pages, the DICE lines and the narration.
+- Players search each area once, with the options Lantern offers, and take a red herring once at most.
+- Remind the players that Attack and Cast a spell are always free; a Fate token is only for options that are neither.
+- Optional fights: go to the beast's area before the mission's goal is met (it closes after).
+- Pip heals first (Healing Word on a hero at 0 or below a third), otherwise Bless on his first turn. Sereth casts Mage Armor at the start of every mission; if a foe is next to her, she moves away first.
+- Set the save's group to match the maps being tested (a Young family map is not offered to an adults' group).
+- Append each reply to the transcript as it arrives, never afterwards.
+- The players never read `dm/`, `maps/` or `dev/`.
+
+### 6.3 Making a test file (`dev/tests/maketest.py`)
 
 ```
-cd tools/tests        # (working copy: /home/claude/work/camp)
-python3 make11.py 2.3 6 S=s6/S.txt M=s6/M.txt W=s6/W.txt
+cd dev/tests
+python3 maketest.py 2.5 M1 M=saves/standard-2.5.txt map=talking-map-shop        # a single map test
+python3 maketest.py 2.3 6 S=s6/S.txt M=s6/M.txt W=s6/W.txt                       # a campaign round (K6S, K6M, K6W)
 ```
 
-- Step, round number, and each table's save. Writes `K6S.txt`, `K6M.txt`, `K6W.txt`.
-- It reuses the brief from `brief.txt` and the recorder from `make9.py`; the maps per step are in `MAPS`.
-- The repo copy is a record. The script's paths point at Claude's working folders (`/home/claude/work/chain2`, `/home/claude/work/camp`, output `/mnt/user-data/outputs/lt/campK`): copy the four files back there, or change `REPO` and the paths at the top, before running it in a new session.
-- **Profiles:** strong (Fable), middle and weak (Sonnet). Strong and middle get the "move it or sell it" lines; all get their lines from `memory.json` (the stand-in for a table that learns) and the trader card line.
-- **Known gap:** it sends every table to the same step. When a table's save says another step (K5W), either make its file separately or edit its save by hand (next section).
+- **Single map test:** one table (use the middle profile, `M=`) with the standard test save for the step, on the named map. The test ID is the second argument.
+- **Campaign round:** three tables (strong, middle, weak) on their own saves; IDs are K, the round, and the table.
+- `out=DIR` sets where the file is written (default `/mnt/user-data/outputs/lt/tests`); `nomemory` leaves out the tables' memory lines.
+- It builds the brief from `brief.txt` and the records section from `make9.py`, and takes each table's memory lines from `memory.json` (the stand-in for a table that learns) plus the trader card line.
+- **Profiles:** strong (Fable), middle and weak (Sonnet). Strong and middle get the "move it or sell it" lines.
+- **Known gap:** in a campaign round every table plays the same step. If a table's save says another step, make its file separately with `map=`.
 
 ### 6.4 Saved game files
 
+- **Standard test saves** for single map tests: `dev/tests/saves/standard-STEP.txt` (so far 2.5, made from the K6M save after 2.3 with the Siege as a partial; heroes at full health, every use back, hero level 4 still to apply). Make one for another step the same way and say so in the file.
 - The test's saves are the outputs of the last round: each runner writes `save_out.txt` into its results folder. Copy them to the round's save folder (`s6/S.txt`) for the next round.
 - **Editing a save by hand** (moving a table to another step, as for the weak table in round 6): change the next step and week, add the skipped mission to Missions played, record its kit finds and misses, and set the rating and gold from an estimate. Keep the original (`W_orig.txt`) and say in the test what was estimated.
 - **Estimating a skipped mission:** take the expected loot and kit finds from the map file, the rating change from a typical strain for that table, and mark it "estimated" in the save.
@@ -328,16 +354,14 @@ The heroes' HP, slots, potions and spent abilities at the start of the fight. Re
 
 ### 7.4 Mirror each fight from its real start
 
-```python
-import mirror as MI, replayE as R
-MI.PLAYED['Z'] = '0305a8d'           # the commit the test played, so the right printed page is read
-f = {'c': 'Z6M', 'step': '2.3', 'mod': 'pantrymap', 'fid': 'F2', 'nth': 2, 'r': fight_record, 'bought': ''}
-S, why = R.setup(f); S = MI.fix_foes(f, S)
+```
+cd dev/sim
+python3 mirrortest.py K6M 0305a8d 2.3 pantrymap 0        # test ID, the level1 commit it read, step, map module, step raise
 ```
 
-`k6mirror.py` does this for every fight in a round: the real heroes' squares by name, HP, slots, potions, spent abilities, upgrades and the real turn order, then 1,000 simulated runs. It prints the real drops, the simulator's average, and P(sim at or below real) and P(sim at or above real). A result with both above about 5% is in range: bad luck, not a fault. (K6: all six fights in range; middle's Gloam fight, 4 drops, was a 12% chance.)
+For every fight it sets up the real heroes (squares, HP, slots, potions, spent abilities, upgrades), the real turn order and the printed foes from the page the test read (at party rating + the step raise), then plays it 1,000 times. It prints the real drops, the simulator's average and the two chances: P(sim at or below real) and P(sim at or above real). Both above about 5% means the fight was in range, bad luck rather than a fault. (K6: all six fights in range; middle's Gloam fight, 4 drops, a 14% chance.)
 
-**Set the chain and the commit.** The record's own chain letter is used to pick the printed page. If it isn't set to a letter in `MI.PLAYED` pointing at the commit the test read, the mirror uses the wrong page (the K3W and K6 broken mirrors).
+**The commit matters.** The mirror reads the printed page from the commit the test played. Give the commit that was on level1 when the test started (`pickcommit.py` finds it from the test's start time).
 
 ### 7.5 Check the numbers per attack
 
@@ -365,7 +389,7 @@ Write a **fight test** (like L1): one fight, from a fixed start, played several 
 
 ## 8. Building a map by hand (route 1), end to end
 
-Route 1 is how every map so far was made: a brief, a hand-written map file, sized by the simulator, tested AI-to-AI, adjusted. Route 2, maps built on the fly by Lantern from a brief and a lookup, is a design only: `tools/ON-THE-FLY.md`.
+Route 1 is how every map so far was made: a brief, a hand-written map file, sized by the simulator, tested AI-to-AI, adjusted. Route 2, maps built on the fly by Lantern from a brief and a lookup, is a design only: JoeMasterOverview (Maps on the fly).
 
 ### 8.1 The brief
 
@@ -440,15 +464,11 @@ Every PROBLEM in a test goes in one of the categories rules, numbers, squares, s
 
 ## 11. Where everything lives
 
-| Place | What |
-|---|---|
-| GitHub `josephralee-oss/lantern-table`, `level1` | Everything tests read |
-| `main` | What Rob's family plays |
-| `maps/` | Map files and rating pages |
-| `dm/lantern-table-dm.md` | The DM file (10.44) |
-| `tools/sim/` | The simulator |
-| `tools/tests/` | The campaign test generator, the brief, memory lines, example tests |
-| `tests/` | Older test saves, expected results, the test-file rules |
-| `C:\Users\josep\Desktop\Lantern\test-results\test-files\` | Test files for the runners |
-| `C:\Users\josep\Desktop\Lantern\test-results\<ID>\` | Results |
-| JoeMasterOverview | Decisions, the step raise, the loadout table, the test index, open items |
+| Home | What | Who reaches it |
+|---|---|---|
+| **GitHub, play files** (`dm/`, `campaign*.md`, `rules/`, `kits/`, `kit.md`, `maps/`, `map-guide.md`) | The DM file, campaign tables, heroes, kit, map files and rating pages, how to make a map mid-game | Lantern, only through addresses in the DM file or pages it has fetched |
+| **GitHub, `dev/`** | This guide, the simulator (`dev/sim/`, change log `dev/sim/CHANGELOG.md`), test tools and standard saves (`dev/tests/`), old tests (`dev/tests/old/`) | Developers only; never linked from a play file |
+| **Branches** | `main`: what Rob's family plays. `level1`: development, and what tests read | |
+| **Joe's computer, `Desktop\Lantern`** | `test-results\test-files\` (test files going in), `test-results\<ID>\` (results coming back), `uploads\` (the API key: never opened), MCP Manager and the lantern-players server (never read) | Test runners write only inside `test-results` |
+| **JoeMasterOverview** (Claude Docs, private) | Start here: house rules, decisions, current numbers, test index and results, open items | Developers; Lantern can't reach it |
+| **A Claude workspace** | Scratch only. Nothing lives only there | |

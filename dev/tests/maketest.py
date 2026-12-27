@@ -1,8 +1,10 @@
 import json
 # Campaign play test: three tables (strong, middle, weak) play the same maps step by step, ratings free.
 import re, sys, os
-REPO = '/home/claude/lantern-table'
-exec(open('/home/claude/work/chain2/brief.txt').read())          # BRIEF
+MEMORY = True
+HERE = __import__('os').path.dirname(__import__('os').path.abspath(__file__))
+REPO = __import__('os').path.join(HERE, '..', '..')
+exec(open(os.path.join(HERE, 'brief.txt')).read())          # BRIEF
 BRIEF = BRIEF.replace('/home/claude/chainB*', '/home/claude/campK*')
 BRIEF = BRIEF.replace('In every reply where you roll dice, add a line starting "DICE:" with the exact command you ran and its full output, copied whole.', 'End every reply that rolls with exactly one DICE line, as the DM file says: "DICE: <the command, exactly as run> → <its output, exactly as printed>", with crit damage rolled in advance in the same command.')
 MAPS = {'1.1': ('dragons-tax-bill', "The Dragon's Tax Bill"), '1.2': ('goblin-market', 'Goblin Market'), '1.3': ('valley-road', 'The Valley Road'),
@@ -54,10 +56,12 @@ PLAYERS = {
 - Optional beasts: if one sounds exciting, go and see it, and poke it.
 - Rest only if someone mentions it. Heal only when a hero is down.
 - In fights: each hero does what feels heroic or flashy, not what is best. Hilda charges whatever is nearest; Tamsin shoots whichever foe is most interesting; Pip uses Sacred Flame more than healing and heals only heroes at 0; Sereth prefers Fire Bolt and big flashy spells, and often forgets Sleep. Nobody coordinates. Never run away from a fight once it has started."""}
-def make(step, prof, save, n_round):
-    _m = json.load(open('/home/claude/work/camp/memory.json')).get(prof, []) if os.path.exists('/home/claude/work/camp/memory.json') else []
+def make(step, prof, save, n_round, slug=None, tid=None):
+    _m = json.load(open(os.path.join(HERE, 'memory.json'))).get(prof, []) if MEMORY and os.path.exists(os.path.join(HERE, 'memory.json')) else []
     MEMO = ''.join(x + '\n' for x in _m)
-    slug, mapname = MAPS[step]; tid = f'K{n_round}{prof}'
+    if slug: mapname = re.search(r'^# (.+)$', open(f'{REPO}/maps/{slug}.md').read(), re.M).group(1).split(':')[0].strip()
+    else: slug, mapname = MAPS[step]
+    tid = tid or f'K{n_round}{prof}'
     save = re.sub(r'Next adventures: ([^\n]*)', lambda m: 'Next adventures: ' + mapname + ('; ' + m.group(1) if mapname not in m.group(1) and 'none' not in m.group(1) else ''), save, count=1)
     save = re.sub(r'^Game: .*$', f'Game: Campaign test {PROFILE[prof]} table', save, flags=re.M)
     hint = ('\nTHE HINT SHEET FOR THIS MAP (for these players only, never mention it to Lantern)\n' + hints(slug) + '\n') if prof == 'S' else ''
@@ -74,7 +78,7 @@ ROOM TO FINISH
 Keep almost nothing in your own head: the transcript, log and data file live on disk. If you are running out of room, stop the mission where it is and go straight to AT THE END.
 """
     # records and report from the check-test generator, unchanged
-    src = open('/home/claude/work/chain2/make9.py').read()
+    src = open(os.path.join(HERE, 'make9.py')).read()
     rec = src[src.index('RECORDS\n'):src.index('SETUP AND THE SIX MISSIONS')]
     rec = rec.replace('/home/claude/chainH{n}/', f'/home/claude/campK/{tid}/').replace('"chain": "H{n}"', f'"chain": "{tid}"').replace('{{', '{').replace('}}', '}')
     rec = rec.replace('- The players roll their own heroes\' d20s, and only d20s, in the shell (python3 -c "import random; print(random.randint(1,20))", twice for advantage or disadvantage), and tell Lantern only the number on the die.\n', '')
@@ -110,8 +114,14 @@ THE SAVE (the players give this to Lantern)
 {rep}"""
     return tid, txt
 if __name__ == '__main__':
-    step, n_round = sys.argv[1], int(sys.argv[2]); saves = dict(a.split('=') for a in sys.argv[3:])
-    os.makedirs('/mnt/user-data/outputs/lt/campK', exist_ok=True)
-    for prof in 'SMW':
-        tid, txt = make(step, prof, open(saves[prof]).read(), n_round)
-        open(f'/mnt/user-data/outputs/lt/campK/{tid}.txt', 'w').write(txt); print(tid, len(txt))
+    # Campaign round:  python3 maketest.py STEP ROUND S=save M=save W=save [out=DIR]
+    # Single map test: python3 maketest.py STEP ID M=save map=SLUG [out=DIR] [nomemory]
+    #   (one table, the middle profile with the standard test save: dev/tests/saves/standard-STEP.txt)
+    step, second = sys.argv[1], sys.argv[2]; kv = dict(a.split('=', 1) for a in sys.argv[3:] if '=' in a)
+    if 'nomemory' in sys.argv: MEMORY = False
+    out = kv.pop('out', '/mnt/user-data/outputs/lt/tests'); slug = kv.pop('map', None); os.makedirs(out, exist_ok=True)
+    profs = [p for p in 'SMW' if p in kv]
+    for prof in profs:
+        if second.isdigit(): tid, txt = make(step, prof, open(kv[prof]).read(), int(second), slug)
+        else: tid, txt = make(step, prof, open(kv[prof]).read(), 0, slug, second if len(profs) == 1 else second + prof)
+        open(f'{out}/{tid}.txt', 'w').write(txt); print(tid, len(txt), f'{out}/{tid}.txt')

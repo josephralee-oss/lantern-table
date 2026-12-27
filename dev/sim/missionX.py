@@ -14,7 +14,7 @@ def set_party(m, f, S):
 def results(chains):
     res = {}
     for c in chains:
-        p = f'ctest/chain-{c}-data.jsonl' if c[0] == 'C' else f'/mnt/user-data/uploads/Lantern/test-results/{c}/chain-{c}-data.jsonl'
+        p = f'ctest/chain-{c}-data.jsonl' if c[0] == 'C' else f'{__import__("os").environ.get("RESULTS", "/mnt/user-data/uploads/Lantern/test-results")}/{c}/chain-{c}-data.jsonl'
         for l in open(p):
             if not l.strip(): continue
             d = json.loads(l)

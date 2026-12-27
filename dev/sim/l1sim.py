@@ -1,5 +1,5 @@
 import json, random, copy, replayE as R, mapsim as M, mirror as MI
-L1=[json.loads(l) for l in open('/mnt/user-data/uploads/Lantern/test-results/L1/chain-L1-data.jsonl') if l.strip()]
+L1=[json.loads(l) for l in open(__import__('os').environ.get('RESULTS', '/mnt/user-data/uploads/Lantern/test-results') + '/L1/chain-L1-data.jsonl') if l.strip()]
 L1=[r for r in L1 if r.get('type')=='fight']
 base=[f for f in R.load() if f['mod']=='mine' and f['fid']=='F2'][0]
 for k,r in enumerate(L1):

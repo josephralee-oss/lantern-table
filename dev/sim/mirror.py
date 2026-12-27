@@ -100,10 +100,10 @@ import oldtab as _O, importlib as _il
 PLAYED = {'C': 'c1d2004', 'D': 'c1d2004', 'H': 'e3df8ae', 'J': '66546cc', 'K': 'd4ffd90'}
 def fix_foes(f, S):
     if S is None or f['c'][0] not in PLAYED or f['mod'] not in _O.SLUG: return S
-    lv = 1 if f['step'] in ('1.1', '1.2') else (3 if f['step'] in ('2.2', '2.3') else 2)
+    lv = 1 if f['step'] in ('1.1', '1.2') else 2 if f['step'] in ('1.3', '2.1') else 3 if f['step'] in ('2.2', '2.3') else 4
     t = _O.page(PLAYED[f['c'][0]], _O.SLUG[f['mod']], lv)
     if t is None: return S
-    r = _O.row(t, f['fid'], R.num(f['r'].get('rating') or 1000, 1000))
+    r = _O.row(t, f['fid'], R.num(f['r'].get('rating') or 1000, 1000) + f.get('raise', 0))   # the row Lantern read: party rating + step raise
     if r is None: return S
     new = _O.flat(r)
     if not new: return S

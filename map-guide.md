@@ -127,9 +127,11 @@ Since December 2026 every fight is sized by the **fight simulator**, not by a ta
 
 An optional fight (one lone beast) is sized to cost about as much as the main fight, whenever the party chooses it.
 
+**Running the simulator** (for map designers, not Lantern): the steps and commands are in the development guide, `dev/GUIDE.md`.
+
 **What the simulator needs from a map.** For each fight: its board (tiles and faces), every foe's starting square in order, the four heroes' starting squares, the leader's name, the followers' kind and types (Ranged with its range, Pack hunter with its minimum of 3), and how many traps the party passes on the way in. Write all of these in the map file first (Placing tokens, Traps); the simulator reads them from the map's own module.
 
-**Read for the expected party (27 December 2026).** Real parties carry more kit as the campaign goes on. Pages stay plain (one per hero level and party size), and Lantern reads them at party rating + the step raise for the campaign step (`tools/GUIDE.md`, section 5).
+**Read for the expected party (27 December 2026).** Real parties carry more kit as the campaign goes on. Pages stay plain (one per hero level and party size), and Lantern reads them at party rating + the step raise for the campaign step (the development guide, `dev/GUIDE.md` section 5).
 
 **What it gives back.** For each level and for 3 and 4 heroes:
 

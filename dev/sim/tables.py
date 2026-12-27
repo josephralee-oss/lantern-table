@@ -1,5 +1,5 @@
 import re
-ROOT = '/home/claude/lantern-table/maps/'
+ROOT = __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', '..', 'maps') + '/'
 def rows(slug, level, h, fid):
     t = open(f"{ROOT}{slug}-rating-{level}-{h}.md").read()
     sec = t.split(f"## {fid}.")[1].split("\n## ")[0]

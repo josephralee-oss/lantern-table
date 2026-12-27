@@ -1,5 +1,5 @@
 import re, sys
-sys.path.insert(0, '/home/claude/work'); import tables as T
+sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__))); import tables as T
 class Ed:
     def __init__(s, path): s.p = path; s.t = open(path).read()
     def rep(s, a, b, n=1):

@@ -2,7 +2,7 @@ import json, random, replayE as R, mapsim as M, mirror as MI
 MI.PLAYED['Z']='0305a8d'
 T=['K6S','K6M','K6W']; out={}
 for t in T:
-    F=[r for r in (json.loads(l) for l in open(f'/mnt/user-data/uploads/Lantern/test-results/{t}/chain-{t}-data.jsonl') if l.strip()) if r.get('type')=='fight']
+    F=[r for r in (json.loads(l) for l in open(f'{__import__("os").environ.get("RESULTS", "/mnt/user-data/uploads/Lantern/test-results")}/{t}/chain-{t}-data.jsonl') if l.strip()) if r.get('type')=='fight']
     for i,r in enumerate(F):
         nm=r.get('name','').lower(); fid='F1' if 'rat' in nm else ('F2' if 'gloam' in nm or 'hooded' in nm else 'F3')
         f={'c':'Z'+t[2:],'step':'2.3','mod':'pantrymap','fid':fid,'nth':i+1,'r':r,'bought':''}

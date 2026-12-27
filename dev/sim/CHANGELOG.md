@@ -1,3 +1,7 @@
+# Simulator change log
+
+Dated history of the fight simulator. How to use it: `dev/GUIDE.md`.
+
 # The fight simulator
 
 The code that sizes every fight (map guide section 6). A copy of Claude's working folder, kept here so it is never lost.
@@ -30,7 +34,7 @@ Re-size (4 heroes only, `NOWARM3=1 DSCALE=1 F1X=F2X=1`): main fights at the plai
 
 ## 26 December 2026: hero level 4, expected kit, and the mirror fixes
 
-The step-by-step guide to all of this is `tools/GUIDE.md`.
+How to use it all: `dev/GUIDE.md`.
 
 - **Mirror fixes:** potions, the one-letter turn order, and the chain letter. A record's chain picks the printed page it is checked against, so set `MI.PLAYED[letter]` to the commit the test read (the K6 check uses `Z` = `0305a8d`, in `k6mirror.py`).
 - **New switches, left off:** `save` and `hwlate` (Pip's healing timing), `incapsafe` (foes ignore a downed hero), plus Pip's counters.

@@ -1,9 +1,9 @@
 import re, shutil, glob, os, sys
-sys.path.insert(0, '/home/claude/work')
+sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 import tables as T
 from edit import opp, example
 from dragon_edit import COMBAT
-R = '/home/claude/lantern-table/maps/'
+R = __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', '..', 'maps') + '/'
 # 1. copy the new rating pages in
 for f in glob.glob('/tmp/newpages/*.md'):
     if 'mixed' not in f: shutil.copy(f, R + os.path.basename(f))

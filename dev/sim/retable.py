@@ -1,9 +1,9 @@
 import sys, re
-sys.path.insert(0,'/home/claude/work')
+sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 import tables as T
 from edit import example
 slug, leader = sys.argv[1], sys.argv[2]; LVL = int(sys.argv[3]) if len(sys.argv) > 3 else 1
-p=f'/home/claude/lantern-table/maps/{slug}.md'; t=open(p).read()
+p=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', '..', 'maps', f'{slug}.md'); t=open(p).read()
 for fid in ('F1','F2','F3'):
     m=re.search(rf"^### {fid}\. .*$",t,re.M)
     if not m: continue

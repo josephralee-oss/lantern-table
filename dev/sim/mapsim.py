@@ -738,7 +738,7 @@ def summary(rows, php=69):
     return res
 
 if __name__ == '__main__':
-    faces = load_tiles(sys.argv[1] if len(sys.argv) > 1 else '/home/claude/lantern-table/kits/kit-10.md')
+    faces = load_tiles(sys.argv[1] if len(sys.argv) > 1 else __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', '..', 'kits', 'kit-10.md'))
     for i, s in enumerate(summary(run(pantry_lab(faces), 3000)), 1):
         print(f"F{i}: hit points lost {s['hp']:.0%} (8 in 10 runs between {s['lo']:.0%} and {s['hi']:.0%}) | a hero drops {s['drop']:.0%} "
               f"(drops per fight {s['drops']:.2f}) | whole party down {s['wipe']:.0%} | rounds {s['r50']} ({s['r10']}-{s['r90']}) | first contact round {s['contact']:.1f}")

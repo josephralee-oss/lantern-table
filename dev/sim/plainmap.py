@@ -1,7 +1,7 @@
 """Plain-foe sizing for any map: lineups and prices as pantry_plain, boards and squares per map, calibrated in mapsim."""
 import mapsim as M, calib as C
-SRC = open('/home/claude/work/pantry_plain.py').read().split('# ---------------------------------------------------------------- tiles')[0]
-FACES = M.load_tiles('/home/claude/lantern-table/kits/kit-10.md')
+SRC = open(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), 'pantry_plain.py')).read().split('# ---------------------------------------------------------------- tiles')[0]
+FACES = M.load_tiles(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', '..', 'kits', 'kit-10.md'))
 BASE_ALL = {1: (12, 8, 4, 4.5), 2: (13, 13, 4, 5.5), 3: (14, 18, 5, 6.5), 4: (14, 22, 5, 7.5)}
 ANCH_ALL = {1: (65, 75), 2: (130, 150), 3: (195, 270), 4: (325, 380)}
 def G_for(fights, c=1.0):
