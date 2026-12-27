@@ -16,6 +16,7 @@
 - Map file, The Giant's Pantry: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/giants-pantry.md>
 - Map file, The Mole King's Mine: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/mole-kings-mine.md>
 - Map file, The Talking Map Shop: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/talking-map-shop.md>
+- Map file, The Clockwork Informant: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/clockwork-informant.md>
 - Map file, The Valley Road: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/valley-road.md>
 - Map file, The Ridge: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/the-ridge.md>
 - Map file, The Siege of the Lantern Tavern: <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/siege-lantern-tavern.md>
@@ -309,7 +310,7 @@ Every map file's full address is in the Addresses list at the top of this page a
 | Locate | The Ferryman's Toll | Grown-up | The river ferryman carried hooded passengers, and remembers where | - | No map yet | - | learn what the ferryman remembers |
 | Locate | The Mushroom Moot | Young family | Win a seat at the mushroom folk's council to hear their gossip | - | No map yet | - | win a seat at the mushroom folk's council |
 | Locate | Snowbound at the Pass Inn | Grown-up | Snowed in with travellers, and one of them is an acolyte spy | - | No map yet | - | find the spy at a snowed-in inn |
-| Locate | The Clockwork Informant | All ages | Repair a broken acolyte automaton so it can say where it was going | - | No map yet | - | repair a clockwork spy and make it talk |
+| Locate | The Clockwork Informant | All ages | An acolyte's clockwork messenger has come down broken in an old clockmaker's shop, and somewhere in its brass head is the road to where the shard fell. Find its missing parts and make it talk, before a hooded stranger in the clock tower scrambles its memory for good. Likely reward: 25 gold each, and where the shard fell. | <https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/maps/clockwork-informant.md> | Draft | v8 and the fight simulator, level 4, not yet play-tested | repair a clockwork spy and make it talk |
 | Locate | The Troll Bridge Market | Young family | Bridge trolls trade secrets for riddles and silly hats | - | No map yet | - | trade riddles with the bridge trolls |
 | Get | The Hollow Moon Circus | All ages | Steal the shard from the circus's star act | - | No map yet | - | steal the shard from a circus act |
 | Get | The Bell Beneath the Lake | Grown-up | Dive the drowned bell tower where the shard rings | - | No map yet | - | dive to a drowned bell tower |
