@@ -534,7 +534,7 @@ class Mission:
         if s.L['spark'] and 'spark' not in s.used and (s.climax if OPT.get('save') else s.fightno == 1) and cheb(t.pos, h.pos) <= 6 and t.hp >= 4 and not bonus_spell:
             s.used.add('spark'); s.hurt_foe(t, d(1, 8) + 3); return
         n, sd, fl = s.L['Pip']['flame']
-        if (t.asleep and not OPT.get('oldsleep')) or R.randint(1, 20) + t.save + s.cover(h.pos, t.pos) < 13: s.hurt_foe(t, d(n, sd) + fl)
+        if (t.asleep and not OPT.get('oldsleep')) or R.randint(1, 20) + t.save + s.cover(h.pos, t.pos) < s.L['Pip'].get('fdc', 13): s.hurt_foe(t, d(n, sd) + fl)
     def act_Sereth(s, h):
         misty = False
         if s.level >= 3 and not OPT.get('nol3') and s.slots['Sereth'] > 0 and ('misty%d' % s.fightno) not in s.used and s.awake_adj(h.pos, s.alive_foes()):

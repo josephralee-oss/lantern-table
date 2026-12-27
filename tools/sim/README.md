@@ -39,3 +39,10 @@ The step-by-step guide to all of this is `tools/GUIDE.md`.
 - **Expected kit:** `kitpages.py MOD HEROLEVEL KIT` builds the pages for the step's expected kit (the one kit figure, GUIDE section 5). Inside, it tops the simulator's party up as rating (43 for each 75 gold, from `kitstudy.py`). `off=N` rebuilds the 26 December pages exactly (Pantry L3 262, hero level 4 415 and 485).
 - **The L1 Mine fight test** (`l1sim.py`, `l1k.py`): the simulator reaches all three real outcomes; Sereth's Sleep concentration breaks in round 1 in 79% of simulated runs. No map bug.
 - `plainmap.py` rewrites `sys.argv` when it builds a fight, so scripts that import it must read their arguments first (as `kitpages.py` does).
+
+## 27 December 2026: the step raise
+
+- `loadout.py`: the expected party for each campaign step, item by item, from the standard test loadout. `bare()` lists the kit the simulator's parties already carry (more than thought: most of the expected kit from hero level 2).
+- `stepcurve.py`, `stepraise.py`, `steptable.py`, `stepcheck.py`: measure the step raise (GUIDE section 5.2). 25 map and step pairs in about 2 hours; results in `steptest/`, summary in `steptest/RESULTS.md`.
+- `mapsim.py`: Pip's Sacred Flame save DC can be set (`fdc`, default 13) for the Spell focus.
+- Replaces the kit formula and offsets of 26 December; `kitpages.py` is now only for plain pages (KIT 0).

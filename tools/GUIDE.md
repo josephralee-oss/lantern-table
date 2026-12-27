@@ -1,6 +1,6 @@
 # Lantern Table: the sizing and testing guide
 
-Version 1, 26 December 2026. The master guide to how fights are sized, how a map's tables are built from the difficulty, how AI-to-AI tests are made and run, and how to find out why a test didn't match the simulator. The Giant's Pantry is the worked example throughout, because it has been through every step.
+Version 2, 27 December 2026. The master guide to how fights are sized, how a map's tables are built from the difficulty, how AI-to-AI tests are made and run, and how to find out why a test didn't match the simulator. The Giant's Pantry is the worked example throughout, because it has been through every step.
 
 Words: a **campaign step** is a mission's place in the campaign (1.1 to 3.3); a **hero level** is the heroes' level (1 to 6). The guide never says bare "level".
 
@@ -8,7 +8,8 @@ Where the rest lives:
 
 | What | Where |
 |---|---|
-| How to design a map (areas, foes, traps, loot) | `map-guide.md` |
+| How to design a map (areas, foes, traps, loot) | `map-guide.md`; the whole process is section 8 here |
+| Maps built on the fly (design only) | `tools/ON-THE-FLY.md` |
 | The simulator's technical history (bugs fixed, mirror checks) | `tools/sim/README.md` |
 | The rules Lantern plays by, including the party rating | `dm/lantern-table-dm.md` (section 9c) |
 | Rules for writing test files | `tests/test-file-rules.md` |
@@ -31,10 +32,10 @@ Where the rest lives:
 
 ## 1. The idea in one paragraph
 
-Every fight is sized so that a party at its **party rating** loses, on average, a set number of heroes over the mission: about 0.5 at 600 (Easy), 1.5 at 1000 (Normal) and 3 at 1450 (Hard), counting only each hero's first two drops, with 4 heroes (three quarters of that with 3). The **simulator** plays each fight thousands of times to find the foes that hit those numbers, for the **expected party** at that step: hero level stats plus the **expected kit** for the step. The expected kit is the one kit figure: it is what fights are sized for, what a test party carries, and what a map's loot feeds into. The result is a **rating page** per map, hero level and party size: rows of complete fights by rating, which Lantern reads at the table.
+Every fight is sized so that a party at its **party rating** loses, on average, a set number of heroes over the mission: about 0.5 at 600 (Easy), 1.5 at 1000 (Normal) and 3 at 1450 (Hard), counting only each hero's first two drops, with 4 heroes (three quarters of that with 3). The **simulator** plays each fight thousands of times to find the foes that hit those numbers, for the simulator's party at that hero level. The result is a **rating page** per map, hero level and party size: rows of complete fights by rating. Real parties carry more kit as the campaign goes on, so Lantern reads the page at **party rating + the step raise**: one number per campaign step, measured by the simulator with the **expected party** for that step (the standard test loadout). The party rating is the table's own play; the step raise is the expected strength of any party at that step.
 
 ```
-expected party  =  hero level stats (rules/level-up.md)  +  expected kit for the step (section 5)
+the row Lantern reads  =  party rating  +  step raise for the campaign step (section 5)
 ```
 
 ---
@@ -52,8 +53,10 @@ Python in `tools/sim/`, kept in the repo so it is never lost. Claude's working c
 | `resize.py` | The sizing search: the factors c1 (main), c2 (climax), c3 (optional) that hit the targets. `RS.sim(...)` runs a batch |
 | `fastsize.py` | The 4-hero re-size used now: warm-started search, then the curve, two maps at a time |
 | `pages.py`, `pages2.py` | The rating curve, the rating pages and the check |
-| `kitpages.py` | The rating pages for a step's expected kit (section 3.4) |
-| `kitstudy.py` | What kit is worth in rating (section 5.3) |
+| `kitpages.py` | Writes a map's plain rating page and checks it (section 3.3) |
+| `loadout.py` | The expected party for each campaign step, built item by item from the standard test loadout |
+| `stepcurve.py`, `stepraise.py`, `steptable.py`, `stepcheck.py` | Measure the step raise (section 5.2); results in `steptest/` |
+| `kitstudy.py` | The 26 December kit study (replaced by the step raise; kept for the record) |
 | `mirror.py`, `replayE.py`, `k6mirror.py`, `missionX.py` | Real fights and missions replayed from their real starts (section 7) |
 | `lockstep.py`, `rounds_hp.py`, `burst.py`, `rulecheck.py`, `dicecheck.py` | Turn-by-turn and per-number checks |
 | `l1sim.py`, `l1k.py` | The Mine fight test (L1) analysis |
@@ -76,7 +79,7 @@ Not modelled: talk, sneaking and clever play beyond the fixed tactics; level-up 
 4: Hilda hp 40 ac 18 | Pip hp 35 ac 17, 8 slots | Tamsin hp 40 ac 16, 3 slots | Sereth hp 22 ac 17, 7 slots
 ```
 
-This is the simulator's starting point, not what fights are sized for. Its built-in kit (starting kit at hero levels 1 and 2, about 300 gold at hero levels 3 and 4) is topped up to the step's expected kit inside `kitpages.py`, so nobody works with it by hand.
+The pages are sized for this party. It already carries some kit (found item by item on 27 December): from hero level 2 the masterwork warhammer, barbed arrows, studded leather, focusing wand and blessed holy symbol; from hero level 3 also a +1 warhammer, masterwork longbow, fine robes and Ring of Protection on Sereth. `loadout.bare()` takes these off; `loadout.party(step)` builds the expected party for a step. The step raise covers the difference.
 
 ### 2.4 The switches (`mapsim.OPT`)
 
@@ -137,31 +140,18 @@ The plain curve must land within about a tenth of the target at each setting:
 
 `python3 kitpages.py pantrymap 4 0 check` writes the plain page to `/tmp/newpages` and runs this check (3,000 missions a setting, a few minutes). Run it again on 26 December: 0.56, 1.67, 2.86, so a few hundredths of scatter between runs is normal. (`pages2.py` does the same for the maps and hero levels listed in `resize.JOBS`, which doesn't include hero level 4.)
 
-### 3.4 Build the pages for the step's expected kit
+### 3.4 The pages are plain
 
-Look up the expected kit for the step the map is played at (section 5.2), then:
+Pages are always plain: one per map, hero level and party size, sized for the simulator's party, and used at every campaign step the map is played at. The campaign step is handled by the step raise (section 5), not by the page. `kitpages.py MOD HEROLEVEL 0` writes the plain page.
 
-```
-python3 kitpages.py pantrymap 3 740      # step 2.3, hero level 3: 740 gold of expected kit
-python3 kitpages.py pantrymap 4 1160     # step 2.6, hero level 4
-```
-
-That is the only input. The script tops the simulator's party up to that kit (as rating, 43 for each 75 gold, from `kitstudy.py`) and writes the page to `/tmp/newpages`. Add `check` to simulate 600, 1000 and 1450 at the rows built.
-
-The pages committed on 26 December were made before this was settled, with the rating shift worked out from the full formula: Pantry hero level 3 at 262 (740 gives 252), the 2.5 maps at 415 (1,030 gives 418), the 2.6 maps at 485 (1,160 gives 493). The differences are within the simulator's scatter. `kitpages.py pantrymap 3 0 off=262` rebuilds the committed Pantry hero level 3 page row for row, and the same holds for the hero level 4 pages.
-
-Add a note under the page's opening lines saying which step and kit it was sized for:
-
-> **Sized for the campaign party at step 2.3** (expected kit 740 gold). The rule is in tools/GUIDE.md, section 5.
-
-**Planned:** put the step's loadout (section 5.4) straight into the simulator's party and size with it, so even the inside sum goes. Same results, more exact for kit that isn't damage or armour.
+The five pages committed on 26 December (Pantry hero level 3; Map Shop, Library, Pantry and Mine hero level 4) have a step's kit built in, from before the step raise. They are to be rebuilt plain when the step table goes into the DM file. Until then `kitpages.py pantrymap 3 0 off=262` rebuilds the committed Pantry page row for row.
 
 ### 3.5 Link and commit
 
 1. Copy the page to `maps/[slug]-rating-[hero level]-[heroes].md`.
 2. The map file's **Party rating** section must name the page for that hero level and party size, and give the **expected loot** for the scorecard (the Pantry: 155 for 4 heroes, 130 for 3).
 3. The map file's Easy, Normal and Hard columns are the rows at 600, 1000 and 1450 (for parties without a rating).
-4. Copy changed sim files to `tools/sim/`, show Joe, then commit to `level1` with a message saying what was sized and for which step and kit (for example `0305a8d`, `1a1b23f`). Confirm the push with `git ls-remote` (the local tracking ref goes stale).
+4. Copy changed sim files to `tools/sim/`, show Joe, then commit to `level1` with a message saying what was sized (for example `0305a8d`, `1a1b23f`). Confirm the push with `git ls-remote` (the local tracking ref goes stale).
 
 ### 3.6 The Pantry's history, as the example
 
@@ -169,8 +159,8 @@ Add a note under the page's opening lines saying which step and kit it was sized
 |---|---|---|
 | 17 to 23 Dec | Map lab 1 and play test 22 (plain foes) | First sizing; traps and Marmalade asleep added |
 | 25 Dec, `66546cc` | Plain 4-hero re-size, mirror-checked simulator | Tables for the plain party |
-| 26 Dec, `0305a8d` | Hero level 3, sized for step 2.3 (740 gold of kit) | K6: strong and middle 2.5 drops against about 2.5 expected; mirror: all six fights in range |
-| 26 Dec, `1a1b23f` | Hero level 4, calibrated, sized for step 2.6 (1,160 gold of kit) | Waiting for the hero level 4 tests |
+| 26 Dec, `0305a8d` | Hero level 3 with step 2.3's kit built in (to be rebuilt plain) | K6: strong and middle 2.5 drops against about 2.5 expected; mirror: all six fights in range |
+| 26 Dec, `1a1b23f` | Hero level 4 calibrated; step 2.6's kit built in (to be rebuilt plain) | Waiting for the hero level 4 tests |
 
 ---
 
@@ -194,48 +184,40 @@ DM file section 9c. Starting rating Easy 500, Normal 900, Hard 1450; settled rat
 
 ---
 
-## 5. The expected party and the kit rule
+## 5. The expected party and the step raise
 
 ### 5.1 The rule
 
-Every fight is sized for the **expected party** at that campaign step: hero level stats plus the **expected kit** for the step. Never for a party that won't exist (unkitted, or the best or worst table). No adjustment for retries: a table that loses and replays a step just has it a little easier.
+Every fight is read for the **expected party** at that campaign step: the hero level's stats plus the standard test loadout for the step (section 5.4). Never for a party that won't exist (unkitted, or the best or worst table), and never for the table's actual kit: a table that shops well finds the fights easier, one that doesn't learns the hard way. No adjustment for retries.
 
-### 5.2 The kit value
+So the party rating carries only how the table has played (the difficulty and the scorecard's strain), and the step raise carries the expected strength. Decided 26 December: the scorecard's kit and injury lines come out, and traps are read at the same rating as the fights. Not yet in the DM file.
 
-**U(N) = 0.27 x F + (G - 40 x missions played) / 75** lasting upgrades before mission N.
+### 5.2 The step raise
 
-| Term | Meaning |
-|---|---|
-| F | Kit finds offered before mission N (the campaign's Kit finds table); 0.9 are found and 0.3 of those help in a fight |
-| G | 60 starting gold + each earlier map's expected gold (reward + two thirds of placed gold) + 15 a mission from selling |
-| 40 a mission | Consumables: about 1.3 healing potions and 15 on information |
-| 75 | Gold per upgrade, on average |
+| Campaign step | Hero level | Step raise (Normal) | Measured on |
+|---|---|---|---|
+| 1.1 | 1 | +20 | Six openings |
+| 1.2 | 1 | +40 | Six openings |
+| 1.3 | 2 | +40 | Valley Road, Ridge |
+| 2.1 | 2 | +80 | Mine, Pantry |
+| 2.2 | 3 | +90 | Map Shop, Library |
+| 2.3 | 3 | +240 | Pantry, Mine |
+| 2.4 | 4 | None: the Siege is hand-set | |
+| 2.4b | 4 | +390 | Pantry, Mine |
+| 2.5 | 4 | +400 | Map Shop, Library |
+| 2.6 | 4 | +410 | Pantry, Mine |
 
-U times 75 is the **expected kit** in gold: the one figure.
+Hero levels per campaign step are fixed by the campaign tables (`campaign-normal.md`, the Level played at column).
 
-| Campaign step | Mission | Hero level | Expected kit (gold) | Pages built for it |
-|---|---|---|---|---|
-| 1.1 | 1 | 1 | 60 | Plain (the starting kit is the simulator's own) |
-| 1.2 | 2 | 1 | 180 | Plain so far: sized a little easy |
-| 1.3 | 3 | 2 | 300 | Plain so far |
-| 2.1 | 4 | 2 | 450 | Plain so far (the Mine; see 2.5) |
-| 2.2 | 5 | 3 | 590 | Plain so far (the Map Shop played easy in K5) |
-| 2.3 | 6 | 3 | 740 | Pantry hero level 3 |
-| 2.4 | 7 | 4 | 890 | The Siege is hand-set |
-| 2.5 | 8 | 4 | 1,030 | Map Shop, Library hero level 4 |
-| 2.6 | 9 | 4 | 1,160 | Pantry, Mine hero level 4 |
+**How it was measured (27 December):** for each map and step, `stepcurve.py` plays the step's expected party against the map's plain page at ratings 300 to 2,400; `stepraise.py` finds, at each party rating, the raise that brings that party to the target (0.5 at 600, 1.5 at 1000, 3 at 1450); `steptable.py` averages them. About 2 hours for all 25 pairs. The results and the check are in `tools/sim/steptest/RESULTS.md`.
 
-Hero levels per campaign step are fixed by the campaign tables (`campaign-normal.md`, the Level played at column): each shard gives one hero level at the start of the next mission.
+- One raise per campaign step lands within about 0.15 of a hero of the target on every map tested (`stepcheck.py`). Bigger jumps are a page's own rows, where a follower is added.
+- Measured for Easy and Hard too (kit is worth less on Easy, a bit more on Hard). Only the Normal column is used for now, since Easy and Hard haven't been adjusted yet.
+- Not modelled in the loadout: the Ring's +1 to saves, the one-use attack cards (oil, alchemist's fire, holy water, smoke pellet). The Wand of magic missiles counts as 2 extra spell slots for Sereth.
 
-**When a map's loot changes:** recount F and G for the later steps, read off the new expected kit, and rerun `kitpages.py`. No recalibration and no new play test.
+**When a map's loot or the standard loadout changes:** change `loadout.py` for the steps affected, rerun `stepcurve.py` for those steps (minutes each), and update the table. No recalibration and no new play test.
 
-### 5.3 Measuring what kit is worth (`kitstudy.py`)
-
-```
-python3 kitstudy.py pantrymap 3
-```
-
-Adds kit to the simulator's party in variants (`hp`, `off`, `ac`, `pots`, `more`: Hilda and Tamsin +1 damage and +1 armour) and finds the rating at which the kitted party loses as many heroes as the plain one did. That gave 43 rating for each upgrade (75 gold) at hero level 3; at hero level 4, 6 upgrades = +196 and about 10 = +530, so 43 was kept. This number lives inside `kitpages.py`; it only needs measuring again if kit changes a lot (new item types, hero level 5).
+**Replaced:** the kit formula of 26 December (U(N), 43 rating for each 75 gold, offsets added to pages). It assumed the simulator's party carried far less kit than it does; the step 2.6 pages built with it are about 80 rating too hard.
 
 ### 5.4 The standard test loadout
 
@@ -373,7 +355,7 @@ Write a **fight test** (like L1): one fight, from a fixed start, played several 
 |---|---|---|
 | Wrong page, step or row | K5W | Fix the test or the generator |
 | Lantern slip | K6 middle's scorecard | Add to the DM fix batch |
-| Real party stronger than sized | Map Shop K5: on target for the simulator's own party, 0.6 and 1.1 with real kit | The kit rule (section 5) |
+| Real party stronger than sized | Map Shop K5: on target for the simulator's own party, 0.6 and 1.1 with real kit | The step raise (section 5) |
 | Went in hurt | K4W | Nothing in the map; a table lesson |
 | Bad luck | K6 middle Gloam (12%) | Nothing |
 | A rule loop | Siege G5, the crush loop | Change the map's rules |
@@ -381,19 +363,82 @@ Write a **fight test** (like L1): one fight, from a fixed start, played several 
 
 ---
 
-## 8. The exception: the Siege
+## 8. Building a map by hand (route 1), end to end
+
+Route 1 is how every map so far was made: a brief, a hand-written map file, sized by the simulator, tested AI-to-AI, adjusted. Route 2, maps built on the fly by Lantern from a brief and a lookup, is a design only: `tools/ON-THE-FLY.md`.
+
+### 8.1 The brief
+
+Before writing anything, agree a brief with Joe:
+
+| Item | The Pantry's |
+|---|---|
+| Campaign steps and mission type | A get map: steps 2.1, 2.3, 2.4b and 2.6 |
+| Hero levels and party size | Hero levels 2 to 4, 3 or 4 heroes |
+| Audience | Young family |
+| Story in two lines | A giant keeps a glowing stone by his bed as a nightlight; in his house the heroes are no bigger than mice |
+| Exits | From the campaign table for the step (at 2.3: win, the shard and full gold; partial, the shard and half gold; loss, no gold and 2.3 again on a new map) |
+| Time | About 60 minutes: 3 or 4 areas a route (DM file, Keep to time) |
+| Fight shape | A main fight, a climax, one optional beast |
+| Foes, matching the story | Rats (melee pack), the hooded ones (the acolytes' set point), Marmalade the cat (lone beast, asleep) |
+| Set pieces | The scullery, the stove, the bedside, where the stone is |
+| Loot | Gold, one-use cards and kit finds as the campaign's Kit finds table says for the hero level (map guide section 11) |
+
+### 8.2 The loop
+
+1. **Write the map file** by map-guide.md: areas and tiles, a Nature line for every foe, the squares for every token, traps (at least one an area, at most the hero level), the clock, the three exits, the loot, the Party rating section. Run its checklist (section 10).
+2. **Build the simulator module** from the file's squares and traps (section 3.1). The module and the file must agree square for square.
+3. **Size it** (sections 3.2 to 3.4): the plain page, checked. The step raise does the rest.
+4. **Test it AI-to-AI** at rating 1000, Normal, with the standard loadout for the step (section 5.4), so only the map is being tested. Two or three runs are enough to see a pattern.
+5. **Compare and debug** (section 7). Each mission's drops against about 1.5; each main fight about 35 to 45% of party HP; the mirror for every fight.
+6. **Adjust, by what the debugging found, never by nudging the numbers:**
+
+| What was found | What to change |
+|---|---|
+| The mirror is in range but the drops are off | Nothing: luck. Run more tests if it repeats |
+| Lantern built the fight wrong | The map text that misled it, or the DM file |
+| A foe or rule breaks the fight (a loop, a safe square, a blocked door) | The rule or the squares, then re-size |
+| The fight plays differently from the simulator for a reason the simulator doesn't model | Either model it in the simulator and re-size, or note it as a known gap (the Mine) |
+| The clock is always tight or never matters | The clock or the number of areas, not the foes |
+| The party is stronger or weaker than expected | The step raise or the standard loadout, not the map |
+| A trap or challenge costs far more or less than planned | Its deadline or damage, then re-size |
+
+   Foe numbers only ever come from the simulator. The 25 December re-size removed every hand correction, and none have been added since.
+
+7. **Re-size if anything that the simulator reads changed** (squares, foes, traps, rules), then commit (section 3.5) and add the test to the test index.
+
+### 8.3 The Pantry through the loop
+
+| Commit | What happened |
+|---|---|
+| `5df3e7c` | Written with plain foes; fights sized by the simulator to the drop targets. Not play-tested |
+| `6555fbc`, `0786c9b` | Rule E (foes may stand over a fallen hero); optional beasts sized like the first fight; re-sized; hero level 3 added |
+| `e2681a0`, `9afb779` | Cover, the nearest-hero rule, Sleep and high ground in the simulator; re-sized each time |
+| `b454b81`, `b812942` | Traps in every area; re-sized for traps found only by checking |
+| `948dbd3`, `c1d2004` | The simulator taught to play like real tables and to start fights the way they really start; re-sized |
+| Map lab 1, play test 22 | Played AI-to-AI; Marmalade asleep by the stove (23 Dec) |
+| `66546cc` | The mirror-checked plain re-size, no hand corrections |
+| `0305a8d` | Step 2.3's kit built into the hero level 3 page. K6: strong and middle 2.5 drops against about 2.5; all six fights in range on the mirror |
+| `1a1b23f` | Hero level 4 tables, step 2.6's kit built in. Waiting for hero level 4 tests |
+| 27 Dec | The step raise measured on the Pantry at steps 2.1, 2.3, 2.4b and 2.6: +97, +245, +396 and +413 on Normal |
+
+Almost every change was to the simulator or the rules, with a re-size after: the map's own text changed little. That is the pattern to expect.
+
+**Settled: a map used at several campaign steps.** The Pantry is a get map for steps 2.1, 2.3, 2.4b and 2.6. It has one plain page per hero level, and the step raise (section 5.2) handles the step.
+
+## 9. The exception: the Siege
 
 The Siege of the Lantern Tavern is hand-set, not sized: waves, the Smother, townsfolk, the lantern. It is tested with G runs, one version at a time, and the report adds townsfolk HP lost and knockouts. It has two kit finds (on the wave leaders) and a strongbox on a win (choose one of three great kit finds), so the step after it matches the expected kit either way.
 
 ---
 
-## 9. Slip analysis
+## 10. Slip analysis
 
 Every PROBLEM in a test goes in one of the categories rules, numbers, squares, saves, map text, other. Check each against the transcript before counting it: some are false reports by the players agent. Count per 100 Lantern replies. Real slips go in the next DM file batch, or the map file if the map's text caused them.
 
 ---
 
-## 10. Where everything lives
+## 11. Where everything lives
 
 | Place | What |
 |---|---|
@@ -406,4 +451,4 @@ Every PROBLEM in a test goes in one of the categories rules, numbers, squares, s
 | `tests/` | Older test saves, expected results, the test-file rules |
 | `C:\Users\josep\Desktop\Lantern\test-results\test-files\` | Test files for the runners |
 | `C:\Users\josep\Desktop\Lantern\test-results\<ID>\` | Results |
-| JoeMasterOverview | Decisions, the kit rule, the loadout table, the test index, open items |
+| JoeMasterOverview | Decisions, the step raise, the loadout table, the test index, open items |
