@@ -14,7 +14,7 @@ def bad(m):
 _hb = re.search(r'held now: ([\d, ]+);', S); held_blanks = set(int(x) for x in _hb.group(1).split(', ')) if _hb else None
 seen_blanks = set(); n14 = 0; rows = []
 for H in heroes:
-    nm = H.split()[0]; sh = SHEET[nm]
+    nm = H.split()[0]; sh = SHEET[nm]; L = int(re.search(r' - level (\d)', H).group(1))
     hp, mx, ac = map(int, re.search(r'HP (\d+) / max (\d+) \| AC (\d+)', H).groups()); carry = int(re.search(r'Carry limit (\d+)', H).group(1))
     eq = re.search(r'  Equipment: (.*)', H).group(1); items = [x.strip() for x in eq.split(';')]
     blanks = re.search(r'  Blank cards: (.*)', H).group(1)
@@ -23,7 +23,7 @@ for H in heroes:
     if len(worn) > 1: bad(f'{nm}: {len(worn)} worn cards: {worn}')
     ncar = sum(int(m.group(1)) if (m := re.search(r' x(\d+) \(carried\)', i)) else 1 for i in carried)
     if ncar > carry: bad(f'{nm}: {ncar} carried over limit {carry}')
-    if carry != sh['carry'] + 1: bad(f'{nm}: carry limit {carry}, expected {sh["carry"] + 1} at level 3')
+    if carry != sh['carry'] + (1 if L >= 2 else 0) + (1 if L >= 4 else 0): bad(f'{nm}: carry limit {carry} at level {L}')
     for i in items:
         m = re.match(r'14 Healing potion(?: x(\d+))?', i)
         if m: n14 += int(m.group(1) or 1)
@@ -37,8 +37,8 @@ for H in heroes:
     inuse = [i for i in magic if '(carried)' not in i]
     if len(inuse) > 3: bad(f'{nm}: {len(inuse)} magic items in use')
     # HP: sheet + 2 levels + Tough (3 + 1 a level beyond 1) + Hardy 4, + Amulet if worn ((19 - CON) // 2 a level... modifier change x level)
-    exp = sh['hp'] + 2 * sh['lv'] + (5 if 'Tough' in H.split('Traits:')[1].split('Abilities:')[0] else 0) + (4 if 'Hardy. Always on' in H else 0)
-    if any('Amulet of Health (worn)' in i for i in items): exp += ((19 - 10) // 2 - (CON[nm] - 10) // 2) * 3
+    exp = sh['hp'] + (L - 1) * sh['lv'] + ((3 + L - 1) if 'Tough' in H.split('Traits:')[1].split('Abilities:')[0] else 0) + (4 if 'Hardy. Always on' in H else 0)
+    if any('Amulet of Health (worn)' in i for i in items): exp += ((19 - 10) // 2 - (CON[nm] - 10) // 2) * L
     if (hp, mx) != (exp, exp): bad(f'{nm}: HP {hp}/{mx}, recomputed {exp}')
     # AC from equipped cards
     arm = next(i for i in items if '(armour)' in i) if any('(armour)' in i for i in items) else ''
@@ -55,9 +55,9 @@ if held_blanks is not None and seen_blanks != held_blanks: bad(f'blank cards hel
 # kit against loadout.py
 lv, items, pots = LO.LOAD[step]
 want = {'mw_hammer': ('Hilda', 'Warhammer, written on it: plus 1 to hit'), 'shield1': ('Hilda', 'Plus 1 shield (off hand)'), 'ring_h': ('Hilda', 'Ring of Protection'),
-        'amulet': (None, 'Amulet of Health'), 'holy': ('Pip', 'Sacred Flame plus 1 damage, range 18'), 'focus_p': (None, 'Spell focus plus 1'),
+        'amulet': (None, 'Amulet of Health'), 'amulet_s': ('Sereth', '64 Amulet of Health (worn)'), 'focus_t': ('Tamsin', 'Spell focus plus 1 (worn)'), 'studded': ('Tamsin', '43 Studded leather (armour)'), 'holy': ('Pip', 'Sacred Flame plus 1 damage, range 18'), 'focus_p': (None, 'Spell focus plus 1'),
         'barbed': ('Tamsin', 'Barbed arrows. Plus 1 damage'), 'bow1': ('Tamsin', 'Plus 1 to hit and damage, magic'), 'studded1': ('Tamsin', 'Plus 1 studded leather (armour)'),
-        'wand': ('Sereth', 'Fire Bolt plus 1 damage'), 'robes': ('Sereth', 'Plus 1 armour'), 'wandmm': ('Sereth', 'Wand of magic missiles, Charges: 3')}
+        'wand': ('Sereth', 'Fire Bolt plus 1 damage'), 'robes': ('Sereth', 'Plus 1 armour. Value 20 (worn)'), 'wandmm': ('Sereth', 'Wand of magic missiles, Charges: 3')}
 where = {}
 for it in items:
     who, txt = want[it]; holders = [H.split()[0] for H in heroes if txt in H.split('  Blank cards')[0]]

@@ -1,0 +1,15 @@
+{
+ "valley@2": 25,
+ "ridge@2": 10,
+ "pantrymap@2": 80,
+ "mine@2": 60,
+ "pantrymap@3": 220,
+ "mine@3": 250,
+ "library@3": 90,
+ "mapshop@3": 90,
+ "pantrymap@4": 310,
+ "mine@4": 305,
+ "library@4": 265,
+ "mapshop@4": 390,
+ "clockwork@4": 410
+}

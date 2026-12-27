@@ -93,3 +93,7 @@ The simulator now plays the save's party at hero levels 2 to 4, `loadout.py` has
 
 **Check, one raise per step at 1000 Normal (target 1.50, 2,000 missions):** 1.3 Valley 1.53, Ridge 1.40; 2.1 Mine 1.53, Pantry 1.66; 2.2 Library 1.34, Map Shop 1.67; 2.3 Pantry 1.50, Mine 1.62; 2.4b and 2.6 Pantry 1.48, Mine 1.62; 2.5 Library 1.95, Map Shop 1.82, Clockwork 1.54. Within about 0.17 everywhere but 2.5, where Library and Map Shop miss by 0.45 and 0.32. The raise at 2.5 spreads widely between maps, and the hero level 4 pages jump between neighbouring rows (follower and damage-die switches: JoeMasterOverview, smooth the follower switches), so a single number can't land on every map there.
 
+## 27 December, late: one page per map and step
+
+Each map's page is played at one step (Pantry and Mine: hero level 2 at 2.1, 3 at 2.3, 4 at 2.4b and 2.6; Library and Map Shop: 3 at 2.2, 4 at 2.5; Valley Road and the Ridge at 1.3), so each page now carries its own map's measured raise and 2.5 no longer needs one number for three maps. Raises and the check are in the change log; at 1000 Normal every page lands within 0.28 of 1.5 for its step's party (Map Shop 2.5, 1.78, is the widest).
+

@@ -100,7 +100,7 @@ Anyone else who fights (a cuckoo nobody mentioned): use the tin soldier's number
 
 **Plain foes, sized by the fight simulator (27 December 2026, hero level 4, 4 heroes).** Every foe has the same plain base (armour 14 and +5 to hit at level 4). A tin soldier, crossbow toy or hound is the base; a leader (the Tin Captain, Sister Verdigris) has twice its hit points and two attacks; the Rust Beetle is a beast, with three times a follower's hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 4 party, foes always going for the nearest hero and free to stand over a fallen one (DM file section 4i), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three, counting only each hero's first two drops. F1 and F2 are on every route. The crossbow toys start on the Raised gantry, and the simulator counts their +2 from there. Sister Verdigris always has at least three hounds: the pack makes up for their size. The bell in F2 is counted in the sums: the simulator sends the best-placed hero for the hammer, as real players do. F3, the Rust Beetle, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements.
 
-**Sized for step 2.5.** The level 4 page has the expected kit of a party at step 2.5 built in (+415 rating, the same as the other step 2.5 pages), so the Easy, Normal and Hard columns below are its rows at 600, 1000 and 1450. The plain curve (the simulator's own party) checks at 0.63 heroes down at 600, 1.50 at 1000 and 2.94 at 1450: Easy sits just past a step in the climax's damage (the hounds go from 1d6+2 to 2d4+1): three pack hunters land so many bites that the climax is very sensitive to damage.
+**Sized for step 2.5** (27 December 2026, re-sized with the save's party). The level 4 page has the expected party at step 2.5 built in (+410 rating, this map's own measured step raise), so the Easy, Normal and Hard columns below are its rows at 600, 1000 and 1450. With that party, the page checks at 0.81 heroes down at 600, 1.46 at 1000 and 2.42 at 1450: Easy and Hard read the Normal step raise, as the game does today.
 
 | Setting | Rank |
 |---|---|
@@ -132,7 +132,7 @@ Use the row for the number of heroes and the column for your difficulty: that is
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 4 | the Tin Captain: 51 hit points, armour class 14, +5 to hit, 2d6+2, two attacks a turn; 4 tin soldiers: 26 hit points, armour class 14, +5 to hit, 2d6+2 | the Tin Captain: 49 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 5 tin soldiers: 24 hit points, armour class 14, +5 to hit, 1d6+5 | the Tin Captain: 57 hit points, armour class 14, +5 to hit, 2d6+3, two attacks a turn; 5 tin soldiers: 29 hit points, armour class 14, +5 to hit, 2d6+3 |
+| 4 | the Tin Captain: 51 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 5 tin soldiers: 26 hit points, armour class 14, +5 to hit, 1d6+5 | the Tin Captain: 55 hit points, armour class 14, +5 to hit, 1d6+6, two attacks a turn; 5 tin soldiers: 28 hit points, armour class 14, +5 to hit, 1d6+6 | the Tin Captain: 65 hit points, armour class 14, +5 to hit, 2d6+4, two attacks a turn; 5 tin soldiers: 32 hit points, armour class 14, +5 to hit, 2d6+4 |
 
 For 3 heroes, and at levels 3 and 5, this map is not sized yet.
 
@@ -157,7 +157,7 @@ For 3 heroes, and at levels 3 and 5, this map is not sized yet.
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 4 | Sister Verdigris: 43 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 3 clockwork hounds: 21 hit points, armour class 14, +5 to hit, 1d6+4 | Sister Verdigris: 48 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 3 clockwork hounds: 24 hit points, armour class 14, +5 to hit, 2d6+1 | Sister Verdigris: 45 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 4 clockwork hounds: 23 hit points, armour class 14, +5 to hit, 1d6+4 |
+| 4 | Sister Verdigris: 51 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 3 clockwork hounds: 26 hit points, armour class 14, +5 to hit, 1d6+5 | Sister Verdigris: 47 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 4 clockwork hounds: 24 hit points, armour class 14, +5 to hit, 2d6+1 | Sister Verdigris: 45 hit points, armour class 14, +5 to hit, 1d6+4, two attacks a turn; 5 clockwork hounds: 23 hit points, armour class 14, +5 to hit, 1d6+4 |
 
 For 3 heroes, and at levels 3 and 5, this map is not sized yet.
 
@@ -177,7 +177,7 @@ For 3 heroes, and at levels 3 and 5, this map is not sized yet.
 
 | Heroes | Easy | Normal | Hard |
 |---|---|---|---|
-| 4 | the Rust Beetle: 187 hit points, armour class 14, +5 to hit, 1d6+18, two attacks a turn | the Rust Beetle: 213 hit points, armour class 14, +5 to hit, 2d6+17, two attacks a turn | the Rust Beetle: 244 hit points, armour class 14, +5 to hit, 2d6+21, two attacks a turn |
+| 4 | the Rust Beetle: 213 hit points, armour class 14, +5 to hit, 2d6+17, two attacks a turn | the Rust Beetle: 240 hit points, armour class 14, +5 to hit, 2d6+20, two attacks a turn | the Rust Beetle: 264 hit points, armour class 14, +5 to hit, 2d6+23, two attacks a turn |
 
 For 3 heroes, and at levels 3 and 5, this map is not sized yet.
 
@@ -197,7 +197,7 @@ When the save has a **party rating** and there are 3 or 4 heroes, build the figh
 3. Set up the fight exactly as that row says. Anything the row doesn't give (movement, special moves, where they stand) comes from the opponent's entry and the fight's own notes.
 4. **Fine tuning.** Extra hit points = (rating played - row rating) / the row's rating per extra hit point, rounded to a whole number. Add them all to the foe named in the row.
 
-Example: 4 heroes at level 4, rating played 1080, F2. On the level 4, 4 heroes page, the row at or below 1080 is rated 1060: Sister Verdigris: 49 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn; 3 clockwork hounds: 24 hit points, armour class 14, +5 to hit, 1d6+5. Extra hit points = (1080 - 1060) / 20.6 = 1, added to Sister Verdigris.
+Example: 4 heroes at level 4, rating played 1080, F2. On the level 4, 4 heroes page, the row at or below 1080 is rated 942: Sister Verdigris: 47 hit points, armour class 14, +5 to hit, 2d6+1, two attacks a turn; 4 clockwork hounds: 24 hit points, armour class 14, +5 to hit, 2d6+1. Extra hit points = (1080 - 942) / 37.5 = 4, added to Sister Verdigris.
 
 ## Clock
 

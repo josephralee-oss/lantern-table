@@ -23,6 +23,7 @@ def inv_snap(xs, fit, d):
             return xs[i - 1] + (d - fit[i - 1]) / (fit[i] - fit[i - 1]) * (xs[i] - xs[i - 1])
     return xs[-1]
 def s_of(cur, h):
+    if not os.environ.get('PAGEOLD'): return s_of_skip(cur, h)
     xs, fit = PG.monotone([p for p in cur if p[0] >= 500])
     grid = list(range(400, 2101, 100)); vals = [inv_snap(xs, fit, PG.D(r, h)) for r in grid]
     for i in range(1, len(vals)): vals[i] = max(vals[i], vals[i - 1] + 5)
@@ -31,6 +32,30 @@ def s_of(cur, h):
         i = min(len(grid) - 2, (int(r) - grid[0]) // 100); t = (r - grid[i]) / 100
         return vals[i] + (vals[i + 1] - vals[i]) * t
     f.slope = lambda r: max(0.05, (f(r + 100) - f(r - 100)) / 200)
+    return f
+def s_of_skip(cur, h, tol=0.06):
+    """27 Dec: rows never come from a dip. Where the measured curve falls back (a lineup switch that plays easier than its
+    price: a follower added at lower hit points, a die swap), those points are skipped; the rest are fitted (pool adjacent
+    violators) and a rating that would land in a skipped stretch snaps to whichever edge plays nearer its target.
+    PAGEOLD=1 gives back the old fit, which averaged the dips into flat stretches."""
+    pts = sorted(p for p in cur if p[0] >= 500); step = min(b[0] - a[0] for a, b in zip(pts, pts[1:]))
+    kept = []; top = -1
+    for x, d in pts:
+        if d >= top - tol: kept.append((x, d)); top = max(top, d)
+    xs, fit = PG.monotone(kept)
+    gaps = [(xs[i], xs[i + 1], fit[i], fit[i + 1]) for i in range(len(xs) - 1) if xs[i + 1] - xs[i] > step]
+    def snap(sv, d):
+        for xa, xb, fa, fb in gaps:
+            if xa < sv < xb: return xa if d - fa <= fb - d else xb
+        return sv
+    grid = list(range(400, 2101, 100)); vals = [snap(inv_snap(xs, fit, PG.D(r, h)), PG.D(r, h)) for r in grid]
+    for i in range(1, len(vals)): vals[i] = max(vals[i], vals[i - 1] + 5)
+    def f(r):
+        if r <= grid[0]: return vals[0] * r / grid[0]
+        i = min(len(grid) - 2, (int(r) - grid[0]) // 100); t = (r - grid[i]) / 100
+        return snap(vals[i] + (vals[i + 1] - vals[i]) * t, PG.D(r, h))
+    f.slope = lambda r: max(0.05, (f(r + 100) - f(r - 100)) / 200)
+    f.gaps = gaps
     return f
 def page(mod, level, h, s):
     MAP = importlib.import_module(mod).MAP; c = cal[key(mod, level)][str(h)]
