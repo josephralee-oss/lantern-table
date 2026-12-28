@@ -91,7 +91,7 @@ Rules for this pass:
 
 | # | Group | Files | State |
 |---|---|---|---|
-| R1 | lantern.md sections 8 to 12 | 1 | to do |
+| R1 | lantern.md sections 8 to 12 | 1 | done 28 Dec 23:21 UTC: read in full, 7 edits, clashes 21 to 25 |
 | R2 | kit-10.md: deck and spell cards as tables; faces checked | 1 | to do |
 | R3 | Maps, in-play part first, then parts 1 and 3 | 18 (two or three a session) | to do: none yet |
 | R4 | stage-heroes.md, stage-levelup.md, heroes/*.md | 8 | to do |

@@ -43,3 +43,13 @@ Each was decided so the work could go on. "Was" is what the level1 files said.
 - **Dropping old thinking.** With the STATE line in place this could be tested safely. It was the single biggest saving ever measured (about 73 cents a game) and was ruled out only because foe hit points were lost.
 - **Tips given by the app.** If the app adds the tip, Lantern never thinks about it. The rules allow for this (a line in Tips) but do not assume it.
 - **Clockwork Informant and the Siege** are marked Draft in the pool. The Siege has no rating page, so its difficulty tables stay in play.
+
+## Found on the second pass
+
+| # | File | What | Decided |
+|---|---|---|---|
+| 21 | `lantern.md`, Laying an area | Each "say Lantern, continue" is a whole paid call. In Rob's family game 36 replies only answered "continue" | In an app game whose note says it handles pauses, Lantern writes all the steps in one reply with `[PAUSE]` lines between them, and the app waits for the table. Without that note, one step a reply as before. The marker's exact form is for the other chat to confirm |
+| 22 | `lantern.md`, Searching and finds | The rules for choosing where kit finds go (kinds of place, mixing) were carried on every reply but are only used when the mission is chosen | Moved to `stage-base.md`. What happens when a find is found, or missed, stays in `lantern.md` |
+| 23 | `lantern.md`, Starting a fight | "Note every foe's numbers", "note the two strongest", "note the timetable" had no place to be noted | They go in the first STATE line |
+| 24 | `lantern.md`, Fights | "Status line" (spoken, each round) and "STATE line" (unspoken) were too alike | The spoken one is now "the round call" |
+| 25 | `lantern.md`, Starting a fight | Tokens at a fight's start: the old rules' two-step find list (find, wait, place) was written for laying areas, and test replies placed fight tokens in one go | At a fight's start, name each token and its square in the same reply, with no wait |

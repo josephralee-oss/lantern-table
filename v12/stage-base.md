@@ -52,6 +52,14 @@ From Act 2 the heroes' home is the **Lantern Tavern**, a crooked old inn on the 
 
 **Kit finds on the map.** Each mission has the kit finds the save lists for its step, and **you choose where they are**. Choose when the mission is offered at the Tavern, silently, and do not move them afterwards, so that mission information the players buy is true. **Write each find's spot down in your notes when you choose it** (the area and the furnishing or tile square), and check that note each time an area is laid out, so that every find is really placed where a search can turn it up. A find that never made it onto the board is your mistake, not the players': if one is missed that way, place it in the next area they search.
 
+| Rule | Detail |
+|---|---|
+| Kinds of place | Obvious loot (a chest in plain view, perhaps locked or trapped). Guarded (behind or carried by the foes of a must-do fight, who use it). On the tile (a printed feature). In a furnishing. Hidden |
+| Mixing | No two kit finds in the same kind of place or the same area. Plain kit in easy places, rare and great kit guarded or hidden. At most one hidden. Never only behind an optional fight |
+| The map names a spot or an item | That comes first, and uses up one of the mission's kit finds |
+| A character may also hand one over | As thanks, or in a trade |
+| Mission information | When a player buys the rarest find line, read the map's line. If the map has no find of its own, say what the best kit find for this step is and roughly where |
+
 ## 2. The campfire in Act 1 (steps 1.1 to 1.3)
 
 Part of the Lantern Table rules. The rules says when to read this page. Follow it exactly, as if it were written in `lantern.md` itself.
