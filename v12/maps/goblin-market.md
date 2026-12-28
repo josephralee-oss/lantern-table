@@ -50,135 +50,132 @@ For the Lantern Table app's screens, which read it through the game server. Lant
 
 Queen Nettlequick and her goblins, who cheat at every bargain. Her gang boss Grabbit and his snatch gang did the stealing, and they work the stalls. The stolen things are locked in a chest in the pit under the court, where the queen's pet toad sleeps on it. A grey-cloaked hunter is also in the market, bidding for the heroes' things. She never fights.
 
-**Tone.** This is an All ages comedy. Nobody dies on this map. A beaten goblin is knocked flat, or squeaks "I give up!" and is tied up with market string. Describe fights as slapstick: tumbling stalls, flying cabbages and goblins landing in barrels.
+**Tone.** An All ages comedy. Nobody dies. A beaten goblin is knocked flat, or squeaks "I give up!" and is tied up with market string. Fights are slapstick: tumbling stalls, flying cabbages and goblins landing in barrels.
 
 ## Opponent numbers
 
-This map is played at level 1 only. These are each opponent's plain numbers. In a fight, the numbers in the fight's rating row replace them. Never make up an opponent's numbers. To hit means its attack bonus: it needs the hero's armour class minus that bonus (never less than 2). Saves is its bonus on every saving throw. Damage is per attack, with the dice rolled honestly.
+Hero level 1 only. These are each opponent's plain numbers; in a fight the rating row's numbers replace them.
 
-### Goblin (each goblin is one token)
+| Opponent | Token | Attack | Move | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+|---|---|---|---|---|---|---|---|---|---|
+| Goblin | One token each | Stabby knife, melee | 6 squares | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
+| Goblin slinger (F1) | One token each | Sling, **Ranged**, range 12 | 6 squares | As a goblin | | | | | |
+| Grabbit, the gang boss (F1) | One token | A sack on a stick, swung hard, melee | 6 squares | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
+| Queen Nettlequick (F2) | One token | Jewelled sceptre, melee | 6 squares | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
+| Old Gobblechops, the pit toad (F3) | Boss token B1 | Tongue lash and bite, melee | 4 squares | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
 
-Attack: stabby knife, melee. Move 6 squares.
+- In a fight's row the slingers are counted among the goblins. The fight's token table says which goblins are slingers.
+- Anyone else who fights (a stallholder, a market dog nobody mentioned) uses the goblin's numbers.
 
-**Nature:** Greedy, not brave, but more afraid of the queen than of the heroes. He fights until he is beaten, and fights on when his boss falls. A goblin who is caught or knocked out tells anything to be let go: "The chest's in the pit! The queen has the key! Don't wake Gobblechops!" He attacks the nearest hero every turn.
+**Nature lines**
 
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
+| Who | Nature |
+|---|---|
+| Goblin | Greedy, not brave, but more afraid of the queen than of the heroes. He fights until he is beaten, and fights on when his boss falls. Caught or knocked out, he tells anything to be let go: "The chest's in the pit! The queen has the key! Don't wake Gobblechops!" |
+| Goblin slinger | As a goblin. He fights until he is beaten. He shoots the nearest hero he can see every turn |
+| Grabbit | Leader: twice the size of the others, in a coat sewn from other people's pockets. Proud of every theft. He never flees and never gives up. Knocked out and tied up, he boasts that the queen has the key to the chest, and that nobody gets past Gobblechops |
+| Queen Nettlequick | Leader. Vain and cornered. She never flees and never gives up. Beaten and tied up, she sulks, hands over the key and says it was only a bit of fun |
+| Old Gobblechops | A toad the size of a pony, warty, sleepy and always hungry. He sleeps on the stolen-goods chest. Hungry, not cruel. Fed, he waddles off to his puddle in the corner and stays there. Woken and fighting, he fights until he is beaten. Beaten, he flops into his puddle and goes back to sleep |
 
-### Goblin slinger (each slinger is one token, in F1)
-
-Attack: sling, **Ranged**, range 12. Move 6 squares. The same numbers as a goblin. In a fight's row the slingers are counted among the goblins: the fight's Placing tokens line says which goblins are slingers.
-
-**Ranged foes.** A foe the map marks Ranged shoots the nearest hero it can see, up to its range. If a hero is next to it at the start of its turn, it first steps back out of reach (that hero gets a free swing as it goes), then shoots. If it cannot step away, it shoots at disadvantage.
-
-**Nature:** as a goblin. He fights until he is beaten. He shoots the nearest hero he can see every turn.
-
-### Grabbit, the gang boss (one token, in F1)
-
-Attack: a sack on a stick, swung hard, melee, two blows a turn. Move 6 squares. Leader: twice the size of the others, in a coat sewn from other people's pockets.
-
-**Nature:** Proud of every theft. He never flees and never gives up: he fights until he is beaten. He attacks the nearest hero every turn. Knocked out and tied up, he boasts that the queen has the key to the chest, and that nobody gets past Gobblechops.
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
-
-### Queen Nettlequick (one token, in F2)
-
-Attack: jewelled sceptre, melee, two blows a turn. Move 6 squares. Leader.
-
-**Nature:** Vain and cornered. She never flees and never gives up: she fights until she is beaten. She attacks the nearest hero every turn. Beaten and tied up, she sulks, hands over the key and says it was only a bit of fun.
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
-
-### Old Gobblechops, the pit toad (boss token B1, in F3)
-
-Attack: tongue lash and bite, melee, two attacks a turn. Move 4 squares. Beast: a toad the size of a pony, warty, sleepy and always hungry. He sleeps on the stolen-goods chest.
-
-**Nature:** Hungry, not cruel. Fed, he waddles off to his puddle in the corner and stays there. Woken and fighting, he fights until he is beaten, and attacks the nearest hero every turn. Beaten, he flops into his puddle and goes back to sleep.
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
-
-### The grey-cloaked hunter
-
-Not an opponent. She is bidding for the heroes' stolen things, and she pays in jars of bottled daylight. She never fights: if anyone attacks her, or the market turns into a fight around her, she is simply gone, leaving only a grey feather.
-
-Anyone else who fights (a stallholder, a market dog nobody mentioned): use the goblin's numbers.
+**Not an opponent: the grey-cloaked hunter.** She is bidding for the heroes' stolen things, and she pays in jars of bottled daylight. She never fights: if anyone attacks her, or the market turns into a fight around her, she is simply gone, leaving only a grey feather.
 
 ## Fights
 
-Each fight below gives where and when it happens, where the tokens go, its special rules and what follows it. Who fights, and with what numbers, comes from the Party rating section. Never add or remove anyone.
+Who fights, and with what numbers, comes from the Party rating section. Each entry here gives the place, the squares, the special rules and what follows.
 
 ### F1. Grabbit and the snatch gang (on every route)
 
 **Where and when:** A2, in the stalls (Stag). Grabbit's gang are working the crowd, and they know the heroes' faces. They jump out the moment the party comes into the stalls, or the moment a hero asks a stallholder about the stolen things. Talking does not stop them: they want the heroes' purses too.
 
-**Placing tokens:** Grabbit on Stag C4, then his goblins on Stag B4, Stag D4, Stag A4, Stag E4, Stag B5, Stag D5, in that order. **The second, fourth and sixth goblins placed (Stag D4, Stag E4, Stag D5) are slingers**, the first two crouched in the long grass; the rest are goblins with knives. With fewer goblins, place only the first ones listed. Heroes: Player 1 on Stag C1, Player 2 on Stag B2, Player 3 on Stag D2, Player 4 on Stag C2.
-
-**Special rules for this fight:**
+| Token | Square |
+|---|---|
+| Grabbit | Stag C4 |
+| His goblins, in this order. With fewer goblins, place only the first ones listed | Stag B4, Stag D4, Stag A4, Stag E4, Stag B5, Stag D5 |
+| Which are slingers | **The second, fourth and sixth placed (Stag D4, Stag E4, Stag D5).** The first two of those crouch in the long grass. The rest are goblins with knives |
+| Heroes: Player 1, 2, 3, 4 | Stag C1, Stag B2, Stag D2, Stag C2 |
 
 - **The long grass** (Stag D4, E4) gives partial cover to anyone in it, and costs double to cross.
 - **The old well** (Stag B3) blocks the way but not the view.
-- **The grey-cloaked hunter** slips away the moment the fight starts (her entry above).
-
-**After the fight.** Grabbit carries a pouch of 6 gold and card 24, Smoke pellet. A caught goblin talks (his Nature line).
+- **The grey-cloaked hunter** slips away the moment the fight starts.
+- **After the fight:** Grabbit carries a pouch of 6 gold and card 24, Smoke pellet. A caught goblin talks.
 
 ### F2. Queen Nettlequick holds court (on every route that does not pay her)
 
-**Where and when:** A4, in the throne room (Eel), when the party asks for the key and will not pay her price. The queen keeps the key to the stolen-goods chest on a ribbon round her neck. She will give it up for one thing only: a memory (see Twist). If the party refuses, or tries to take the key, or attacks, she shrieks "Seize them!" and the fight begins. Paying the memory ends the matter with no fight, but makes the best result a Partial (Exits and rewards).
+**Where and when:** A4, in the throne room (Eel), when the party asks for the key and will not pay her price. The queen keeps the key to the stolen-goods chest on a ribbon round her neck. She will give it up for one thing only: a memory (Twist).
 
-**Placing tokens:** Queen Nettlequick on Eel C4, in front of her throne against the south wall. Her goblins on Eel B4, Eel D4, Eel C5, Eel B5, Eel D5, Eel A4, in that order. All hand to hand.
+| The party | What happens |
+|---|---|
+| Refuses, tries to take the key, or attacks | She shrieks "Seize them!" and the fight begins |
+| Pays the memory | No fight. The best result is then a Partial (Part 3) |
 
-**Heroes:** if the party came in from the cave mouth (Bear): Player 1 on Eel B1, Player 2 on Eel C1, Player 3 on Eel D1, Player 4 on Eel C2. If it came up the ladder from the tunnel: Player 1 on Eel A2, Player 2 on Eel B2, Player 3 on Eel A3, Player 4 on Eel B3.
-
-**Special rules for this fight:**
+| Token | Square |
+|---|---|
+| Queen Nettlequick | Eel C4, in front of her throne against the south wall |
+| Her goblins, in this order | Eel B4, Eel D4, Eel C5, Eel B5, Eel D5, Eel A4 |
+| Heroes who came in from the cave mouth (Bear): Player 1, 2, 3, 4 | Eel B1, Eel C1, Eel D1, Eel C2 |
+| Heroes who came up the ladder from the tunnel: Player 1, 2, 3, 4 | Eel A2, Eel B2, Eel A3, Eel B3 |
 
 - **The rock** in the four corners (Eel A1, E1, A5, E5) blocks movement and sight.
-- **When the queen falls** the fight goes on: her goblins keep fighting until they are beaten. The fight ends when no foe is left standing. The key is on her ribbon.
+- **When the queen falls** the fight goes on: her goblins keep fighting until they are beaten. The key is on her ribbon.
 
 ### F3. Old Gobblechops in the pit (optional)
 
-**Where and when:** A5, in the goblins' store (Hawk). Old Gobblechops is asleep on the stolen-goods chest (Hawk C5), on top of it. He wakes if a hero touches the chest, attacks him, or makes a loud noise in the store. He is a boss token: four squares, Hawk C4, D4, C5 and D5. **This fight is optional.** There are two ways past him without a fight, and Lantern offers them as choices once the party sees him:
+**Where and when:** A5, in the goblins' store (Hawk). Old Gobblechops is asleep on top of the stolen-goods chest (Hawk C5). He wakes if a hero touches the chest, attacks him, or makes a loud noise in the store.
 
-- **Feed him.** Any food will do: the honey cakes from the oddities stall (A2), a hero's rations, a pie. Put down where he can smell it, it wakes him gently and he waddles off to eat it in his puddle, and does not come back.
-- **Lure him.** A hero who knows animals can coax him off the chest with an Animal Handling check, difficulty 10, as an action. On a fail he wakes cross, and the fight begins.
+**Two ways past without a fight.** Offer both as options once the party sees him.
 
-**Placing tokens:** the chest on Hawk C5, and Old Gobblechops (boss token B1) asleep on top of it, covering Hawk C4, D4, C5 and D5. Heroes: Player 1 on Hawk B1, Player 2 on Hawk C1, Player 3 on Hawk D1, Player 4 on Hawk C2.
+| Way | How | On a failure |
+|---|---|---|
+| Feed him | Any food will do: the honey cakes from the oddities stall (A2), a hero's rations, a pie. Put down where he can smell it, it wakes him gently. He waddles off to eat it in his puddle, and does not come back | No check |
+| Lure him | A hero who knows animals coaxes him off the chest: Animal Handling, difficulty 10, as an action | He wakes cross, and the fight begins |
 
-**Special rules for this fight:**
+| Token | Square |
+|---|---|
+| The chest | Hawk C5 |
+| Old Gobblechops (boss token B1), asleep on top of it | Hawk C4, D4, C5 and D5 |
+| Heroes: Player 1, 2, 3, 4 | Hawk B1, Hawk C1, Hawk D1, Hawk C2 |
 
 - **The rug** (Hawk C3) is ordinary floor.
-- **He never flees** once the fight has begun (a lone beast never does, `lantern.md`, Fights: he fights until he is beaten.
+- **He never flees** once the fight has begun.
 
 ## Party rating
 
-Every fight is built from the party rating in the save. This map's rating pages, one for each hero level and party size:
+| Party | Rating page |
+|---|---|
+| Hero level 1, 3 heroes | `maps/goblin-market-rating-1-3.md` |
+| Hero level 1, 4 heroes | `maps/goblin-market-rating-1-4.md` |
 
-- Hero level 1, 3 heroes: `maps/goblin-market-rating-1-3.md`
-- Hero level 1, 4 heroes: `maps/goblin-market-rating-1-4.md`
+In each fight's table, take the row with the highest rating at or below the party rating (the first row if the rating is lower than every row). Set the fight up exactly as the row says. Then add extra hit points to the foe the row names: (party rating minus the row's rating) divided by the row's rating per extra hit point, rounded.
 
-On the page for this party, in the fight's table, take the row with the highest rating at or below the party rating (the first row if the rating is lower than every row). Set the fight up exactly as the row says. Then add extra hit points to the foe the row names: (party rating minus the row's rating) divided by the row's rating per extra hit point, rounded. Anything the row does not give comes from Opponent numbers and the fight's own notes.
-
-**Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 20 gold for each hero, plus 57 for what a typical party finds: two thirds of the 40 gold placed (27) and a third of the 90 shop price of the one-use cards (30). That is 137 for 4 heroes and 117 for 3. Kit finds and the heroes' own stolen cards are not counted.
+**Expected loot** (for the scorecard at the ending): 137 for 4 heroes and 117 for 3. The heroes' own stolen cards are not counted.
 
 ## Clock
 
 The market opens at midnight and vanishes at first light. The game opens at midnight, as the first lanterns are lit.
 
-- **Easy:** no time limit. The goblins are too busy haggling to pack up until the heroes have gone.
-- **Normal:** the market vanishes at six in the morning: six hours. The goblin bells ring at two, at four and a last time at half past five; announce each one with the time left.
-- **Hard:** the market vanishes at four in the morning: four hours. The bells ring at one, at three and a last time at half past three.
+| Setting | Deadline | Goblin bells |
+|---|---|---|
+| Easy | No time limit. The goblins are too busy haggling to pack up until the heroes have gone | |
+| Normal | The market vanishes at six in the morning: six hours | At two, at four and a last time at half past five |
+| Hard | The market vanishes at four in the morning: four hours | At one, at three and a last time at half past three |
 
-To win, every stolen card must be back in its hero's hands before the market vanishes.
+Announce each bell with the time left.
 
-Times: a fight, ten minutes. Searching an area, ten minutes; searching a red herring, five minutes. A proper conversation or a bargain, fifteen minutes. The square to the stalls, ten minutes. The stalls down through the cave mouth to the court, twenty minutes. Down the well and along the tunnel to the court, thirty minutes. The court down the ladder to the pit, ten minutes. Played straight, the party opens the chest at about half past two.
+**To win,** every stolen card must be back in its hero's hands before the market vanishes.
+
+| Takes time on this map | How long |
+|---|---|
+| A bargain | Fifteen minutes, as a proper conversation |
+| The square to the stalls | Ten minutes |
+| The stalls down through the cave mouth to the court | Twenty minutes |
+| Down the well and along the tunnel to the court | Thirty minutes |
+| The court down the ladder to the pit | Ten minutes |
+
+Played straight, the party opens the chest at about half past two. A fight, a search and a proper conversation take their usual times: ten, ten and fifteen minutes. Searching a red herring takes five.
 
 ## Areas
+
+Offer each area's finds as search options, mixed with red herrings of your own.
 
 ### A1. Market square (Wolf, Fox; Ground)
 
@@ -186,19 +183,15 @@ Times: a fight, ten minutes. Searching an area, ten minutes; searching a red her
 
 Lanterns, haggling, goblins everywhere. The goblin hawker (M1) shouts that everything is half price, today only, and that nothing costs gold. The grey-cloaked hunter (M2) is looking over a list.
 
-**Traps:** 1, a tripwire of jangling spoons inside the tent flap (the Tent on Fox B2) that brings a sack of turnips down on whoever searches the tent without spotting it.
-
-**Ways on:**
-
-- South into the stalls (Wolf's south edge).
-- Down the old well at Wolf B3, the sneaky way (put Shaft 1 down beside it, on Wolf C3).
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- A goblin's dropped purse, under the cart: 7 gold and a button.
-- The tent: card 22, Flask of oil, among the lamp stock.
-- The well: a rope ladder going down, found by looking.
-- The hunter, asked politely (a proper conversation): she is buying the heroes' things for her master, whom she will not name, and she pays in bottled daylight. She is in no hurry; she knows the goblins will sell.
+| | |
+|---|---|
+| Trap (1) | A tripwire of jangling spoons inside the tent flap (the Tent on Fox B2) that brings a sack of turnips down on whoever searches the tent without spotting it |
+| Way on | South into the stalls (Wolf's south edge) |
+| Way on | Down the old well at Wolf B3, the sneaky way (put Shaft 1 down beside it, on Wolf C3) |
+| To find | A goblin's dropped purse, under the cart: 7 gold and a button |
+| To find | The tent: card 22, Flask of oil, among the lamp stock |
+| To find | The well: a rope ladder going down, found by looking |
+| To find | The hunter, asked politely (a proper conversation): she is buying the heroes' things for her master, whom she will not name, and she pays in bottled daylight. She is in no hurry; she knows the goblins will sell |
 
 ### A2. Stalls and tents (Stag, Hare; Ground)
 
@@ -206,19 +199,15 @@ Lanterns, haggling, goblins everywhere. The goblin hawker (M1) shouts that every
 
 Tents, carts and very strange wares. **F1 happens here.**
 
-**Traps:** 1, a "free sample" jar on the oddities stall that bursts in a cloud of pepper when opened.
-
-**Ways on:**
-
-- Back to the square.
-- Down to the goblin court through the cave mouth below Hare.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- A stall of bottled oddities: card 23, Flash powder, on offer for a memory, not gold (Twist).
-- The cake stall: a tray of honey cakes, free to anyone who can say something nice about goblins. Old Gobblechops loves them.
-- A heap of "genuine" magic swords: all tin.
-- The hunter's tent, if she has gone: a list of the heroes' names, and what she means to buy.
+| | |
+|---|---|
+| Trap (1) | A "free sample" jar on the oddities stall that bursts in a cloud of pepper when opened |
+| Way on | Back to the square |
+| Way on | Down to the goblin court through the cave mouth below Hare |
+| To find | A stall of bottled oddities: card 23, Flash powder, on offer for a memory, not gold (Twist) |
+| To find | The cake stall: a tray of honey cakes, free to anyone who can say something nice about goblins. Old Gobblechops loves them |
+| To find | The hunter's tent, if she has gone: a list of the heroes' names, and what she means to buy |
+| Nothing | A heap of "genuine" magic swords: all tin |
 
 ### A3. Under the well (Toad, Bat; Cellar)
 
@@ -226,17 +215,13 @@ Tents, carts and very strange wares. **F1 happens here.**
 
 The well comes down onto Toad's bridge (Shaft 1 up on Toad C3). Wet footprints lead east along the tunnel.
 
-**Traps:** 1, a snare of goblin string across the tunnel (Bat B3).
-
-**Ways on:**
-
-- A ladder up into the corner of the goblin court (Ladder 1 up on Bat B2), the sneaky way in.
-- Back up the well.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- A goblin stash in a crack: card 21, Caltrops, and 5 gold.
-- The wet footprints: they lead to the ladder.
+| | |
+|---|---|
+| Trap (1) | A snare of goblin string across the tunnel (Bat B3) |
+| Way on | A ladder up into the corner of the goblin court (Ladder 1 up on Bat B2), the sneaky way in |
+| Way on | Back up the well |
+| To find | A goblin stash in a crack: card 21, Caltrops, and 5 gold |
+| To find | The wet footprints: they lead to the ladder |
 
 ### A4. Goblin court (Bear, Eel; Ground)
 
@@ -244,45 +229,39 @@ The well comes down onto Toad's bridge (Shaft 1 up on Toad C3). Wet footprints l
 
 Queen Nettlequick holds court in Eel, on a throne made of stolen chairs. Goblins bring her their best finds, and she wears the key to the stolen-goods chest on a ribbon. **F2 happens here, unless the party pays her price.**
 
-**Traps:** 1, a fat cushion on the cave-mouth floor (Bear C2) that hides a bucket of cold custard on a spring.
-
-**Ways on:**
-
-- Back up to the stalls.
-- The ladder from the tunnel arrives at Eel A2 (Ladder 1 down).
-- A ladder down to the stolen-goods pit (Ladder 2 down on Eel E2).
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- The queen's ledger, on the arm of the throne: who stole what, and that it is all in the chest in the pit "with Gobblechops".
-- The tribute bowl: 10 gold in other people's coins.
-- A sack by the door: card 25, Potion of climbing.
-- A heap of cushions: nothing but goblin smell.
-- Behind the throne, once the queen is beaten or has paid out: her grey cloak (the map's own kit find, Loot).
+| | |
+|---|---|
+| Trap (1) | A fat cushion on the cave-mouth floor (Bear C2) that hides a bucket of cold custard on a spring |
+| Way on | Back up to the stalls |
+| Way on | The ladder from the tunnel arrives at Eel A2 (Ladder 1 down) |
+| Way on | A ladder down to the stolen-goods pit (Ladder 2 down on Eel E2) |
+| To find | The queen's ledger, on the arm of the throne: who stole what, and that it is all in the chest in the pit "with Gobblechops" |
+| To find | The tribute bowl: 10 gold in other people's coins |
+| To find | A sack by the door: card 25, Potion of climbing |
+| To find | Behind the throne, once the queen is beaten or has paid out: her grey cloak, the map's own kit find (below) |
+| Nothing | A heap of cushions: nothing but goblin smell |
 
 ### A5. Stolen-goods pit (Newt, Hawk; Cellar)
 
 **Lay:** Newt, with Hawk below it as the goblins' store.
 
-The ladder comes down at Newt C1 (Ladder 2 up). The pit (Newt C2, D2, C3, D3) is a drop: anyone who goes in takes the fall (`lantern.md`, Moving). Old Gobblechops snores in the store below. **F3 can happen here.**
+The ladder comes down at Newt C1 (Ladder 2 up). The pit (Newt C2, D2, C3, D3) is a drop: anyone who goes in takes the fall. Old Gobblechops snores in the store below. **F3 can happen here.**
 
-**Traps:** 1, a needle of itching powder in the chest's lock (Hawk C5).
-
-**Ways on:**
-
-- Up the ladder to the court.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- The stolen-goods chest (Hawk C5), locked: the queen's key opens it, or thieves' tools (Sleight of Hand, difficulty 12). Inside: **every stolen card**, 12 gold (the key stays in the lock: it is not a card or a story item to keep), card 14, Healing potion, and card 26, Potion of resistance.
-- A sack of other people's things in Newt: card 19, Alchemist's fire.
-- The rubble in Newt: old bones and a lost shoe.
+| | |
+|---|---|
+| Trap (1) | A needle of itching powder in the chest's lock (Hawk C5) |
+| Way on | Up the ladder to the court |
+| To find | The stolen-goods chest (Hawk C5), locked: the queen's key opens it, or thieves' tools (Sleight of Hand, difficulty 12). Inside: **every stolen card**, 12 gold, card 14, Healing potion, and card 26, Potion of resistance. The key stays in the lock: it is not a card or a story item to keep |
+| To find | A sack of other people's things in Newt: card 19, Alchemist's fire |
+| Nothing | The rubble in Newt: old bones and a lost shoe |
 
 ## Links between levels
 
-- Shaft 1: down on Wolf C3 (beside the well), up on Toad C3.
-- Ladder 1: down on Eel A2, up on Bat B2.
-- Ladder 2: down on Eel E2, up on Newt C1.
+| Link | Down | Up |
+|---|---|---|
+| Shaft 1 | Wolf C3 (beside the well) | Toad C3 |
+| Ladder 1 | Eel A2 | Bat B2 |
+| Ladder 2 | Eel E2 | Newt C1 |
 
 ## Twist
 
@@ -290,38 +269,28 @@ Everything in the market costs a memory, not gold, and the queen wants a very sp
 
 ## The shard (only when this is the party's second mission, step 1.2)
 
-When this map is played first (step 1.1) there is no shard here: skip this section.
+Played first (step 1.1), there is no shard here: skip this section.
 
-When it is played second, the first shard of the lantern is on this map, and the party must have it by the end. It fell in the woods in the autumn and Grabbit's gang picked it up, because it was shiny. Nobody can sell it: every buyer forgets what it was for. There is one shard. Put it in the first of these places the party reaches, and never say it could have been somewhere else:
+Played second, the first shard of the lantern is on this map, and the party must have it by the end. It fell in the woods in the autumn and Grabbit's gang picked it up, because it was shiny. Nobody can sell it: every buyer forgets what it was for. There is one shard. Put it in the first of these places the party reaches, and never say it could have been somewhere else.
 
-1. **A discovery, in the stolen-goods chest (A5).** Under the stolen cards, wrapped in a goblin's sock: a sliver of crystal, glowing softly.
-2. **At the climax, on the queen.** If the party has not found it when F2 starts or the queen is paid, she wears it in her crown. It falls out when she falls, or she throws it in with the key: "Take it. It makes me sad."
-3. **If it is still not found,** the goblin hawker presses it into a hero's hand as the market fades: "Free sample."
-
-The moment a hero picks it up, read **the shard script** from the campaign page (`campaign.md`, section The first shard), word for word. In the closing scene, after the reward, read **the level-up notice** from the same section. The party carries the shard with them, wrapped in a cloth, and the save counts it: "Shards home: 1". On this map [place] is the Goblin Market: "As you leave the Goblin Market, ...".
-
-## Loot
-
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader. Gold and cards come only from the To find lists. The heroes' own stolen cards are theirs again, not loot.
-
-| Area | Find | Value |
+| Order | Where | How |
 |---|---|---|
-| A1 | 7 gold | - |
-| A1 | Card 22, Flask of oil | 1 |
-| A2 | Card 23, Flash powder (costs a memory) | 3 |
-| A2 | 6 gold, Grabbit's pouch (after F1) | - |
-| A2 | Card 24, Smoke pellet (after F1) | 2 |
-| A3 | Card 21, Caltrops | 1 |
-| A3 | 5 gold | - |
-| A4 | 10 gold | - |
-| A4 | Card 25, Potion of climbing | 3 |
-| A4 | The map's own kit find (one of the mission's 2): Cloak of Elvenkind (blank card) | 18 |
-| A5 | 12 gold | - |
-| A5 | Card 14, Healing potion | 5 |
-| A5 | Card 26, Potion of resistance | 6 |
-| A5 | Card 19, Alchemist's fire | 3 |
+| 1 | A discovery, in the stolen-goods chest (A5) | Under the stolen cards, wrapped in a goblin's sock: a sliver of crystal, glowing softly |
+| 2 | At the climax, on the queen | If the party has not found it when F2 starts or the queen is paid, she wears it in her crown. It falls out when she falls, or she throws it in with the key: "Take it. It makes me sad." |
+| 3 | If it is still not found | The goblin hawker presses it into a hero's hand as the market fades: "Free sample." |
 
-**Rarest find: Cloak of Elvenkind.** Behind the throne: Queen Nettlequick's grey cloak, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown grey cloak"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Cloak of Elvenkind.** Worn, magic. Advantage on Stealth, and foes have disadvantage to spot you. **Value 18.** An unknown item can't be used until it's identified.
+- The moment a hero picks it up, read **the shard script** from the campaign page (The first shard), word for word.
+- In the closing scene, after the reward, read **the level-up notice** from the same section.
+- The party carries the shard with them, wrapped in a cloth, and the save counts it: "Shards home: 1".
+- On this map [place] is the Goblin Market: "As you leave the Goblin Market, ...".
+
+## The map's own kit find
+
+One of the mission's 2 kit finds. Behind the throne (A4): Queen Nettlequick's grey cloak, unknown until identified. The hero takes a blank card and writes "Unknown grey cloak" (kit page, Unknown items). Once identified, they write:
+
+**Cloak of Elvenkind.** Worn, magic. Advantage on Stealth, and foes have disadvantage to spot you. **Value 18.**
+
+Gold and cards on this map come only from the To find lists. The heroes' own stolen cards are theirs again, not loot.
 
 ## The longer nights
 
@@ -333,13 +302,13 @@ Among the wares are jars of "bottled daylight", and the goblins say hooded buyer
 
 | Exit | What happens | Reward |
 |---|---|---|
-| Win | Every stolen card back before the market vanishes, without paying the queen a memory. | 20 gold each |
-| Partial | Every stolen card back, but at the price of a memory to the queen. Or only some cards back before the market vanishes. | 10 gold each |
-| Lose | The market vanishes with all the stolen things, or the party is beaten in a fight. The cards are gone for now, and may turn up in a later adventure. | Nothing |
+| Win | Every stolen card back before the market vanishes, without paying the queen a memory | 20 gold each |
+| Partial | Every stolen card back, but at the price of a memory to the queen. Or only some cards back before the market vanishes | 10 gold each |
+| Lose | The market vanishes with all the stolen things, or the party is beaten in a fight. The cards are gone for now, and may turn up in a later adventure | Nothing |
 
 Example win speech: "Congratulations! You've beaten the goblins at their own game and won back everything they stole, without giving up a single memory. The market will be somewhere else tomorrow night, and the goblins won't forget your faces. That's a win."
 
-Found gold on this map comes only from the To find lists. Any card a hero takes is a printed card by number; give the usual instructions (`lantern.md`, Searching and finds of the rules).
+**Expected loot** for the scorecard: 137 for 4 heroes and 117 for 3.
 
 # PART 4: AUTHOR NOTES
 
@@ -385,3 +354,32 @@ Most foes on the board at once: 5 (4 heroes, Hard, F1). Tokens needed: M1 and M2
 |---|---|---|---|
 | 3 | Old Gobblechops: 27 hit points, armour class 12, +4 to hit, 2d4, two attacks a turn | Old Gobblechops: 32 hit points, armour class 12, +4 to hit, 2d4+1, two attacks a turn | Old Gobblechops: 42 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn |
 | 4 | Old Gobblechops: 53 hit points, armour class 12, +4 to hit, 1d6+6, two attacks a turn | Old Gobblechops: 72 hit points, armour class 12, +4 to hit, 1d6+10, two attacks a turn | Old Gobblechops: 97 hit points, armour class 12, +4 to hit, 1d6+14, two attacks a turn |
+
+## Notes moved out of play (second pass)
+
+- **Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 20 gold for each hero, plus 57 for what a typical party finds: two thirds of the 40 gold placed (27) and a third of the 90 shop price of the one-use cards (30). That is 137 for 4 heroes and 117 for 3. Kit finds and the heroes' own stolen cards are not counted.
+- Nature lines no longer repeat "attacks the nearest hero every turn": it is the rule for every foe (`lantern.md`, A foe's turn).
+- Opponent numbers no longer explain To hit, Saves and Damage (`lantern.md`, Rolls), or repeat the Ranged foe rule (`lantern.md`, A foe's turn).
+
+## Loot table (values are on the kit page; places are in the To find lists)
+
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader. Gold and cards come only from the To find lists. The heroes' own stolen cards are theirs again, not loot.
+
+| Area | Find | Value |
+|---|---|---|
+| A1 | 7 gold | - |
+| A1 | Card 22, Flask of oil | 1 |
+| A2 | Card 23, Flash powder (costs a memory) | 3 |
+| A2 | 6 gold, Grabbit's pouch (after F1) | - |
+| A2 | Card 24, Smoke pellet (after F1) | 2 |
+| A3 | Card 21, Caltrops | 1 |
+| A3 | 5 gold | - |
+| A4 | 10 gold | - |
+| A4 | Card 25, Potion of climbing | 3 |
+| A4 | The map's own kit find (one of the mission's 2): Cloak of Elvenkind (blank card) | 18 |
+| A5 | 12 gold | - |
+| A5 | Card 14, Healing potion | 5 |
+| A5 | Card 26, Potion of resistance | 6 |
+| A5 | Card 19, Alchemist's fire | 3 |
+
+**Rarest find: Cloak of Elvenkind.** Behind the throne: Queen Nettlequick's grey cloak, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown grey cloak"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Cloak of Elvenkind.** Worn, magic. Advantage on Stealth, and foes have disadvantage to spot you. **Value 18.** An unknown item can't be used until it's identified.

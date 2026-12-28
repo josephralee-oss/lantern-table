@@ -93,13 +93,15 @@ Rules for this pass:
 |---|---|---|---|
 | R1 | lantern.md sections 8 to 12 | 1 | done 28 Dec 23:21 UTC: read in full, 7 edits, clashes 21 to 25 |
 | R2 | kit-10.md: deck and spell cards as tables; faces checked | 1 | done 28 Dec 23:22 UTC: read in full. Deck rewritten as four tables with every card's effect and value (all 36 printed values checked against the old list by script); spell table split into who has it and what it does (34 rows); intro trimmed; tile grids left exactly as printed. Clashes 26 to 29 |
-| R3 | Maps, in-play part first, then parts 1 and 3 | 18 (one or two a session) | in progress. Done: dragons-tax-bill (28 Dec 23:26 UTC). To do, in this order: goblin-market, runaway-wedding-cake, pirates-of-the-duck-pond, wake-at-crowfoot, thornwick-mill, the-ridge, valley-road, talking-map-shop, library-lost-things, clockwork-informant, giants-pantry, mole-kings-mine, siege-lantern-tavern, then the four in aside/ |
+| R3 | Maps, in-play part first, then parts 1 and 3 | 18 (one or two a session) | in progress. Done: goblin-market (28 Dec 23:59 UTC), dragons-tax-bill (28 Dec 23:26 UTC). To do, in this order: runaway-wedding-cake, pirates-of-the-duck-pond, wake-at-crowfoot, thornwick-mill, the-ridge, valley-road, talking-map-shop, library-lost-things, clockwork-informant, giants-pantry, mole-kings-mine, siege-lantern-tavern, then the four in aside/ |
 | R4 | stage-heroes.md, stage-levelup.md, heroes/*.md | 8 | to do |
 | R5 | campaign.md and the three tables | 4 | to do |
 | R6 | stage-setup.md, stage-base.md | 2 | to do |
 | R7 | author/map-guide.md | 1 | to do |
 | R8 | Rating pages: read three in full, spot-check the rest for form | 37 | to do |
-| R9 | Final cross-check, rebuild test bundles, report | | to do |
+| R9 | Final cross-check, rebuild test bundles | | to do |
+| R10 | Read the smoke test's report (a separate session, started 28 Dec 23:59 UTC: 'Lantern Table v12 link and flow test'. It may have pushed v12/test/smoke-report.md: run `git pull --rebase` before every push from now on and look for that file). Fix what it found | | to do |
+| R11 | Check the whole job against Joe's brief (below) before reporting. Fix or list every gap. Schedule more sessions if work remains | | to do |
 
 ### How a map is rewritten in the second pass (the model is maps/dragons-tax-bill.md)
 
@@ -118,3 +120,18 @@ Rules for this pass:
 4. Log anything that conflicts with lantern.md in CLASHES.md.
 
 Dragons result: Parts 2 and 3 went from 24,818 to 21,107 characters. Check: no card, dice or quoted line lost; one duplicate square mention and eight duplicate numbers removed (the "Level 1" column, "Move 6 squares" said four times, "2 to 3 squares" said twice).
+
+## Joe's brief, gathered in one place for the R11 check (his words, 28 December)
+
+1. "I want to ensure that the rules are precise, clear, efficient... we want the same route to be followed. And we want the AI to get there with as little thinking as possible."
+2. "The goal here is to bring down API costs per game."
+3. "What I want is a COMPLETE rewrite. Look at everything and try and work out if files are even needed, try and make them more efficient, ensure duplication isn't listed over different files... there's probably a lot of stuff that can be ported from the main DM files into other lookup files so the overall load is smaller (the DM file only calls what it really needs)."
+4. "You need to provide Lantern with a structure about how to think about each turn."
+5. "Rewrite all the reference files and check for conflicts. Apply the same 'thought process' to everything... check everything that the DM has access to, to see if there are any improvements to be had."
+6. "With the pages which are created e.g. reference pages, map files etc there is another file saying how to make these files... we'll need to get them replaced as well. Basically almost everything in the project is up for grabs."
+7. Files: free to restructure, "copy as opposed to delete... think of this as an entirely new project written from scratch". Clashes: decide and log. Maps: layout and wording only.
+8. "Check the brief again and ensure that you've completed it and there isn't anything obvious I'm going to point out to you again. Schedule more tasks if needed."
+9. "A single AI to AI test run (in another window) which will just check all the links and everything is working."
+10. Earlier, still standing: dice and damage rules in one place, ready for the app to take over; 17 rulings applied; search online before saying something cannot be done; cover every file, do not narrow the scope; no bare "level"; no em dashes.
+
+Things Joe has had to point out, so check each is truly closed: only the DM file was rewritten; thinking was not measured; files re-homed but not read; "No" against rewriting in the file table; log times invented.
