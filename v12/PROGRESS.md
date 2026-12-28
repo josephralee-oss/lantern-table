@@ -51,7 +51,7 @@ Design consequences: give every fact Lantern rebuilds one fixed home (a short st
 | 5 | Play pages, kit page, campaign pages | done |
 | 6 | Map template, then all 18 maps to the template (script plus checks) | done |
 | 7 | Rating pages: new layout by script, numbers unchanged | done (copied; references only) |
-| 8 | Authoring guides: map guide, dev guide sections that describe file formats | to do |
+| 8 | Authoring guides: map guide, dev guide sections that describe file formats | done |
 | 9 | Cross-file check: clashes, dead references, duplicates. Write CLASHES.md and MOVED.md | to do |
 | 10 | Morning report for Joe, and the first tests to queue | to do |
 
@@ -67,3 +67,5 @@ Design consequences: give every fact Lantern rebuilds one fixed home (a short st
 - Still to reword by hand in a later pass: campaign.md body (only references fixed).
 - 28 Dec 23:35. Stages 6 and 7 done by `build/make_maps.py`. All 18 maps moved to four parts: 1 Before play (synopsis, hook, start, mission information, app), 2 In play (everything else, original order), 3 The ending (exits and rewards), 4 Author notes (combat difficulty, kit check, and for rated maps the Easy/Normal/Hard fight tables, which are not used when the save has a party rating). The Fights intro and the Party rating steps are replaced by short uniform text; expected loot kept word for word. Script check: no original line lost in any map. The in-play part is about two thirds of each file. Four unrated maps are in maps/aside/. 37 rating pages copied with references updated only (the simulator writes them).
 - Decision to log: difficulty fight tables moved to author notes for rated maps. Siege of the Lantern Tavern has no rating page, so its tables stay in play.
+- 28 Dec 23:50. Stage 8 done. author/map-guide.md: the old map guide with its 'What a map file holds' section rewritten for the four-part layout and references updated (the rest carried over: it is long, and is about sizing fights with the simulator, which Joe's other chat owns). author/file-formats.md: new, the writing rules and the file list. dev/GUIDE.md is not copied: sections 4 and 5 (party rating, step raise) and 8 (building a map by hand) will need their file names and section references updated by whoever owns the simulator.
+- From here on edit v12 files directly; the build scripts are a record only. (make_lantern.py reads the draft DM file, so do not re-run it after hand edits to lantern.md.)
