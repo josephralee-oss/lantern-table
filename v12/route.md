@@ -11,4 +11,4 @@ The family is waiting in silence while you think. Go through these steps once, i
 7. **A rule you are unsure of:** take the card's words or the table in these rules, decide once, and move on.
 8. **The tip:** the next on the list that fits. Do not count how often each has been used.
 
-Then write the reply. It must still be complete and follow every rule.
+Then write the reply, in this order: what happened; what each player must write; any time used; the turn prompt, or the question the reply ends on; the DICE line if you rolled; the STATE line in a fight. It must still be complete and follow every rule.

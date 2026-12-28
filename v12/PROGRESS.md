@@ -53,7 +53,7 @@ Design consequences: give every fact Lantern rebuilds one fixed home (a short st
 | 7 | Rating pages: new layout by script, numbers unchanged | done (copied; references only) |
 | 8 | Authoring guides: map guide, dev guide sections that describe file formats | done |
 | 9 | Cross-file check: clashes, dead references, duplicates. Write CLASHES.md and MOVED.md | done |
-| 10 | Morning report for Joe, and the first tests to queue | to do |
+| 10 | Morning report for Joe, and the first tests to queue | done |
 
 ## Log
 
@@ -71,3 +71,5 @@ Design consequences: give every fact Lantern rebuilds one fixed home (a short st
 - From here on edit v12 files directly; the build scripts are a record only. (make_lantern.py reads the draft DM file, so do not re-run it after hand edits to lantern.md.)
 - 29 Dec 00:10. Stage 9 done. Script check across all v12 files: no old section numbers, no 'DM file', no main-branch addresses, no dead file names, no leftovers against rulings 1, 2, 5, 13, 14, 17. CLASHES.md (20 decisions, 4 open points) and MOVED.md written. test/ holds a ready bundle for The Dragon's Tax Bill (120,900 characters against about 227,000 for the old DM file plus pages) and the commands.
 - Honest limits: lantern.md is draft 1's play rules re-ordered with the new parts added, not a second line-by-line rewrite. Stage pages, campaign.md and the map guide are carried over with references and rulings fixed. Maps are re-ordered, not reworded. Nothing is measured.
+- 29 Dec 00:25. Read-through of lantern.md sections 1 to 7 found and fixed: the turn prompt's shape had been lost with the old 'reply step by step' section (now at the head of Options, and the reply order is in the route); two stale pointers; two card rulings I had over-stated (scroll, potion). Sections 8 to 12 were not re-read tonight. Test bundles rebuilt. Stage 10: report given to Joe in chat.
+- Next, with Joe: start the watcher, run test/README.md's six commands, read thinking and mistakes, then a second line-by-line pass of lantern.md sections 8 to 12 guided by the thinking logs.
