@@ -92,7 +92,7 @@ Rules for this pass:
 | # | Group | Files | State |
 |---|---|---|---|
 | R1 | lantern.md sections 8 to 12 | 1 | done 28 Dec 23:21 UTC: read in full, 7 edits, clashes 21 to 25 |
-| R2 | kit-10.md: deck and spell cards as tables; faces checked | 1 | to do |
+| R2 | kit-10.md: deck and spell cards as tables; faces checked | 1 | done 28 Dec 23:22 UTC: read in full. Deck rewritten as four tables with every card's effect and value (all 36 printed values checked against the old list by script); spell table split into who has it and what it does (34 rows); intro trimmed; tile grids left exactly as printed. Clashes 26 to 29 |
 | R3 | Maps, in-play part first, then parts 1 and 3 | 18 (two or three a session) | to do: none yet |
 | R4 | stage-heroes.md, stage-levelup.md, heroes/*.md | 8 | to do |
 | R5 | campaign.md and the three tables | 4 | to do |
