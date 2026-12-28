@@ -234,8 +234,8 @@ class Mission:
     def occupied(s): return {u.pos for u in s.H.values()} | {f.pos for f in s.alive_foes()}
     def hero_pass(s):    # SRD 5.2: a hero may move through a friend's square (never end there); only foes block
         return s.occupied() if OPT.get('oldmove') else {f.pos for f in s.alive_foes()}
-    def foe_pass(s):     # foes are blocked by each other unless OPT foepass (the DM file is silent; real play fits blocked better)
-        return {u.pos for u in s.standing()} if OPT.get('foepass') else s.foe_block()
+    def foe_pass(s):     # 28 Dec, Joe: foes pass through each other's squares like heroes (DM file 6, movement); OPT foeblock restores the old blocking
+        return s.foe_block() if OPT.get('foeblock') else {u.pos for u in s.standing()}
     def foe_block(s):    # rule E: a foe may move onto and stop on a fallen hero's square, standing over them
         return {u.pos for u in s.standing()} | {f.pos for f in s.alive_foes()}
     def stand_up(s, h):  # a hero getting up under a foe moves to the nearest free square next to it

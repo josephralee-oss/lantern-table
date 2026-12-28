@@ -6,7 +6,7 @@
 # Prints, for each fight: printed foes, real foes, real drops, simulated drops, and the two chances. Both chances above
 # about 5% means the fight was in range. Writes mirror_<TEST_ID>.json.
 import json, os, random, sys, importlib, replayE as R, mapsim as M, mirror as MI
-if os.environ.get('FOEPASS'): M.OPT['foepass'] = True
+if os.environ.get('FOEBLOCK'): M.OPT['foeblock'] = True   # the old rule, foes blocked by each other
 tid, commit, step, mod = sys.argv[1:5]; rs = float(sys.argv[5]) if len(sys.argv) > 5 else 0; N = int(sys.argv[6]) if len(sys.argv) > 6 else 1000
 MI.PLAYED['Z'] = commit; MAP = importlib.import_module(mod).MAP
 base = os.environ.get('RESULTS', '/mnt/user-data/uploads/Lantern/test-results')

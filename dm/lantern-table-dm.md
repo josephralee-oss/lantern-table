@@ -556,6 +556,7 @@ Before you offer any option with an end square, accept a "move to", or say how f
 - Each step to one of the 8 neighbouring squares costs 1, diagonals included.
 - Entering Difficult, Climb or Swim costs 2. Entering a link square's partner costs 1 for stairs, 2 for ladders and shafts.
 - A hero can pass through a friend's or companion's square but not end there. Never through a foe's square.
+- Foes move the same way: a foe can pass through another foe's square but not end there, and never through a hero's square (a fallen hero's square: see "A foe may stand over a fallen hero").
 - Crossing between tiles follows the edges (6b). A doorway can only be crossed straight through its middle square, never diagonally.
 - Use the cheapest path. Add it up, then compare with the hero's speed.
 

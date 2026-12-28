@@ -13,6 +13,7 @@ def real_order(f, S):
         if str(t.get('round')) not in ('1', '1.0'): continue
         w = str(t.get('who', ''))
         if re.search(r'reaction|free swing|concentration|death save', w.lower()): continue   # not a turn in the order
+        if t.get('kind') not in (None, 'turn'): continue   # the fixed record form marks reactions, free swings and saves
         k = next((h for h in HE if w.startswith(h)), None)
         if k is None and w.strip(' ,') in ('H','P','T','S'): k = {'H':'Hilda','P':'Pip','T':'Tamsin','S':'Sereth'}[w.strip(' ,')]
         if k is None:
