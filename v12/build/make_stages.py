@@ -35,7 +35,7 @@ def joins(name,text):
         text=para(text,'The steps, the class features, the numbers that change','The steps, the class features, the numbers that change and the level-up pools are below. Each hero\'s picks are in Part 2 of that hero\'s page. Follow them exactly: never run a level-up from memory.')
     if name=='stage-base.md':
         text=text.replace('Run the six steps of `stage-base.md` in the same order','Run the six steps of section 1 in the same order').replace('as in Act 2 (`stage-base.md`)','as in Act 2 (section 1)')
-        text=text.replace('on that act\'s camp page: fetch it and follow it','in sections 2 and 3 below')
+        text=text.replace('on that act\'s camp page: fetch it and follow it','in sections 2 and 3 below').replace('follow the Act 3 camp page.','follow section 3 below.')
     return text
 def out(name,text):
     text=joins(name,oldrefs(text))

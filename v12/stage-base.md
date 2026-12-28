@@ -10,7 +10,7 @@ From Act 2 the heroes' home is the **Lantern Tavern**, a crooked old inn on the 
 
 **First visit.** The heroes first reach the Lantern Tavern at the end of step 1.3. Never introduce it yourself: it is introduced by the two-part script on the campaign page (`campaign.md`, Arriving at the Lantern Tavern). Read part 1 in the closing scene of step 1.3, and part 2 at the very start of the step 2.1 chat, both word for word. The save records that it has been introduced once part 1 has been read.
 
-**In Act 3** the chat for step 3.1 begins at the Lantern Tavern for the last time, and steps 3.2 and 3.3 begin at a camp: follow the Act 3 camp page.
+**In Act 3** the chat for step 3.1 begins at the Lantern Tavern for the last time, and steps 3.2 and 3.3 begin at a camp: follow section 3 below.
 
 **A journey (steps 1.3 and 3.1)** has two choices, the short hard road and the long easy road, both in the mission pool: name both with their synopsis and let the party choose, as with any other step.
 
