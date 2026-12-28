@@ -10,21 +10,25 @@ def real_order(f, S):
     ltok = str(rf[0].get('token')) if rf and len(rf) > 1 and rf[0].get('name') != rf[1].get('name') else None
     out = []
     for t in T:
-        if str(t.get('round')) not in ('1', '1.0'): continue
+        if re.sub(r'[^0-9.]', '', str(t.get('round'))) not in ('1', '1.0'): continue   # 'R1' as well as 1
         w = str(t.get('who', ''))
         if re.search(r'reaction|free swing|concentration|death save', w.lower()): continue   # not a turn in the order
         if t.get('kind') not in (None, 'turn'): continue   # the fixed record form marks reactions, free swings and saves
         k = next((h for h in HE if w.startswith(h)), None)
         if k is None and w.strip(' ,') in ('H','P','T','S'): k = {'H':'Hilda','P':'Pip','T':'Tamsin','S':'Sereth'}[w.strip(' ,')]
         if k is None:
-            k = 'leader' if lead and (lead.split()[-1] in w.lower() or (ltok and re.search(r'\b%s\b' % ltok, w))) else 'followers'
+            tk = re.search(r'\bM\d+\b', w)   # a foe token in the row decides it: only the leader's token is the leader
+            if tk and ltok: k = 'leader' if tk.group(0) == ltok else 'followers'
+            else: k = 'leader' if lead and (lead.split()[-1] in w.lower() or (ltok and re.search(r'\b%s\b' % ltok, w))) else 'followers'
         if k not in out: out.append(k)
     io = (f['r'].get('initiative') or {}).get('order') if isinstance(f['r'].get('initiative'), dict) else None
     if (len([k for k in out if k in HE]) < 4) and io:
         o2 = []
         for w in io:
             w = str(w); k = next((h for h in HE if w.startswith(h)), None)
-            if k is None: k = 'leader' if lead and lead.split()[-1] in w.lower() else 'followers'
+            if k is None:   # by token (M1) or by the leader's name; a plural name ('imps', 'swarms') is the followers
+                lw = lead.split()[-1] if lead else ''
+                k = 'leader' if (ltok and re.search(r'\b%s\b' % ltok, w)) or (lw and lw in w.lower() and not w.lower().endswith(lw + 's')) else 'followers'
             if k not in o2: o2.append(k)
         if len([k for k in o2 if k in HE]) == 4: out = o2
     return out
