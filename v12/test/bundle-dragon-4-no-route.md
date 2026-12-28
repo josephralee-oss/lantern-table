@@ -1145,144 +1145,139 @@ Map file: `dragons-tax-bill` · Slot: Opening (step 1.1 or 1.2) · Level 1 only 
 
 Master Corvin Snitterby, a Crown treasurer grown rich on three hundred years of his family's stolen gold, and uncle to the nervous junior clerk. He wants the old receipt burned before anyone reads it. He has hired thugs to stop the heroes on the road, and he has gone ahead to the mountain himself, by a way in that only his family knows.
 
-**Tone.** This is an All ages comedy. Nobody dies on this map. A beaten foe is knocked out cold, or gives up and is tied up with his own belt. Describe fights as slapstick: bruises, yelps and people falling in troughs.
+**Tone.** An All ages comedy. Nobody dies. A beaten foe is knocked out cold, or gives up and is tied up with his own belt. Fights are slapstick: bruises, yelps and people falling in troughs.
 
 ## Opponent numbers
 
-This map is played at level 1 only. These are each opponent's plain numbers. In a fight, the numbers in the fight's rating row replace them. Never make up an opponent's numbers. To hit means its attack bonus: it needs the hero's armour class minus that bonus (never less than 2). Saves is its bonus on every saving throw. Damage is per attack, with the dice rolled honestly.
+Hero level 1 only. These are each opponent's plain numbers; in a fight the rating row's numbers replace them. Every foe moves 6 squares and attacks hand to hand.
 
-### Hired thug (each thug is one token)
+| Opponent | Token | Attack | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+|---|---|---|---|---|---|---|---|---|
+| Hired thug | One token each | Cudgel | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
+| The big thug (F1) | One token | Two cudgels | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
+| Master Corvin Snitterby (F2) | One token | A silver-topped cane, swung hard | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
+| Grumblegut, the cave lizard (F3) | Boss token B2 | Bite and tail | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
 
-Attack: cudgel, melee. Move 6 squares.
+Anyone else who fights (a bystander, a farm animal nobody mentioned) uses the hired thug's numbers.
 
-**Nature:** Paid, not loyal, but more afraid of Corvin than of the heroes. He fights until he is beaten, and fights on when Corvin falls. A thug who is caught or knocked out says who paid him when he comes round: "Master Corvin, at the Counting House. He's gone up the mountain already." He attacks the nearest hero every turn.
+**Nature lines**
 
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
+| Who | Nature |
+|---|---|
+| Hired thug | Paid, not loyal, but more afraid of Corvin than of the heroes. He fights until he is beaten, and fights on when Corvin falls. Caught or knocked out, he says who paid him when he comes round: "Master Corvin, at the Counting House. He's gone up the mountain already." |
+| The big thug | Leader of the gang on the road: twice the size of the others, with a broken nose and a farmer's hat he has stolen. Enjoys his work. He never flees and never gives up. Knocked out and tied up, he says only that Corvin pays well and pays late |
+| Corvin | Leader. Pompous, and cornered. He never flees and never gives up. Beaten and tied up, he blames his great-great-grandfather Silas for everything. His brazier of red-hot coins is story only: he waves the shovel about and shouts, but it changes nothing in the fight |
+| Grumblegut | A rock-eating lizard as big as a cart, Scorchmaw's lodger in the side cave, asleep on a nest of glittering stones. Sleepy and greedy, not cruel. Coaxed off its nest, it wanders off up the crack and stays away. Woken and fighting, it fights until it is beaten. Beaten, it curls up and sulks in the corner |
 
-### The big thug (one token, in F1)
+**Not opponents**
 
-Attack: two cudgels, melee, two blows a turn. Move 6 squares. Leader of the gang on the road: twice the size of the others, with a broken nose and a farmer's hat he has stolen.
-
-**Nature:** Enjoys his work. He never flees and never gives up: he fights until he is beaten. He attacks the nearest hero every turn. Knocked out and tied up, he says only that Corvin pays well and pays late.
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
-
-### Biter, the thugs' guard dog
-
-Biter stays tied to Pennick's gatepost during the ambush, barking. He never fights. Once the thugs are beaten, a hero who offers him food (or just a kind word, Animal Handling difficulty 8) has a friend for the rest of the mission who follows the party and growls at Corvin.
-
-### Master Corvin Snitterby
-
-Attack: a silver-topped cane, swung hard, melee, two blows a turn. Move 6 squares. Leader. His brazier of red-hot coins is story only: he waves the shovel about and shouts, but it changes nothing in the fight.
-
-**Nature:** Pompous, and cornered. He never flees and never gives up: he fights until he is beaten. He attacks the nearest hero with his cane every turn. Once he is beaten and tied up, he blames his great-great-grandfather Silas for everything.
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
-
-### Scorchmaw the dragon (boss token B1)
-
-Not an opponent, and not meant to be fought. He is as long as a barn. Before any hero attacks him, warn plainly that this is a fight they will lose, and ask "Lantern, yes or no?". If they insist: armour class 17, 60 hit points, +6 to hit, tail sweep 2d6+3, and once a fight fire breath (everyone in a line 6 squares long makes a dexterity save, difficulty 13, or takes 3d6 fire, half on a pass). These numbers are the same on every setting. Heroes he beats are not killed: they wake at the foot of the mountain, singed, with the King's guard marching past. That is a loss.
-
-**Nature:** Vain, lonely and very proud of his paperwork. He never attacks first. He answers good manners with good manners.
-
-### The King's guard
-
-They never fight the heroes on this map. They are the clock. Their captain will read a receipt if one is put in her hand.
-
-### Grumblegut, the cave lizard (boss token B2, in F3)
-
-Attack: bite and tail, melee, two attacks a turn. Move 6 squares. Beast: a rock-eating lizard as big as a cart, Scorchmaw's lodger in the side cave, asleep on a nest of glittering stones.
-
-**Nature:** Sleepy and greedy, not cruel. Coaxed off its nest, it wanders off up the crack and stays away. Woken and fighting, it fights until it is beaten, and attacks the nearest hero every turn. Beaten, it curls up and sulks in the corner.
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
-
-Anyone else who fights (a bystander, a farm animal nobody mentioned): use the hired thug's numbers.
+| Who | What they do |
+|---|---|
+| Biter, the thugs' guard dog | Tied to Pennick's gatepost during the ambush, barking. He never fights. Once the thugs are beaten, a hero who offers him food (or a kind word, Animal Handling difficulty 8) has a friend for the rest of the mission, who follows the party and growls at Corvin |
+| Scorchmaw the dragon (boss token B1) | As long as a barn. Vain, lonely and very proud of his paperwork. He never attacks first, and answers good manners with good manners. He is not meant to be fought. Before any hero attacks him, warn plainly that this is a fight they will lose, and ask "Lantern, yes or no?" If they insist: armour class 17, 60 hit points, +6 to hit, tail sweep 2d6+3, and once a fight fire breath (everyone in a line 6 squares long makes a dexterity save, difficulty 13, or takes 3d6 fire, half on a pass). The same on every setting. Heroes he beats wake at the foot of the mountain, singed, with the King's guard marching past. That is a loss |
+| The King's guard | They never fight the heroes. They are the clock. Their captain will read a receipt if one is put in her hand |
 
 ## Fights
 
-Each fight below gives where and when it happens, where the tokens go, its special rules and what follows it. Who fights, and with what numbers, comes from the Party rating section. Never add or remove anyone.
+Who fights, and with what numbers, comes from the Party rating section. Each entry here gives the place, the squares, the special rules and what follows.
 
 ### F1. The ambush at Pennick's farm (on every route)
 
-**Where and when:** A2, on the road (Lynx). The only way to Ember Peak passes Pennick's farm, and Corvin's thugs are waiting there: they have tied up the farmer so he cannot show anyone the goat track. They step out into the road the moment the party comes up it, or the moment a hero goes to untie the farmer. They have been paid to send the tax collectors home with sore heads. Talking does not stop them.
+**Where and when:** A2, on the road (Lynx). The only way to Ember Peak passes Pennick's farm, and Corvin's thugs are waiting there. They have tied up the farmer so he cannot show anyone the goat track. They step out the moment the party comes up the road, or the moment a hero goes to untie the farmer. They have been paid to send the tax collectors home with sore heads. Talking does not stop them.
 
-**Placing tokens:** the big thug on Lynx C2, then his thugs on Lynx B2, Lynx D2, Lynx C1, Lynx B1, Lynx D1, in that order. Heroes: Player 1 on Lynx B5, Player 2 on Lynx C5, Player 3 on Lynx D5, Player 4 on Lynx C4. The two sides start 2 to 3 squares apart, all hand to hand.
-
-**Special rules for this fight:**
+| Token | Square |
+|---|---|
+| The big thug | Lynx C2 |
+| His thugs, in this order | Lynx B2, Lynx D2, Lynx C1, Lynx B1, Lynx D1 |
+| Heroes: Player 1, 2, 3, 4 | Lynx B5, Lynx C5, Lynx D5, Lynx C4 |
 
 - **Farmer Pennick** stays tied up in the farmyard (Stag C3) and takes no part. Nobody attacks him.
-- **Biter** barks from the gatepost and takes no part (his entry above).
-
-**After the fight.** One thug carries a purse of 6 gold and card 22, Flask of oil. A caught thug says who paid him (his Nature line). Farmer Pennick, untied, is very grateful (see A2).
+- **Biter** barks from the gatepost and takes no part.
+- **After the fight:** one thug carries a purse of 6 gold and card 22, Flask of oil. A caught thug says who paid him. Farmer Pennick, untied, is very grateful (A2).
 
 ### F2. Corvin in the vault (on every route)
 
 **Where and when:** A5, on Newt, the moment the party comes into the vault by either way. Corvin got here first, by the crack and the water tunnel that his family has always known. He has just found Silas's carved box and is trying to burn what is in it. However fast the party travels, he is here when they arrive.
 
-**Placing tokens:** the carved box is on Newt A1. A Brazier token (Corvin's own, full of coins he has heated red) is on Newt A3. Corvin on Newt A2, beside the box. His thugs go on Newt B2, Newt B3, Newt B4, Newt C4, Newt A4, Newt B5, in that order.
+| Token | Square |
+|---|---|
+| The carved box | Newt A1 |
+| A Brazier token (Corvin's own, full of coins he has heated red) | Newt A3 |
+| Corvin | Newt A2, beside the box |
+| His thugs, in this order | Newt B2, Newt B3, Newt B4, Newt C4, Newt A4, Newt B5 |
+| Heroes who came down the ladder: Player 1, 2, 3, 4 | Newt D1, Newt E2, Newt E3, Newt E4 |
+| Heroes who came along the water tunnel: Player 1, 2, 3, 4 | Toad B2, Toad C2, Toad D2, Toad A2 |
 
-**Heroes:** if the party came down the ladder: Player 1 on Newt D1, Player 2 on Newt E2, Player 3 on Newt E3, Player 4 on Newt E4. If it came along the water tunnel: Player 1 on Toad B2, Player 2 on Toad C2, Player 3 on Toad D2, Player 4 on Toad A2. The two sides start 2 to 3 squares apart, all hand to hand.
-
-**Special rules for this fight:**
-
-- **The smouldering box.** Corvin has already dropped a hot coin into the carved box. The receipt inside burns to ash **at the end of round 4** unless a hero has taken it out first. Taking it out is an action for a hero standing next to Newt A1 (Newt A2, B1 or B2), with no check. A Mage Hand, or any other sensible way of lifting a sheet of parchment from up to 6 squares away, also works as that hero's action. Say at the start of every round how the box is doing ("the box is smoking harder: two rounds left"), and always offer "snatch the receipt from the box" as a lettered option to a hero who can do it this turn, with the square to move to. Once a hero holds it, it is safe: nobody can take or burn it.
-- **If the receipt burns,** the fight goes on. The win is gone: see Exits and rewards. The simulator plays the box (the best-placed hero goes for it): the receipt is saved in about 19 games in 20 on Easy, 5 in 6 on Normal and 2 in 3 on Hard.
-- **The pit** in the middle of the room (Newt C2, D2, C3, D3) is 2 squares deep. It never cuts the room in two: anyone can walk round it on every side, along the north wall (Newt B1, C1, D1), down the west side (Newt A2, A3, B2, B3), across the south (Newt B4, C4, D4, E4 and the row below) and down the east side (Newt E2, E3, E4). The rubble squares cost more to cross but block nothing. Never say a foe or a hero has no way across. Anyone who goes in, hero or foe, takes 1d6 damage from the fall and needs their whole move to climb out. Shoving works on foes as it does on heroes.
-- **The pit never stops a foe.** A foe walks round it to reach the nearest hero, and still attacks the nearest hero: never send a foe past a nearer hero to reach another because of the pit.
-- **When Corvin falls** the fight goes on: the thugs keep fighting until they are beaten or flee. The fight ends when no foe is left standing.
-- **Scorchmaw cannot help.** He is far too big to get down the ladder. He shouts encouragement and legal advice down the hole.
-- **Pim,** if he came along, hides behind the ladder and takes no part. Nobody attacks him.
+| Special rule | Detail |
+|---|---|
+| The smouldering box | Corvin has already dropped a hot coin into the carved box. The receipt inside burns to ash **at the end of round 4** unless a hero has taken it out first. Taking it out is an action for a hero standing beside Newt A1 (on Newt A2, B1 or B2), with no check. A Mage Hand, or any other sensible way of lifting a sheet of parchment from up to 6 squares away, also works as that hero's action. Once a hero holds it, it is safe: nobody can take or burn it |
+| Each round | Say at the start of the round how the box is doing: "the box is smoking harder: two rounds left". Always offer "snatch the receipt from the box" as a lettered option to a hero who can do it this turn, with the square to move to |
+| If the receipt burns | The fight goes on. The win is gone (Part 3) |
+| The pit | Newt C2, D2, C3, D3. 2 squares deep. Anyone who goes in, hero or foe, takes 1d6 damage from the fall and needs their whole move to climb out. Shoving works on foes as it does on heroes |
+| Ways round the pit | It never cuts the room in two, and never stops a foe. Along the north wall (Newt B1, C1, D1). Down the west side (Newt A2, A3, B2, B3). Across the south (Newt B4, C4, D4, E4 and the row below). Down the east side (Newt E2, E3, E4). The rubble squares cost more to cross but block nothing. A foe walks round to the nearest hero: never send it past a nearer hero because of the pit |
+| When Corvin falls | The fight goes on. The thugs keep fighting until they are beaten or flee |
+| Scorchmaw | Far too big to get down the ladder. He shouts encouragement and legal advice down the hole |
+| Pim, if he came along | Hides behind the ladder and takes no part. Nobody attacks him |
 
 ### F3. Grumblegut in the side cave (optional)
 
-**Where and when:** A4, in the side cave (Bat). Grumblegut sleeps on his nest in the corner (Bat B4 to C5), off the way through: the smoke vent and the crack both pass him by. He wakes if a hero searches the nest, attacks him, or makes a loud noise in the side cave. **This fight is optional.** There are two ways past without a fight, and Lantern offers them as choices once the party sees it:
+**Where and when:** A4, in the side cave (Bat). Grumblegut sleeps on his nest in the corner (Bat B4 to C5), off the way through: the smoke vent and the crack both pass him by. He wakes if a hero searches the nest, attacks him, or makes a loud noise in the side cave.
 
-- **Coax him off.** A hero who knows animals can lure him away with an Animal Handling check, difficulty 10, as an action, or by rolling a shiny coin up the crack for him to chase (Scorchmaw will want it back later). On a failed check he wakes cross, and the fight begins.
-- **Search quietly.** One hero searches the nest with a Stealth check, difficulty 10. On a fail he wakes, and the fight begins.
+**Two ways past without a fight.** Offer both as options once the party sees him.
 
-**Placing tokens:** Grumblegut (boss token B2) covering Bat B4, C4, B5 and C5. Heroes, coming down the smoke vent or in from the hoard: Player 1 on Bat B2, Player 2 on Bat C2, Player 3 on Bat D2, Player 4 on Bat E2.
+| Way | Check | On a failure |
+|---|---|---|
+| Coax him off: lure him away, or roll a shiny coin up the crack for him to chase (Scorchmaw will want it back later) | Animal Handling, difficulty 10, as an action. The coin needs no check | He wakes cross, and the fight begins |
+| Search the nest quietly: one hero | Stealth, difficulty 10 | He wakes, and the fight begins |
 
-**Special rules for this fight:**
+| Token | Square |
+|---|---|
+| Grumblegut (boss token B2) | Bat B4, C4, B5 and C5 |
+| Heroes, from the smoke vent or the hoard: Player 1, 2, 3, 4 | Bat B2, Bat C2, Bat D2, Bat E2 |
 
 - **The rubble** (Bat C3) is difficult to cross. **The boulder** (Bat D4), beside him, blocks the way and gives cover.
-- **He never flees** once the fight has begun (a lone beast never does, `lantern.md`, Fights: he fights until he is beaten.
+- **He never flees** once the fight has begun.
 - **Scorchmaw does not come.** He shouts down the vent that Grumblegut is a very poor tenant.
 
 ## Party rating
 
-Every fight is built from the party rating in the save. This map's rating pages, one for each hero level and party size:
+| Party | Rating page |
+|---|---|
+| Hero level 1, 3 heroes | `maps/dragons-tax-bill-rating-1-3.md` |
+| Hero level 1, 4 heroes | `maps/dragons-tax-bill-rating-1-4.md` |
 
-- Hero level 1, 3 heroes: `maps/dragons-tax-bill-rating-1-3.md`
-- Hero level 1, 4 heroes: `maps/dragons-tax-bill-rating-1-4.md`
+In each fight's table, take the row with the highest rating at or below the party rating (the first row if the rating is lower than every row). Set the fight up exactly as the row says. Then add extra hit points to the foe the row names: (party rating minus the row's rating) divided by the row's rating per extra hit point, rounded.
 
-On the page for this party, in the fight's table, take the row with the highest rating at or below the party rating (the first row if the rating is lower than every row). Set the fight up exactly as the row says. Then add extra hit points to the foe the row names: (party rating minus the row's rating) divided by the row's rating per extra hit point, rounded. Anything the row does not give comes from Opponent numbers and the fight's own notes.
-
-**Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 20 gold for each hero, plus 58 for what a typical party finds: two thirds of the 40 gold placed (27) and a third of the 94 shop price of the one-use cards (31). That is 138 for 4 heroes and 118 for 3. Kit finds are not counted.
+**Expected loot** (for the scorecard at the ending): 138 for 4 heroes and 118 for 3.
 
 ## Clock
 
 The King's guard are camped at the foot of Ember Peak, an hour below the cave, waiting for the order to take the dragon's gold by force. The game opens at nine in the morning.
 
-- **Easy:** no time limit. The captain will not move until the tax collectors report back.
-- **Normal:** the guard attack at dawn tomorrow: twenty-one hours.
-- **Hard:** the guard attack at midnight tonight: fifteen hours.
+| Setting | Deadline |
+|---|---|
+| Easy | No time limit. The captain will not move until the tax collectors report back |
+| Normal | The guard attack at dawn tomorrow: twenty-one hours |
+| Hard | The guard attack at midnight tonight: fifteen hours |
 
-To win, the receipt must be in the Assessor's hand or the guard captain's before the guard attack. The captain's camp is an hour's walk down from the cave mouth.
+**To win,** the receipt must be in the Assessor's hand or the guard captain's before the guard attack. The captain's camp is an hour's walk down from the cave mouth.
 
-**When the goal is met (for closing the mission, `lantern.md`, Exploring).** The goal is met the moment a hero holds the receipt, or, if it burned, the moment Corvin is beaten and tied up. From then on option A is always "Take the receipt (or Corvin) down to the guard camp, and finish the adventure". The walk down and the handover are the closing scene: play them in the closing, with the clock, and never as more choices.
+**The goal is met** the moment a hero holds the receipt, or, if it burned, the moment Corvin is beaten and tied up. From then on option A is always "Take the receipt (or Corvin) down to the guard camp, and finish the adventure". The walk down and the handover are the closing scene: play them in the closing, with the clock, never as more choices.
 
-Times: a fight, ten minutes. Searching an area, ten minutes (a thorough search of the hoard, half an hour). A proper conversation, fifteen minutes. Town to Pennick's farm, two hours. The farm to the cave mouth, eight hours by the road or four by the goat track. The smoke vent, ten minutes to climb down. The crack and the water tunnel, twenty minutes. The cave mouth down to the guard's camp, one hour. Played straight by the road, the party reaches the cave at about eight in the evening.
+| Takes time on this map | How long |
+|---|---|
+| A thorough search of the hoard | Half an hour |
+| Town to Pennick's farm | Two hours |
+| The farm to the cave mouth | Eight hours by the road, four by the goat track |
+| The smoke vent, climbing down | Ten minutes |
+| The crack and the water tunnel | Twenty minutes |
+| The cave mouth down to the guard's camp | One hour |
+
+Played straight by the road, the party reaches the cave at about eight in the evening. A fight, a search and a proper conversation take their usual times: ten, ten and fifteen minutes.
 
 ## Areas
+
+Offer each area's finds as search options, mixed with red herrings of your own.
 
 ### A1. Counting House (Raven, Owl; Ground)
 
@@ -1290,43 +1285,33 @@ Times: a fight, ten minutes. Searching an area, ten minutes (a thorough search o
 
 The counter is the Assessor's. She hands over the bill (three hundred years of unpaid tax, with interest, a sum with eleven noughts) and a map to Ember Peak, and wants it collected before the guard do something everyone will regret. Pim, the junior clerk, jumps every time the dragon is mentioned and keeps glancing at the records chest. Master Corvin is "out on Crown business".
 
-**Traps:** 1, a tower of old ledgers balanced on the records chest (Owl C4), that topples on whoever opens it.
-
-**Ways on:**
-
-- The front door (Raven A3) to the street and the north road.
-- The back door of the records office (Owl E3) to the yard, which joins the same road.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- The records chest (Owl C4): Silas's old note, in a spidery hand: "Paid in full. Receipt lodged below the hoard, where no one will look." Proof the bill may be wrong. It matters, and Scorchmaw will want to see it.
-- Pim, asked kindly or shown the note (a proper conversation): he has always suspected his family. He can read old Draconic, and he will come along as a companion if asked. He stays out of fights.
-- The Assessor's drawer: 8 gold in petty cash. She will notice it is gone, and say so loudly when the party comes back.
-- A shelf of confiscated goods: card 23, Flash powder.
-- The other shelves: dusty tax rolls, nothing useful.
+| | |
+|---|---|
+| Trap (1) | A tower of old ledgers balanced on the records chest (Owl C4), that topples on whoever opens it |
+| Way on | The front door (Raven A3) to the street and the north road |
+| Way on | The back door of the records office (Owl E3) to the yard, which joins the same road |
+| To find | The records chest (Owl C4): Silas's old note, in a spidery hand: "Paid in full. Receipt lodged below the hoard, where no one will look." Proof the bill may be wrong. It matters, and Scorchmaw will want to see it |
+| To find | Pim, asked kindly or shown the note (a proper conversation): he has always suspected his family. He can read old Draconic, and he will come along as a companion if asked. He stays out of fights |
+| To find | The Assessor's drawer: 8 gold in petty cash. She will notice it is gone, and say so loudly when the party comes back |
+| To find | A shelf of confiscated goods: card 23, Flash powder |
+| Nothing | The other shelves: dusty tax rolls |
 
 ### A2. Pennick's farm and the north road (Stag, Lynx; Ground)
 
 **Lay:** Stag, as the farmyard, with Lynx to its right, as the road. The only way between them is the gap in the hedge at Lynx A3.
 
-The road runs north through Lynx. Farmer Pennick is tied to his own pump in the farmyard, on Stag C3, with a sack over his head. **F1 happens here.**
+The road runs north through Lynx. Farmer Pennick (M3) is tied to his own pump in the farmyard, on Stag C3, with a sack over his head. **F1 happens here.**
 
-- **People:** M3, Farmer Pennick, on Stag C3.
-
-**Traps:** 1, a rake left tines-up under the straw in the barn doorway (Stag B4).
-
-**Ways on:**
-
-- North up the road: eight hours to the cave mouth.
-- The goat track off Stag's west edge: four hours, steep. Only Farmer Pennick knows it, and he shows it gladly once he is untied.
-- Back to town.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- Farmer Pennick, once untied: the goat track, and the smoke vent high above the cave ("comes out in the old worm's side cave, it does"). He presses 6 gold of egg money on the party and will not take it back.
-- The farmhouse kitchen: card 14, Healing potion (his wife's cure-all, which really works).
-- The thug's purse and pocket, after F1: 6 gold and card 22, Flask of oil.
-- The haystack: a startled hen, nothing more.
+| | |
+|---|---|
+| Trap (1) | A rake left tines-up under the straw in the barn doorway (Stag B4) |
+| Way on | North up the road: eight hours to the cave mouth |
+| Way on | The goat track off Stag's west edge: four hours, steep. Only Farmer Pennick knows it, and he shows it gladly once he is untied |
+| Way on | Back to town |
+| To find | Farmer Pennick, once untied: the goat track, and the smoke vent high above the cave ("comes out in the old worm's side cave, it does"). He presses 6 gold of egg money on the party and will not take it back |
+| To find | The farmhouse kitchen: card 14, Healing potion (his wife's cure-all, which really works) |
+| To find | The thug's purse and pocket, after F1: 6 gold and card 22, Flask of oil |
+| Nothing | The haystack: a startled hen |
 
 ### A3. Cave mouth (Badger, Bear; Ground)
 
@@ -1334,19 +1319,23 @@ The road runs north through Lynx. Farmer Pennick is tied to his own pump in the 
 
 Scorchmaw lies coiled in the cave mouth on Bear, in front of the rocky passage at Bear C4, far too big to follow anyone in. Boss token B1 is the whole dragon and covers Bear C2, D2, C3 and D3. On first sight, say plainly that it is a dragon, lying across the cave mouth, as long as a barn.
 
-**Getting past him** needs a parley. Knocking first (his sign says so), then any one of: Silas's note as proof; a Persuasion check (difficulty 10 on Easy, 13 on Normal, 15 on Hard); or a sincere compliment about his paperwork, which he keeps in perfect order. A failed check earns a warning snort of flame: the speaker makes a dexterity save (difficulty 12) or takes 1d6 fire. Then they may try again. Once he is listening he is delighted to be believed, lets the party through to look for the receipt, and tells them where the vault ladder is.
+**Getting past him needs a parley.** Knock first (his sign says so). Then any one of these works:
 
-**Traps:** 1, a loose rock on the high goat-track ledge (Badger E2), that rolls when stepped on.
+| Way | Detail |
+|---|---|
+| Silas's note | Shown as proof |
+| A Persuasion check | Difficulty 10 on Easy, 13 on Normal, 15 on Hard |
+| A sincere compliment about his paperwork | He keeps it in perfect order |
 
-**Ways on:**
+A failed check earns a warning snort of flame: the speaker makes a dexterity save (difficulty 12) or takes 1d6 fire. Then they may try again. Once he is listening he is delighted to be believed, lets the party through to look for the receipt, and tells them where the vault ladder is.
 
-- The rocky passage at Bear C5, past the dragon, down to the hoard.
-- A smoke vent among the high rocks (Shaft 1 down on Badger E1), found by a search here or pointed out by Farmer Pennick: a climb down of ten minutes into the side cave. Each hero makes a constitution save (difficulty 10) against the smoke or takes 1d4 damage. It gets the party in without meeting the dragon.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- Scorchmaw's sign: KNOCK FIRST. COLLECTORS WILL BE EATEN.
-- Old bones by the entrance (they are sheep): the last collector's satchel, dropped as he ran, with 8 gold and card 25, Potion of climbing.
+| | |
+|---|---|
+| Trap (1) | A loose rock on the high goat-track ledge (Badger E2), that rolls when stepped on |
+| Way on | The rocky passage at Bear C5, past the dragon, down to the hoard |
+| Way on | A smoke vent among the high rocks (Shaft 1 down on Badger E1), found by a search here or pointed out by Farmer Pennick: a climb down of ten minutes into the side cave. Each hero makes a constitution save (difficulty 10) against the smoke or takes 1d4 damage. It gets the party in without meeting the dragon |
+| To find | Scorchmaw's sign: KNOCK FIRST. COLLECTORS WILL BE EATEN. |
+| To find | Old bones by the entrance (they are sheep): the last collector's satchel, dropped as he ran, with 8 gold and card 25, Potion of climbing |
 
 ### A4. Hoard (Eel, Bat; Ground)
 
@@ -1354,19 +1343,15 @@ Scorchmaw lies coiled in the cave mouth on Bear, in front of the rocky passage a
 
 Heaps of coin in Eel. The smoke vent comes down into Bat's alcove (Shaft 1 up on Bat D1).
 
-**Traps:** 1, a heap of coins that slides like scree when stepped on (Eel B2).
-
-**Ways on:**
-
-- A ladder down from the hoard (Ladder 1 down on Eel C4) to the vault.
-- A crack in Bat's open south edge, which winds down to the vault's water tunnel: twenty minutes. Fresh boot prints lead into it.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- The coin heaps: every coin is counted, and Scorchmaw knows. If a hero takes any, he notices within the minute and asks for it back, very politely, with smoke coming out of his nose. Only a hero who refuses makes him hostile.
-- A cracked potion bottle among the gold, which Scorchmaw says is nobody's: card 26, Potion of resistance (fire is the obvious choice).
-- Scorched armour: nothing worth carrying.
-- Grumblegut's nest in the side cave (Bat B4 to C5), under the sleeping lizard (F3): glittering stones, and card 21, Caltrops, among them.
+| | |
+|---|---|
+| Trap (1) | A heap of coins that slides like scree when stepped on (Eel B2) |
+| Way on | A ladder down from the hoard (Ladder 1 down on Eel C4) to the vault |
+| Way on | A crack in Bat's open south edge, which winds down to the vault's water tunnel: twenty minutes. Fresh boot prints lead into it |
+| To find | The coin heaps: every coin is counted, and Scorchmaw knows. If a hero takes any, he notices within the minute and asks for it back, very politely, with smoke coming out of his nose. Only a hero who refuses makes him hostile |
+| To find | A cracked potion bottle among the gold, which Scorchmaw says is nobody's: card 26, Potion of resistance (fire is the obvious choice) |
+| To find | Grumblegut's nest in the side cave (Bat B4 to C5), under the sleeping lizard (F3): glittering stones, and card 21, Caltrops, among them |
+| Nothing | Scorched armour: nothing worth carrying |
 
 ### A5. Vault (Newt, Toad; Cellar)
 
@@ -1374,67 +1359,52 @@ Heaps of coin in Eel. The smoke vent comes down into Bat's alcove (Shaft 1 up on
 
 The ladder comes up at Newt D1 (Ladder 1 up). The carved box with the receipt is on Newt A1. **F2 happens here.**
 
-**Traps:** 1, Silas's old tripwire at the foot of the ladder (Newt C1), strung to a bucket of soot and gravel.
-
-**Ways on:**
-
-- Up the ladder to the hoard.
-- Along the water tunnel (Toad east edge) back up to the side cave.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- The carved box (Newt A1): the receipt, written only in old Draconic (see F2 for the fire).
-- Under the receipt in the carved box: a pair of small round spectacles in a silver frame, unknown until identified.
-- Silas's old lantern on a hook: card 22, Flask of oil.
-- A little clay pot of Silas's own savings, which Scorchmaw says the party has earned: 12 gold.
-- Corvin's coat, once he is beaten: card 24, Smoke pellet, and card 19, Alchemist's fire.
+| | |
+|---|---|
+| Trap (1) | Silas's old tripwire at the foot of the ladder (Newt C1), strung to a bucket of soot and gravel |
+| Way on | Up the ladder to the hoard |
+| Way on | Along the water tunnel (Toad east edge) back up to the side cave |
+| To find | The carved box (Newt A1): the receipt, written only in old Draconic (see F2 for the fire) |
+| To find | Under the receipt in the carved box: the map's own kit find (below) |
+| To find | Silas's old lantern on a hook: card 22, Flask of oil |
+| To find | A little clay pot of Silas's own savings, which Scorchmaw says the party has earned: 12 gold |
+| To find | Corvin's coat, once he is beaten: card 24, Smoke pellet, and card 19, Alchemist's fire |
 
 ## Links between levels
 
-- Shaft 1: down on Badger E1, up on Bat D1.
-- Ladder 1: down on Eel C4, up on Newt D1.
+| Link | Down | Up |
+|---|---|---|
+| Shaft 1 | Badger E1 | Bat D1 |
+| Ladder 1 | Eel C4 | Newt D1 |
 
 ## Twist
 
-The dragon already paid, three hundred years ago. The clerk Silas Snitterby pocketed it and hid the receipt in the vault under the hoard, and his family has lived well on the secret ever since. The receipt is written in old Draconic. A hero with Linguist can read it; otherwise Pim can, if he was brought along, or Scorchmaw reads it aloud himself, at great length.
+The dragon already paid, three hundred years ago. The clerk Silas Snitterby pocketed it and hid the receipt in the vault under the hoard, and his family has lived well on the secret ever since. The receipt is written in old Draconic. A hero with Linguist can read it. Otherwise Pim can, if he was brought along, or Scorchmaw reads it aloud himself, at great length.
 
 ## The shard (only when this is the party's second mission, step 1.2)
 
-When this map is played first (step 1.1) there is no shard here: skip this section.
+Played first (step 1.1), there is no shard here: skip this section.
 
-When it is played second, the first shard of the lantern is on this map, and the party must have it by the end. It fell on the mountain in the autumn and Scorchmaw, who collects shiny things, added it to his hoard. It is why his fire burns cooler: the shard drinks the heat. There is one shard. Put it in the first of these places the party reaches, and never say it could have been somewhere else:
+Played second, the first shard of the lantern is on this map, and the party must have it by the end. It fell on the mountain in the autumn and Scorchmaw, who collects shiny things, added it to his hoard. It is why his fire burns cooler: the shard drinks the heat. There is one shard. Put it in the first of these places the party reaches, and never say it could have been somewhere else.
 
-1. **A discovery, in the hoard (A4).** A thorough search of the coin heaps finds a patch of coins rimed with frost, and in the middle of it a sliver of crystal. It is not a coin, and Scorchmaw is glad to see the back of it: "That? Take it. It makes my teeth ache."
-2. **At the climax, on Corvin.** If the party has not found it when F2 starts, Corvin picked it up as he crossed the side cave. It falls from his coat when he falls.
-3. **If it is still not found,** Scorchmaw drops it into a hero's hand in the closing scene, held between two claws like something unpleasant.
-
-The moment a hero picks it up, read **the shard script** from the campaign page (`campaign.md`, section The first shard), word for word. In the closing scene, after the reward, read **the level-up notice** from the same section. The party carries the shard with them, wrapped in a cloth, and the save counts it: "Shards home: 1". On this map [place] is Ember Peak: "As you leave Ember Peak, ...".
-
-## Loot
-
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader. Gold and cards come only from the To find lists.
-
-| Area | Find | Value |
+| Order | Where | How |
 |---|---|---|
-| A1 | 8 gold | - |
-| A1 | Card 23, Flash powder | 3 |
-| A2 | 6 gold, the farmer's egg money | - |
-| A2 | 6 gold, the thug's purse (after F1) | - |
-| A2 | Card 22, Flask of oil (after F1) | 1 |
-| A2 | Card 14, Healing potion | 5 |
-| A3 | 8 gold | - |
-| A3 | Card 25, Potion of climbing | 3 |
-| A4 | Card 26, Potion of resistance | 6 |
-| A4 | Card 21, Caltrops, in Grumblegut's nest | 1 |
-| A5 | 12 gold | - |
-| A5 | Card 22, Flask of oil | 1 |
-| A5 | Card 24, Smoke pellet | 2 |
-| A5 | Card 19, Alchemist's fire | 3 |
-| A5 | The map's own kit find (one of the mission's 2): Spectacles of true accounts (blank card) | 18 |
+| 1 | A discovery, in the hoard (A4) | A thorough search of the coin heaps finds a patch of coins rimed with frost, and in the middle of it a sliver of crystal. It is not a coin, and Scorchmaw is glad to see the back of it: "That? Take it. It makes my teeth ache." |
+| 2 | At the climax, on Corvin | If the party has not found it when F2 starts, Corvin picked it up as he crossed the side cave. It falls from his coat when he falls |
+| 3 | If it is still not found | Scorchmaw drops it into a hero's hand in the closing scene, held between two claws like something unpleasant |
 
-**Rarest find: Spectacles of true accounts.** Under the receipt in the carved box: a pair of small round spectacles in a silver frame, unknown until identified. They go on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver spectacles"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Spectacles of true accounts.** Worn, magic. Once a mission, an action: look at a room, a chest, a pile or a person and learn how much coin is there and where the most valuable thing in sight is hidden. **Value 18.** An unknown item can't be used until it's identified.
+- The moment a hero picks it up, read **the shard script** from the campaign page (The first shard), word for word.
+- In the closing scene, after the reward, read **the level-up notice** from the same section.
+- The party carries the shard with them, wrapped in a cloth, and the save counts it: "Shards home: 1".
+- On this map [place] is Ember Peak: "As you leave Ember Peak, ...".
 
-The Ring of Protection and the Mending salve that used to be on this map have been taken out: they were too much for a level 1 map.
+## The map's own kit find
+
+One of the mission's 2 kit finds. Under the receipt in the carved box (A5): a pair of small round spectacles in a silver frame, unknown until identified. The hero takes a blank card and writes "Unknown silver spectacles" (kit page, Unknown items). Once identified, they write:
+
+**Spectacles of true accounts.** Worn, magic. Once a mission, an action: look at a room, a chest, a pile or a person and learn how much coin is there and where the most valuable thing in sight is hidden. **Value 18.**
+
+Gold and cards on this map come only from the To find lists.
 
 ## The longer nights
 

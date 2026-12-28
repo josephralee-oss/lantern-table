@@ -93,10 +93,28 @@ Rules for this pass:
 |---|---|---|---|
 | R1 | lantern.md sections 8 to 12 | 1 | done 28 Dec 23:21 UTC: read in full, 7 edits, clashes 21 to 25 |
 | R2 | kit-10.md: deck and spell cards as tables; faces checked | 1 | done 28 Dec 23:22 UTC: read in full. Deck rewritten as four tables with every card's effect and value (all 36 printed values checked against the old list by script); spell table split into who has it and what it does (34 rows); intro trimmed; tile grids left exactly as printed. Clashes 26 to 29 |
-| R3 | Maps, in-play part first, then parts 1 and 3 | 18 (two or three a session) | to do: none yet |
+| R3 | Maps, in-play part first, then parts 1 and 3 | 18 (one or two a session) | in progress. Done: dragons-tax-bill (28 Dec 23:26 UTC). To do, in this order: goblin-market, runaway-wedding-cake, pirates-of-the-duck-pond, wake-at-crowfoot, thornwick-mill, the-ridge, valley-road, talking-map-shop, library-lost-things, clockwork-informant, giants-pantry, mole-kings-mine, siege-lantern-tavern, then the four in aside/ |
 | R4 | stage-heroes.md, stage-levelup.md, heroes/*.md | 8 | to do |
 | R5 | campaign.md and the three tables | 4 | to do |
 | R6 | stage-setup.md, stage-base.md | 2 | to do |
 | R7 | author/map-guide.md | 1 | to do |
 | R8 | Rating pages: read three in full, spot-check the rest for form | 37 | to do |
 | R9 | Final cross-check, rebuild test bundles, report | | to do |
+
+### How a map is rewritten in the second pass (the model is maps/dragons-tax-bill.md)
+
+1. Read Parts 2 and 3 in full (`awk '/^# PART 2/{f=1} /^# PART 4/{f=0} f' v12/maps/<map>.md`).
+2. Write the new Parts 2 and 3 by hand to /tmp/maps/<map>.p2.md:
+   - Opponent numbers: one table for all opponents (a hero level column if the map has more than one), a Nature table, a "Not opponents" table. Drop the paragraph explaining To hit, Saves and Damage. Drop "attacks the nearest hero every turn" where it only restates the rule; keep anything that differs from it.
+   - Fights: a token and square table for each fight; special rules as a table or short bullets; ways past an optional fight as a table.
+   - Party rating: a table of pages, the two-sentence row rule, expected loot as the final figures only.
+   - Clock: a setting and deadline table; a table of the times special to this map (not the usual fight, search and conversation times).
+   - Areas: Lay line, the scene paragraph, then one two-column table: Trap, Way on, To find, Nothing.
+   - Links: a table. The shard or location: a table for ordered places, bullets for scripts.
+   - The map's own kit find as its own short section. The Loot table moves to Part 4 (values are on the kit page).
+   - Author notes found in play (simulator statistics, "start 2 to 3 squares apart", what used to be on the map) move to Part 4 under "Notes moved out of play".
+   - Never change a number, square, card, token, name, difficulty, reward or a line in quotation marks.
+3. Assemble (keep the file's head and Part 1; replace Parts 2 and 3; keep Part 4 and add the notes and Loot table) and run `mapcheck.compare(old, new)`. Explain every LOST item or put it back. Squares, cards, dice and quoted lines must not be lost except true duplicates.
+4. Log anything that conflicts with lantern.md in CLASHES.md.
+
+Dragons result: Parts 2 and 3 went from 24,818 to 21,107 characters. Check: no card, dice or quoted line lost; one duplicate square mention and eight duplicate numbers removed (the "Level 1" column, "Move 6 squares" said four times, "2 to 3 squares" said twice).
