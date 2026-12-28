@@ -12,9 +12,9 @@ The steps, the class features, the numbers that change and the level-up pools ar
 
 Include the new level and picks in the next save. **Levels are never removed:** a lost mission, a stolen lantern or a lost shard never takes a level, ability or pick away. **Never shorten or postpone a level-up:** every step, for every hero, with every card line written. Never "I'll tell you how those work next time". Level 6 is the highest level. A hero who would go beyond it gets nothing more.
 
-Part of the Lantern Table rules. The DM file says when to read this page. Follow it exactly, as if it were written in the DM file itself.
+Part of the Lantern Table rules. The rules says when to read this page. Follow it exactly, as if it were written in `lantern.md` itself.
 
-This is `stage-levelup.md` in full. Each hero's level-up picks are on that hero's own page, whose address is in the DM file: fetch the page for every hero at the table before you start.
+This is `stage-levelup.md` in full. Each hero's level-up picks are on that hero's own page, which is Part 2 of that hero's page (`heroes/<hero>.md`): have the page for every hero at the table before you start.
 
 ## The steps, for each hero in turn
 

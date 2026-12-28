@@ -4,7 +4,7 @@
 
 # PART 1: HERO CREATION
 
-Part of the Lantern Table rules. The DM file says when to read this page: a new game only, and only if Brannoc is one of this game's heroes. Follow it exactly, as if it were written in the DM file itself. The steps for using it are on the hero creation page.
+Part of the Lantern Table rules. The rules says when to read this page: a new game only, and only if Brannoc is one of this game's heroes. Follow it exactly, as if it were written in `lantern.md` itself. The steps for using it are in `stage-heroes.md`.
 
 ## Brannoc at level 1 (starting values)
 
@@ -30,7 +30,7 @@ Already printed on the character card.
 
 # PART 2: LEVEL-UP PICKS
 
-Part of the Lantern Table rules. The DM file says when to read this page. Follow it exactly, as if it were written in the DM file itself.
+Part of the Lantern Table rules. The rules says when to read this page. Follow it exactly, as if it were written in `lantern.md` itself.
 
 - **Dirty trick.** Box: Abilities. Does: Once a fight, sand in the eyes: a foe next to you makes a constitution save, difficulty 12, or is blinded until the end of its next turn. Card line: "Dirty trick. Once a fight, action, foe next to you. Say: Lantern, Dirty trick, and the foe."
 - **Vanish.** Box: Abilities. Does: Once a fight, hide without using your action. Card line: "Vanish. Once a fight, free. Say: Lantern, Vanish."

@@ -52,7 +52,7 @@ Design consequences: give every fact Lantern rebuilds one fixed home (a short st
 | 6 | Map template, then all 18 maps to the template (script plus checks) | done |
 | 7 | Rating pages: new layout by script, numbers unchanged | done (copied; references only) |
 | 8 | Authoring guides: map guide, dev guide sections that describe file formats | done |
-| 9 | Cross-file check: clashes, dead references, duplicates. Write CLASHES.md and MOVED.md | to do |
+| 9 | Cross-file check: clashes, dead references, duplicates. Write CLASHES.md and MOVED.md | done |
 | 10 | Morning report for Joe, and the first tests to queue | to do |
 
 ## Log
@@ -69,3 +69,5 @@ Design consequences: give every fact Lantern rebuilds one fixed home (a short st
 - Decision to log: difficulty fight tables moved to author notes for rated maps. Siege of the Lantern Tavern has no rating page, so its tables stay in play.
 - 28 Dec 23:50. Stage 8 done. author/map-guide.md: the old map guide with its 'What a map file holds' section rewritten for the four-part layout and references updated (the rest carried over: it is long, and is about sizing fights with the simulator, which Joe's other chat owns). author/file-formats.md: new, the writing rules and the file list. dev/GUIDE.md is not copied: sections 4 and 5 (party rating, step raise) and 8 (building a map by hand) will need their file names and section references updated by whoever owns the simulator.
 - From here on edit v12 files directly; the build scripts are a record only. (make_lantern.py reads the draft DM file, so do not re-run it after hand edits to lantern.md.)
+- 29 Dec 00:10. Stage 9 done. Script check across all v12 files: no old section numbers, no 'DM file', no main-branch addresses, no dead file names, no leftovers against rulings 1, 2, 5, 13, 14, 17. CLASHES.md (20 decisions, 4 open points) and MOVED.md written. test/ holds a ready bundle for The Dragon's Tax Bill (120,900 characters against about 227,000 for the old DM file plus pages) and the commands.
+- Honest limits: lantern.md is draft 1's play rules re-ordered with the new parts added, not a second line-by-line rewrite. Stage pages, campaign.md and the map guide are carried over with references and rulings fixed. Maps are re-ordered, not reworded. Nothing is measured.

@@ -38,16 +38,16 @@ Always-on picks are applied by you; abilities are used when the player says the 
 
 If a scenario rewards an ability not listed here, make an entry in the same shape (Box, Does, Card line) and tell the player to write the card line in the right box. The Abilities you gain box has 5 lines; if it fills, tell them to write small or use the back of the card.
 
-Part of the Lantern Table rules. The DM file says when to read this page: a new game only. Follow it exactly, as if it were written in the DM file itself.
+Part of the Lantern Table rules. The rules says when to read this page: a new game only. Follow it exactly, as if it were written in `lantern.md` itself.
 
 Each hero's level 1 numbers, starting cards, loadout and pools are on that hero's own page. What every pick does is at the end of this page. Fetch this page and **the hero page of every hero in this game, and no other hero's**, before the first loadout:
 
-- Brannoc: https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/hero-brannoc.md
-- Hilda: https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/hero-hilda.md
-- Pip: https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/hero-pip.md
-- Sereth: https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/hero-sereth.md
-- Tamsin: https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/hero-tamsin.md
-- Corin: https://raw.githubusercontent.com/josephralee-oss/lantern-table/main/rules/hero-corin.md
+- Brannoc: `heroes/brannoc.md`
+- Hilda: `heroes/hilda.md`
+- Pip: `heroes/pip.md`
+- Sereth: `heroes/sereth.md`
+- Tamsin: `heroes/tamsin.md`
+- Corin: `heroes/corin.md`
 
 ## 4. The steps and the kit pools
 

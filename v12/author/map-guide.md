@@ -223,7 +223,7 @@ Each map file says which version of the method it was built on (see the mission 
 - Every area has its traps (section 3), with a square for each, none on a foe's or hero's starting square.
 - An optional beast is on four squares, offers its peaceful ways, and fights until beaten.
 - Every opponent has numbers at the heroes' level, a range, a Move, its abilities with any save difficulty, and a Nature line.
-- Every fight has where and when, token squares in order, and a full table for 1 to 4 heroes on all three settings (3 and 4 balanced, 1 and 2 a rough guide).
+- Every fight has where and when, token squares in order, and a full table for 3 or 4 heroes on all three settings.
 - Reinforcements give a round, a warning and an entry point; summons give a timetable. No row rated below 1400 has either.
 - Shooters and casters are placed behind the hand-to-hand foes; no foe hides or waits after round 1.
 - No Nature line makes a foe leave because of how its side is doing; the fight ends only when no foe is left.

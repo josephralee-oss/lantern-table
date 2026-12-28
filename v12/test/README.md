@@ -1,0 +1,25 @@
+# v12 tests
+
+`bundle-dragon-4.md` is everything Lantern would hold in play for The Dragon's Tax Bill with four heroes on v12: `lantern.md`, `play-challenge.md`, `kit-10.md`, the map's Part 2, its four-hero rating page, and `route.md` last. `bundle-dragon-4-no-route.md` is the same with the route taken out, to show what the route itself is worth on the new files.
+
+Run with the micro test tool, with the old pages switched off (`pages=no`), because the bundle already holds the v12 pages:
+
+```
+node ccmicro.mjs k2 21 repeats=10 label=v12 pages=no dm=https://raw.githubusercontent.com/josephralee-oss/lantern-table/rewrite-full/v12/test/bundle-dragon-4.md
+node ccmicro.mjs k2 31 repeats=10 label=v12 pages=no dm=https://raw.githubusercontent.com/josephralee-oss/lantern-table/rewrite-full/v12/test/bundle-dragon-4.md
+node ccmicro.mjs k2 41 repeats=10 label=v12 pages=no dm=https://raw.githubusercontent.com/josephralee-oss/lantern-table/rewrite-full/v12/test/bundle-dragon-4.md
+```
+
+and the same three with `label=v12-no-route` and `bundle-dragon-4-no-route.md`.
+
+Numbers to beat (thinking tokens, average; Sonnet 5.6, low effort):
+
+| Moment | Old files, no note | Draft 1 rules plus the route note |
+|---|---|---|
+| k2 21, exploring | 1,950 | 1,189 |
+| k2 31, a fight starting | 3,732 | 2,807 (0 real mistakes in 15) |
+| k2 41, a single attack | about 2,500 | 1,883 |
+
+Old request size: about 81,000 to 105,000 tokens. Count mistakes as well as thinking: a dropped pre-rolled hit, an invented save or attack, a wrong sum, a missing STATE line in a fight reply.
+
+Caveat: the game so far in these replays was played under the old rules, so it has no STATE lines in it. The first v12 reply has to build its STATE line from the story. A whole game on v12 is the real test.

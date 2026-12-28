@@ -54,7 +54,7 @@ From Act 2 the heroes' home is the **Lantern Tavern**, a crooked old inn on the 
 
 ## 2. The campfire in Act 1 (steps 1.1 to 1.3)
 
-Part of the Lantern Table rules. The DM file says when to read this page. Follow it exactly, as if it were written in the DM file itself.
+Part of the Lantern Table rules. The rules says when to read this page. Follow it exactly, as if it were written in `lantern.md` itself.
 
 In Act 1 (steps 1.1, 1.2 and 1.3) the heroes are travellers with no home yet. Between missions they camp by the road. They have never heard of the Lantern Tavern or Mrs Bramble: **never name either before the closing scene of step 1.3.**
 
@@ -83,7 +83,7 @@ Anything a card or a rule says happens "at the Lantern Tavern" or "at the Tavern
 
 ## 3. The camp in Act 3 (steps 3.1 to 3.3)
 
-Part of the Lantern Table rules. The DM file says when to read this page. Follow it exactly, as if it were written in the DM file itself.
+Part of the Lantern Table rules. The rules says when to read this page. Follow it exactly, as if it were written in `lantern.md` itself.
 
 In Act 3 the heroes leave the Lantern Tavern for the last time, carrying the lantern.
 

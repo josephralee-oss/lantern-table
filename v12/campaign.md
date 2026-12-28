@@ -21,7 +21,7 @@ Long ago the god of light kept a great lantern that held back the dark. It broke
 - **Missions come from the pool below.** Any locate or get mission works for any shard, for the lantern in 2.4b, or for the mender in 2.7: Lantern just slots in what is being hunted. Never offer a mission the save lists as played. If every mission of the type needed has been played, offer the ones played longest ago again.
 - **Who's playing.** The save records the group: Adults and older children, or Groups including younger children. Every mission in the pool has an Audience (Young family, All ages or Grown-up), and every choice or pick uses only unplayed missions that suit the group. Adults and older children: Grown-up and All ages missions. Groups including younger children: Young family and All ages missions. If that leaves fewer than a step offers, offer the ones there are; if none, any unplayed mission of the right type. Never say a mission was left out.
 - **The journeys (1.3 and 3.1)** are not drawn from a pool: the party chooses between the short hard road and the long easy road, both in the mission pool below. The long road has two night camps, and at each Lantern notes that the days are growing unnaturally short.
-- **Only missions marked Ready have a map file.** Fetch the map file before the table is set. If a step needs a mission that has no Ready map yet, build that mission from its synopsis, following the rules for building an adventure in the DM file, and tell nobody it was improvised. The Built on column says which version of the map guide a map's fights follow; it changes nothing in play.
+- **Only missions marked Ready have a map file.** Fetch the map file before the table is set. If a step needs a mission that has no Ready map yet, build that mission from its synopsis, following `author/map-guide.md`, and tell nobody it was improvised.
 - **Before the party chooses,** tell them each option's synopsis in one sentence: the hook and the likely reward.
 
 ## The darkness
@@ -139,8 +139,8 @@ Every mission's chat starts at the party's base and its closing scene ends where
 | 3.2 | The mender's camp | Making camp on the quest road |
 | 3.3 | A camp on the quest road | The final victory |
 
-- Act 1 camp page: `rules/camp-act-1.md`
-- Act 3 camp page: `rules/camp-act-3.md`
+- Act 1 camp page: `stage-base.md`
+- Act 3 camp page: `stage-base.md`
 
 ## Arriving at the Lantern Tavern
 
@@ -178,7 +178,7 @@ A scene, not a mission: no map, no fights and no week. Tell it at the Lantern Ta
 
 ## Kit finds
 
-Kit finds are lasting equipment the heroes find on missions, on top of gold and one-use cards. Lantern picks them **one step at a time**: each mission's finds at the visit to the camp or the Tavern before that mission (in a new game, when hero creation is finished), and records them in the save (DM file, `stage-heroes.md`). The trader's specials for a visit are picked when the shop opens, from the same list. Nothing is ever picked ahead, so a save never gives away what is still to come.
+Kit finds are lasting equipment the heroes find on missions, on top of gold and one-use cards. Lantern picks them **one step at a time**: each mission's finds at the visit to the camp or the Tavern before that mission (in a new game, when hero creation is finished), and records them in the save (`stage-heroes.md`). The trader's specials for a visit are picked when the shop opens, from the same list. Nothing is ever picked ahead, so a save never gives away what is still to come.
 
 **How many, by the heroes' level on the mission** (the Level column of the campaign table):
 
@@ -195,7 +195,7 @@ Kit finds are lasting equipment the heroes find on missions, on top of gold and 
 - Pick only items a hero at the table can use (the Who column), and spread them: over each pair of missions, every hero should be able to use at least one find.
 - Never pick the same item twice in a campaign. The exceptions are plain kit, a masterwork weapon and a plus 1 weapon, which may be picked once for each hero, and a second time for a hero's second weapon.
 - Never pick a starting upgrade the hero already chose at the new game.
-- Anything a map file names uses up one of the step's kit finds: a named spot ("a fine kit find in the chest behind the leader") takes the pick of that tier, and a map's own item (its rarest find) takes the place of one pick. Lantern chooses where all the others are (DM file, `lantern.md`, Your record).
+- Anything a map file names uses up one of the step's kit finds: a named spot ("a fine kit find in the chest behind the leader") takes the pick of that tier, and a map's own item (its rarest find) takes the place of one pick. Lantern chooses where all the others are (rules, `lantern.md`, Your record).
 - Two specials for each visit to the trader, at a camp or the Tavern (one on Easy), never an item among the finds and never the same two as the visit before.
 - The shop price is what it costs to buy, and Lantern reads it out. The value is what the trader pays if the card is sold.
 
@@ -319,7 +319,7 @@ Each mission's map file is named in the Map file column.
 | Raid | Fernhollow | All ages | A market town with stalls and a tax house | - | No map yet | raid the town of Fernhollow |
 | Raid | Saltwick | All ages | A harbour with warehouses and a watchtower | - | No map yet | raid the harbour at Saltwick |
 
-**Set aside.** These four have map files but no step in the campaign now, so never offer them: The Scarecrow Strike (`maps/scarecrow-strike.md`, Young family); The Wizard's Lost Familiar (`maps/wizards-lost-familiar.md`, All ages); The Smuggler's Key (`maps/smugglers-key.md`, Grown-up); The Toad in Brambleford Well (`maps/brambleford-well.md`, All ages). They are kept in case one is swapped back in.
+**Set aside.** These four have map files but no step in the campaign now, so never offer them: The Scarecrow Strike (`maps/aside/scarecrow-strike.md`, Young family); The Wizard's Lost Familiar (`maps/aside/wizards-lost-familiar.md`, All ages); The Smuggler's Key (`maps/aside/smugglers-key.md`, Grown-up); The Toad in Brambleford Well (`maps/aside/brambleford-well.md`, All ages). They are kept in case one is swapped back in.
 
 ## Next adventures (for the save)
 

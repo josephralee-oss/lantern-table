@@ -1,0 +1,45 @@
+# v12: decisions made without Joe, for him to overturn
+
+Each was decided so the work could go on. "Was" is what the level1 files said.
+
+## New things in the rules
+
+| # | Decision | Was | Why |
+|---|---|---|---|
+| 1 | **STATE line.** Every fight reply ends with one unspoken line: round, who is next, each foe's square and hit points | Foe hit points lived only in Lantern's thinking | The thinking logs showed Lantern rebuilding these facts on every reply. Joe earlier ruled out a separate call to record them; this is not a separate call |
+| 2 | **Tips by counter.** One ordered list of 14. Lantern remembers the last tip given. Three times round, then no more | Vital and other tips alternated; a tip retired after being used twice, given three times, or known | Choosing the tip was about 10% of thinking, mostly tallying |
+| 3 | **The route** is the last section of `lantern.md`, and also `route.md` for the app to place last | Not in the rules | 25% to 39% less thinking and no real mistakes in 15 fight-start replies |
+| 4 | **Card rulings table** (Hunter's Mark moving for free, Shield, Healing Word, scrolls, potions, thrown weapons) | Scattered or absent | Lantern re-derived Hunter's Mark in six of six logged replies |
+| 5 | **Dice already rolled stand** | Implied | One reply in five re-rolled a hit that had been rolled before a Shield question |
+
+## Rulings Joe had not given
+
+| # | Decision | Was |
+|---|---|---|
+| 6 | Shield's new armour class is used but never said aloud | "Work the new number out once, say it" against "never say an armour class" |
+| 7 | On Hard, only difficulties Lantern sets itself are 2 higher. Trap and hidden-find numbers stay as given | Setup table: "all DCs 2 higher" on Hard. Traps: "on Easy every one is 2 lower", nothing for Hard |
+| 8 | A "To find" place is found by searching, with no roll, unless the map gives a difficulty | Not stated (approved by Joe for the DM 11 draft, never merged) |
+| 9 | No reaction question when it cannot change the result | Not stated (approved for DM 11, never merged) |
+| 10 | Fights are built only from the rating page. The Easy, Normal and Hard tables in each rated map moved to the map's Part 4, author notes | Fallback to the tables when a save had no party rating or 1 or 2 heroes |
+| 11 | The Challenge play page no longer gives "two extra options for a coin on Easy" or an extra Fate token to a hero playing alone | Clashed with rulings 1 and 13 |
+| 12 | A Fate token tip is only given to a hero with a coin left; the spells tip only to casters | Same intent, now marked on the list |
+
+## How files are found and laid out
+
+| # | Decision | Was |
+|---|---|---|
+| 13 | Pages are named by file name, under one base address given in `stage-setup.md` | Every address written out in full; "never build an address" |
+| 14 | Each hero's creation page and level-up picks page are one file, `heroes/<hero>.md`, in two parts | Two files a hero |
+| 15 | The two camp pages are sections 2 and 3 of `stage-base.md` | Two files |
+| 16 | The setup HTML is its own page, `stage-setup-widgets.md`, used only where there is a widget tool | Appendices of the DM file, carried all through setup |
+| 17 | The tile, feature, token and injury look-ups are in `kit-10.md` | In the DM file |
+| 18 | The campaign pool has no "Built on" column, and the campaign page no longer repeats what the save records | Author's notes in Lantern's page; the save described in two places |
+| 19 | Map files are in four parts: before play, in play, the ending, author notes | One run of sections; the app cut by a list of headings |
+| 20 | Rating pages are copied as they are | The simulator writes them, so their layout is not mine to change |
+
+## Not decided: needs Joe
+
+- **The step raise** (party rating plus a per-step number, dev guide section 5): planned but not in the rules. Left out.
+- **Dropping old thinking.** With the STATE line in place this could be tested safely. It was the single biggest saving ever measured (about 73 cents a game) and was ruled out only because foe hit points were lost.
+- **Tips given by the app.** If the app adds the tip, Lantern never thinks about it. The rules allow for this (a line in Tips) but do not assume it.
+- **Clockwork Informant and the Siege** are marked Draft in the pool. The Siege has no rating page, so its difficulty tables stay in play.

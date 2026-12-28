@@ -4,7 +4,7 @@
 
 # PART 1: HERO CREATION
 
-Part of the Lantern Table rules. The DM file says when to read this page: a new game only, and only if Hilda is one of this game's heroes. Follow it exactly, as if it were written in the DM file itself. The steps for using it are on the hero creation page.
+Part of the Lantern Table rules. The rules says when to read this page: a new game only, and only if Hilda is one of this game's heroes. Follow it exactly, as if it were written in `lantern.md` itself. The steps for using it are in `stage-heroes.md`.
 
 ## Hilda at level 1 (starting values)
 
@@ -30,7 +30,7 @@ Already printed on the character card.
 
 # PART 2: LEVEL-UP PICKS
 
-Part of the Lantern Table rules. The DM file says when to read this page. Follow it exactly, as if it were written in the DM file itself.
+Part of the Lantern Table rules. The rules says when to read this page. Follow it exactly, as if it were written in `lantern.md` itself.
 
 - **Hardy.** Box: Traits. Does: Plus 4 max hit points. Card line: "Hardy. Always on. Plus 4 max hit points."
 - **Cleave.** Box: Abilities. Does: Once a fight, when you drop a foe, swing straight on into another foe next to you. Card line: "Cleave. Once a fight, when you drop a foe. Say: Lantern, Cleave, and a foe next to you."
