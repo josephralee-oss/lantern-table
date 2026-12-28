@@ -5,7 +5,7 @@
 #   STEP     campaign step played; MODULE the map's simulator module; RAISE the step raise Lantern added (default 0)
 # Prints, for each fight: printed foes, real foes, real drops, simulated drops, and the two chances. Both chances above
 # about 5% means the fight was in range. Writes mirror_<TEST_ID>.json.
-import json, os, random, sys, importlib, replayE as R, mapsim as M, mirror as MI
+import json, os, re, random, sys, importlib, replayE as R, mapsim as M, mirror as MI
 if os.environ.get('FOEBLOCK'): M.OPT['foeblock'] = True   # the old rule, foes blocked by each other
 tid, commit, step, mod = sys.argv[1:5]; rs = float(sys.argv[5]) if len(sys.argv) > 5 else 0; N = int(sys.argv[6]) if len(sys.argv) > 6 else 1000
 MI.PLAYED['Z'] = commit; MAP = importlib.import_module(mod).MAP
@@ -19,12 +19,29 @@ def fid_of(r):
     return None
 out = {}
 for i, r in enumerate(F):
+    if not isinstance(r.get('foes'), list) or not r.get('heroes'):   # a record split in two, or no start: say so and skip it
+        print(f'    WARNING {tid} record {i + 1}: no foes or heroes in this fight record (split start and end, or not the fixed form): skipped'); continue
     fid = fid_of(r)
     if not fid: print(tid, i + 1, 'no matching fight in', mod, r.get('name')); continue
     f = {'c': 'Z' + tid, 'step': step, 'mod': mod, 'fid': fid, 'nth': i + 1, 'r': r, 'bought': '', 'raise': rs}
     S, why = R.setup(f)
     if not S: print(tid, fid, 'setup failed', why); continue
     S = MI.fix_foes(f, S); hs = MI.hero_squares(f, S); fo = MI.real_order(f, S)
+    # 28 Dec: warn loudly when the record breaks the fixed form, instead of misreading it quietly
+    warn = []
+    rf = [x for x in r.get('foes') or [] if isinstance(x, dict)]
+    if len(rf) != len(S['fs']): warn.append(f"{len(rf)} foes in the record, {len(S['fs'])} on the page")
+    for x in rf:
+        nm = str(x.get('name') or '')
+        if not nm or nm.lower().startswith('see note'): warn.append(f"foe {x.get('token')} has no name")
+        if re.search(r'\bx\s*\d|\d\s*x\b|-M\d', nm + ' ' + str(x.get('token'))): warn.append(f"foes grouped: {x.get('token')} {nm}")
+    T = [t for t in r.get('turns') or [] if isinstance(t, dict)]
+    if not any(re.sub(r'[^0-9.]', '', str(t.get('round'))) in ('1', '1.0') for t in T): warn.append('no round 1 turns')
+    io = (r.get('initiative') or {}).get('order') if isinstance(r.get('initiative'), dict) else None
+    if io and [k for k in fo if k in MI.HE] != [k for k in (next((h for h in MI.HE if str(w).startswith(h)), None) for w in io) if k]:
+        warn.append(f'hero turn order {[k for k in fo if k in MI.HE]} differs from the initiative list {io}')
+    if not isinstance(r.get('end'), dict): warn.append('no end block')
+    for w in warn: print(f'    WARNING {tid} {fid}: {w}')
     random.seed(7); D = []
     for _ in range(N):
         m = M.Mission(r.get('mode') or 'Normal', S['lvl'], 4); MI.start(f, S, m); m.force_order = fo
