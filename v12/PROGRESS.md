@@ -1,0 +1,60 @@
+# Lantern Table v12: full rewrite, working log
+
+This folder is a new set of game files, written from scratch on branch `rewrite-full`. Nothing outside `v12/` is changed. Source: branch `level1` at commit 515cbb2 (28 December 2026).
+
+## The brief (Joe, 28 December 2026)
+
+- Goal: lower API cost per game. Thinking is about 40% of the bill; re-reading about 37%.
+- Rewrite everything Lantern can read, and the documents that say how to make those files (map guide, dev guide, templates). "Almost everything in the project is up for grabs."
+- Treat it as a new project. Copy, never delete: old files stay where they are.
+- For every file: is it needed; is anything in it said elsewhere (one home for each rule); is it short, tabled and written for an AI reader; is it loaded only at the stage that needs it.
+- The DM file carries only what is needed on every reply. The rest moves to look-up files loaded at natural breaks (setup, base visit, play start, fight start, ending), never fetched mid-scene.
+- Clashes not covered by the 17 rulings: decide, apply everywhere, log in CLASHES.md for Joe to overturn.
+- Maps: layout and wording only. Same story, fights, numbers, rewards.
+- Say "campaign step" or "hero level", never bare "level". No em dashes. British English.
+- No paid API runs. No changes to `level1` or `main`. Nothing here is measured until Joe runs the free micro tests.
+
+## What the tests showed (all on Sonnet 5.6, low effort, Claude Code micro tests)
+
+- Shortening the DM file (199k to 140k characters) cut each call by about 19,000 tokens and did not change thinking.
+- Thinking goes on: choosing the next hero's options and reopening them (about 40%); rebuilding facts written nowhere, such as foe hit points, positions, turn order, whether tokens were placed (about 30%); re-deriving a card rule (about 10%); choosing the tip (about 10%); the dice sum (about 5%).
+- "Joe's route" (below), added at the end of the instructions: 25% to 39% less thinking, 0 real mistakes in 15 fight-start replies, and every reply took the same path.
+- A short "go straight to the reply" note: 41% to 58% less thinking, but 3 real mistakes in 15 fight-start replies. Possibly fine for exploring turns; not proven.
+- App-supplied table state: about 35% less thinking on one moment. A list of the hero's legal moves added little. Full move lists are not workable.
+
+## Joe's route (the spine of the play rules)
+
+Go through these once, in order, a line or two each, never back to an earlier step:
+1. Settle what the player chose: target, the roll's total against the number needed, damage, new hit points.
+2. Each foe that acts before the next hero: who it goes for, where it moves, the result.
+3. The next hero: their square, who is beside them, what they hold and can still use.
+4. Their options: the first four that are legal and different (an attack, a spell or card, a safe move, something for a friend or the scene). No comparing or ranking. Change one only if it is not legal.
+5. A fact you are unsure of: take the last value said in the game. Do not rebuild it.
+6. A rule you are unsure of: take the card's words, decide once.
+7. The tip: the next on the list that fits and was not the last given. No counting.
+Then write the reply.
+
+Design consequences: give every fact Lantern rebuilds one fixed home (a short state line Lantern keeps, or the app supplies); state card rules that caused doubt outright; make the tip mechanical or hand it to the app; dice already rolled stand.
+
+## Joe's 17 rulings (28 December 2026), short form
+
+1 Adventure mode has no Fate tokens. 2 No "Corrected" on a repeat. 3 Foe rolls told as results only. 4 Attack on an unaware foe: whole option, then initiative; on a watching foe: movement, initiative, attack on the hero's turn. 5 No five-sentence limit on arriving at the base. 6 Stop line, then new-faces question, then the visit. 7 Tip is an optional last part. 8 A defined fight reply shape, with room for story. 9 Check for traps: within 4 squares as the crow flies. 10 At most 3 magic items, 4 with Item lore. 11 Scorecard sums go to the app later; prices with the kit page until then. 12 Kit and injury lines out of the scorecard. 13 Parties are 3 or 4 heroes only. 14 Hidden finds and traps both 12/13/14. 15 A player's own idea just has its time added. 16 One word per thing; one option-count table. 17 Old-save and old-map rules removed. Also: four maps with no rating page (Brambleford Well, Scarecrow Strike, Smuggler's Key, Wizard's Lost Familiar) stay out of the pool. Shield's new armour class is used but not said aloud (my call, to confirm).
+
+## Stages
+
+| # | Stage | State |
+|---|---|---|
+| 1 | Inventory: every file, size, when loaded, what it duplicates. Write FILEMAP.md | to do |
+| 2 | Design the new file set and load points. Write DESIGN.md | to do |
+| 3 | Core play rules (the every-reply file), built on the route | to do |
+| 4 | Stage files: setup, hero creation, level-up, base visit, ending and save | to do |
+| 5 | Play pages, kit page, campaign pages | to do |
+| 6 | Map template, then all 18 maps to the template (script plus checks) | to do |
+| 7 | Rating pages: new layout by script, numbers unchanged | to do |
+| 8 | Authoring guides: map guide, dev guide sections that describe file formats | to do |
+| 9 | Cross-file check: clashes, dead references, duplicates. Write CLASHES.md and MOVED.md | to do |
+| 10 | Morning report for Joe, and the first tests to queue | to do |
+
+## Log
+
+- 28 Dec 22:10. Folder created. Draft 1 of the DM file (v12 draft 1, at `dm/lantern-table-dm.md` on this branch) is the starting material for stage 3. Rating pages are generated by `dev/sim` (pages2.py and others): their layout change must also go to the generator, which Joe's other chat owns, so list it in MOVED.md.
