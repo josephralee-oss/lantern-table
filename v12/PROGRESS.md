@@ -49,8 +49,8 @@ Design consequences: give every fact Lantern rebuilds one fixed home (a short st
 | 3 | Core play rules (the every-reply file), built on the route | done (draft) |
 | 4 | Stage files: setup, hero creation, level-up, base visit, ending and save | done (carried over and re-homed; only the ending is reworded) |
 | 5 | Play pages, kit page, campaign pages | done |
-| 6 | Map template, then all 18 maps to the template (script plus checks) | to do |
-| 7 | Rating pages: new layout by script, numbers unchanged | to do |
+| 6 | Map template, then all 18 maps to the template (script plus checks) | done |
+| 7 | Rating pages: new layout by script, numbers unchanged | done (copied; references only) |
 | 8 | Authoring guides: map guide, dev guide sections that describe file formats | to do |
 | 9 | Cross-file check: clashes, dead references, duplicates. Write CLASHES.md and MOVED.md | to do |
 | 10 | Morning report for Joe, and the first tests to queue | to do |
@@ -65,3 +65,5 @@ Design consequences: give every fact Lantern rebuilds one fixed home (a short st
 - 28 Dec 22:50. Stage 4 done by `build/make_stages.py`: stage-setup.md, stage-setup-widgets.md, stage-heroes.md, heroes/*.md (hero page + picks page merged), stage-levelup.md, stage-base.md (camp pages merged in), stage-ending.md. All old section numbers and 'Online files' references replaced by file and heading names. These load-once pages are carried over with rulings applied and joins fixed, not reworded line by line: low cost value, so left for a later pass. Pages are found by one base address plus a name (log as a decision: the old rule was never to build an address).
 - 28 Dec 23:10. Stage 5 done. play-adventure.md and play-challenge.md rewritten by hand (tables; tips as one ordered list of 14 for the counter rule; removed 'a coin on Easy' and 'a hero playing alone', which clashed with rulings 1 and 13). kit-10.md built by `build/make_kit_campaign.py`: kit intro, then tiles, square properties, features, tokens, injuries (moved from the DM file), faces, deck, spell cards. campaign.md: addresses replaced by file names, 'Built on' column dropped from the pool (author's note, not for Lantern), 'What the save records' dropped (duplicate of the save in stage-ending.md). The four unrated maps were already out of the pool. Siege of the Lantern Tavern and Clockwork Informant are Draft. Campaign tables copied.
 - Still to reword by hand in a later pass: campaign.md body (only references fixed).
+- 28 Dec 23:35. Stages 6 and 7 done by `build/make_maps.py`. All 18 maps moved to four parts: 1 Before play (synopsis, hook, start, mission information, app), 2 In play (everything else, original order), 3 The ending (exits and rewards), 4 Author notes (combat difficulty, kit check, and for rated maps the Easy/Normal/Hard fight tables, which are not used when the save has a party rating). The Fights intro and the Party rating steps are replaced by short uniform text; expected loot kept word for word. Script check: no original line lost in any map. The in-play part is about two thirds of each file. Four unrated maps are in maps/aside/. 37 rating pages copied with references updated only (the simulator writes them).
+- Decision to log: difficulty fight tables moved to author notes for rated maps. Siege of the Lantern Tavern has no rating page, so its tables stay in play.
