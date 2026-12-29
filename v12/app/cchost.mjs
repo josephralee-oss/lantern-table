@@ -169,7 +169,7 @@ function aside(question) {
 // send the players' words to Lantern, putting things away first when it is time
 async function sendPlay(said, extra, kind, saveText, lastReply) {
   const msg = said + (extra || '');
-  if (!CUTS || cutsAbandoned >= 2) return lantern(msg, kind);
+  if (!CUTS || cutsAbandoned >= 2 || pagesGiven.has('stage-ending.md')) return lantern(msg, kind);     // never once the ending has begun
   const first = !playCut;
   const due = first ? ([...pagesGiven.keys()].some(isRating) && /(^|\s)A\.\s+\S[\s\S]*\sB\.\s+\S/.test(spoken(lastReply || ''))) : (fightJustEnded && fightsEnded < fightsOnMap());
   if (!first && fightJustEnded && !due) fs.appendFileSync(T, `\n[app] the last fight on the map has ended: nothing put away, so the ending has everything.\n`);
@@ -224,8 +224,8 @@ function players(heard, extra = '') {
   log('Players', r.text); return r.text;
 }
 const WAKE = /^\s*["']?\s*lantern\b/i;
-const ENDED = (t) => CAMPAIGN ? (/```/.test(t) && /new chat/i.test(t)) : (/start a new chat|new chat/i.test(t) && /Shards home/i.test(t));
-const saveOf = (t) => { const m = [...t.matchAll(/```[a-z]*\n([\s\S]*?)```/g)]; return m.length ? m[m.length - 1][1].trim() : ''; };
+const ENDED = (t) => CAMPAIGN ? /```[^`]*LANTERN TABLE SAVE[^`]*```/.test(t) : (/start a new chat|new chat/i.test(t) && /Shards home/i.test(t));
+const saveOf = (t) => { const m = [...t.matchAll(/```[a-z]*\n([\s\S]*?)```/g)].map(x => x[1].trim()), s = m.filter(x => /LANTERN TABLE SAVE/.test(x)); return s.length ? s[s.length - 1] : (m.length ? m[m.length - 1] : ''); };
 const BL = /^\s*(ROLL |DAMAGE|HIT:|MISS:|CRIT:|ONE:|PASS:|FAIL:)/;
 // each choice's line, and the roll block under it when the choice carries its roll
 const picksOf = (text) => { const p = {}, b = {}; let cur = ''; for (const l of text.split(/\r?\n/)) { const m = /^\s*PICK ([A-D]):\s*(.+)$/.exec(l); if (m) { cur = m[1]; p[cur] = m[2].trim(); b[cur] = []; } else if (cur && BL.test(l)) b[cur].push(l.trim()); else if (l.trim() !== '') cur = ''; } for (const k of Object.keys(b)) if (!b[k].length || !/^ROLL /.test(b[k][0])) delete b[k]; else b[k] = b[k].join('\n'); p._blocks = b; return p; };
@@ -312,11 +312,14 @@ if (CAMPAIGN && opt.save) {
   if (f === 'latest') {
     const all = [];
     for (const d of fs.readdirSync(path.join(HERE, 'runs'))) if (d.startsWith(`host-${label}-`)) for (const x of fs.readdirSync(path.join(HERE, 'runs', d))) { const m = /^save-(\d+)\.txt$/.exec(x); if (m) all.push({ p: path.join(HERE, 'runs', d, x), n: +m[1], t: fs.statSync(path.join(HERE, 'runs', d, x)).mtimeMs }); }
-    all.sort((x, y) => y.t - x.t); if (!all.length) fail(`no save found for "${label}" in the runs folder. Run the first adventure first.`);
-    f = all[0].p; firstMission = all[0].n + 1;
+    all.sort((x, y) => y.t - x.t);
+    if (!all.length) {     // no save file: look for a save Lantern gave in the newest transcript of this campaign
+      const dirs = fs.readdirSync(path.join(HERE, 'runs')).filter(d => d.startsWith(`host-${label}-`) && d !== path.basename(outDir)).sort().reverse();
+      for (const d of dirs) { const tp = path.join(HERE, 'runs', d, 'transcript.md'); if (!fs.existsSync(tp)) continue; const tt = fs.readFileSync(tp, 'utf8'), sv = saveOf(tt); if (/LANTERN TABLE SAVE/.test(sv)) { const n = Math.max(1, (tt.slice(0, tt.lastIndexOf(sv.slice(0, 200))).match(/^# Adventure \d+/gm) || []).length); const out = path.join(HERE, 'runs', d, `save-${n}-recovered.txt`); all.push({ p: out, n }); saveText = sv; firstMission = n + 1; console.log(`Continuing from the save in ${tp}`); break; } }
+      if (!all.length) fail(`no save found for "${label}" in the runs folder. Run the first adventure first.`);
+    } else { f = all[0].p; firstMission = all[0].n + 1; }
   } else if (!path.isAbsolute(f)) f = path.join(HERE, f);
-  if (!fs.existsSync(f)) fail('save file not found: ' + f);
-  saveText = fs.readFileSync(f, 'utf8').trim(); console.log(`Continuing from ${f}`);
+  if (!saveText) { if (!fs.existsSync(f)) fail('save file not found: ' + f); saveText = fs.readFileSync(f, 'utf8').trim(); console.log(`Continuing from ${f}`); }
 }
 for (let k = 0; k < Math.max(1, CAMPAIGN); k++) {
   mission = firstMission + k; startReplies = replies; delete sessions.lantern; delete sessions.players; costBase += sessCost; sessCost = 0; pagesGiven.clear(); playCut = false; wasFight = false; fightJustEnded = false; fightsEnded = 0; fightsDone.clear();
