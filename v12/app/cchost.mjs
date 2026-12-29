@@ -211,6 +211,14 @@ function askHandler(blocks, playersSaid) {
   const tell = iTell < 0 ? '' : t.slice(iTell).replace(/^\s*TELL LANTERN:\s*/gm, '').replace(/\s+/g, ' ').trim();
   return { say, tell };
 }
+// the handler AI's narrow job: does this message choose exactly one of the offered choices and nothing more?
+function askWhich(offer, said, picks) {
+  const r = call('handler', opt.handler, 'low', `WHICH CHOICE\n\nLANTERN HAS JUST OFFERED:\n${offer}\n\nTHE PLAYERS SAID: ${said}`, false);
+  const m = /LETTER:\s*([A-D]|NONE)\b/i.exec(r.text), L = m && m[1].toUpperCase() !== 'NONE' ? m[1].toUpperCase() : null;
+  fs.appendFileSync(path.join(outDir, 'handler.jsonl'), JSON.stringify({ at_reply: replies, which: true, said, answer: r.text, ms: r.ms }) + '\n');
+  fs.appendFileSync(T, `\n[handler] asked which choice this was: ${L || 'none, passed to Lantern'}\n`);
+  return L && picks[L] ? L : null;
+}
 function players(heard, extra = '') {
   const r = call('players', opt.players, 'low', (extra ? extra + '\n\n' : '') + (heard || '(silence: nobody answers)') + '\n\n[' + 'YOUR DICE, only for when you are asked to roll a d20 (left to right, never reuse one): ' + list(20, 6) + ']');
   log('Players', r.text); return r.text;
@@ -227,7 +235,7 @@ const stripPicks = (text) => { const out = []; let cur = false; for (const l of 
 const pickLetter = (said) => { const t = said.trim(); if (t.split(/\s+/).length > 14 || /\?/.test(t)) return null; const m = [...t.matchAll(/(?:^[Ll]antern[,.:]?\s+(?:[Oo]ption\s+|[Cc]hoice\s+)?|\b(?:picks?|takes?|chooses?|option|choice|goes with|go with|goes for|go for)\s+)([A-D])(?=[.,!:;]|\s*$|\s+[-(])/g)]; const set = new Set(m.map(x => x[1])); return set.size === 1 ? [...set][0] : null; };
 // one chat: from "Hello Lantern" to the end of the adventure (or the reply limit)
 async function playChat(saveText) {
-  let done = '', reply = await lantern('Hello Lantern', 'play'), queue = [], lastHeard = '', pending = '', firstExtra = saveText ? 'YOUR SAVE from last time (for you to read; the app pastes it when you say "Lantern, PASTE SAVE"):\n' + saveText : '';
+  let done = '', reply = await lantern('Hello Lantern', 'play'), queue = [], lastHeard = '', pending = '', lastOffer = '', firstExtra = saveText ? 'YOUR SAVE from last time (for you to read; the app pastes it when you say "Lantern, PASTE SAVE"):\n' + saveText : '';
   outer: while (!done) {
     if (!queue.length) queue = reply.split(/^\s*\[PAUSE\]\s*$/m).map(p => p.trim()).filter(Boolean);
     const picks = PICKS ? picksOf(reply) : { _blocks: {} };
@@ -243,6 +251,7 @@ async function playChat(saveText) {
       lastHeard = heard; continue;
     }
     if (part !== reply.trim()) log('Table hears', part || '(nothing)');
+    lastOffer = part || lastOffer;
     lastHeard = heard || lastHeard;
     for (let guard = 0; guard < 8; guard++) {
       if (ENDED(reply)) { done = 'finished: the save was given'; break outer; }
@@ -274,7 +283,8 @@ async function playChat(saveText) {
         }
         handled.dice_passed++;
       }
-      const L = pickLetter(said);
+      let L = pickLetter(said);
+      if (!L && PICKS && !queue.length && ['A', 'B', 'C', 'D'].some(k => picks[k]) && !/\broll(ed)?\b|\bPASTE SAVE\b/i.test(said) && said.split(/\s+/).length <= 40) { L = askWhich(lastOffer, said, picks); if (L) handled.pick_by_handler = (handled.pick_by_handler || 0) + 1; }
       if (L && picks[L] && !queue.length && PICKROLL && opt.dice === 'handler' && picks._blocks[L]) {
         handled.pick = (handled.pick || 0) + 1; log('Table hears at once', picks[L]);
         armed = { L, line: picks[L], block: picks._blocks[L], said }; heard = picks[L]; lastHeard = heard;
