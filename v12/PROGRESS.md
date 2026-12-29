@@ -204,3 +204,5 @@ Run 3 played Ashes at Thornwick Mill whole (119 replies) and the next chat throu
 4. Then the guides: rewrite `v12/author/map-guide.md` for the whole chain (dev/GUIDE.md section 8 and 3 are the old how-to); list other how-to-make guides needed (rating page, simulator module, test, save, hero page, campaign entry).
 5. Then a fresh agent (Agent tool, allowed by Joe "agent in this window is fine") makes a DIFFERENT map from the guide alone; check with maplint and the simulator.
 6. Report to Joe BEFORE starting the M11 to M16 test prompts or the re-size.
+
+**CHANGE at 12:22 UTC, from Joe: foes do NOT pass through each other (clash 121).** So: size the new map with the simulator's old rule switched on (`M.OPT['foeblock']=True`, or the FOEBLOCK switch where a script reads it; check each script actually applies it). The 13-map re-size is no longer needed for the movement rule. Where this file or the wake message says "live movement rule (foes pass)", read "foes block".
