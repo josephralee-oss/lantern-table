@@ -74,7 +74,7 @@ const lanternSystem = lanternRules + '\n\n' + PLUMB + (diceNote ? '\n\n' + diceN
 
 // ---- where results go ----
 const stamp = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19);
-outDir = path.join(HERE, 'runs', `host-${label}-${opt.dice}-${stamp}`);
+outDir = path.join(HERE, 'runs', `${opt.record ? 'recorder' : 'host'}-${label}-${opt.dice}-${stamp}`);
 fs.mkdirSync(outDir, { recursive: true });
 const sys = { lantern: path.join(outDir, 'system-lantern.md'), handler: path.join(outDir, 'system-handler.md'), players: path.join(outDir, 'system-players.md'), recorder: path.join(outDir, 'system-recorder.md') };
 const RECORDS = opt.records === 'on'; if (RECORDS) fs.writeFileSync(sys.recorder, await need('app/recorder.md'));

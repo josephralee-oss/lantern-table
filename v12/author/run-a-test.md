@@ -53,6 +53,8 @@ By hand: `node cchost.mjs <label> [option=value ...]`
 | `model`, `effort` | default `claude-sonnet-5-6`, `low` | Lantern |
 | `players`, `handler` | model names | The other two |
 | `seed` | a number | The dice. The same seed gives the same dice lists |
+| `records` | `on`, `off` | Write the records after each adventure. On by default for a campaign |
+| `record` | a run folder's name | Write the records for a run already played, then stop: `node cchost.mjs campaign record=host-campaign-handler-2026-12-29T17-02-41` (or double-click `record-runs.bat`, which does every finished campaign run that has none) |
 
 The set-up meant to ship is `dice=handler picks=roll cuts=on`.
 
@@ -68,7 +70,9 @@ In `tools\players\runs\host-<label>-<dice>-<time>\`:
 | `handler.jsonl` | Every question put to the handler AI and its answer |
 | `summary.json` | Totals and averages, by adventure; the cuts; what was answered without Lantern |
 | `save-N.txt` | The save at the end of adventure N |
-| `errors.txt` | Only if something failed |
+| `data.jsonl` | The records (`records=on`, the default for a campaign): one line per fight in the fixed form the mirror reads, with hit points lost, their share of the party's total and the luck (the average of the heroes' d20s and of Lantern's); and one line per adventure with the base visit, gold, finds, misses, areas, what was used, the players' choices and possible problems for a person to check |
+| `records.md` | The same in a few lines per adventure |
+| `errors.txt`, `records-failed.txt` | Only if something failed |
 
 ### 1.4 Reading a run
 
@@ -85,7 +89,7 @@ In `tools\players\runs\host-<label>-<dice>-<time>\`:
 - The dollar figure is Claude Code's own estimate at list prices. It compares one run with another fairly. It is not a forecast of an API bill.
 - Thinking is kept in the conversation between calls, and a dice list is attached to every message. A real app would do neither.
 - AI players are tidier and more patient than a family. They also make things up now and then (a "we read the wrong die" correction): check before blaming Lantern.
-- The script does not yet write fight records in the fixed form. Until it does, they are built by hand from the transcript (section 4).
+- The records are written by a recorder AI reading the transcript, so check a record against the transcript before leaning on it. The luck figures are worked out in code and can be trusted.
 
 ## 2. A person plays (`v12/app/chat-handler.md`)
 
@@ -119,7 +123,7 @@ For "is wording A better than wording B". One saved moment from a real game is r
 
 Every fight of a test can be replayed from its real start in the simulator (`dev/sim/mirrortest.py`, guide in `dev/GUIDE.md` section 7).
 
-1. Write one record per fight in the fixed form (`dev/tests/maketest.py`, FIGHT_FORM): heroes with square, hit points, armour class, spell slots, potions and unused abilities; each foe with token, square and hit points; the turn order; the end (rounds, hit points, heroes down). One per line in `chain-<ID>-data.jsonl` in a folder named `<ID>`. Example: `dev/tests/campaign-29dec/`.
+1. Take the fight lines from the run's `data.jsonl` (check them against the transcript first), or write one record per fight by hand in the fixed form (`v12/app/recorder.md`): heroes with square, hit points, armour class, spell slots, potions and unused abilities; each foe with token, square and hit points; the turn order; the end (rounds, hit points, heroes down). One per line in `chain-<ID>-data.jsonl` in a folder named `<ID>`. Example: `dev/tests/campaign-29dec/`.
 2. `cd dev/sim; RESULTS=<folder holding <ID>> PYTHONPATH=. python3 mirrortest.py <ID> <level1 commit> <step> <map module> 0 2000`
 3. It prints heroes down for real, the simulator's average, and two chances. Both above about 5% means the fight was in range: luck, not a fault.
 4. Compare the whole mission with the simulator's own party: `stepcheck.drops('<module>', '<step>', <rating>, <raise>, n=2000)`.
