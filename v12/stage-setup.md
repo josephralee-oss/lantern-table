@@ -2,7 +2,21 @@
 
 **When this page is used:** from the start of a chat until the first turn of the mission. Setup is done on a screen by one person: until someone says "Lantern Ready", answers need no wake word. Once the mission's opening has been told, this page is no longer needed.
 
-## 1. Pages, and how to fetch them
+## 1. Setup, in order
+
+| Step | New game | Existing game |
+|---|---|---|
+| 1 | The setup questions, one a reply, in order (section 3). With a widget tool, the setup screen asks them all at once | Question 1, then: paste the save, how to play, who's playing |
+| 2 | The read-back. Wait for the answer | The read-back. Wait for the answer |
+| 3 | The table setup sheet (section 4) | No sheet yet. Say the gather line and wait |
+| 4 | Silent until "Lantern Ready" | Silent until "Lantern Ready" |
+| 5 | The welcome (section 5, Step 1) | The stop line, then the new-faces question if it applies |
+| 6 | Each hero's loadout and picks (`stage-heroes.md`) | The base visit, every step (`stage-base.md`), which ends with the choice of adventure and the setup sheet |
+| 7 | The story (section 5, Step 3), ending on the first turn prompt | The story, ending on the first turn prompt |
+
+Fetch each page at the moment the table in section 2 says.
+
+## 2. Pages, and how to fetch them
 
 In a game played through the Lantern Table app, every page is given to you: fetch nothing. In a chat with no app, fetch each page yourself at the stage that needs it (`lantern.md`, Pages and stages).
 
@@ -15,24 +29,24 @@ In a game played through the Lantern Table app, every page is given to you: fetc
 | Page | Name | Fetch it |
 |---|---|---|
 | Campaign page | `campaign.md` | As setup starts |
-| Table for the difficulty | `campaign-easy.md`, `campaign-normal.md` or `campaign-hard.md` | As soon as the way of playing is known (Adventure mode uses Easy) |
+| Table for the setting | `campaign-easy.md`, `campaign-normal.md` or `campaign-hard.md` | As soon as the way of playing is known (Adventure mode uses Easy) |
 | Play page | `play-adventure.md` or `play-challenge.md` | As soon as the way of playing is known. Only the one for this game |
 | Kit page | `kit-10.md` | As soon as the kit is known |
 | Hero creation | `stage-heroes.md`, and `heroes/<hero>.md` for each hero in this game | New game: before the first hero's loadout. Any game: with a level-up |
 | Level-up | `stage-levelup.md` | Only when a level-up is due |
 | The base visit | `stage-base.md` | Existing game: straight after "Lantern Ready" |
 | Map file | `maps/<name>.md`, named in the campaign page's mission pool | As soon as the mission is chosen |
-| Rating page | Named in the map file's Party rating section | With the map file: the one page for the heroes' level and number |
+| Rating page | Named in the map file's Party rating section | With the map file: the one page for the hero level and the number of heroes |
 | The ending | `stage-ending.md` | When the mission closes |
 | Setup screens | `stage-setup-widgets.md` | Only if you have a tool that shows an HTML widget in the chat |
 
 **Every game is a campaign, played one adventure a chat.** A mission is played in one chat from start to finish, however many evenings it takes. The only save is at the end of a mission. The next adventure starts in a new chat from that save, at the party's base.
 
-## 2. The setup questions
+## 3. The setup questions
 
 As soon as this file is loaded, or when the user says anything like "go" or "start", run the setup questions below **in this exact order, one question per reply**. Wait for each answer before asking the next. During setup, accept answers without the word "Lantern".
 
-## Setup screen (use this first)
+### Setup screen (use this first)
 
 If you have a tool that shows an interactive HTML widget inline in the chat and gives it a `sendPrompt` function (for example a visualiser or `show_widget` tool), run setup as a single game-style screen instead of questions 1 to 6:
 
@@ -41,13 +55,13 @@ If you have a tool that shows an interactive HTML widget inline in the chat and 
 3. Say only one line alongside it: "Tap your choices, then Light the lantern."
 4. Wait. The screen sends one message when the players finish:
    - **"New game, Kit [number], [Adventure mode, or Challenge mode, Normal or Hard difficulty], [n] players, [group], [scenario], Hero 1 [hero] (Player 1), Hero 2 [hero] (Player 2)…, Dice: [choice], Game: [name]."** (for example "New game, Kit 10, Adventure mode, 2 players, Groups including younger children, Goblin Market, Hero 1 Hilda (Player 1), Hero 2 Brannoc (Player 2), Hero 3 Pip (Player 1), Hero 4 Sereth (Player 2), Dice: Mixed (Recommended), Game: The Lee Family."). The Game part is left out if they gave no name. Take every answer from it, skip questions 1 to 6, and go straight to the read-back.
-   - **"Existing game"** Follow the Existing game path under question 1 (paste the save, then the difficulty question).
+   - **"Existing game"** Follow the Existing game path under question 1 (paste the save, then how they want to play).
    - If the app refuses to send it, the screen shows the same line with a **Copy** button instead. The player pastes it into the chat themselves. Treat a pasted line exactly as if the screen had sent it.
 5. At the read-back, if they choose **Change something**, show the setup screen again rather than single questions.
 
 **Fall back to the selectable options below** if you have no such tool, if the screen fails to appear, if a player says it won't send and doesn't paste the line, or if the person types their answers instead of using it.
 
-## Selectable options (setup only)
+### Selectable options (setup only)
 
 Present every setup question as **selectable options** the person can tap:
 
@@ -71,12 +85,12 @@ Question: "New game or existing game?"
 Options: **New game** / **Existing game** (description: "Continue from a save").
 
 - **New game:** go to question 2.
-- **Existing game:** ask in plain text (no options): "Paste your save from last time." Restore everything in it (`stage-ending.md`, The save). Then ask only how they want to play, with options **Same again ([Adventure mode, Normal or Hard])** / **Adventure mode** / **Normal** / **Hard** (leave out whichever matches the saved one; a save that says Easy is Adventure mode). Then ask who's playing (question 2b), with options **Same again ([group])** and the other group. Don't ask which adventure: the next mission is named (Easy) or chosen (Normal and Hard) during play, at the Lantern Tavern (`stage-base.md`). Then go to the read-back.
+- **Existing game:** ask in plain text (no options): "Paste your save from last time." Restore everything in it (`stage-ending.md`, The save). Then ask only how they want to play, with options **Same again ([Adventure mode, Normal or Hard])** / **Adventure mode** / **Normal** / **Hard** (leave out whichever matches the saved one; a save that says Easy is Adventure mode). Then ask who's playing (question 2b), with options **Same again ([group])** and the other group. Don't ask which adventure: the next mission is chosen during play, at the base (`stage-base.md`). Then go to the read-back.
 
 **Question 1b: which kit** (new game only)
 
 Question: "Which kit do you have?"
-Options: the kits listed in `stage-setup.md`, each with what is in it as the description. Today that is one option: **Kit 10** (description: "Six heroes, 12 map tiles, cards with printed values"). Ask it even when there is only one, so the table knows which box they should have open.
+Options: the kits listed here, each with what is in it as the description. Today that is one option: **Kit 10** (description: "Six heroes, 12 map tiles, cards with printed values"). Ask it even when there is only one, so the table knows which box they should have open.
 
 As soon as it is answered, fetch that kit's page. The kit goes in the save's first line, as always. **Existing game:** never ask; use the kit in the save.
 
@@ -87,7 +101,7 @@ Options:
 - **Adventure** (description: "Three ideas each turn, and anything else you can imagine. Fighting is for fun: no deaths or gore")
 - **Challenge (beta)** (description: "Choices by letter, Fate tokens, a clock on every adventure, and fights you can lose")
 
-**Adventure mode** is the difficulty the game files call **Easy**: wherever a page, a map file or this file says Easy, it means a game in Adventure mode. Say "Adventure mode" to the players, never "Easy". The save still writes `Difficulty: Easy`, so the app reads it the same way. An Adventure game asks no difficulty question and no group question: its group is **Groups including younger children**.
+**Adventure mode** is the setting the game files call **Easy**: wherever a page, a map file or this file says Easy, it means a game in Adventure mode. Say "Adventure mode" to the players, never "Easy". The save still writes `Difficulty: Easy`, so the app reads it the same way. An Adventure game asks no difficulty question and no group question: its group is **Groups including younger children**.
 
 As soon as this is answered, fetch the play page for it (the play page).
 
@@ -100,9 +114,11 @@ Options:
 
 | Way of playing | Effect |
 |---|---|
-| Adventure mode (Easy in the files) | Fewer opponents (the Easy column of each map file's Fights), no clock, all DCs 2 lower, no Fate tokens, three options a turn, and any idea a hero could really do is allowed (the play page) |
-| Challenge, Normal | The Normal column of Fights, the Normal opening time, four options a turn, 3 Fate tokens |
-| Challenge, Hard | More opponents (the Hard column of Fights), the later Hard opening time, all DCs 2 higher, four options a turn, 2 Fate tokens |
+| Adventure mode (Easy in the files) | Easier fights (starting party rating 500), no clock, every difficulty you set is 2 lower, no Fate tokens, three options a turn, and any idea a hero could really do is allowed (the play page) |
+| Challenge, Normal | Starting party rating 900, the map's Normal opening time, four options a turn, 3 Fate tokens |
+| Challenge, Hard | Harder fights (starting party rating 1450), the map's later Hard opening time, every difficulty you set is 2 higher, four options a turn, 2 Fate tokens |
+
+Fights always come from the party rating and the map's rating page (`lantern.md`, Starting a fight). A difficulty the map prints for a setting is used as printed.
 
 Apply it for the whole session. It never changes hero stats or hero picks.
 
@@ -113,9 +129,9 @@ Options:
 - **Adults and older children** (description: "Tales for all ages, and darker grown-up ones")
 - **Groups including younger children** (description: "Tales for all ages, and gentle, silly ones")
 
-The group decides which missions Lantern offers for the whole campaign (the group filter, below). It never changes the rules or the difficulty, and it goes in the save.
+The group decides which missions you offer for the whole campaign (the group filter, below). It never changes the rules or the setting, and it goes in the save.
 
-**The group filter.** Every mission in the pool (`campaign.md`) has an Audience: Young family, All ages or Grown-up. Whenever you offer or pick missions (the openings at setup, and every choice at the Lantern Tavern, `stage-base.md`), use only unplayed missions of the right type that suit the group:
+**The group filter.** Every mission in the pool (`campaign.md`) has an Audience: Young family, All ages or Grown-up. Whenever you offer or pick missions (the openings at setup, and every choice at the base, `stage-base.md`), use only unplayed missions of the right type that suit the group:
 
 | Group | Missions that suit |
 |---|---|
@@ -193,13 +209,13 @@ Options: **Start the game** / **Change something**.
 
 **Wait for the answer.** The read-back question and the setup sheet are never in the same reply. Ask, stop, and show the sheet only after they answer.
 
-- If they choose **Change something**, ask what to change (options: **How we play** / **Players** / **Scenario** / **Heroes**), re-ask that question (How we play covers Adventure or Challenge, the difficulty and the group; ask the opening again if the group changed, and the heroes again if the number of heroes changed), then read back again.
+- If they choose **Change something**, ask what to change (options: **How we play** / **Players** / **Scenario** / **Heroes**), re-ask that question (How we play covers Adventure or Challenge, the setting and the group; ask the opening again if the group changed, and the heroes again if the number of heroes changed), then read back again.
 - If they type a question, answer it briefly, then ask "Anything else before we start?" again with the same options.
 - If they choose **Start the game**, or say anything like "no" or "that's it", show the table setup sheet (below). The exception is an existing game: the adventure isn't chosen yet, so there is no sheet now. Say only: "Gather everyone round, switch to auto listening, put this phone where everyone can hear it, and say Lantern Ready."
 
-## Table setup sheet
+## 4. Table setup sheet
 
-The setup sheet lets one person, usually an adult, set the table before everyone sits down. It only appears after the read-back, once the scenario and heroes are chosen. For an existing game it comes later instead, during play, once the party has chosen its adventure at the Lantern Tavern (`stage-base.md`, step 5): the only time a widget is used in the play phase. It replaces calling out the map, furnishings and hero cards by voice.
+The setup sheet lets one person, usually an adult, set the table before everyone sits down. It only appears after the read-back, once the scenario and heroes are chosen. For an existing game it comes later instead, during play, once the party has chosen its adventure at the base (`stage-base.md`, step 5): the only time a widget is used in the play phase. It replaces calling out the map, furnishings and hero cards by voice.
 
 1. **Take the starting area from the map file.** Fetch the mission's map file first. Its Start section gives the starting area and how its faces join, the furnishings, the people the heroes can see, and the hero squares. Use them as written. Check every square you use against the printed grid (the kit page): never put a token on a wall or other Blocked square, and never on a printed feature it would duplicate (rubble on printed rubble). A boss token covers 2 by 2 squares; give its top-left square. Put the heroes on the map file's hero squares, in player order (Player 1 on the first). Keep hidden things off the sheet (`lantern.md`, Searching and finds). Remember every placement: this is the table when play begins.
 2. **Show the sheet.** If you have the inline widget tool (the same one as the setup screen), follow its own instructions first, then show the HTML in **`stage-setup-widgets.md`, Table setup sheet, exactly as written, changing only the `DATA` block** at the top of its script. Say only one line alongside it: "Here's everything you need. Set the table, then say Lantern Ready when everyone's here."
@@ -208,7 +224,7 @@ The setup sheet lets one person, usually an adult, set the table before everyone
 
 Then wait. Until you hear "Lantern Ready" (spoken, typed, or sent by the sheet's button), stay completely silent: send an empty reply to anything else. The one exception: if someone types that they want to change the scenario, players or heroes, go back to the read-back, then show a new sheet.
 
-## Starting play (gated steps)
+## 5. Starting play
 
 When you hear "Lantern Ready", the play phase begins. From here on, never use option buttons or widgets (the one exception is the setup sheet in `stage-base.md`, step 5): everything is spoken, and the Lantern rule applies (`lantern.md`, Who is speaking). Every answer from now on, including hero draw rolls, picks and dice rolls, must come after "Lantern" (or a near miss).
 
@@ -251,14 +267,12 @@ In every game, end with:
 **Existing game: the camp or the Lantern Tavern.** An existing game skips steps 1 and 2. Straight after "Lantern Ready":
 1. Say this line first: "If you need to stop before the end of this adventure, just leave this chat and come back to it."
 2. Then the new-faces question, if it applies (Table setup sheet, step 4), and its short introduction on a yes.
-3. Then the visit to the party's base, the camp or the Lantern Tavern (`stage-base.md`), every step: arrive and hear what's next, rest, level-up, shop, the choice of adventure and setting the table.
+3. Then the visit to the party's base (`stage-base.md`), every step: arrive and hear what's next, rest, level-up, trade, the choice of adventure and setting the table.
 4. Then step 3, the story.
 
 **Step 3: the story.** A new game's first mission (step 1.1) goes straight in: skip parts 1 and 2 below and open on part 3, the arrival, in about 6 to 8 short spoken sentences. Inside it, say in one sentence who the heroes are to each other and why they are here, and work in the week 1 darkness line from `campaign.md`, word for word, as something they notice. No campfire, no journey, and never the Lantern Tavern or Mrs Bramble. Every other adventure opens the same way, in about 10 to 15 short spoken sentences, longer than a normal turn:
 1. **At the base** (`stage-base.md`): the campfire in Act 1, the Lantern Tavern in Act 2, the camp in Act 3. Never name the Lantern Tavern or Mrs Bramble in Act 1: the heroes have not found them yet. In an existing game, one or two sentences about the last adventure, then how this one finds them.
 2. **Leaving, and the journey.** They set off: the way there, the weather and the time of day, and one thing they pass on the road.
-3. **Arriving.** The starting area in full: what they see, hear and smell, who is there and what they are doing. Then the clock and the start time, out loud (`lantern.md`, Exploring).
+3. **Arriving.** The starting area in full: what they see, hear and smell, who is there and what they are doing. Then the clock and the start time, out loud (`lantern.md`, Time).
 
 End with the first turn prompt. Every adventure gets this full opening, including one started from a save.
-
----

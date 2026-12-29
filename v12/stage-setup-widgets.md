@@ -101,9 +101,9 @@ Render this with the inline widget tool after the read-back (`stage-setup.md`, T
 **Filling in DATA:**
 - `scenario`, `difficulty`, `fate` (Fate coins per hero: 0 in Adventure mode, 3 Normal, 2 Hard, or the saved number), `existing` (true for an existing game).
 - `faces`: each starting face with `x` and `y`, its top-left corner in squares. The first face is usually at 0, 0. A face to the right of one at x 0 has x 5; a face below one at y 0 has y 5. Faces must not overlap.
-- `furnish`: each furnishing or visible story token, with `t` (the token name from 6e or 6f, for example "Table", "Door", "Ladder 1") and `at` (a printed square such as "Raven C2").
-- `people`: each visible person or monster, with `id` (M1 to M14, B1 or B2), `name` (who they are, as the heroes would know them) and `at`. A boss token (`lantern.md`, Rolls, B2) covers 2 by 2 squares: give its top-left square as `at`.
-- `heroes`: in player order, with `name` and `at` (their start square). For an existing game, add `cards`: every card the hero holds, as `[number, name, where]`, where is "equipped", "carried" or "spell"; `gold` (their saved gold); and `injuries` (each lasting injury or curse from the save, as a short phrase, or leave it out). Without `cards`, the hero's starting cards from `stage-heroes.md` are used (which go in the hands is chosen at the loadout step, so the sheet doesn't say).
+- `furnish`: each furnishing or visible story token, with `t` (the token name from the kit page, Tokens, for example "Table", "Door", "Ladder 1") and `at` (a printed square such as "Raven C2").
+- `people`: each visible person or monster, with `id` (M1 to M14, B1 or B2), `name` (who they are, as the heroes would know them) and `at`. A boss token covers 2 by 2 squares: give its top-left square as `at`.
+- `heroes`: in player order, with `name` and `at` (their start square). For an existing game, add `cards`: every card the hero holds, as `[number, name, where]`, where is "equipped", "carried" or "spell"; `gold` (their saved gold); and `injuries` (each lasting injury or curse from the save, as a short phrase, or leave it out). Without `cards`, the hero's starting cards, built into the sheet, are used (which go in the hands is chosen at the loadout step, so the sheet doesn't say).
 - The sheet warns in red if a token sits on a wall or other Blocked printed square. Fix the DATA if it does.
 
 ```html
