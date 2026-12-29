@@ -23,7 +23,7 @@ The wedding cake has run away, and the bells ring at noon.
 
 ## Mission information (for sale before the mission)
 
-Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
+Sold before the mission, one line at a time (`stage-base.md`, Trade). Read a bought line word for word.
 
 1. **The opponent.** Madam Crumbwell, the rival baker, and her apprentices with a net and a sack of salt. One handful of salt kills the cake's magic. Mind your heads: some of them throw buns.
 2. **The challenge.** The cake runs faster than any of you, and it won't come to someone chasing it.
@@ -75,11 +75,11 @@ Hero level 1 only. These are each opponent's plain numbers; in a fight the ratin
 
 | Opponent | Token | Attack | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|---|---|
-| Apprentice | One token each | Rolling pin, melee | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
+| Apprentice | One token each | Rolling pin, hand to hand | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
 | Bun thrower (F1) | One token each | Stale rock buns, **Ranged**, range 8 | As an apprentice | | | | | |
-| Dollop, the big apprentice (F1) | One token | Two rolling pins, melee | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
-| Madam Crumbwell (F2) | One token | A big copper ladle, melee | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
-| Gertrude, the meadow goose (F3) | Boss token B1 | Beak and wings, melee | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
+| Dollop, the big apprentice (F1) | One token | Two rolling pins, hand to hand | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
+| Madam Crumbwell (F2) | One token | A big copper ladle, hand to hand | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
+| Gertrude, the meadow goose (F3) | Boss token B1 | Beak and wings, hand to hand | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
 
 - In a fight's row the bun throwers are counted among the apprentices. The fight's token table says which apprentices are bun throwers.
 - Anyone else who fights (a shopper, a market dog nobody mentioned) uses the apprentice's numbers.
@@ -353,7 +353,7 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (level 2 hit points, gear bought by the second mission); the 3-hero tables are from earlier that day; re-sized again 23 December 2026 for traps found only by checking, heroes passing through friends, and heroes playing as real tables do (focus on the leader, Hilda holds the front, group initiative); earlier that day 2026 for no automatic critical hits on sleepers; 22 December 2026, for the DM 10.40 rules: Sleep, high ground, ranged foes and traps).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). An apprentice is the base; a leader (Dollop, Crumbwell) has twice its hit points and two attacks; Gertrude is a beast, with three times an apprentice's hit points and two attacks. Half of Dollop's lads are bun throwers. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Gertrude, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (hero level 2 hit points, gear bought by the second mission); the 3-hero tables are from earlier that day; re-sized again 23 December 2026 for traps found only by checking, heroes passing through friends, and heroes playing as real tables do (focus on the leader, Hilda holds the front, group initiative); earlier that day 2026 for no automatic critical hits on sleepers; 22 December 2026, for the DM 10.40 rules: Sleep, high ground, ranged foes and traps).** Every foe has the same plain base (armour 12 and +4 to hit at hero level 1). An apprentice is the base; a leader (Dollop, Crumbwell) has twice its hit points and two attacks; Gertrude is a beast, with three times an apprentice's hit points and two attacks. Half of Dollop's lads are bun throwers. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed hero level 1 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Gertrude, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 **25 December 2026: the 4-hero tables re-sized at the plain target, with no hand corrections.** The simulator was first checked turn by turn against the real play tests (same start, same squares, same turn order) and corrected; it now matches them on average.
 

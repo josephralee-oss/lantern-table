@@ -23,7 +23,7 @@ The scarecrows have gone on strike, and the crows have moved in.
 
 ## Mission information (for sale before the mission)
 
-Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
+Sold before the mission, one line at a time (`stage-base.md`, Trade). Read a bought line word for word.
 
 1. **The opponent.** Old Grizzlebeak, a crow as big as a dog, and his swarms. He loves a bargain he can cheat.
 2. **The challenge.** The crows' nest is high up on the old mill. Climbing and keeping the swarms off you is the hard part.
@@ -208,7 +208,7 @@ Checked against the printed tiles: every join has a way through, no tile is used
 ## Notes moved out of play (second pass)
 
 - "Stage 0" (an old label) is removed; the foes it named are under Who fights.
-- "Leader: two attacks a turn from level 4" is now read from the Attacks a turn column.
+- "Leader: two attacks a turn from hero level 4" is now read from the Attacks a turn column.
 - The blank-card example said "Unknown silver ring"; now "Unknown pink teacup".
 - Still to do when this map is rebuilt: a Fights section with squares, a rating page, traps, Nature lines, a clock by setting, an example win speech.
 - Nature lines no longer repeat "attacks the nearest hero every turn": it is the rule for every foe (`lantern.md`, A foe's turn).

@@ -23,7 +23,7 @@ Tiny pirates have taken the duck pond, and the prize duck with it.
 
 ## Mission information (for sale before the mission)
 
-Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
+Sold before the mission, one line at a time (`stage-base.md`, Trade). Read a bought line word for word.
 
 1. **The opponent.** Captain Nibblesworth and his teacup-sized pirates, some with pea-shooters, plus a grumpy miller and his mill hands. Expect two fights.
 2. **The challenge.** Most of it happens on and around water: boats, a millstream and a pond full of very angry ducks.
@@ -57,12 +57,12 @@ Hero level 1 only. These are each opponent's plain numbers; in a fight the ratin
 
 | Opponent | Token | Attack | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|---|---|
-| Pirate gang (F1) | One token for each gang of teacup pirates | A swarm of tiny cutlasses, melee | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
+| Pirate gang (F1) | One token for each gang of teacup pirates | A swarm of tiny cutlasses, hand to hand | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
 | Pea gunners (F1) | One token for each gang of gunners | Pea-shooters and a tiny swivel gun, **Ranged**, range 8 | As a pirate gang | | | | | |
-| Captain Nibblesworth (F1) | One token | A teaspoon sabre, melee | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
-| Mill hand (F2) | One token each | A flour shovel, melee | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
-| Miller Grout (F2) | One token | A cudgel, swung hard, melee | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
-| Mangle, the mill dog (F3) | Boss token B1 | Bite and shake, melee | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
+| Captain Nibblesworth (F1) | One token | A teaspoon sabre, hand to hand | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
+| Mill hand (F2) | One token each | A flour shovel, hand to hand | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
+| Miller Grout (F2) | One token | A cudgel, swung hard, hand to hand | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
+| Mangle, the mill dog (F3) | Boss token B1 | Bite and shake, hand to hand | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
 
 - In a fight's row the gunners are counted among the pirate gangs. The fight's token table says which gangs are gunners.
 - Anyone else who fights (a fete-goer, a duck nobody mentioned) uses the pirate gang's numbers.
@@ -301,7 +301,7 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (level 2 hit points, gear bought by the second mission); the 3-hero tables are from earlier that day; re-sized again 23 December 2026 for traps found only by checking, heroes passing through friends, and heroes playing as real tables do (focus on the leader, Hilda holds the front, group initiative); earlier that day 2026 for no automatic critical hits on sleepers; 22 December 2026, for the DM 10.40 rules: Sleep, high ground, ranged foes and traps).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A pirate gang or a mill hand is the base; a leader (the captain, Grout) has twice its hit points and two attacks; Mangle is a beast, with three times a follower's hit points and two attacks. Half of the captain's gangs are pea gunners. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Mangle, is optional: sized by the simulator on its own to cost about one hero down at rating 1000 on Normal, on top of the mission (it guards nothing), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (hero level 2 hit points, gear bought by the second mission); the 3-hero tables are from earlier that day; re-sized again 23 December 2026 for traps found only by checking, heroes passing through friends, and heroes playing as real tables do (focus on the leader, Hilda holds the front, group initiative); earlier that day 2026 for no automatic critical hits on sleepers; 22 December 2026, for the DM 10.40 rules: Sleep, high ground, ranged foes and traps).** Every foe has the same plain base (armour 12 and +4 to hit at hero level 1). A pirate gang or a mill hand is the base; a leader (the captain, Grout) has twice its hit points and two attacks; Mangle is a beast, with three times a follower's hit points and two attacks. Half of the captain's gangs are pea gunners. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed hero level 1 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Mangle, is optional: sized by the simulator on its own to cost about one hero down at rating 1000 on Normal, on top of the mission (it guards nothing), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 **25 December 2026: the 4-hero tables re-sized at the plain target, with no hand corrections.** The simulator was first checked turn by turn against the real play tests (same start, same squares, same turn order) and corrected; it now matches them on average.
 

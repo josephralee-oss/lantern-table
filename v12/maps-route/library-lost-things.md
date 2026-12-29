@@ -23,7 +23,7 @@ A runaway atlas saw where the shard fell. Catch it before the books fly south.
 
 ## Mission information (for sale before the mission)
 
-Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
+Sold before the mission, one line at a time (`stage-base.md`, Trade). Read a bought line word for word.
 
 1. **The opponent.** A hooded man with a black lantern is hunting the atlas, with ink imps and a cloud of paper moths. How many depends on how many of you go.
 2. **The challenge.** The atlas won't come to anyone it doesn't trust, and the lost books fly south at first light.
@@ -333,7 +333,7 @@ Cages of umbrellas, single gloves, walking sticks and unclaimed books, and somet
 | Result | The save |
 |---|---|
 | Win | Nothing extra. The next campaign step is the get mission |
-| Partial | "Half clue: yes". The campaign table for the difficulty played says what half a clue costs |
+| Partial | "Half clue: yes". The campaign table for the setting played says what half a clue costs |
 | Either | The page itself is a story item for whoever carried Old Mappa down: "Old Mappa's page" or "half of Old Mappa's page". Old Mappa goes back to its stand in the reading room and is added to Companions and friends |
 
 ## Twist
@@ -376,7 +376,7 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (re-sized for 3 and 4 heroes on 24 December 2026, with the simulator corrected from the Act 2 play tests (level 3 spells, Pip’s Life Domain healing, Sereth’s third slot at level 2, Shield wall only when picked) and re-sized again on 24 December 2026, evening, at the usual drop target, with Hunter's Mark kept up between fights and recast from a slot, Tamsin shooting with a foe next to her, and Pip healing with Divine Spark or the Healer feat when out of slots (with those fixed, the simulator's count of heroes going down matched the baseline play tests, so the 1.4 stopgap was dropped). Earlier: re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (level 2 hit points, gear bought by the second mission); the 3-hero tables are from 18 December, before traps; 17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 14 and +5 to hit at level 3). An imp or moth swarm is the base; a leader (the big imp, Brother Ashe) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 3 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the Bookworm, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Brother Ashe shoots from range. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (re-sized for 3 and 4 heroes on 24 December 2026, with the simulator corrected from the Act 2 play tests (hero level 3 spells, Pip’s Life Domain healing, Sereth’s third slot at hero level 2, Shield wall only when picked) and re-sized again on 24 December 2026, evening, at the usual drop target, with Hunter's Mark kept up between fights and recast from a slot, Tamsin shooting with a foe next to her, and Pip healing with Divine Spark or the Healer feat when out of slots (with those fixed, the simulator's count of heroes going down matched the baseline play tests, so the 1.4 stopgap was dropped). Earlier: re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (hero level 2 hit points, gear bought by the second mission); the 3-hero tables are from 18 December, before traps; 17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 14 and +5 to hit at hero level 3). An imp or moth swarm is the base; a leader (the big imp, Brother Ashe) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed hero level 3 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the Bookworm, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Brother Ashe shoots from range. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 **25 December 2026: the 4-hero tables re-sized at the plain target, with no hand corrections.** The simulator was first checked turn by turn against the real play tests (same start, same squares, same turn order) and corrected; it now matches them on average.
 
@@ -386,7 +386,7 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 | Normal | 3 of 6, Steady (rating 1000) |
 | Hard | 5 of 6, Hard (rating 1450) |
 
-This build has not been play-tested. Tests 8 to 10 played an earlier build at Hard. **Levels 4 and 5** still use the earlier build (the map guide's sums, with waves at ratings of 1400 and more); they will be re-sized when the level 4 and 5 parties are agreed.
+This build has not been play-tested. Tests 8 to 10 played an earlier build at Hard. **Hero levels 4 and 5** still use the earlier build (the map guide's sums, with waves at ratings of 1400 and more); they will be re-sized when the hero level 4 and 5 parties are agreed.
 
 ## Kit check
 
@@ -459,7 +459,7 @@ Checked against the printed tiles: every join has a way through, no tile is used
 - F1: toppling the shelves stops later waves at hero levels 4 and 5 (where the rating rows have waves).
 - The summoning rule used to end "every swarm falters for one round (see their Nature), then fights on", but the swarm's Nature and the fight's own rule both say the swarms fight on. Decided: they fight on, with no falter (CLASHES 33).
 - The example of what to write on the blank card said "Unknown silver ring" for a pair of boots. Now "Unknown grey boots" (CLASHES 34).
-- The empty "Level 3", "Level 4", "Level 5" headings left in each fight when the tables moved to the rating pages are removed.
+- The empty "Hero level 3", "Hero level 4", "Hero level 5" headings left in each fight when the tables moved to the rating pages are removed.
 - **Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 25 gold for each hero, plus 20 for what there is to find (a healing potion and 10 gold). That is 120 for 4 heroes and 95 for 3.
 - Nature lines no longer repeat "attacks the nearest hero every turn": it is the rule for every foe (`lantern.md`, A foe's turn).
 - Opponent numbers no longer explain To hit, Saves and Damage (`lantern.md`, Rolls), or repeat the Ranged foe rule (`lantern.md`, A foe's turn).

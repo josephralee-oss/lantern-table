@@ -25,7 +25,7 @@ Each area of this map is laid on its own: when the party moves on, clear the boa
 
 ## Mission information (for sale before the mission)
 
-Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
+Sold before the mission, one line at a time (`stage-base.md`, Trade). Read a bought line word for word.
 
 1. **The opponent.** Folk in hoods have been asking up and down this valley about a light that isn't a lamp. They've got dogs with them, if you can call them dogs. Expect two fights, and maybe a third if you go looking for it.
 2. **The challenge.** Three days on foot, and the nights are long and cold. You'll not get a proper night's sleep with that howling in the hills.
@@ -363,7 +363,7 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (re-sized for 3 and 4 heroes on 24 December 2026, evening, with the simulator corrected from the play tests: Hunter's Mark kept up between fights and recast from a slot, Tamsin shooting with a foe next to her, Pip healing with Divine Spark or the Healer feat when out of slots. Earlier: re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (level 2 hit points, gear bought by the second mission); the 3-hero tables are from earlier that day; re-sized again 23 December 2026 for traps found only by checking, heroes passing through friends, and heroes playing as real tables do (focus on the leader, Hilda holds the front, group initiative); earlier that day 2026 with traps and no automatic critical hits on sleepers; 17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 13 and +4 to hit at level 2). A moth or hound is the base; a leader (Old Dusk, the hound-keeper) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 2 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Mossback, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (re-sized for 3 and 4 heroes on 24 December 2026, evening, with the simulator corrected from the play tests: Hunter's Mark kept up between fights and recast from a slot, Tamsin shooting with a foe next to her, Pip healing with Divine Spark or the Healer feat when out of slots. Earlier: re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (hero level 2 hit points, gear bought by the second mission); the 3-hero tables are from earlier that day; re-sized again 23 December 2026 for traps found only by checking, heroes passing through friends, and heroes playing as real tables do (focus on the leader, Hilda holds the front, group initiative); earlier that day 2026 with traps and no automatic critical hits on sleepers; 17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 13 and +4 to hit at hero level 2). A moth or hound is the base; a leader (Old Dusk, the hound-keeper) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed hero level 2 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Mossback, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 **25 December 2026: the 4-hero tables re-sized at the plain target, with no hand corrections.** The simulator was first checked turn by turn against the real play tests (same start, same squares, same turn order) and corrected; it now matches them on average. The earlier F1 correction is gone.
 
@@ -373,7 +373,7 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 | Normal | 3 of 6, Steady (rating 1000) |
 | Hard | 5 of 6, Hard (rating 1450) |
 
-This build has not been play-tested. This map is only ever played at level 2 (step 1.3).
+This build has not been play-tested. This map is only ever played at hero level 2 (step 1.3).
 
 ## Kit check
 
@@ -410,7 +410,7 @@ Every square named for a token, a find or a fight has been checked against the p
 
 ## Notes moved out of play (second pass)
 
-- **Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 25 gold for each hero, plus 51 for what a typical party finds: two thirds of the 48 gold placed (32) and a third of the 56 shop price of the one-use cards (19). That is 151 for 4 heroes and 126 for 3. Kit finds are not counted. Level 2 has no loot budget in the map guide yet: this map matches the Mole King's Mine.
+- **Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 25 gold for each hero, plus 51 for what a typical party finds: two thirds of the 48 gold placed (32) and a third of the 56 shop price of the one-use cards (19). That is 151 for 4 heroes and 126 for 3. Kit finds are not counted. Hero level 2 has no loot budget in the map guide yet: this map matches the Mole King's Mine.
 - Nature lines no longer repeat "attacks the nearest hero every turn": it is the rule for every foe (`lantern.md`, A foe's turn).
 - Opponent numbers no longer explain To hit, Saves and Damage (`lantern.md`, Rolls), or repeat the Ranged foe rule (`lantern.md`, A foe's turn).
 

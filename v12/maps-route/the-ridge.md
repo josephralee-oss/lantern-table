@@ -25,7 +25,7 @@ Each area of this map is laid on its own: when the party moves on, clear the boa
 
 ## Mission information (for sale before the mission)
 
-Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
+Sold before the mission, one line at a time (`stage-base.md`, Trade). Read a bought line word for word.
 
 1. **The opponent.** Those hooded folk are a day behind you, and they move faster than you'd think. And the ridge has its own lot: little grey fellows who throw rocks at anything that climbs.
 2. **The challenge.** One long day, straight up and over, no stopping. Whatever you spend on the way up, you'll not get back before the top.
@@ -356,11 +356,11 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (24 December 2026, with the simulator corrected from the Act 2 play tests: Hunter's Mark kept up between fights and recast from a slot, Tamsin shooting with a foe next to her, Pip healing with Divine Spark or the Healer feat when out of slots).** Every foe has the same plain base (armour 13 and +4 to hit at level 2). A hurler or hunter is the base; a leader (Old Flint, the Hunt-Warden) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 2 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down), the traverse's traps, and the hurlers' surprise volley for the 6 tables in 10 that miss the riddle. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Old Shrike, is optional, sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights; on that route F2 follows straight after it with no rest. Every foe is on the board at the start of every fight: this map has no reinforcements (the shard-hunters in the eyrie start a new fight, F2, see F3). The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (24 December 2026, with the simulator corrected from the Act 2 play tests: Hunter's Mark kept up between fights and recast from a slot, Tamsin shooting with a foe next to her, Pip healing with Divine Spark or the Healer feat when out of slots).** Every foe has the same plain base (armour 13 and +4 to hit at hero level 2). A hurler or hunter is the base; a leader (Old Flint, the Hunt-Warden) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed hero level 2 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down), the traverse's traps, and the hurlers' surprise volley for the 6 tables in 10 that miss the riddle. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Old Shrike, is optional, sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights; on that route F2 follows straight after it with no rest. Every foe is on the board at the start of every fight: this map has no reinforcements (the shard-hunters in the eyrie start a new fight, F2, see F3). The tables are for **3 or 4 heroes**.
 
 **25 December 2026: the 4-hero tables re-sized at the plain target, with no hand corrections.** The simulator was first checked turn by turn against the real play tests (same start, same squares, same turn order) and corrected; it now matches them on average.
 
-**This is the hard road.** The fights are sized to the same target as every level 2 map, but there is no camp, so nothing comes back between fights, and the eyrie route puts two fights back to back.
+**This is the hard road.** The fights are sized to the same target as every hero level 2 map, but there is no camp, so nothing comes back between fights, and the eyrie route puts two fights back to back.
 
 | Setting | Rank |
 |---|---|
@@ -368,7 +368,7 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 | Normal | 3 of 6, Steady (rating 1000) |
 | Hard | 5 of 6, Hard (rating 1450) |
 
-This build has not been play-tested. This map is only ever played at level 2 (step 1.3).
+This build has not been play-tested. This map is only ever played at hero level 2 (step 1.3).
 
 ## Kit check
 
@@ -403,7 +403,7 @@ Most foes on the board at once: 7 (4 heroes, Hard). Tokens needed: M1 for Tallow
 
 ## Notes moved out of play (second pass)
 
-- **Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 25 gold for each hero, plus 51 for what a typical party finds: two thirds of the 48 gold placed (32) and a third of the 56 shop price of the one-use cards (19). That is 151 for 4 heroes and 126 for 3. Kit finds are not counted. Level 2 has no loot budget in the map guide yet: this map matches the Valley Road.
+- **Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 25 gold for each hero, plus 51 for what a typical party finds: two thirds of the 48 gold placed (32) and a third of the 56 shop price of the one-use cards (19). That is 151 for 4 heroes and 126 for 3. Kit finds are not counted. Hero level 2 has no loot budget in the map guide yet: this map matches the Valley Road.
 - Nature lines no longer repeat "attacks the nearest hero every turn": it is the rule for every foe (`lantern.md`, A foe's turn).
 - Opponent numbers no longer explain To hit, Saves and Damage (`lantern.md`, Rolls), or repeat the Ranged foe rule (`lantern.md`, A foe's turn).
 

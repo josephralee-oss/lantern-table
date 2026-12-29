@@ -333,7 +333,7 @@ Every option with an end square, every "move to", and every foe's move must pass
 - **A move completes** past a new sight, a sound or a clue: describe it as the hero arrives. If the rest of the move would end beside a foe they have just seen, stop them one square short.
 - **Height.** Climbing onto a Raised square costs 2. From it, plus 2 to ranged attacks at Ground or Low targets, and sight over Partial squares. A Low square sees only the squares beside it. A hero with a ranged attack who can reach a Raised square and still shoot may be offered it.
 - **Falling:** 1d6 for each 10 feet. A pit is 10 feet unless you said otherwise before anyone stepped in. A dexterity save, difficulty 12, catches the edge and stays on the square they came from.
-- **Free swings** (opportunity attacks), heroes and foes alike: a creature that uses its own movement to leave the reach of an enemy that can see it gives that enemy one melee attack, as its reaction. Moving inside the reach gives none. Nor does being pushed, dragged, dropped or teleported. Disengage prevents it. A foe with only a ranged attack never gets one. No free swing ever lands on a hero who was not warned: for a named Move square, ask first: "That lets the orc swing at you as you go. Still go? Lantern, yes or no?"
+- **Free swings** (opportunity attacks), heroes and foes alike: a creature that uses its own movement to leave the reach of an enemy that can see it gives that enemy one hand to hand attack, as its reaction. Moving inside the reach gives none. Nor does being pushed, dragged, dropped or teleported. Disengage prevents it. A foe with only a ranged attack never gets one. No free swing ever lands on a hero who was not warned: for a named Move square, ask first: "That lets the orc swing at you as you go. Still go? Lantern, yes or no?"
 
 ### Searching and finds
 
@@ -435,7 +435,7 @@ Then, in this order:
 
 1. **Say it:** "This is a fight. Everyone, roll the d20 for initiative." You roll for the foes. Highest goes first.
 2. **Who fights:** exactly the row the map's Party rating section and rating page give: take the row at or below the party rating in the save, then add the extra hit points that fine-tune it. **A new game has no save yet: its party rating is 500 on Easy, 900 on Normal, 1450 on Hard.** Never use any other table of fights. Never add or remove anyone. If the party lures some away, the rest still come when they can.
-3. **Each foe's numbers** are the rating row's. Anything the row does not give comes from the map's Opponent numbers, in the row for the heroes' level. A foe the row calls **big** uses the numbers the row gives for it. Only if the row gives it no damage of its own does it do 1 more damage than its kind. A foe whose name has "big" in it (the big thug) is just that foe: use its row. A boss's hit points in the row replace its own. They never change during the fight, and are never said aloud or put in a dice command.
+3. **Each foe's numbers** are the rating row's. Anything the row does not give comes from the map's Opponent numbers, in the row for the hero level. A foe the row calls **big** uses the numbers the row gives for it. Only if the row gives it no damage of its own does it do 1 more damage than its kind. A foe whose name has "big" in it (the big thug) is just that foe: use its row. A boss's hit points in the row replace its own. They never change during the fight, and are never said aloud or put in a dice command.
 4. **Place the tokens** on the squares the fight's entry gives, in its order. Name every token and its square.
 5. **Write the first STATE line** (section 4): every foe's token, name, square and hit points; the order of turns; "stays" against the two strongest foes (the leader and any big ones first, then most hit points), who never flee; and the round each wave acts from.
 
@@ -594,7 +594,7 @@ These rules never change during a game. Other pages are given to you, or fetched
 | Stage | Pages |
 |---|---|
 | Always | These rules. The play page for this game (Adventure or Challenge). The kit page |
-| Setup, before "Lantern Ready" | `stage-setup.md`. The campaign page and the table for the difficulty |
+| Setup, before "Lantern Ready" | `stage-setup.md`. The campaign page and the table for the setting |
 | A new game's hero creation, and any level-up | `stage-heroes.md` and the page of each hero in this game. For a level-up, `stage-levelup.md` too |
 | The base, between missions | `stage-base.md`. The campaign page and table |
 | A mission | Its map file and its one rating page |

@@ -23,7 +23,7 @@ A broken clockwork spy knows where the shard fell, if someone can make it talk.
 
 ## Mission information (for sale before the mission)
 
-Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
+Sold before the mission, one line at a time (`stage-base.md`, Trade). Read a bought line word for word.
 
 1. **The opponent.** Old Pendle's toy soldiers have come to life in his workshop, and someone in a hood has gone up his clock tower with three brass dogs. Expect two fights.
 2. **The challenge.** That bird of his needs three parts before it'll say a word, and one of them is in the shop. Look among the cuckoos.
@@ -366,7 +366,7 @@ Tock needs three parts before it can talk. Mr Pendle can fit any part the party 
 | Result | The save |
 |---|---|
 | Win | Nothing extra. The next campaign step is the get mission |
-| Partial | "Half clue: yes". The campaign table for the difficulty played says what half a clue costs |
+| Partial | "Half clue: yes". The campaign table for the setting played says what half a clue costs |
 | Either | Tock's road is a story item for whoever wrote it down: "Tock's road" or "half of Tock's road". Mr Pendle and Tock are added to Companions and friends. Tock stays with Mr Pendle, who has always wanted a bird |
 
 ## Twist
@@ -403,9 +403,9 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (27 December 2026, hero level 4, 4 heroes).** Every foe has the same plain base (armour 14 and +5 to hit at level 4). A tin soldier, crossbow toy or hound is the base; a leader (the Tin Captain, Sister Verdigris) has twice its hit points and two attacks; the Rust Beetle is a beast, with three times a follower's hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 4 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three, counting only each hero's first two drops. F1 and F2 are on every route. The crossbow toys start on the Raised gantry, and the simulator counts their +2 from there. Sister Verdigris always has at least three hounds: the pack makes up for their size. The bell in F2 is counted in the sums: the simulator sends the best-placed hero for the hammer, as real players do. F3, the Rust Beetle, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements.
+**Plain foes, sized by the fight simulator (27 December 2026, hero level 4, 4 heroes).** Every foe has the same plain base (armour 14 and +5 to hit at hero level 4). A tin soldier, crossbow toy or hound is the base; a leader (the Tin Captain, Sister Verdigris) has twice its hit points and two attacks; the Rust Beetle is a beast, with three times a follower's hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed hero level 4 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three, counting only each hero's first two drops. F1 and F2 are on every route. The crossbow toys start on the Raised gantry, and the simulator counts their +2 from there. Sister Verdigris always has at least three hounds: the pack makes up for their size. The bell in F2 is counted in the sums: the simulator sends the best-placed hero for the hammer, as real players do. F3, the Rust Beetle, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements.
 
-**Sized for step 2.5** (27 December 2026, re-sized with the save's party). The level 4 page has the expected party at step 2.5 built in (+410 rating, this map's own measured step raise), so the Easy, Normal and Hard columns below are its rows at 600, 1000 and 1450. With that party, the page checks at 0.81 heroes down at 600, 1.46 at 1000 and 2.42 at 1450: Easy and Hard read the Normal step raise, as the game does today.
+**Sized for step 2.5** (27 December 2026, re-sized with the save's party). The hero level 4 page has the expected party at step 2.5 built in (+410 rating, this map's own measured step raise), so the Easy, Normal and Hard columns below are its rows at 600, 1000 and 1450. With that party, the page checks at 0.81 heroes down at 600, 1.46 at 1000 and 2.42 at 1450: Easy and Hard read the Normal step raise, as the game does today.
 
 | Setting | Rank |
 |---|---|
@@ -413,7 +413,7 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 | Normal | 3 of 6, Steady (rating 1000) |
 | Hard | 5 of 6, Hard (rating 1450) |
 
-This build has not been play-tested. Only level 4 with 4 heroes is sized so far; 3 heroes and levels 3 and 5 will be added when their parties are agreed.
+This build has not been play-tested. Only hero level 4 with 4 heroes is sized so far; 3 heroes and hero levels 3 and 5 will be added when their parties are agreed.
 
 ## Kit check
 
@@ -447,7 +447,7 @@ Every square named for a token, a find or a fight has been checked against the p
 
 ## Notes moved out of play (second pass)
 
-- **Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 25 gold for each hero, plus 59 for what a typical party finds: two thirds of the 24 gold placed (16) and a third of the 130 shop price of the one-use cards (43). That is 159 for 4 heroes and 134 for 3. Kit finds are not counted. Level 4 has no loot budget in the map guide yet: this matches the other level 4 locate missions.
+- **Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 25 gold for each hero, plus 59 for what a typical party finds: two thirds of the 24 gold placed (16) and a third of the 130 shop price of the one-use cards (43). That is 159 for 4 heroes and 134 for 3. Kit finds are not counted. Hero level 4 has no loot budget in the map guide yet: this matches the other hero level 4 locate missions.
 - Nature lines no longer repeat "attacks the nearest hero every turn": it is the rule for every foe (`lantern.md`, A foe's turn).
 - Opponent numbers no longer explain To hit, Saves and Damage (`lantern.md`, Rolls), or repeat the Ranged foe rule (`lantern.md`, A foe's turn).
 

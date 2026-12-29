@@ -23,7 +23,7 @@ The well-keeper went down the well, and something down there croaks.
 
 ## Mission information (for sale before the mission)
 
-Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
+Sold before the mission, one line at a time (`stage-base.md`, Trade). Read a bought line word for word.
 
 1. **The opponent.** Old Gulp, a giant toad the size of a cart, and toads the size of dogs for company: how many depends on how many of you go. Gulp isn't wicked, he's cold.
 2. **The challenge.** A boy is trapped down the well, the cistern is dark and flooding, and Gulp won't move off what he's sitting on.
@@ -254,7 +254,7 @@ Checked against the printed tiles: every join has a way through, no tile is used
 
 - The fight tables no longer have rows for 1 and 2 heroes: parties are always 3 or 4 heroes (Joe, ruling 13). The old rows were: F1, 1 hero: 1 big toad / 1 toad, 1 big toad / 2 big toads; 2 heroes: 2 toads / 4 toads / 2 toads, 2 big toads. F2, 1 hero: Old Gulp (14) / (14) / (19); 2 heroes: Old Gulp (14) / (34) / (48).
 - The most a party could use on the clock, doing everything here: about five hours forty minutes.
-- "Leader: two attacks a turn from level 4" is now read from the Attacks a turn column.
+- "Leader: two attacks a turn from hero level 4" is now read from the Attacks a turn column.
 - The blank-card example said "Unknown silver ring"; now "Unknown copper ring".
 - Still to do when this map is rebuilt: a rating page, fight squares for the heroes, traps, Nature lines, an example win speech.
 - Nature lines no longer repeat "attacks the nearest hero every turn": it is the rule for every foe (`lantern.md`, A foe's turn).

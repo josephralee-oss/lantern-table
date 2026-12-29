@@ -24,7 +24,7 @@ Goblins stole something precious from each hero. Out-bargain them and win it bac
 
 ## Mission information (for sale before the mission)
 
-Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
+Sold before the mission, one line at a time (`stage-base.md`, Trade). Read a bought line word for word.
 
 1. **The opponent.** Queen Nettlequick and her goblins run the market, and her gang boss does the stealing. Some of his lot carry slings. A grey-cloaked hunter is bidding for your things.
 2. **The challenge.** Nothing in the market costs gold. Every trade costs a memory, and the queen wants one in particular. Don't pay it if you can help it.
@@ -58,11 +58,11 @@ Hero level 1 only. These are each opponent's plain numbers; in a fight the ratin
 
 | Opponent | Token | Attack | Move | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
 |---|---|---|---|---|---|---|---|---|---|
-| Goblin | One token each | Stabby knife, melee | 6 squares | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
+| Goblin | One token each | Stabby knife, hand to hand | 6 squares | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
 | Goblin slinger (F1) | One token each | Sling, **Ranged**, range 12 | 6 squares | As a goblin | | | | | |
-| Grabbit, the gang boss (F1) | One token | A sack on a stick, swung hard, melee | 6 squares | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
-| Queen Nettlequick (F2) | One token | Jewelled sceptre, melee | 6 squares | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
-| Old Gobblechops, the pit toad (F3) | Boss token B1 | Tongue lash and bite, melee | 4 squares | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
+| Grabbit, the gang boss (F1) | One token | A sack on a stick, swung hard, hand to hand | 6 squares | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
+| Queen Nettlequick (F2) | One token | Jewelled sceptre, hand to hand | 6 squares | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
+| Old Gobblechops, the pit toad (F3) | Boss token B1 | Tongue lash and bite, hand to hand | 4 squares | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
 
 - In a fight's row the slingers are counted among the goblins. The fight's token table says which goblins are slingers.
 - Anyone else who fights (a stallholder, a market dog nobody mentioned) uses the goblin's numbers.
@@ -316,7 +316,7 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (level 2 hit points, gear bought by the second mission); the 3-hero tables are from earlier that day; re-sized again 23 December 2026 for traps found only by checking, heroes passing through friends, and heroes playing as real tables do (focus on the leader, Hilda holds the front, group initiative); earlier that day 2026 for no automatic critical hits on sleepers; 22 December 2026, for the DM 10.40 rules: Sleep, high ground, ranged foes and traps).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A goblin is the base; a leader (Grabbit, the queen) has twice its hit points and two attacks; Old Gobblechops is a beast, with three times a goblin's hit points and two attacks. Half of Grabbit's goblins are slingers, at the back and partly in the long grass. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route that wins without paying a memory. F3, Old Gobblechops, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (hero level 2 hit points, gear bought by the second mission); the 3-hero tables are from earlier that day; re-sized again 23 December 2026 for traps found only by checking, heroes passing through friends, and heroes playing as real tables do (focus on the leader, Hilda holds the front, group initiative); earlier that day 2026 for no automatic critical hits on sleepers; 22 December 2026, for the DM 10.40 rules: Sleep, high ground, ranged foes and traps).** Every foe has the same plain base (armour 12 and +4 to hit at hero level 1). A goblin is the base; a leader (Grabbit, the queen) has twice its hit points and two attacks; Old Gobblechops is a beast, with three times a goblin's hit points and two attacks. Half of Grabbit's goblins are slingers, at the back and partly in the long grass. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed hero level 1 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route that wins without paying a memory. F3, Old Gobblechops, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 **25 December 2026: the 4-hero tables re-sized at the plain target, with no hand corrections.** The simulator was first checked turn by turn against the real play tests (same start, same squares, same turn order) and corrected; it now matches them on average.
 

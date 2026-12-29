@@ -23,7 +23,7 @@ A mapmaker's maps argue with each other about where the shard is.
 
 ## Mission information (for sale before the mission)
 
-Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
+Sold before the mission, one line at a time (`stage-base.md`, Trade). Read a bought line word for word.
 
 1. **The opponent.** Mistress Quill's maps have started talking, and her doodles have got loose in the workroom. And someone in a hood was seen on her roof. Expect two fights.
 2. **The challenge.** The maps are boasters, every one. Listen for the true bit, and don't take the first answer you get.
@@ -336,7 +336,7 @@ Each of the three maps saw a bright light fall from the sky, and each is sure it
 | Result | The save |
 |---|---|
 | Win | Nothing extra. The next campaign step is the get mission |
-| Partial | "Half clue: yes". The campaign table for the difficulty played says what half a clue costs |
+| Partial | "Half clue: yes". The campaign table for the setting played says what half a clue costs |
 | Either | The clues are a story item for whoever wrote them down: "The three maps' clues" or "two of the three maps' clues". Mistress Quill and the three maps are added to Companions and friends |
 
 ## Twist
@@ -373,7 +373,7 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 
 ## Combat difficulty
 
-**Plain foes, sized by the fight simulator (re-sized for 3 and 4 heroes on 24 December 2026, with the simulator corrected from the Act 2 play tests (level 3 spells, Pip’s Life Domain healing, Sereth’s third slot at level 2, Shield wall only when picked) and re-sized again on 24 December 2026, evening, at the usual drop target, with Hunter's Mark kept up between fights and recast from a slot, Tamsin shooting with a foe next to her, and Pip healing with Divine Spark or the Healer feat when out of slots (with those fixed, the simulator's count of heroes going down matched the baseline play tests, so the 1.4 stopgap was dropped). Earlier: re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (level 2 hit points, gear bought by the second mission); the 3-hero tables are from 18 December, before traps; 17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 14 and +5 to hit at level 3, one more of each from level 5). A scribble or golem is the base; a leader (the Big Scribble, Sister Smudge) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 3 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the painted sea serpent, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
+**Plain foes, sized by the fight simulator (re-sized for 3 and 4 heroes on 24 December 2026, with the simulator corrected from the Act 2 play tests (hero level 3 spells, Pip’s Life Domain healing, Sereth’s third slot at hero level 2, Shield wall only when picked) and re-sized again on 24 December 2026, evening, at the usual drop target, with Hunter's Mark kept up between fights and recast from a slot, Tamsin shooting with a foe next to her, and Pip healing with Divine Spark or the Healer feat when out of slots (with those fixed, the simulator's count of heroes going down matched the baseline play tests, so the 1.4 stopgap was dropped). Earlier: re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (hero level 2 hit points, gear bought by the second mission); the 3-hero tables are from 18 December, before traps; 17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 14 and +5 to hit at hero level 3, one more of each from hero level 5). A scribble or golem is the base; a leader (the Big Scribble, Sister Smudge) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed hero level 3 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, the painted sea serpent, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
 
 **25 December 2026: the 4-hero tables re-sized at the plain target, with no hand corrections.** The simulator was first checked turn by turn against the real play tests (same start, same squares, same turn order) and corrected; it now matches them on average.
 
@@ -383,7 +383,7 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 | Normal | 3 of 6, Steady (rating 1000) |
 | Hard | 5 of 6, Hard (rating 1450) |
 
-This build has not been play-tested. Only level 3 is sized so far; the other levels will be added when their parties are agreed.
+This build has not been play-tested. Only hero level 3 is sized so far; the other levels will be added when their parties are agreed.
 
 ## Kit check
 
@@ -420,7 +420,7 @@ Every square named for a token, a find or a fight has been checked against the p
 
 ## Notes moved out of play (second pass)
 
-- **Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 25 gold for each hero, plus 59 for what a typical party finds: two thirds of the 24 gold placed (16) and a third of the 128 shop price of the one-use cards (43). That is 159 for 4 heroes and 134 for 3. Kit finds are not counted. Level 3 has no loot budget in the map guide yet.
+- **Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 25 gold for each hero, plus 59 for what a typical party finds: two thirds of the 24 gold placed (16) and a third of the 128 shop price of the one-use cards (43). That is 159 for 4 heroes and 134 for 3. Kit finds are not counted. Hero level 3 has no loot budget in the map guide yet.
 - Nature lines no longer repeat "attacks the nearest hero every turn": it is the rule for every foe (`lantern.md`, A foe's turn).
 - Opponent numbers no longer explain To hit, Saves and Damage (`lantern.md`, Rolls), or repeat the Ranged foe rule (`lantern.md`, A foe's turn).
 

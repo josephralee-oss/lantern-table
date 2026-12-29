@@ -11,7 +11,7 @@
 | Rule | Detail |
 |---|---|
 | Hero levels follow the shards | Each shard gives one hero level, applied at the start of the next mission. Shard 1, found in the second opening mission (step 1.2), gives hero level 2; shard 2 gives hero level 3, shard 3 hero level 4 and shard 4 hero level 5. The mended lantern gives hero level 6 at the start of 3.2 |
-| No other step gives one | The first mission (step 1.1) earns no hero level, and no other step does: the campaign table's Level played at column shows the heroes' level in every step |
+| No other step gives one | The first mission (step 1.1) earns no hero level, and no other step does: the campaign table's Level played at column shows the hero level in every step |
 | When it is earned | When a mission ends with a new hero level earned, award it: say so in the ending speech and mark it in the save as still to apply. Run it at the base at the start of the next chat, after the rest (`stage-base.md`) |
 | Never removed | A lost mission, a stolen lantern or a lost shard never takes a hero level, ability or pick away |
 | Never shortened or postponed | Every step, for every hero, with every card line written. Never "I'll tell you how those work next time" |

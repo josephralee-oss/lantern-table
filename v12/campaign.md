@@ -23,7 +23,7 @@ Long ago the god of light kept a great lantern that held back the dark. It broke
 | Rule | Detail |
 |---|---|
 | Three acts | **Act 1:** two opening missions (the first shard is found in the second), then a journey that ends at the Lantern Tavern. **Act 2:** the shard hunt (a get mission for shard 2, locate and get missions for shards 3 and 4, defending the Tavern, the lantern that will not mend, and a locate mission for who can mend it). **Act 3:** a journey drawn by the lantern, then a two-part quest, each starting from a campsite where a trader passes by |
-| Hero levels | Each shard gives one hero level, applied at the start of the next mission: shard 1 gives hero level 2, shard 2 hero level 3, shard 3 hero level 4 and shard 4 hero level 5. The mended lantern gives hero level 6 at the start of 3.2. The two opening missions are both played at hero level 1. Each table's Level played at column shows the heroes' level in every step. Hero levels are never removed |
+| Hero levels | Each shard gives one hero level, applied at the start of the next mission: shard 1 gives hero level 2, shard 2 hero level 3, shard 3 hero level 4 and shard 4 hero level 5. The mended lantern gives hero level 6 at the start of 3.2. The two opening missions are both played at hero level 1. Each table's Level played at column shows the hero level in every step. Hero levels are never removed |
 | The next step | Decided by the table for the party's setting: Easy, Normal or Hard. Each row's result says which step to go to next |
 | Weeks | Every mission takes a week, raids included. The fastest campaign takes 12 weeks: three in Act 1, six in the shard hunt (winning 2.4 lets the party go straight to 2.6), and three final missions. The scene where the lantern will not mend takes no week |
 | Missions come from the pool | Any locate or get mission works for any shard, for the lantern in 2.4b, or for the mender in 2.7: just slot in what is being hunted. Never offer a mission the save lists as played. If every mission of the type needed has been played, offer the ones played longest ago again |
@@ -77,7 +77,7 @@ The first shard is found in the party's second opening mission (step 1.2), by ac
 >
 > Whatever this is, it was not meant to lie in the dark. It is searching. Searching for its home.
 
-**The level-up notice.** Read it in the closing scene of every mission that wins a shard (the first and every later one), after the reward. Put the map's place name where it says [place] (the map file gives it), and the levels where it says [old] and [new]:
+**The level-up notice.** Read it in the closing scene of every mission that wins a shard (the first and every later one), after the reward. Put the map's place name where it says [place] (the map file gives it), and the hero levels where it says [old] and [new]:
 
 > As you leave [place], you feel it: the shard's light, flowing out of the crystal and into you. It runs through your arms and into your thoughts, warm as sunlight and quick as a spark. You are stronger now. Sharper. Faster.
 >
@@ -342,7 +342,7 @@ Each mission's map file is named in the Map file column.
 
 ## Next adventures (for the save)
 
-When a mission ends, pick the choices for the next step now, and write them in the save's Next adventures line. Pick as many as the table for the difficulty offers at that step, **and on Easy pick three as well**, since the party chooses its adventure in the app before it sits down. In this order:
+When a mission ends, pick the choices for the next step now, and write them in the save's Next adventures line. Pick as many as the table for the setting offers at that step, **and on Easy pick three as well**, since the party chooses its adventure in the app before it sits down. In this order:
 
 1. Only missions of the type the step needs, that suit the group. Never one the save lists as played, until every one of that type has been played; then the ones played longest ago.
 2. Of those, the ones never offered first (not in the save's Adventures offered line). Then the ones offered longest ago.

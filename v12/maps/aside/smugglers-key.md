@@ -23,7 +23,7 @@ A drenched stranger slides a humming glass key across the table. "You're late." 
 
 ## Mission information (for sale before the mission)
 
-Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
+Sold before the mission, one line at a time (`stage-base.md`, Trade). Read a bought line word for word.
 
 1. **The opponent.** Grey-cloaked treasure hunters led by a sharp-tongued woman called Vasse. They search room by room.
 2. **The challenge.** The strongbox can only be reached at low tide, and the tide turns at midnight. Two hours, no more.
@@ -198,7 +198,7 @@ Checked against the printed tiles: every join has a way through, no tile is used
 
 ## Notes moved out of play (second pass)
 
-- "Leader: two attacks a turn from level 4" is now read from the Attacks a turn column.
+- "Leader: two attacks a turn from hero level 4" is now read from the Attacks a turn column.
 - The blank-card example said "Unknown silver ring"; it now names the real item.
 - This map still places card 35, Scroll of Revival. Thornwick Mill took its copy out as too much for a hero level 1 map: decide at the rebuild.
 - Still to do when this map is rebuilt: a Fights section with squares, a rating page, traps, Nature lines, a clock by setting, an example win speech.
