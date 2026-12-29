@@ -21,7 +21,8 @@ const args = process.argv.slice(2);
 const label = args[0];
 const opt = { dice: 'handler', max: '160', model: 'claude-sonnet-5-6', effort: 'low', handler: 'claude-haiku-5-5', players: 'claude-haiku-5-5', branch: 'rewrite-full', seed: '1' };
 for (const a of args.slice(1)) { const i = a.indexOf('='); if (i > 0) opt[a.slice(0, i)] = a.slice(i + 1); }
-const fail = (m) => { console.error('STOPPED: ' + m); process.exit(2); };
+let outDir = '';
+const fail = (m) => { console.error('STOPPED: ' + m); try { if (outDir) fs.appendFileSync(path.join(outDir, 'errors.txt'), '\n--- STOPPED: ' + m + '\n'); } catch {} process.exit(2); };
 if (!label || !/^[a-z0-9][a-z0-9-]{0,39}$/.test(label)) fail('usage: node cchost.mjs <label> [dice=handler|lantern] [max=160] ...');
 if (!['handler', 'lantern'].includes(opt.dice)) fail('dice must be handler or lantern');
 if (!/^[A-Za-z0-9._-]+$/.test(opt.branch)) fail('bad branch');
@@ -32,8 +33,11 @@ const PAGE = /^(?:[a-z0-9-]+\/){0,2}[a-z0-9-]+\.md$/;
 const BARRED = /^(test|build|app|author)\/|^(PROGRESS|CLASHES|REPORT|MOVED|DESIGN|FILEMAP)\.md$/i;
 async function page(name) {
   if (!PAGE.test(name) || BARRED.test(name)) return null;
-  const r = await fetch(BASE + name, { headers: { 'cache-control': 'no-cache' } });
-  return r.ok ? await r.text() : null;
+  for (let i = 0; i < 4; i++) {
+    try { const r = await fetch(BASE + name, { headers: { 'cache-control': 'no-cache' } }); if (r.ok) return await r.text(); if (r.status === 404) return null; } catch {}
+    await new Promise(z => setTimeout(z, 3000));
+  }
+  return null;
 }
 async function need(name) { const r = await fetch(BASE + name, { headers: { 'cache-control': 'no-cache' } }); if (!r.ok) fail(`could not read ${BASE + name}: HTTP ${r.status}`); return await r.text(); }
 
@@ -60,11 +64,13 @@ const lanternSystem = lanternRules + '\n\n' + PLUMB + (diceNote ? '\n\n' + diceN
 
 // ---- where results go ----
 const stamp = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19);
-const outDir = path.join(HERE, 'runs', `host-${label}-${opt.dice}-${stamp}`);
+outDir = path.join(HERE, 'runs', `host-${label}-${opt.dice}-${stamp}`);
 fs.mkdirSync(outDir, { recursive: true });
 const sys = { lantern: path.join(outDir, 'system-lantern.md'), handler: path.join(outDir, 'system-handler.md'), players: path.join(outDir, 'system-players.md') };
 fs.writeFileSync(sys.lantern, lanternSystem); fs.writeFileSync(sys.handler, handlerRules); fs.writeFileSync(sys.players, playersBrief);
 const T = path.join(outDir, 'transcript.md');
+process.on('uncaughtException', (e) => { try { fs.appendFileSync(path.join(outDir, 'errors.txt'), `\n--- crashed\n${e && e.stack || e}\n`); } catch {} console.error(e); process.exit(3); });
+process.on('unhandledRejection', (e) => { try { fs.appendFileSync(path.join(outDir, 'errors.txt'), `\n--- crashed\n${e && e.stack || e}\n`); } catch {} console.error(e); process.exit(3); });
 const log = (who, text) => fs.appendFileSync(T, `\n**${who}:**\n\n${text}\n`);
 fs.writeFileSync(T, `# Host test ${label}: dice on the ${opt.dice}\n\nLantern ${opt.model} at ${opt.effort} effort. Handler ${opt.handler}. Players ${opt.players}. Branch ${opt.branch}. Seed ${opt.seed}. Started ${stamp}.\n`);
 
