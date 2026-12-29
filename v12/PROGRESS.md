@@ -229,3 +229,11 @@ NEXT, only on Joe's word: the M11 to M16 test prompts; the guide for an AI-to-AI
 ## 29 Dec, 14:55 UTC: re-size with foes passing, all three batches in
 
 All 15 fight pages for hero levels 2 to 4 re-sized with foes passing (reports: `v12/test/resize-A.md`, `-B.md`, `-C.md`). Every middle number is within 0.2 of 1.5 (furthest: Map Shop hero level 4 at 1.67, Mine 2.1 at 1.65, Pantry 2.1 at 1.64). Results merged into `dev/sim/cal2.json` and `curves2.json`; bundles rebuilt. Left open: Easy runs high at hero level 4 (0.75 to 1.11 against 0.5); The Ridge and The Valley Road pages came out harder than before.
+
+## 29 Dec, 15:35 UTC: dice hand-off narrowed; Ridge and Valley Road mirrored
+
+- Joe: only a player's d20 goes to the handler. Foes' rolls stay with Lantern (handing them over cost an extra Lantern call each). `note-dice.md`, `handler.md` and the plan changed. First Game B (old note) stopped by Joe.
+- Mirror, today's simulator (foes pass, group initiative), real fights replayed from their real starts on the pages the tests read:
+  - Valley Road (K3S, K3M, K3W, 6 fights): real 12 drops, simulator 12.9. 5 of 6 in range; K3W F1 out (real 6, simulator 1.4), the known four-natural-20s fight.
+  - The Ridge (J9, H5, 4 fights): real 6, simulator 3.1. All 4 in range, but the Hunt-Warden fight ran above the simulator both times (2 against 0.75, 4 against 1.85, each a 17% chance).
+  - F1 and F2 (also The Ridge) not mirrored: the tool has no record of the commit they read.
