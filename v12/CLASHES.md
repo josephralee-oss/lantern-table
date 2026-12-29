@@ -71,3 +71,7 @@ Each was decided so the work could go on. "Was" is what the level1 files said.
 | 41 | `stage-heroes.md` | Two lines disagreed on when the roll is asked for after the loadout | With a choice: after the answer. With no choice: in the same reply |
 | 42 | `stage-setup.md` | The plain-text setup sheet needed one paragraph from the widgets page, so a text game fetched 24,600 characters for it | The paragraph is now in `stage-setup.md` |
 | 43 | `maps/giants-pantry.md`, A4 | The skill was called "Handle Animal" here and "Animal Handling" on every other page (one word per thing) | "Animal Handling" |
+| 44 | `maps/siege-lantern-tavern.md` | The watchtower roof was Seal B1, C1, D1 in one place, "Seal A1 to C1" in another, and Pell stood on Seal A1. The printed tile has raised floor on B1, C1, D1 and a fence on A1 | The roof is Seal B1, C1, D1. Pell stands on Seal B1, the west end |
+| 45 | `maps/siege-lantern-tavern.md` | "The Smother pours over the wall without stopping" against "not over the Tavern wall: it comes in through a gate" | Through a gate only: it is the bold statement, and the barricade rule depends on it |
+| 46 | `maps/siege-lantern-tavern.md` | Ash-Captain Varn was "her" in the text and "he" in the loot table | "she" |
+| 47 | `maps/siege-lantern-tavern.md` | The scripted first two rounds of the final wave quote Normal's numbers only (100 of 120, crush 40, drink 20) | Kept, with a line saying to use the setting's own hit points and crush on Easy and Hard |

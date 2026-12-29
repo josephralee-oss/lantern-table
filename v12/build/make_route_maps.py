@@ -27,6 +27,8 @@ for f in sorted(glob.glob('v12/maps/*.md')):
     if '-rating-' in f: continue
     s=open(f,encoding='utf8').read()
     if '# PART 2: IN PLAY' not in s: continue
+    if 'siege' in f:  # the siege has its own turn order and no rating page: version B is the same as version A
+        open('v12/maps-route/'+os.path.basename(f),'w',encoding='utf8').write(s); continue
     a,b=s.split('# PART 2: IN PLAY',1)
     b,c=(b.split('# PART 3',1)+[''])[:2]
     def tag(m):
