@@ -52,7 +52,13 @@ const lanternRules = await need('lantern.md');
 const handlerRules = await need('app/handler.md');
 const CAMPAIGN = Math.max(0, Math.min(12, parseInt(opt.missions, 10) || 0));
 const PICKROLL = opt.picks === 'roll', PICKS = opt.picks === 'on' || PICKROLL, CUTS = opt.cuts === 'on';
-const playersBrief = await need(CAMPAIGN ? 'app/players-campaign.md' : 'app/players-brief.md');
+let playersBrief = await need(CAMPAIGN ? 'app/players-campaign.md' : 'app/players-brief.md');
+if (CAMPAIGN) {     // what the players have on paper at a real table: the trader card's prices and their deck
+  const cutFrom = (t, head, stop) => { const i = t.indexOf(head); if (i < 0) return ''; const rest = t.slice(i + head.length), m = stop.exec(rest); return (head + (m ? rest.slice(0, m.index) : rest)).trim(); };
+  const base = await need('stage-base.md'), kit = await need('kit-10.md');
+  const prices = cutFrom(base, '### Price list', /\n#{1,3} /), deck = cutFrom(kit, '## 6. The deck', /\n## /), spells = cutFrom(kit, '## 7. Spell cards', /\n## /);
+  playersBrief += '\n\n# YOUR PRINTED PAGES (what you have on paper at the table)\n\n## Your trader card\n\n' + prices + '\n\n' + deck + '\n\n' + spells + '\n';
+}
 const picksNote = PICKS ? (await need('app/note-picks.md')) + (PICKROLL ? await need('app/note-pickrolls.md') : '') : '';
 const diceNote = opt.dice === 'handler' ? await need('app/note-dice.md') : '';
 const PLUMB = [
