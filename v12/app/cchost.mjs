@@ -33,9 +33,9 @@ const PAGE = /^(?:[a-z0-9-]+\/){0,2}[a-z0-9-]+\.md$/;
 const BARRED = /^(test|build|app|author)\/|^(PROGRESS|CLASHES|REPORT|MOVED|DESIGN|FILEMAP)\.md$/i;
 async function page(name) {
   if (!PAGE.test(name) || BARRED.test(name)) return null;
-  for (let i = 0; i < 4; i++) {
+  for (let i = 0; i < 8; i++) {
     try { const r = await fetch(BASE + name, { headers: { 'cache-control': 'no-cache' } }); if (r.ok) return await r.text(); if (r.status === 404) return null; } catch {}
-    await new Promise(z => setTimeout(z, 3000));
+    await new Promise(z => setTimeout(z, i === 0 ? 3000 : 30000));
   }
   return null;
 }
@@ -87,7 +87,7 @@ function call(who, model, effort, message, keep = true) {
   const argv = ['-p', 'Reply to the message above, following your instructions.', '--model', model, '--effort', effort, '--tools', '', '--strict-mcp-config', '--disable-slash-commands', '--system-prompt-file', sys[who], '--output-format', 'stream-json', '--verbose', '--thinking-display', 'summarized'];
   if (keep && sessions[who]) argv.push('--resume', sessions[who]);
   let r, j;
-  for (let attempt = 1; attempt <= 3; attempt++) {
+  for (let attempt = 1; attempt <= 8; attempt++) {
     r = spawnSync(MOCK ? process.execPath : exe, MOCK ? [MOCK, ...argv] : argv, { cwd, env, input: message, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, timeout: 15 * 60 * 1000, windowsHide: true });
     if (r.error) fail(`could not run Claude Code (${exe}): ${r.error.message}`);
     const events = (r.stdout || '').trim().split(/\r?\n/).filter(l => l.startsWith('{'));
@@ -99,8 +99,8 @@ function call(who, model, effort, message, keep = true) {
       j._thought = thought; break;
     }
     fs.appendFileSync(path.join(outDir, 'errors.txt'), `\n--- ${who}, attempt ${attempt}\n${(r.stdout || '').slice(-3000)}\n${(r.stderr || '').slice(-2000)}\n`);
-    if (attempt === 3) fail(`${who} gave no reply three times. See errors.txt in ${outDir}. If the plan's limit was reached, wait and start again.`);
-    spawnSync(process.execPath, ['-e', 'setTimeout(()=>{}, 60000)']);
+    if (attempt === 8) fail(`${who} gave no reply eight times. See errors.txt in ${outDir}. If the plan's limit was reached, wait and start again.`);
+    spawnSync(process.execPath, ['-e', 'setTimeout(()=>{}, 30000)']);
   }
   if (keep) sessions[who] = j.session_id;
   const u = j.usage || {};
