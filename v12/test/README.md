@@ -23,3 +23,12 @@ Numbers to beat (thinking tokens, average; Sonnet 5.6, low effort):
 Old request size: about 81,000 to 105,000 tokens. Count mistakes as well as thinking: a dropped pre-rolled hit, an invented save or attack, a wrong sum, a missing STATE line in a fight reply.
 
 Caveat: the game so far in these replays was played under the old rules, so it has no STATE lines in it. The first v12 reply has to build its STATE line from the story. A whole game on v12 is the real test.
+
+## Two versions of the maps (29 December)
+
+| Version | Maps | Where the order of working lives | Test bundle |
+|---|---|---|---|
+| A | `v12/maps/` | A table in `lantern.md`: "Which part of the map file to use, and when" | `bundle-dragon-4.md` |
+| B | `v12/maps-route/` | In the map itself: a numbered "How to use this page" at the head of Part 2, and a "Used at step N" line under each section | `bundle-dragon-4-maproute.md` |
+
+Run the same three moments, 10 replays each, on both bundles. Keep the version with less thinking and no more mistakes. Version B is built from version A by `v12/build/make_route_maps.py`: never edit it by hand.
