@@ -93,7 +93,7 @@ Rules for this pass:
 |---|---|---|---|
 | R1 | lantern.md sections 8 to 12 | 1 | done 28 Dec 23:21 UTC: read in full, 7 edits, clashes 21 to 25 |
 | R2 | kit-10.md: deck and spell cards as tables; faces checked | 1 | done 28 Dec 23:22 UTC: read in full. Deck rewritten as four tables with every card's effect and value (all 36 printed values checked against the old list by script); spell table split into who has it and what it does (34 rows); intro trimmed; tile grids left exactly as printed. Clashes 26 to 29 |
-| R3 | Maps, in-play part first, then parts 1 and 3 | 18 (one or two a session) | in progress. Done: goblin-market (28 Dec 23:59 UTC), dragons-tax-bill (28 Dec 23:26 UTC). To do, in this order: runaway-wedding-cake, pirates-of-the-duck-pond, wake-at-crowfoot, thornwick-mill, the-ridge, valley-road, talking-map-shop, library-lost-things, clockwork-informant, giants-pantry, mole-kings-mine, siege-lantern-tavern, then the four in aside/ |
+| R3 | Maps, in-play part first, then parts 1 and 3 | 18 (one or two a session) | in progress. Done: pirates-of-the-duck-pond and runaway-wedding-cake (29 Dec 00:03 UTC), goblin-market (28 Dec 23:59 UTC), dragons-tax-bill (28 Dec 23:26 UTC). To do, in this order: wake-at-crowfoot, thornwick-mill, the-ridge, valley-road, talking-map-shop, library-lost-things, clockwork-informant, giants-pantry, mole-kings-mine, siege-lantern-tavern, then the four in aside/ |
 | R4 | stage-heroes.md, stage-levelup.md, heroes/*.md | 8 | to do |
 | R5 | campaign.md and the three tables | 4 | to do |
 | R6 | stage-setup.md, stage-base.md | 2 | to do |
