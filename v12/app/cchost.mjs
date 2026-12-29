@@ -171,7 +171,7 @@ async function sendPlay(said, extra, kind, saveText, lastReply) {
   const msg = said + (extra || '');
   if (!CUTS || cutsAbandoned >= 2) return lantern(msg, kind);
   const first = !playCut;
-  const due = first ? ([...pagesGiven.keys()].some(isRating) && /^\s*A\.\s/m.test(lastReply || '')) : (fightJustEnded && fightsEnded < fightsOnMap());
+  const due = first ? ([...pagesGiven.keys()].some(isRating) && /(^|\s)A\.\s+\S[\s\S]*\sB\.\s+\S/.test(spoken(lastReply || ''))) : (fightJustEnded && fightsEnded < fightsOnMap());
   if (!first && fightJustEnded && !due) fs.appendFileSync(T, `\n[app] the last fight on the map has ended: nothing put away, so the ending has everything.\n`);
   fightJustEnded = false;
   if (!due) return lantern(msg, kind);
