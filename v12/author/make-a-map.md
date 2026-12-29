@@ -175,9 +175,9 @@ Foes pass through each other's squares, as heroes pass through friends. That is 
    The page is written to `/tmp/newpages/`. The three numbers are the heroes down in a mission at ratings 600, 1000 and 1450, for the party expected at the step. **The target is 0.5, 1.5 and 3.0.** The middle number must be within 0.2 of 1.5. The outer two are usually a little high and low, because Easy and Hard use the Normal raise: within 0.5 is acceptable today. Record all three on the page whatever they are: do not hide a high Easy number.
    To check the plain page with no raise, run `python3 kitpages.py <name> <hero level> 0 check`. Record those three numbers in the map's Part 4 too.
 5. **If the check fails,** the cause is almost never the numbers. Look for a doorway that foes clog, heroes who start too far from a timed event to reach it, or a fight with too few squares. Change the squares in the map file and the simulator file together, and size again. Never edit the page.
-6. **Copy the page** to `v12/maps/<slug>-rating-<hero level>-<heroes>.md`. Check its title says "hero level". In its header, replace the simulator's standard note with one paragraph saying: the date, that foes block each other, the campaign step it is sized for, the raise built in, and the three check numbers.
+6. **Copy the page** to `v12/maps/<slug>-rating-<hero level>-<heroes>.md`. Check its title says "hero level". In its header, replace the simulator's standard note with one paragraph saying: the date, that foes pass through each other, the campaign step it is sized for, the raise built in, and the three check numbers.
 
-One map takes about half an hour of computer time. The Stargazer's Tower: factors 2.5 minutes, curve 11 minutes, raise curve 9 minutes, each check about 1 minute. Its results: raise 295, check 0.63, 1.51 and 2.92.
+One map takes about half an hour of computer time. The Stargazer's Tower: factors 2.5 minutes, curve 11 minutes, raise curve 9 minutes, each check about 1 minute. Its results on 29 December, with foes passing: raise 355, check 0.99, 1.51 and 2.89.
 
 ## Step 6. Add the mission to the campaign
 

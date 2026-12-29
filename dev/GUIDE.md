@@ -1,8 +1,10 @@
 # Lantern Table: the sizing and testing guide
 
-Version 2, 27 December 2026. The master guide to how fights are sized, how a map's tables are built from the difficulty, how AI-to-AI tests are made and run, and how to find out why a test didn't match the simulator. The Giant's Pantry is the worked example throughout, because it has been through every step.
+Version 3, 29 December 2026 (version 2 was 27 December). The master guide to how fights are sized, how a map's tables are built from the difficulty, how AI-to-AI tests are made and run, and how to find out why a test didn't match the simulator. The Giant's Pantry is the worked example throughout, because it has been through every step.
 
-Words: a **campaign step** is a mission's place in the campaign (1.1 to 3.3); a **hero level** is the heroes' level (1 to 6). The guide never says bare "level".
+Words: a **campaign step** is a mission's place in the campaign (1.1 to 3.3); a **hero level** is the heroes' level (1 to 4). The guide never says bare "level".
+
+**What changed on 29 December (read this first).** The game files now live in `v12/` on the branch `rewrite-full`, and where this guide says "the DM file" read `v12/lantern.md` and its stage pages. (1) There is **no step raise rule**: each rating page is sized for the expected party at the campaign step the map is played at, with that map's own raise built into the page, and Lantern reads the row at the party rating alone (section 5). (2) **Foes pass through each other's squares**, as heroes do; all 15 pages for hero levels 2 to 4 were re-sized with that on 29 December. (3) **Initiative** is one roll for the leader and one shared by the followers. (4) **Making a map** is now `v12/author/make-a-map.md`, and **running a test** is `v12/author/run-a-test.md`; sections 6 and 8 here describe the older ways and are kept for their lessons. (5) Mirroring against the v12 pages uses `mirror_v12.py` and `rounds_from_start.py` (section 7.4).
 
 **This is the how-to manual.** Decisions, current numbers, results and open items are in JoeMasterOverview, which is where to start. The DM file is how to play; this file is never linked from it.
 
@@ -10,10 +12,11 @@ Where the rest lives:
 
 | What | Where |
 |---|---|
-| How to design a map (areas, foes, traps, loot) | `map-guide.md`; the whole process is section 8 here |
-| Maps built on the fly (design only) | JoeMasterOverview (Maps on the fly) |
+| How to design a map (areas, foes, traps, loot) | `v12/author/map-guide.md`; the steps are `v12/author/make-a-map.md` (section 8 here is the older route) |
+| How to run and read a test | `v12/author/run-a-test.md` (section 6 here is the older way) |
+| Missions Lantern builds in the middle of a game | `v12/stage-build.md` |
 | The simulator's technical history (bugs fixed, mirror checks) | `dev/sim/README.md` |
-| The rules Lantern plays by, including the party rating | `dm/lantern-table-dm.md` (section 9c) |
+| The rules Lantern plays by, including the party rating | `v12/lantern.md` and `v12/stage-ending.md` (the old file was `dm/lantern-table-dm.md`) |
 | Results, decisions, the test index, the loadout table | JoeMasterOverview |
 
 ---
@@ -21,7 +24,7 @@ Where the rest lives:
 ## 0. Starting fresh
 
 ```
-git clone -b level1 https://github.com/josephralee-oss/lantern-table.git
+git clone -b rewrite-full https://github.com/josephralee-oss/lantern-table.git      # level1 holds the old files; main is what Rob's family plays
 cd lantern-table/dev/sim && python3 -c "import mapsim, resize, pages2, mirror, loadout"   # checks the simulator runs
 ```
 
@@ -34,7 +37,7 @@ cd lantern-table/dev/sim && python3 -c "import mapsim, resize, pages2, mirror, l
 
 - **The API key:** it lives only in MCP Manager as ANTHROPIC_API_KEY on the lantern-players server. Never paste, read, move or write it anywhere (chat, documents, GitHub, the app). Never read MCP Manager's settings file. Never open `uploads\claudeAPIkey.txt`. The phone only ever talks to the game server.
 - **Test runners** (the scheduled tasks) work only inside `C:\Users\josep\Desktop\Lantern\test-results`. They never open, list or read anything else in the Lantern folder, above all the uploads folder, and never call a tool whose name contains `lantern-players`.
-- **Branches:** tests read `level1`. Rob's family plays `main` (Easy, Adventure mode). Never push to `level1` anything a running test reads. Keep Rob's family save out of the public repo.
+- **Branches:** since 29 December tests read `rewrite-full` (the `v12/` files); the older tests read `level1`. Rob's family plays `main` (Easy, Adventure mode). Never push anything a running test reads. Keep Rob's family save out of the public repo.
 - **Confirm with Joe** before major changes, before committing a review item, and before paid runs (those need his go and a stated cap). AI-to-AI scheduled tests use plan usage, not the API: they need his go but no cap.
 - **Real games on the AWS server** stay blocked until Joe asks.
 - **Never** ask Joe to paste anything into a running test window, and never write approval lines into test files.
@@ -45,13 +48,13 @@ cd lantern-table/dev/sim && python3 -c "import mapsim, resize, pages2, mirror, l
 
 ## 1. The idea in one paragraph
 
-Every fight is sized so that a party at its **party rating** loses, on average, a set number of heroes over the mission: about 0.5 at 600 (Easy), 1.5 at 1000 (Normal) and 3 at 1450 (Hard), counting only each hero's first two drops, with 4 heroes (three quarters of that with 3). The **simulator** plays each fight thousands of times to find the foes that hit those numbers, for the simulator's party at that hero level. The result is a **rating page** per map, hero level and party size: rows of complete fights by rating. Real parties carry more kit as the campaign goes on, so Lantern reads the page at **party rating + the step raise**: one number per campaign step, measured by the simulator with the **expected party** for that step (the standard test loadout). The party rating is the table's own play; the step raise is the expected strength of any party at that step.
+Every fight is sized so that a party at its **party rating** loses, on average, a set number of heroes over the mission: about 0.5 at 600 (Easy), 1.5 at 1000 (Normal) and 3 at 1450 (Hard), counting only each hero's first two drops, with 4 heroes (three quarters of that with 3). The **simulator** plays each fight thousands of times to find the foes that hit those numbers, for the simulator's party at that hero level. The result is a **rating page** per map, hero level and party size: rows of complete fights by rating. Real parties carry more kit as the campaign goes on, so each page is sized for the **expected party** at the campaign step the map is played at (the standard test loadout), with that map's own raise built into the page. The party rating is the table's own play, and Lantern reads the row at the party rating alone.
 
 ```
-the row Lantern reads  =  party rating  +  step raise for the campaign step (section 5)
+the row Lantern reads  =  the row at or below the party rating, on a page already raised for its step
 ```
 
-**Live today vs planned.** The step raise is decided and measured but **not yet in the DM file**. Until it is, the game works as the K tables played it: Lantern reads the page at the party rating alone; the scorecard's kit line raises the rating as a table gains kit; and five pages (Pantry hero level 3, the four hero level 4 maps) have a step's kit built in, the rest plain. Everything below marked *planned* switches on with the DM file change.
+**How it got here.** On 26 and 27 December the plan was one raise per campaign step, added by Lantern as it read a plain page. Late on 27 December that was replaced: one page per map and step, with that map's own measured raise built in (`dev/sim/steptest/RESULTS.md`). The step table in section 5.2 is kept as the record of what was measured, and as a starting point when sizing a new page.
 
 ---
 
@@ -82,9 +85,9 @@ Python in `dev/sim/`, kept in the repo so it is never lost. Claude's working cop
 
 ### 2.2 What it models, and what it doesn't
 
-Modelled: hero and foe attacks, armour, hit points, initiative, movement on the real board (walls, blocking tokens, height), opportunity attacks, the nearest-hero rule, Ranged and Pack hunter foes, Pip's Healing Word, Bless and Sacred Flame, Sereth's Mage Armor, Fire Bolt, Sleep and Magic Missile, Tamsin's bow and Hunter's Mark, Hilda's tanking, healing potions, traps taken off hit points on the way in, death saves and drops, the optional beast (asleep where the map says).
+Modelled: hero and foe attacks, armour, hit points, initiative, movement on the real board (walls, blocking tokens, height), opportunity attacks, heroes and foes passing through their own side's squares, the nearest-hero rule, one initiative roll for the leader and one for the followers, Cleave and Action Surge from hero level 2, Ranged and Pack hunter foes, Pip's Healing Word, Bless and Sacred Flame, Sereth's Mage Armor, Fire Bolt, Sleep and Magic Missile, Tamsin's bow and Hunter's Mark, Hilda's tanking, healing potions, traps taken off hit points on the way in, death saves and drops, the optional beast (asleep where the map says).
 
-Not modelled: talk, sneaking and clever play beyond the fixed tactics; level-up picks (Tough and the like); most one-use cards other than healing potions; Lantern's own slips. These are why real results scatter round the simulator's.
+Not modelled: talk, sneaking and clever play beyond the fixed tactics; holding a shot for later; most level-up picks (Lucky, Warding, Shield bash and the like); most one-use cards other than healing potions; Lantern's own slips. These are why real results scatter round the simulator's.
 
 ### 2.3 The reference parties
 
@@ -106,6 +109,7 @@ All off by default. They turn older rules back, or test ideas, for comparison on
 | `rescue`, `greedy`, `lock`, `pipthird`, `notank`, `straight` | Tactics tested and left off (25 December) |
 | `save`, `hwlate` | Pip's healing timing variants (26 December, left off) |
 | `incapsafe` | Foes ignore a downed hero (left off: the DM file already says a fallen hero never blocks) |
+| `foeblock` | Foes block each other's squares. Tried and reversed on 29 December (v12 clashes 121 and 122): the swings between maps were too large to allow for. Left off |
 
 ### 2.5 The known gaps
 
@@ -155,11 +159,11 @@ The plain curve must land within about a tenth of the target at each setting:
 
 `python3 kitpages.py pantrymap 4 0 check` writes the plain page to `/tmp/newpages` and runs this check (3,000 missions a setting, a few minutes). Run it again on 26 December: 0.56, 1.67, 2.86, so a few hundredths of scatter between runs is normal. (`pages2.py` does the same for the maps and hero levels listed in `resize.JOBS`, which doesn't include hero level 4.)
 
-### 3.4 The pages are plain (planned)
+### 3.4 The page carries its raise
 
-With the step raise, pages are always plain: one per map, hero level and party size, sized for the simulator's party, and used at every campaign step the map is played at. The campaign step is handled by the step raise (section 5), not by the page. `kitpages.py MOD HEROLEVEL 0` writes the plain page.
+A page is built for one map, hero level, party size and campaign step: `kitpages.py MOD HEROLEVEL 0 off=<raise>` writes it with the raise built in, and `kitpages.py MOD HEROLEVEL 0 check` gives the plain figures for the record. The steps, with the commands for finding the raise, are in `v12/author/make-a-map.md`, Step 5. A map played at two steps of the same hero level uses the page for the step it is routed to; its header says which.
 
-The five pages committed on 26 December (Pantry hero level 3; Map Shop, Library, Pantry and Mine hero level 4) have a step's kit built in, from before the step raise. They are to be rebuilt plain when the step table goes into the DM file. Until then `kitpages.py pantrymap 3 0 off=262` rebuilds the committed Pantry page row for row.
+All 15 pages for hero levels 2 to 4 were rebuilt this way on 29 December, with foes passing (`v12/test/resize-A.md`, `-B.md`, `-C.md`).
 
 ### 3.5 Link and commit
 
@@ -199,15 +203,17 @@ DM file section 9c. Starting rating Easy 500, Normal 900, Hard 1450; settled rat
 
 ---
 
-## 5. The expected party and the step raise (planned: not yet in the DM file)
+## 5. The expected party, and the raise each page carries
 
 ### 5.1 The rule
 
 Every fight is read for the **expected party** at that campaign step: the hero level's stats plus the standard test loadout for the step (section 5.4). Never for a party that won't exist (unkitted, or the best or worst table), and never for the table's actual kit: a table that shops well finds the fights easier, one that doesn't learns the hard way. No adjustment for retries.
 
-So the party rating carries only how the table has played (the difficulty and the scorecard's strain), and the step raise carries the expected strength. Decided 26 December: the scorecard's kit and injury lines come out, and traps are read at the same rating as the fights. Not yet in the DM file.
+So the party rating carries only how the table has played (the difficulty and the scorecard's strain), and the raise built into each page carries the expected strength. Decided 26 December: the scorecard's kit and injury lines come out, and traps are read at the same rating as the fights. Not yet in the DM file.
 
-### 5.2 The step raise
+### 5.2 The raise, as measured per step (27 December)
+
+These are the averages first measured. They are not a rule Lantern applies: each page now carries its own map's raise, found the same way (`stepcurve.py`, `stepraise.py`) when the page is sized. The raises built in on 29 December are in the re-size reports and on each page's header.
 
 | Campaign step | Hero level | Step raise (Normal) | Measured on |
 |---|---|---|---|
@@ -242,7 +248,9 @@ The table of each hero's loadout at every step (base kit, upgrades, disposables)
 
 ---
 
-## 6. AI-to-AI tests
+## 6. AI-to-AI tests (the older way)
+
+**Since 29 December whole games are run by `v12/app/cchost.mjs` and described in `v12/author/run-a-test.md`.** This section describes the earlier way, one chat running a test file with a players agent and a Lantern agent inside it. It is kept for its lessons: the three table profiles, the fixed fight record form, how to read results, and how to edit a save.
 
 ### 6.1 The kinds
 
@@ -356,6 +364,8 @@ The heroes' HP, slots, potions and spent abilities at the start of the fight. Re
 
 ### 7.4 Mirror each fight from its real start
 
+For a game played on the `v12/` pages, use `mirror_v12.py` in place of `mirrortest.py` (same arguments; it reads the printed page from `v12/maps/` as it is now), and `rounds_from_start.py` for the round-by-round comparison: hit points lost and dealt each round, the biggest single round, rounds to finish, who took the damage. Judge a fight by its biggest round and its length against the simulator's, never by one real round against the simulator's average for that round. Worked example: `v12/PROGRESS.md`, 29 December, the campaign's adventures 2 and 3.
+
 ```
 cd dev/sim
 python3 mirrortest.py K6M 0305a8d 2.3 pantrymap 0        # test ID, the level1 commit it read, step, map module, step raise
@@ -391,7 +401,7 @@ Write a **fight test** (like L1): one fight, from a fixed start, played several 
 
 ## 8. Building a map by hand (route 1), end to end
 
-Route 1 is how every map so far was made: a brief, a hand-written map file, sized by the simulator, tested AI-to-AI, adjusted. Route 2, maps built on the fly by Lantern from a brief and a lookup, is a design only: JoeMasterOverview (Maps on the fly).
+**The steps to follow today are in `v12/author/make-a-map.md`**, written on 29 December while building The Stargazer's Tower and tested by having a fresh agent build The Hollow Moon Circus from it. This section is the earlier account of the same route, kept for the Pantry's history and the table of what to adjust when a test misses. A mission Lantern builds in the middle of a game is covered by `v12/stage-build.md`.
 
 ### 8.1 The brief
 

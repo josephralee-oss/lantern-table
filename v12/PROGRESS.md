@@ -259,3 +259,14 @@ Records built by hand from the transcript (`dev/tests/campaign-29dec/`), replaye
 - Hit points lost, real against simulator: 3 / 11.6, 6 / 15.7, 23 / 31.9, 18 / 25.0. Each round's loss sits inside the simulator's ordinary range.
 - The heroes' side ran hot in single rounds: Dragon F2 round 2 (35 against 12.5, never reached in 2,000), Ridge F1 round 2 (50 against 26, 2%), Ridge F2 round 1 (34 against 20.5, 6%) and round 3 (30 against 14, 3%). Natural 20s on the big hits (Hilda on Corvin, Hilda's Cleave, Tamsin's 26 on the Warden), and both leaders failed Sleep in the Dragon fights. The Warden fell in round 1 (simulator 6%).
 - Simulator's own party on The Ridge at 1126: 1.93 down a mission.
+
+## 29 Dec, 23:55 UTC: author and dev pages brought up to date
+
+- New game page `stage-build.md`: building a mission or a raid with no map file (one home; clash 123). `campaign.md` and `stage-base.md` point to it. HELD, not pushed, until no campaign is running.
+- `author/map-guide.md`: for authors only. Lantern's section, the two-versions paragraph, the test history and the old sums history removed; step raise, readiness figures, hero levels and the Easy clock corrected (clashes 124 to 127). 36,171 to about 33,300 characters: trimmed and corrected, not rewritten line by line.
+- `author/make-a-map.md`: foes pass; the Stargazer example updated (clash 128).
+- `author/file-formats.md`: `stage-build.md`, the `app/` pages, the lines the app handles (PAUSE, FETCH, ROLL, PICK), `maps-route/` marked as a record (clash 129), the build steps.
+- `author/README.md`: the checker's findings on older maps described correctly; the Circus offered at the wrong hero level noted (clash 130, open).
+- `dev/GUIDE.md` version 3: what changed on 29 December at the top; no step raise rule; foes pass; `foeblock` switch; sections 6 and 8 marked as the older ways with pointers to the v12 guides; the v12 mirror tools in 7.4.
+- `cchost.mjs`: no cuts in a mission Lantern built itself.
+- Link check: no new failures in game pages. Author and app pages name repository paths (`dev/...`, `v12/...`), which the checker counts as missing: deliberate.

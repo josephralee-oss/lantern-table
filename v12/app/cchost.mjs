@@ -178,7 +178,7 @@ function aside(question) {
 // send the players' words to Lantern, putting things away first when it is time
 async function sendPlay(said, extra, kind, saveText, lastReply) {
   const msg = said + (extra || '');
-  if (!CUTS || cutsAbandoned >= 2 || pagesGiven.has('stage-ending.md')) return lantern(msg, kind);     // never once the ending has begun
+  if (!CUTS || cutsAbandoned >= 2 || pagesGiven.has('stage-ending.md') || pagesGiven.has('stage-build.md') || pagesGiven.has('author/map-guide.md')) return lantern(msg, kind);     // never once the ending has begun, and never in a mission Lantern built itself: that map lives only in the conversation
   const first = !playCut;
   const due = first ? ([...pagesGiven.keys()].some(isRating) && /(^|\s)A\.\s+\S[\s\S]*\sB\.\s+\S/.test(spoken(lastReply || ''))) : (fightJustEnded && fightsEnded < fightsOnMap());
   if (!first && fightJustEnded && !due) fs.appendFileSync(T, `\n[app] the last fight on the map has ended: nothing put away, so the ending has everything.\n`);

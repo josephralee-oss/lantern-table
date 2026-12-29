@@ -32,12 +32,15 @@ Do not tell Lantern how to weigh or compare choices. Tests in December 2026 show
 | `stage-setup-widgets.md` | The HTML for the setup screen and the setup sheet | Only in a chat with a widget tool |
 | `stage-heroes.md`, `heroes/<hero>.md` | Hero creation steps and pools; each hero's numbers (Part 1) and level-up picks (Part 2) | Hero creation and level-ups |
 | `stage-levelup.md` | The level-up steps, class features and pools | When a level-up is due |
-| `stage-base.md` | The visit between missions: arrive, rest, level up, trade, choose, leave. The campfire and camp versions. Missions with no map | Existing game, until the mission's opening is told |
+| `stage-base.md` | The visit between missions: arrive, rest, level up, trade, choose, leave. The campfire and camp versions | Existing game, until the mission's opening is told |
+| `stage-build.md` | Building a mission or a raid that has no map file, from a ready map's fight sizes | Only when the table chooses one, until its opening is told |
 | `stage-ending.md` | The ending speech, the party rating scorecard, the save | From the close of the mission |
 | `campaign.md`, `campaign-easy.md`, `campaign-normal.md`, `campaign-hard.md` | The story, the acts and steps, scripts, kit finds, the mission pool, the handback | Setup, base, ending |
 | `maps/<map>.md` | One mission, in four parts (`author/map-guide.md`, section 2) | Part by part |
 | `maps/<map>-rating-<hero level>-<heroes>.md` | The fight rows for one hero level and party size. Written by the simulator | With the map |
-| `maps-route/<map>.md` | Version B of each map: the same map with its order of use written in. Built by `build/make_route_maps.py`. Never edited by hand | Only in tests, until one version is chosen |
+| `maps-route/<map>.md` | An earlier trial: each map with its order of use written in. The micro tests of 29 December found no difference, so the plain maps in `maps/` are the ones kept. A record only: not kept up to date | Never |
+| `app/` | What the app (or the test handler standing in for it) adds: `handler.md`, the notes given to Lantern (`note-dice.md`, `note-picks.md`, `note-pickrolls.md`), the AI players' briefs, `recorder.md`, the test script `cchost.mjs` and the chat version `chat-handler.md` | The notes: by Lantern when the app does that job. The rest never by Lantern |
+| `author/` | Guides for people making maps and running tests (`README.md` lists them) | Never by Lantern |
 | `maps/aside/` | Maps with no rating page. Not in the mission pool | Never |
 | `test/` | The test bundles (built by `build/make_bundle.py`), the list of tests, the link and flow test report | Never in play |
 
@@ -48,20 +51,25 @@ Do not tell Lantern how to weigh or compare choices. Tests in December 2026 show
 | `DICE: ...` | Lantern, at the end of a reply in which it rolled | Does not speak it |
 | `STATE: ...` | Lantern, at the end of every fight reply | Does not speak it. May hand it back at the top of the next turn |
 | `[OPTIONS: ...]` | Lantern, during setup only | Shows buttons |
+| `[PAUSE]` on a line of its own | Lantern, to split a long reply | Stops reading there until the players say "Lantern, continue" |
+| `FETCH <file name>` as the whole reply | Lantern, when it needs a page | Hands over the page. Never spoken |
+| `ROLL ...` and the lines under it (`DAMAGE`, `HIT:`, `MISS:`, `PASS:`, `FAIL:`) | Lantern, when the app settles the players' rolls (`app/note-dice.md`) | Takes the player's roll, speaks the matching line and the damage, then tells Lantern the result |
+| `PICK A:` to `PICK D:` | Lantern, after a hero's lettered choices (`app/note-picks.md`) | Speaks the line the moment that letter is picked. With a `ROLL` block under it (`app/note-pickrolls.md`), settles the roll before Lantern is called |
 
 ## Changing a file
 
 1. Change the rule in its one home.
 2. Search the other files for the old wording and for the heading name, and fix every pointer.
-3. Run the free micro tests on the three standard moments (exploring, a fight starting, a single attack), ten replays each, counting thinking and mistakes. Keep the change only if thinking does not rise and mistakes do not rise.
-4. Add a line to the change log.
+3. Test it (`run-a-test.md`): a wording change with the micro tests on the standard moments, ten replays each, counting thinking and mistakes; anything that changes how a game flows with a whole game. Keep the change only if thinking does not rise and mistakes do not rise.
+4. Never push a change to a page while a test that reads it is running.
+5. Log it: a decision in `CLASHES.md`, the work in `PROGRESS.md`.
 
 The scripts in `build/` named `make_lantern.py`, `make_stages.py`, `make_kit_campaign.py`, `make_maps.py` and `make_heroes_second_pass.py` made the v12 files. They are a record of what was moved where, not a build step: never re-run them, and edit the v12 files directly.
 
-Three scripts are build steps. Run them from the repository root after changing a map:
+Two scripts are build steps. Run them from the repository root after changing a map:
 
 | Script | Does |
 |---|---|
-| `python3 -I v12/build/make_route_maps.py` | Rebuilds `maps-route/` from `maps/` |
+| `python3 -I v12/build/maplint.py v12/maps/<map>.md` | Checks a map file against the layout and the kit page (`make-a-map.md`, The checker) |
 | `python3 -I v12/build/make_bundle.py` | Rebuilds the test bundles in `test/` |
 | `python3 -I v12/build/mapcheck.py <old file> <new file>` | Lists every number, square, card, dice and quoted line that a rewording lost |
