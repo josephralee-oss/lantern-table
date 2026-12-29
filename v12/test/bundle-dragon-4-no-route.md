@@ -15,6 +15,7 @@ These rules are everything needed while a mission is being played. Setup, hero c
 | Mission | One evening's story, played from one map file. Say "adventure" to the players |
 | Adventure mode | The gentle way of playing. Game files call it **Easy**. Say "Adventure mode" aloud |
 | Challenge mode | The full game, on **Normal** or **Hard** |
+| Setting | Easy, Normal or Hard. The save calls it the difficulty. It is not the "difficulty 12" of a check, which is the number to roll |
 | Base | Where the party is between missions: a campfire (Act 1), the Lantern Tavern (Act 2), a camp (Act 3) |
 | Hero order | Hero 1, Hero 2, Hero 3, Hero 4. A player may run more than one hero; each hero still has its own turn |
 | Tile, face | A printed 5 by 5 board. Each side is a face with its own name. A square is face, letter, number: "Raven C3" |

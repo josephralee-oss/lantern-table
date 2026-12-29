@@ -1,12 +1,18 @@
 # Lantern Table campaign
 
-## Pages
+**When this page is used:** at setup, at the base before each mission, and at each ending. It is put away during play, except the scripts a map sends you here for.
 
-Every page is named by its file name. In a game through the app the pages are given to you; otherwise `stage-setup.md` says how to fetch one by name.
+| When | Use |
+|---|---|
+| Choosing the next mission | How the campaign runs, the table for the setting (`campaign-easy.md`, `campaign-normal.md` or `campaign-hard.md`), and the Mission pool |
+| The start of every mission's chat | The darkness: the line for the week |
+| Picking a mission's kit finds and the trader's specials | Kit finds |
+| A hero picks up a shard | The first shard, or The later shards: read the script |
+| A closing scene | Where each mission starts and ends; the level-up notice; Arriving at the Lantern Tavern (step 1.3) |
+| The end of a mission | Next adventures (for the save); Handback (games through the app) |
+| The end of the campaign | The final victory |
 
-- Table for the difficulty: `campaign-easy.md`, `campaign-normal.md` or `campaign-hard.md`
-- Making a map (only when a mission has no map file): `author/map-guide.md`
-- Map files: named in the mission pool below
+Every page is named by its file name. In a game through the app the pages are given to you; otherwise `stage-setup.md` says how to fetch one by name. Map files are named in the Mission pool. A mission with no map file is built with `author/map-guide.md`.
 
 ## The story
 
@@ -14,15 +20,17 @@ Long ago the god of light kept a great lantern that held back the dark. It broke
 
 ## How the campaign runs
 
-- **Three acts.** Act 1: two opening missions (the first shard is found in the second), then a journey that ends at the Lantern Tavern. Act 2: the shard hunt (a get mission for shard 2, locate and get missions for shards 3 and 4, defending the Tavern, the lantern that will not mend, and a locate mission for who can mend it). Act 3: a journey drawn by the lantern, then a two-part quest, each starting from a campsite where a trader passes by.
-- **Levels.** Each shard gives one level, applied at the start of the next mission: shard 1 gives level 2, shard 2 level 3, shard 3 level 4 and shard 4 level 5. The mended lantern gives level 6 at the start of 3.2. The two opening missions are both played at level 1. Each table's Level played at column shows the heroes' level in every step. Levels are never removed.
-- **The next step** is decided by the table for the party's difficulty: Easy, Normal or Hard. Each row's result says which step to go to next.
-- **Weeks.** Every mission takes a week, raids included. The fastest campaign takes 12 weeks: three in Act 1, six in the shard hunt (winning 2.4 lets the party go straight to 2.6), and three final missions. The scene where the lantern will not mend takes no week.
-- **Missions come from the pool below.** Any locate or get mission works for any shard, for the lantern in 2.4b, or for the mender in 2.7: Lantern just slots in what is being hunted. Never offer a mission the save lists as played. If every mission of the type needed has been played, offer the ones played longest ago again.
-- **Who's playing.** The save records the group: Adults and older children, or Groups including younger children. Every mission in the pool has an Audience (Young family, All ages or Grown-up), and every choice or pick uses only unplayed missions that suit the group. Adults and older children: Grown-up and All ages missions. Groups including younger children: Young family and All ages missions. If that leaves fewer than a step offers, offer the ones there are; if none, any unplayed mission of the right type. Never say a mission was left out.
-- **The journeys (1.3 and 3.1)** are not drawn from a pool: the party chooses between the short hard road and the long easy road, both in the mission pool below. The long road has two night camps, and at each Lantern notes that the days are growing unnaturally short.
-- **Only missions marked Ready have a map file.** Fetch the map file before the table is set. If a step needs a mission that has no Ready map yet, build that mission from its synopsis, following `author/map-guide.md`, and tell nobody it was improvised.
-- **Before the party chooses,** tell them each option's synopsis in one sentence: the hook and the likely reward.
+| Rule | Detail |
+|---|---|
+| Three acts | **Act 1:** two opening missions (the first shard is found in the second), then a journey that ends at the Lantern Tavern. **Act 2:** the shard hunt (a get mission for shard 2, locate and get missions for shards 3 and 4, defending the Tavern, the lantern that will not mend, and a locate mission for who can mend it). **Act 3:** a journey drawn by the lantern, then a two-part quest, each starting from a campsite where a trader passes by |
+| Hero levels | Each shard gives one hero level, applied at the start of the next mission: shard 1 gives hero level 2, shard 2 hero level 3, shard 3 hero level 4 and shard 4 hero level 5. The mended lantern gives hero level 6 at the start of 3.2. The two opening missions are both played at hero level 1. Each table's Level played at column shows the heroes' level in every step. Hero levels are never removed |
+| The next step | Decided by the table for the party's setting: Easy, Normal or Hard. Each row's result says which step to go to next |
+| Weeks | Every mission takes a week, raids included. The fastest campaign takes 12 weeks: three in Act 1, six in the shard hunt (winning 2.4 lets the party go straight to 2.6), and three final missions. The scene where the lantern will not mend takes no week |
+| Missions come from the pool | Any locate or get mission works for any shard, for the lantern in 2.4b, or for the mender in 2.7: just slot in what is being hunted. Never offer a mission the save lists as played. If every mission of the type needed has been played, offer the ones played longest ago again |
+| Who's playing | The save records the group. **Adults and older children:** Grown-up and All ages missions. **Groups including younger children:** Young family and All ages missions. Every choice or pick uses only unplayed missions that suit the group. If that leaves fewer than a step offers, offer the ones there are; if none, any unplayed mission of the right type. Never say a mission was left out |
+| The journeys (1.3 and 3.1) | Not drawn from a pool: the party chooses between the short hard road and the long easy road, both in the Mission pool. The long road has two night camps, and at each you note that the days are growing unnaturally short |
+| Only missions marked Ready have a map file | Fetch the map file before the table is set. If a step needs a mission that has no Ready map yet, build that mission from its synopsis, following `author/map-guide.md`, and tell nobody it was improvised |
+| Before the party chooses | Tell them each option's synopsis in one sentence: the hook and the likely reward |
 
 ## The darkness
 
@@ -125,7 +133,7 @@ Read the script for shards 2, 3 and 4 word for word, the moment a hero picks the
 
 ## Where each mission starts and ends
 
-Every mission's chat starts at the party's base and its closing scene ends where this table says. The Act 1 and Act 3 camps each have their own page.
+Every mission's chat starts at the party's base and its closing scene ends where this table says.
 
 | Step | The chat starts at | The closing scene ends with |
 |---|---|---|
@@ -139,8 +147,7 @@ Every mission's chat starts at the party's base and its closing scene ends where
 | 3.2 | The mender's camp | Making camp on the quest road |
 | 3.3 | A camp on the quest road | The final victory |
 
-- Act 1 camp page: `stage-base.md`
-- Act 3 camp page: `stage-base.md`
+The Act 1 and Act 3 camps are both on `stage-base.md`.
 
 ## Arriving at the Lantern Tavern
 
@@ -178,11 +185,11 @@ A scene, not a mission: no map, no fights and no week. Tell it at the Lantern Ta
 
 ## Kit finds
 
-Kit finds are lasting equipment the heroes find on missions, on top of gold and one-use cards. Lantern picks them **one step at a time**: each mission's finds at the visit to the camp or the Tavern before that mission (in a new game, when hero creation is finished), and records them in the save (`stage-heroes.md`). The trader's specials for a visit are picked when the shop opens, from the same list. Nothing is ever picked ahead, so a save never gives away what is still to come.
+Kit finds are lasting equipment the heroes find on missions, on top of gold and one-use cards. You pick them **one step at a time**: each mission's finds at the visit to the base before that mission (in a new game, when hero creation is finished), silently, and record them in the save (`stage-ending.md`, the save). They are what the heroes find on the mission's find spots, and what the "rarest find" line of mission information describes. The trader's specials for a visit are picked when the shop opens, from the same list. Nothing is ever picked ahead, so a save never gives away what is still to come.
 
-**How many, by the heroes' level on the mission** (the Level column of the campaign table):
+**How many, by the hero level on the mission** (the Level played at column of the campaign table):
 
-| Heroes' level | Kit finds on the mission | Picked from | Trader's specials before the mission |
+| Hero level | Kit finds on the mission | Picked from | Trader's specials before the mission |
 |---|---|---|---|
 | 1 | 2 | 2 plain | Fine |
 | 2 | 2 | 1 plain, 1 fine | Fine |
@@ -195,9 +202,9 @@ Kit finds are lasting equipment the heroes find on missions, on top of gold and 
 - Pick only items a hero at the table can use (the Who column), and spread them: over each pair of missions, every hero should be able to use at least one find.
 - Never pick the same item twice in a campaign. The exceptions are plain kit, a masterwork weapon and a plus 1 weapon, which may be picked once for each hero, and a second time for a hero's second weapon.
 - Never pick a starting upgrade the hero already chose at the new game.
-- Anything a map file names uses up one of the step's kit finds: a named spot ("a fine kit find in the chest behind the leader") takes the pick of that tier, and a map's own item (its rarest find) takes the place of one pick. Lantern chooses where all the others are (Where they go, below).
+- Anything a map file names uses up one of the step's kit finds: a named spot ("a fine kit find in the chest behind the leader") takes the pick of that tier, and a map's own item (its rarest find) takes the place of one pick. You choose where all the others are (Where they go, below).
 - Two specials for each visit to the trader, at a camp or the Tavern (one on Easy), never an item among the finds and never the same two as the visit before.
-- The shop price is what it costs to buy, and Lantern reads it out. The value is what the trader pays if the card is sold.
+- The shop price is what it costs to buy, and you read it out. The value is what the trader pays if the card is sold.
 
 **Plain kit**
 
@@ -292,10 +299,10 @@ Each mission's map file is named in the Map file column.
 | Type | Mission | Audience | Synopsis | Map file | Status | In a few words |
 |---|---|---|---|---|---|---|
 | Opening | The Dragon's Tax Bill | All ages | The Crown wants a dragon's unpaid taxes, and the heroes are sent to collect them before the King's guard storm his mountain. A bit of digging suggests the dragon may already have paid. Likely reward: 20 gold each, and a dragon who owes you a favour. | `maps/dragons-tax-bill.md` | Ready | collect a dragon's unpaid taxes |
-| Opening | Goblin Market | All ages | Goblins have stolen something precious from every hero, and the only place to win it back is a midnight market that vanishes at first light. Everything there is a bargain, and every bargain is a trick. Likely reward: your own gear back and 20 gold each. | `maps/goblin-market.md` | Ready | chase the goblins through a midnight market |
+| Opening | Goblin Market | All ages | Goblins have stolen something precious from every hero, and the only place to win it back is a midnight market that vanishes at first light. Everything there is a bargain, and every bargain is a trick. Likely reward: your own gear back and 20 gold each. | `maps/goblin-market.md` | Ready | win back your things at a midnight goblin market |
 | Opening | The Runaway Wedding Cake | Young family | Baker Puddifoot's three-tier wedding cake has sprung legs and run off into town, and the wedding is at noon. Catch it, calm it and get it to the chapel in one piece, before a jealous rival baker ruins it for good. Likely reward: 20 gold each, and the best seat at the wedding feast. | `maps/runaway-wedding-cake.md` | Ready | catch a wedding cake that has run away |
 | Opening | Pirates of the Duck Pond | Young family | A crew of pirates no bigger than teacups has seized the village pond, and they're holding the prize duck to ransom on the day of the duck race. Get the duck back before four o'clock, and find out why the pirates came. Likely reward: 20 gold each, and free cake at the fete. | `maps/pirates-of-the-duck-pond.md` | Ready | rescue the prize duck from teacup pirates |
-| Opening | The Wake at Crowfoot Inn | Grown-up | Old Edwin Crowfoot lies in an open coffin in his own taproom, and at his wake the solicitor reads out a will that names the guest who poisoned him. Then the candles gutter, and when they're lit again the name has been torn away. The mourners' coach leaves at dawn, and the killer with it. Likely reward: 20 gold each, and a room at the Crowfoot whenever you need one. | `maps/wake-at-crowfoot.md` | Ready | solve a murder at an innkeeper's wake |
+| Opening | The Wake at Crowfoot Inn | Grown-up | Old Edwin Crowfoot lies in an open coffin in his own taproom, and at his wake the solicitor reads out a will that names the guest who poisoned him. Then the candles gutter, and when they're lit again the name has been torn away. The mourners' coach leaves at dawn, and the killer with it. Likely reward: 20 gold each, and a room at the Crowfoot whenever you need one. | `maps/wake-at-crowfoot.md` | Ready | unmask a poisoner at a wake before dawn |
 | Opening | Ashes at Thornwick Mill | Grown-up | Thornwick's watermill burned to the ground last night with old Hob the miller asleep inside. The magistrate has a travelling tinker in irons and means to hang him at noon, every witness tells a different story, and the miller's apprentice swears she heard someone calling from under the ashes. Likely reward: 20 gold each, and a village that owes you a life. | `maps/thornwick-mill.md` | Ready | find out who really burned Thornwick Mill |
 | 1.3 | The Ridge | All ages | The short hard road: one long day straight over the high ridge with no camp and no rest. A riddle on the waystone, a trapped traverse under a hail of rocks, an eagle's eyrie with a treasure in the nest, and the hooded shard-hunters close behind. Ends at the guide. Likely reward: 25 gold each, and a safe place to bring the shard. | `maps/the-ridge.md` | Ready | take the short hard road over the ridge |
 | 1.3 | The Valley Road | All ages | The long easy road: three days down the valley with the shard glowing in its cloth, two cold nights camped by the road, and something following the glow. Moths at Brackwater, a grumpy troll at the Weir Bridge, and hooded hunters waiting in Lamp Lane. Ends at the guide. Likely reward: 25 gold each, and a safe place to bring the shard. | `maps/valley-road.md` | Ready | take the long easy road along the valley |
@@ -322,7 +329,7 @@ Each mission's map file is named in the Map file column.
 | Get | The Glass Maze | All ages | The shard hides among a thousand reflections | - | No map yet | find your way through the glass maze |
 | Get | The Frozen Windmill | All ages | An ice wizard spins the shard in his windmill to freeze the valley | - | No map yet | stop an ice wizard's windmill |
 | Get | The Mole King's Mine | Young family | The Mole King's miners dug a glowing stone out of the deep seam, and he has set it in his throne. He won't give it away, but he does love a swap. Get past the rock beetles, strike a deal, and keep it from the hooded ones digging up from below. Likely reward: 25 gold each, and the shard. | `maps/mole-kings-mine.md` | Ready | bargain with the Mole King |
-| 2.4 | The Siege of the Lantern Tavern | All ages | Hold the Tavern against the acolytes through the night: three waves, build-up turns between them to rally the town and lay traps, and four shard-hounds racing for the lantern in the last. Catch three hounds and they'll lead you to shard 4. Likely reward: 25 gold each. | `maps/siege-lantern-tavern.md` | Draft | defend the Lantern Tavern |
+| 2.4 | The Siege of the Lantern Tavern | All ages | Hold the Tavern against the acolytes through the night: three waves, build-up turns between them to rally the town and lay traps, and four shard-hounds racing for the lantern in the last. Catch three hounds and they'll lead you to shard 4. Likely reward: 25 gold each. | `maps/siege-lantern-tavern.md` | Draft | hold the Lantern Tavern through the night |
 | 3.1 | The Ashen Pass | All ages | The short hard road: straight across the dead land in one push, with no camp and the acolytes in the way. Ends at the mender | - | No map yet | cross the Ashen Pass in one push |
 | 3.1 | The Grey Shore | All ages | The long easy road: round by the coast with two night camps, in near-permanent dusk. Ends at the mender | - | No map yet | take the long road round the Grey Shore |
 | 3.2 | The Acolytes' Gate | All ages | The quest, part 1: break through the defences of the acolytes' stronghold, which stands over the god's shrine | - | No map yet | break through the acolytes' gate |
@@ -345,6 +352,6 @@ The last column of the mission pool, In a few words, is how a mission is named i
 
 ## Handback (games played through the app)
 
-Said at the very end of a mission played through the Lantern Table app, after the ending speech and the save, word for word. Fill each gap in square brackets: the choices are the missions in the save's Next adventures line, each by its In a few words from the mission pool, joined into one sentence ("chase the goblins through a midnight market, solve a murder at an innkeeper's wake, or catch a wedding cake that has run away"). With one choice, say "Next, you can" in place of "You can either". If the campaign is over, leave out the second sentence.
+Said at the very end of a mission played through the Lantern Table app, after the ending speech and the save, word for word. Fill each gap in square brackets: the choices are the missions in the save's Next adventures line, each by its In a few words from the mission pool, joined into one sentence ("win back your things at a midnight goblin market, unmask a poisoner at a wake before dawn, or catch a wedding cake that has run away"). With one choice, say "Next, you can" in place of "You can either". If the campaign is over, leave out the second sentence.
 
 > Your saved game is ready on your app for the next adventure. You can either [the choices]. Or, if you'd like another chance to do better at [this mission's title], you can try this map again. On behalf of Joe, thank you for taking part in the adventure.
