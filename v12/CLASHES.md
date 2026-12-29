@@ -70,3 +70,4 @@ Each was decided so the work could go on. "Was" is what the level1 files said.
 | 40 | `lantern.md`, Laying an area | "Name every token to fetch" made Lantern ask for hidden foes' tokens before an ambush | Tokens of hidden foes are asked for only when they appear |
 | 41 | `stage-heroes.md` | Two lines disagreed on when the roll is asked for after the loadout | With a choice: after the answer. With no choice: in the same reply |
 | 42 | `stage-setup.md` | The plain-text setup sheet needed one paragraph from the widgets page, so a text game fetched 24,600 characters for it | The paragraph is now in `stage-setup.md` |
+| 43 | `maps/giants-pantry.md`, A4 | The skill was called "Handle Animal" here and "Animal Handling" on every other page (one word per thing) | "Animal Handling" |
