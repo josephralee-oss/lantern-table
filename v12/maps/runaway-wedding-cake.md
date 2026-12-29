@@ -49,134 +49,137 @@ For the Lantern Table app's screens, which read it through the game server. Lant
 
 Madam Crumbwell, the rival baker across the square, who hexed the cake so the wedding goes wrong and the town's orders come to her. Her big apprentice Dollop and his delivery lads are out in the square with a net and a sack of salt: one handful of salt on the cake and its magic dies, and so does the cake. Crumbwell herself waits at the chapel, to swap in her own burnt cake and salt the real one if it ever gets there.
 
-**Tone.** This is a Young family comedy. Nobody gets hurt badly on this map. A beaten apprentice sits down in a heap of flour and says "Fair enough", and is tied up with piping string. Describe fights as slapstick: custard, flour clouds, buns bouncing off heads, people slipping on icing.
+**Tone.** A Young family comedy. Nobody gets hurt badly. A beaten apprentice sits down in a heap of flour and says "Fair enough", and is tied up with piping string. Fights are slapstick: custard, flour clouds, buns bouncing off heads, people slipping on icing.
 
 ## Opponent numbers
 
-This map is played at level 1 only. These are each opponent's plain numbers. In a fight, the numbers in the fight's rating row replace them. Never make up an opponent's numbers. To hit means its attack bonus: it needs the hero's armour class minus that bonus (never less than 2). Saves is its bonus on every saving throw. Damage is per attack, with the dice rolled honestly.
+Hero level 1 only. These are each opponent's plain numbers; in a fight the rating row's numbers replace them. Every foe moves 6 squares.
 
-### Apprentice (each apprentice is one token)
+| Opponent | Token | Attack | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+|---|---|---|---|---|---|---|---|---|
+| Apprentice | One token each | Rolling pin, melee | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
+| Bun thrower (F1) | One token each | Stale rock buns, **Ranged**, range 8 | As an apprentice | | | | | |
+| Dollop, the big apprentice (F1) | One token | Two rolling pins, melee | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
+| Madam Crumbwell (F2) | One token | A big copper ladle, melee | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
+| Gertrude, the meadow goose (F3) | Boss token B1 | Beak and wings, melee | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
 
-Attack: rolling pin, melee. Move 6 squares.
+- In a fight's row the bun throwers are counted among the apprentices. The fight's token table says which apprentices are bun throwers.
+- Anyone else who fights (a shopper, a market dog nobody mentioned) uses the apprentice's numbers.
 
-**Nature:** Paid in cake ends, not loyal, and more afraid of Madam Crumbwell than of the heroes. He fights until he is beaten, and fights on when his boss falls. A caught apprentice tells all: "She's at the chapel with a burnt cake and the salt!" He attacks the nearest hero every turn.
+**Nature lines**
 
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
+| Who | Nature |
+|---|---|
+| Apprentice | Paid in cake ends, not loyal, and more afraid of Madam Crumbwell than of the heroes. He fights until he is beaten, and fights on when his boss falls. Caught, he tells all: "She's at the chapel with a burnt cake and the salt!" |
+| Bun thrower | As an apprentice. He fights until he is beaten. He throws at the nearest hero he can see every turn |
+| Dollop | Leader: twice the size of the others, floury to the elbows, carrying the net and the sack of salt. Loves a scrap. He never flees and never gives up. Beaten and tied up, he says Madam Crumbwell has a burnt cake waiting at the chapel, "and the rest of the salt" |
+| Madam Crumbwell | Leader. Spiteful, and cornered. She never flees and never gives up. Beaten and tied up, she bursts into tears and admits she only wanted someone to like her cakes. Her sack of salt is story only: she waves it and threatens, but it changes nothing in the fight |
+| Gertrude | A goose as tall as a hero, who rules the jetty and hates everyone. Furious, not cruel. Given bread, she paddles off and forgets everyone. Once she charges, she fights until she is beaten. Beaten, she flaps off onto the river, honking |
 
-### Bun thrower (each is one token, in F1)
-
-Attack: stale rock buns, **Ranged**, range 8. Move 6 squares. The same numbers as an apprentice. In a fight's row the bun throwers are counted among the apprentices: the fight's Placing tokens line says which apprentices are bun throwers.
-
-**Ranged foes.** A foe the map marks Ranged shoots the nearest hero it can see, up to its range. If a hero is next to it at the start of its turn, it first steps back out of reach (that hero gets a free swing as it goes), then shoots. If it cannot step away, it shoots at disadvantage.
-
-**Nature:** as an apprentice. He fights until he is beaten. He throws at the nearest hero he can see every turn.
-
-### Dollop, the big apprentice (one token, in F1)
-
-Attack: two rolling pins, melee, two blows a turn. Move 6 squares. Leader: twice the size of the others, floury to the elbows, carrying the net and the sack of salt.
-
-**Nature:** Loves a scrap. He never flees and never gives up: he fights until he is beaten. He attacks the nearest hero every turn. Beaten and tied up, he says Madam Crumbwell has a burnt cake waiting at the chapel, "and the rest of the salt".
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
-
-### Madam Crumbwell (one token, in F2)
-
-Attack: a big copper ladle, melee, two blows a turn. Move 6 squares. Leader. Her sack of salt is story only: she waves it and threatens, but it changes nothing in the fight.
-
-**Nature:** Spiteful, and cornered. She never flees and never gives up: she fights until she is beaten. She attacks the nearest hero every turn. Beaten and tied up, she bursts into tears and admits she only wanted someone to like her cakes.
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
-
-### Gertrude, the meadow goose (boss token B1, in F3)
-
-Attack: beak and wings, melee, two attacks a turn. Move 6 squares. Beast: a goose as tall as a hero, who rules the jetty and hates everyone.
-
-**Nature:** Furious, not cruel. Given bread, she paddles off and forgets everyone. Once she charges, she fights until she is beaten, and attacks the nearest hero every turn. Beaten, she flaps off onto the river, honking.
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
-
-### The cake
-
-Not an opponent: monster token M1, small, quick (8 squares a move) and harmless (The cake section).
-
-Anyone else who fights (a shopper, a market dog nobody mentioned): use the apprentice's numbers.
+**Not an opponent: the cake.** Monster token M1 (The cake, below).
 
 ## Fights
 
-Each fight below gives where and when it happens, where the tokens go, its special rules and what follows it. Who fights, and with what numbers, comes from the Party rating section. Never add or remove anyone.
+Who fights, and with what numbers, comes from the Party rating section. Each entry here gives the place, the squares, the special rules and what follows.
 
 ### F1. Dollop and the delivery lads (on every route)
 
 **Where and when:** A2, in the market square (Wolf). Dollop's gang have the cake cornered by the fountain, net out, and the salt sack open. They turn on the heroes the moment the party comes into the square. The cake bolts in the confusion (The cake). Talking does not stop them.
 
-**Placing tokens:** Dollop on Wolf B2, then his apprentices on Wolf B4, Wolf A2, Wolf B5, Wolf A3, Wolf C5, Wolf A4, in that order. **The second, fourth and sixth placed (Wolf A2, Wolf A3, Wolf A4) are bun throwers**, along the back of the square; the rest have rolling pins. With fewer apprentices, place only the first ones listed. Heroes, coming in from the street: Player 1 on Wolf E2, Player 2 on Wolf E3, Player 3 on Wolf E4, Player 4 on Wolf D3.
-
-**Special rules for this fight:**
+| Token | Square |
+|---|---|
+| Dollop | Wolf B2 |
+| His apprentices, in this order. With fewer apprentices, place only the first ones listed | Wolf B4, Wolf A2, Wolf B5, Wolf A3, Wolf C5, Wolf A4 |
+| Which are bun throwers | **The second, fourth and sixth placed (Wolf A2, Wolf A3, Wolf A4)**, along the back of the square. The rest have rolling pins |
+| Heroes, coming in from the street: Player 1, 2, 3, 4 | Wolf E2, Wolf E3, Wolf E4, Wolf D3 |
 
 - **The fountain well** (Wolf B3) blocks the way but not the view.
-- **The old oak** (Wolf D4) can be climbed (the kit page): a hero on top is Raised.
-
-**After the fight.** Dollop's apron pocket holds 6 gold and card 24, Smoke pellet. The sack of salt goes in the fountain.
+- **The old oak** (Wolf D4) can be climbed: a hero on top is Raised.
+- **After the fight:** Dollop's apron pocket holds 6 gold and card 24, Smoke pellet. The sack of salt goes in the fountain.
 
 ### F2. Madam Crumbwell at the chapel (on every route)
 
-**Where and when:** A3, in the chapel (Swan), the moment the party brings the cake in. Crumbwell is already there, beside the cake table, with her burnt cake under a cloth and the rest of the salt, and her apprentices along the dais. She shrieks "That's MY wedding cake!" and the fight begins. The cake hides under a pew and takes no part; nobody can salt it while the fight goes on.
+**Where and when:** A3, in the chapel (Swan), the moment the party brings the cake in. Crumbwell is already there, beside the cake table, with her burnt cake under a cloth and the rest of the salt, and her apprentices along the dais. She shrieks "That's MY wedding cake!" and the fight begins. The cake hides under a pew and takes no part. Nobody can salt it while the fight goes on.
 
-**Placing tokens:** Madam Crumbwell on Swan C2, then her apprentices on Swan B2, Swan D2, Swan B1, Swan D1, Swan A2, Swan E2, in that order. Heroes, coming in through the chapel door: Player 1 on Swan C5, Player 2 on Swan B4, Player 3 on Swan C4, Player 4 on Swan D4. The cake (M1) under the pew by the door, on Swan B5.
+| Token | Square |
+|---|---|
+| Madam Crumbwell | Swan C2 |
+| Her apprentices, in this order | Swan B2, Swan D2, Swan B1, Swan D1, Swan A2, Swan E2 |
+| Heroes, coming in through the chapel door: Player 1, 2, 3, 4 | Swan C5, Swan B4, Swan C4, Swan D4 |
+| The cake (M1), under the pew by the door | Swan B5 |
 
-**Special rules for this fight:**
-
-- **The dais** (Swan B1, D1) is Raised; the cake table (Swan C1) can be climbed to stand Raised.
+- **The dais** (Swan B1, D1) is Raised. The cake table (Swan C1) can be climbed to stand Raised.
 - **The pillars** (Swan B3, D3) block movement and sight and give cover beside them.
 - **The pews** (Swan A5, B5, D5, E5) are difficult to cross.
-- **When Crumbwell falls** the fight goes on: her apprentices keep fighting until they are beaten. The fight ends when no foe is left standing.
+- **When Crumbwell falls** the fight goes on: her apprentices keep fighting until they are beaten.
 
 ### F3. Gertrude the goose (optional)
 
-**Where and when:** A4, on the jetty (Otter). Gertrude guards the end of the jetty, where a fisherman left his basket and a picnic. She charges anyone who steps onto the jetty's planks (Otter C3 to C5) or comes within 2 squares of her. **This fight is optional.** There are two ways past her without a fight, and Lantern offers them as choices once the party sees her:
+**Where and when:** A4, on the jetty (Otter). Gertrude guards the end of the jetty, where a fisherman left his basket and a picnic. She charges anyone who steps onto the jetty's planks (Otter C3 to C5) or comes within 2 squares of her.
 
-- **Give her bread.** The bakery's bread, a bun from the bun throwers, any crust. Thrown to her, she forgets everyone and paddles off to eat it.
-- **Calm her.** A hero who knows animals can soothe her with an Animal Handling check, difficulty 10, as an action. On a fail she charges, and the fight begins.
+**Two ways past without a fight.** Offer both as options once the party sees her.
 
-**Placing tokens:** Gertrude (boss token B1) covering Otter D2, E2, D3 and E3. Heroes, coming along the bank from Fox: Player 1 on Otter A1, Player 2 on Otter A2, Player 3 on Otter B1, Player 4 on Otter B2.
+| Way | How | On a failure |
+|---|---|---|
+| Give her bread | The bakery's bread, a bun from the bun throwers, any crust. Thrown to her, she forgets everyone and paddles off to eat it | No check |
+| Calm her | A hero who knows animals soothes her: Animal Handling, difficulty 10, as an action | She charges, and the fight begins |
 
-**Special rules for this fight:**
+| Token | Square |
+|---|---|
+| Gertrude (boss token B1) | Otter D2, E2, D3 and E3 |
+| Heroes, coming along the bank from Fox: Player 1, 2, 3, 4 | Otter A1, Otter A2, Otter B1, Otter B2 |
 
-- **The river** (Otter rows 4 and 5, apart from the jetty at C4 and C5) is deep water; the shallows (Otter A3, B3, D3, E3) are difficult to cross.
-- **She never flees** once the fight has begun (a lone beast never does, `lantern.md`, Fights: she fights until she is beaten.
+- **The river** (Otter rows 4 and 5, apart from the jetty at C4 and C5) is deep water. The shallows (Otter A3, B3, D3, E3) are difficult to cross.
+- **She never flees** once the fight has begun.
 
 ## Party rating
 
-Every fight is built from the party rating in the save. This map's rating pages, one for each hero level and party size:
+| Party | Rating page |
+|---|---|
+| Hero level 1, 3 heroes | `maps/runaway-wedding-cake-rating-1-3.md` |
+| Hero level 1, 4 heroes | `maps/runaway-wedding-cake-rating-1-4.md` |
 
-- Hero level 1, 3 heroes: `maps/runaway-wedding-cake-rating-1-3.md`
-- Hero level 1, 4 heroes: `maps/runaway-wedding-cake-rating-1-4.md`
+In each fight's table, take the row with the highest rating at or below the party rating (the first row if the rating is lower than every row). Set the fight up exactly as the row says. Then add extra hit points to the foe the row names: (party rating minus the row's rating) divided by the row's rating per extra hit point, rounded.
 
-On the page for this party, in the fight's table, take the row with the highest rating at or below the party rating (the first row if the rating is lower than every row). Set the fight up exactly as the row says. Then add extra hit points to the foe the row names: (party rating minus the row's rating) divided by the row's rating per extra hit point, rounded. Anything the row does not give comes from Opponent numbers and the fight's own notes.
-
-**Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 20 gold for each hero, plus 56 for what a typical party finds: two thirds of the 40 gold placed (27) and a third of the 88 shop price of the one-use cards (29). That is 136 for 4 heroes and 116 for 3. Kit finds are not counted.
+**Expected loot** (for the scorecard at the ending): 136 for 4 heroes and 116 for 3.
 
 ## Clock
 
 The wedding is at noon in St Bride's chapel. The game opens as the clock strikes nine.
 
-- **Easy:** no time limit. The bride is late too, and the vicar says they will wait for the cake.
-- **Normal:** the bells ring at noon: three hours.
-- **Hard:** the bride's mother has brought the wedding forward to eleven: two hours.
+| Setting | Deadline |
+|---|---|
+| Easy | No time limit. The bride is late too, and the vicar says they will wait for the cake |
+| Normal | The bells ring at noon: three hours |
+| Hard | The bride's mother has brought the wedding forward to eleven: two hours |
 
-To win, the cake must be on the cake table in the chapel, whole, before the bells.
+**To win,** the cake must be on the cake table in the chapel, whole, before the bells.
 
-Times: a fight, ten minutes. Searching an area, ten minutes; searching a red herring, five minutes. A proper conversation, fifteen minutes. Each failed grab at the cake, a quarter of an hour while it gets away. The bakery to the square, five minutes. The square to the chapel, five minutes. The square to the meadow, ten minutes. Down the well and along the overflow to the meadow, twenty minutes. Played straight, the party reaches the chapel at about half past ten.
+| Takes time on this map | How long |
+|---|---|
+| Each failed grab at the cake | A quarter of an hour while it gets away |
+| The bakery to the square | Five minutes |
+| The square to the chapel | Five minutes |
+| The square to the meadow | Ten minutes |
+| Down the well and along the overflow to the meadow | Twenty minutes |
+
+Played straight, the party reaches the chapel at about half past ten. A fight, a search and a proper conversation take their usual times: ten, ten and fifteen minutes. Searching a red herring takes five.
+
+## The cake
+
+| | |
+|---|---|
+| Token | Monster token M1: small, quick (8 squares a move), and harmless |
+| Chased | It runs from anyone who chases it. A grab needs a dexterity check (difficulty 13). A failed grab sends it off to the next area on its route |
+| Its route | Bakery, square, cistern, meadow, and round again |
+| What brings it | It comes to anyone who talks gently or sings, and stops for anything sugary |
+| Carried | It wriggles: the carrier moves 2 squares fewer |
+| In a fight | Nobody attacks the cake, and it never fights |
+| Deep water | If it reaches the deep water (Otter rows 4 and 5), it melts away |
 
 ## Areas
+
+Offer each area's finds as search options, mixed with red herrings of your own.
 
 ### A1. Puddifoot's Bakery (Hawk, Heron; Ground)
 
@@ -184,20 +187,16 @@ Times: a fight, ten minutes. Searching an area, ten minutes; searching a red her
 
 Warm, sweet, wrecked. An empty cake stand, a trail of icing out of the front door, and Puddifoot wringing his apron.
 
-**Traps:** 1, a sack of flour balanced on top of the bakehouse door (Heron C5), left there by an apprentice sneaking out.
-
-**Ways on:**
-
-- The shop door (Hawk A3) to the street and the square, where the icing trail leads.
-- The yard door (Heron C5): an alley round the back to the meadow, ten minutes.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- The empty cake stand: tiny sugary footprints, and a whiff of something sour (Crumbwell's hex). A hero with Alchemist's nose knows it's a hex.
-- The flour bins: card 23, Flash powder (it's very fine flour, and it works the same).
-- Puddifoot's recipe book: "Iced with love, it will follow a kind voice." The clue to the twist.
-- The till: Puddifoot presses 5 gold on the party "for expenses, any expenses, just find it!".
-- The ovens: hot, empty, nothing.
+| | |
+|---|---|
+| Trap (1) | A sack of flour balanced on top of the bakehouse door (Heron C5), left there by an apprentice sneaking out |
+| Way on | The shop door (Hawk A3) to the street and the square, where the icing trail leads |
+| Way on | The yard door (Heron C5): an alley round the back to the meadow, ten minutes |
+| To find | The empty cake stand: tiny sugary footprints, and a whiff of something sour (Crumbwell's hex). A hero with Alchemist's nose knows it's a hex |
+| To find | The flour bins: card 23, Flash powder (it's very fine flour, and it works the same) |
+| To find | Puddifoot's recipe book: "Iced with love, it will follow a kind voice." The clue to the twist |
+| To find | The till: Puddifoot presses 5 gold on the party "for expenses, any expenses, just find it!" |
+| Nothing | The ovens: hot, empty |
 
 ### A2. Market square (Ram, Wolf; Ground)
 
@@ -205,21 +204,17 @@ Warm, sweet, wrecked. An empty cake stand, a trail of icing out of the front doo
 
 Market day. Stalls, shoppers and pigeons, and somewhere among them a cake running on little sugar legs. Crumbwell's shop is on the street. **F1 happens here.**
 
-**Traps:** 1, a giant mousetrap baited with a sugar mouse outside Crumbwell's shop door (Ram C2), set for the cake.
-
-**Ways on:**
-
-- The chapel door at Wolf C1, up the steps.
-- Down the lane off Ram's south doorway, or straight off Wolf's south edge, to the water meadow.
-- Down the fountain well (put Shaft 1 down beside it, on Wolf C3): the cake can squeeze through the grate; heroes need to lift it (strength check, difficulty 12).
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- A fruit stall: a sugared plum, which the cake will stop for.
-- A dropped purse under a stall: 6 gold.
-- Crumbwell's shop window: a cake exactly like Puddifoot's, burnt black. She plans to swap it in.
-- Crumbwell's shop shelves: card 19, Alchemist's fire ("Crumbwell's Extra-Hot Oven Starter"), and card 22, Flask of oil.
-- Crumbwell's locked counter drawer (Sleight of Hand, difficulty 12, or Dollop's key after F1): a silver cake knife (the map's own kit find, Loot).
+| | |
+|---|---|
+| Trap (1) | A giant mousetrap baited with a sugar mouse outside Crumbwell's shop door (Ram C2), set for the cake |
+| Way on | The chapel door at Wolf C1, up the steps |
+| Way on | Down the lane off Ram's south doorway, or straight off Wolf's south edge, to the water meadow |
+| Way on | Down the fountain well (put Shaft 1 down beside it, on Wolf C3): the cake can squeeze through the grate; heroes need to lift it (strength check, difficulty 12) |
+| To find | A fruit stall: a sugared plum, which the cake will stop for |
+| To find | A dropped purse under a stall: 6 gold |
+| To find | Crumbwell's shop window: a cake exactly like Puddifoot's, burnt black. She plans to swap it in |
+| To find | Crumbwell's shop shelves: card 19, Alchemist's fire ("Crumbwell's Extra-Hot Oven Starter"), and card 22, Flask of oil |
+| To find | Crumbwell's locked counter drawer (Sleight of Hand, difficulty 12, or Dollop's key after F1): a silver cake knife, the map's own kit find (below) |
 
 ### A3. St Bride's chapel (Swan, Owl; Ground)
 
@@ -227,37 +222,29 @@ Market day. Stalls, shoppers and pigeons, and somewhere among them a cake runnin
 
 Flowers, pews and a nervous groom. The cake table is on the dais (Swan C1). Getting the cake here, whole, before the bells, is the win. **F2 happens here, the moment the party brings the cake in.**
 
-**Traps:** 1, a slick of fresh floor polish just inside the vestry (Owl C2), which the apprentices "helped" with.
-
-**Ways on:**
-
-- Back down the steps to the square.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- The vestry cupboard: card 20, Holy water. Splashed on the cake, it breaks Crumbwell's hex and the cake goes still (and can't run, or help, again).
-- The vestry first-aid box: card 14, Healing potion.
-- The groom: the rings, a very long speech, and 10 gold he insists on giving "whoever saves the cake".
-- The bell rope: ringing it early brings the whole town running, and changes nothing else.
+| | |
+|---|---|
+| Trap (1) | A slick of fresh floor polish just inside the vestry (Owl C2), which the apprentices "helped" with |
+| Way on | Back down the steps to the square |
+| To find | The vestry cupboard: card 20, Holy water. Splashed on the cake, it breaks Crumbwell's hex and the cake goes still (and can't run, or help, again) |
+| To find | The vestry first-aid box: card 14, Healing potion |
+| To find | The groom: the rings, a very long speech, and 10 gold he insists on giving "whoever saves the cake" |
+| To find | The bell rope: ringing it early brings the whole town running, and changes nothing else |
 
 ### A4. Water meadow (Fox, Otter; Ground)
 
 **Lay:** Fox below Wolf. Otter to the right of Fox, as the riverbank and jetty.
 
-Long grass, a stream with a footbridge, ducks, and the river beyond the jetty. If the cake reaches the deep water (Otter rows 4 and 5), it melts away. Gertrude the goose rules the jetty. **F3 can happen here.**
+Long grass, a stream with a footbridge, ducks, and the river beyond the jetty. Gertrude the goose rules the jetty. **F3 can happen here.**
 
-**Traps:** 1, a rabbit snare on the trodden path down to the stream (Fox C1).
-
-**Ways on:**
-
-- Back up to the square.
-- The overflow from the cistern comes out on Fox's west edge, by the stream.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- The fisherman's basket, at the end of the jetty, past Gertrude: card 28, Potion of water breathing.
-- The abandoned picnic, beside it: a jar of honey, which the cake loves, and a forgotten purse with 9 gold.
-- The ducks: very interested in the cake. They can be a help or a disaster.
+| | |
+|---|---|
+| Trap (1) | A rabbit snare on the trodden path down to the stream (Fox C1) |
+| Way on | Back up to the square |
+| Way on | The overflow from the cistern comes out on Fox's west edge, by the stream |
+| To find | The fisherman's basket, at the end of the jetty, past Gertrude: card 28, Potion of water breathing |
+| To find | The abandoned picnic, beside it: a jar of honey, which the cake loves, and a forgotten purse with 9 gold |
+| To find | The ducks: very interested in the cake. They can be a help or a disaster |
 
 ### A5. Under the square (Toad, Bat; Cellar)
 
@@ -265,27 +252,21 @@ Long grass, a stream with a footbridge, ducks, and the river beyond the jetty. I
 
 The fountain's old cistern and an overflow tunnel. Dark, drippy, and exactly where a frightened cake would hide. The well comes down at Toad C2 (Shaft 1 up).
 
-**Traps:** 1, a rotten rung on the cistern's iron ladder, just below the well (Toad C2).
-
-**Ways on:**
-
-- Up the well to the square.
-- The overflow through Toad's south doorway, twenty minutes along the tunnel, out to the meadow stream.
-- Bat's east doorway: a dead end where the cake hides, shivering.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- A lost toy boat and 4 gold in the silt.
-- A smuggler's tin on a ledge: card 25, Potion of climbing, and card 21, Caltrops.
-- Rats, very interested in the cake.
+| | |
+|---|---|
+| Trap (1) | A rotten rung on the cistern's iron ladder, just below the well (Toad C2) |
+| Way on | Up the well to the square |
+| Way on | The overflow through Toad's south doorway, twenty minutes along the tunnel, out to the meadow stream |
+| Way on | Bat's east doorway: a dead end where the cake hides, shivering |
+| To find | A lost toy boat and 4 gold in the silt |
+| To find | A smuggler's tin on a ledge: card 25, Potion of climbing, and card 21, Caltrops |
+| To find | Rats, very interested in the cake |
 
 ## Links between levels
 
-- Shaft 1: down on Wolf C3 (beside the fountain well), up on Toad C2.
-
-## The cake
-
-The cake is monster token M1: small, quick (8 squares a move), and harmless. It runs from anyone who chases it, a grab needs a dexterity check (difficulty 13), and a failed grab sends it off to the next area on its route: bakery, square, cistern, meadow, and round again. It comes to anyone who talks gently or sings, and stops for anything sugary. Carried, it wriggles: the carrier moves 2 squares fewer. Nobody attacks the cake, and it never fights.
+| Link | Down | Up |
+|---|---|---|
+| Shaft 1 | Wolf C3 (beside the fountain well) | Toad C2 |
 
 ## Twist
 
@@ -293,40 +274,28 @@ The cake isn't naughty, it's frightened. Crumbwell's hex made it run, but Puddif
 
 ## The shard (only when this is the party's second mission, step 1.2)
 
-When this map is played first (step 1.1) there is no shard here: skip this section.
+Played first (step 1.1), there is no shard here: skip this section.
 
-When it is played second, the first shard of the lantern is on this map, and the party must have it by the end. It turned up in a sack of flour in the autumn, and Puddifoot thought it so pretty that he set it on top of the cake as a sugar star. The hex took hold of it, and that is why the cake woke up. There is one shard. Put it in the first of these places the party reaches, and never say it could have been somewhere else:
+Played second, the first shard of the lantern is on this map, and the party must have it by the end. It turned up in a sack of flour in the autumn, and Puddifoot thought it so pretty that he set it on top of the cake as a sugar star. The hex took hold of it, and that is why the cake woke up. There is one shard. Put it in the first of these places the party reaches, and never say it could have been somewhere else.
 
-1. **A discovery, on the cake.** The first time a hero holds the cake calmly and looks it over, the star on top is not sugar at all: a sliver of crystal, warm to the touch. Lifted off, the cake sighs and stops trembling, but it still needs carrying.
-2. **At the climax, on Crumbwell.** If the party has not found it when F2 starts, Crumbwell prised it off the cake in the square while the apprentices had it netted. It falls from her apron when she falls.
-3. **If it is still not found,** Puddifoot finds it in the icing in the closing scene, and hands it over, mystified.
-
-The moment a hero picks it up, read **the shard script** from the campaign page (`campaign.md`, section The first shard), word for word. In the closing scene, after the reward, read **the level-up notice** from the same section. The party carries the shard with them, wrapped in a cloth, and the save counts it: "Shards home: 1". On this map [place] is St Bride's: "As you leave St Bride's, ...".
-
-## Loot
-
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader. Gold and cards come only from the To find lists.
-
-| Area | Find | Value |
+| Order | Where | How |
 |---|---|---|
-| A1 | 5 gold, Puddifoot's expenses | - |
-| A1 | Card 23, Flash powder | 3 |
-| A2 | 6 gold | - |
-| A2 | 6 gold, Dollop's apron (after F1) | - |
-| A2 | Card 24, Smoke pellet (after F1) | 2 |
-| A2 | Card 19, Alchemist's fire | 3 |
-| A2 | Card 22, Flask of oil | 1 |
-| A2 | The map's own kit find (one of the mission's 2): Silver cake knife (blank card) | 15 |
-| A3 | 10 gold, from the groom | - |
-| A3 | Card 20, Holy water | 3 |
-| A3 | Card 14, Healing potion | 5 |
-| A4 | 9 gold | - |
-| A4 | Card 28, Potion of water breathing | 3 |
-| A5 | 4 gold | - |
-| A5 | Card 25, Potion of climbing | 3 |
-| A5 | Card 21, Caltrops | 1 |
+| 1 | A discovery, on the cake | The first time a hero holds the cake calmly and looks it over, the star on top is not sugar at all: a sliver of crystal, warm to the touch. Lifted off, the cake sighs and stops trembling, but it still needs carrying |
+| 2 | At the climax, on Crumbwell | If the party has not found it when F2 starts, Crumbwell prised it off the cake in the square while the apprentices had it netted. It falls from her apron when she falls |
+| 3 | If it is still not found | Puddifoot finds it in the icing in the closing scene, and hands it over, mystified |
 
-**Rarest find: Silver cake knife.** Crumbwell's locked counter drawer: a silver cake knife, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver knife"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Silver cake knife.** Main or off hand, magic. A dagger: 1d4 + DEX, plus 1 to hit and damage, throw 4 squares. Glows near a curse. **Value 15.** An unknown item can't be used until it's identified.
+- The moment a hero picks it up, read **the shard script** from the campaign page (The first shard), word for word.
+- In the closing scene, after the reward, read **the level-up notice** from the same section.
+- The party carries the shard with them, wrapped in a cloth, and the save counts it: "Shards home: 1".
+- On this map [place] is St Bride's: "As you leave St Bride's, ...".
+
+## The map's own kit find
+
+One of the mission's 2 kit finds. In Crumbwell's locked counter drawer (A2): a silver cake knife, unknown until identified. The hero takes a blank card and writes "Unknown silver knife" (kit page, Unknown items). Once identified, they write:
+
+**Silver cake knife.** Main or off hand, magic. A dagger: 1d4 + DEX, plus 1 to hit and damage, throw 4 squares. Glows near a curse. **Value 15.**
+
+Gold and cards on this map come only from the To find lists.
 
 ## The longer nights
 
@@ -338,13 +307,13 @@ Puddifoot grumbles that he bakes by candlelight now: "the sun gets up later ever
 
 | Exit | What happens | Reward |
 |---|---|---|
-| Win | The cake reaches the cake table whole before the bells, and Crumbwell's swap is foiled. | 20 gold each |
-| Partial | The cake arrives after the bells, or missing a tier, or Crumbwell got away and nobody can prove she hexed it. | 10 gold each |
-| Lose | The bells ring with the cake melted in the river or salted, or the party is beaten in a fight. The wedding goes ahead with Crumbwell's burnt cake, and she gets the town's orders. | Nothing |
+| Win | The cake reaches the cake table whole before the bells, and Crumbwell's swap is foiled | 20 gold each |
+| Partial | The cake arrives after the bells, or missing a tier, or Crumbwell got away and nobody can prove she hexed it | 10 gold each |
+| Lose | The bells ring with the cake melted in the river or salted, or the party is beaten in a fight. The wedding goes ahead with Crumbwell's burnt cake, and she gets the town's orders | Nothing |
 
 Example win speech: "Congratulations! You've caught a runaway wedding cake, sung it home and got it onto the table just in time. Madam Crumbwell is tied up with her own piping string, and the bride says it's the best cake she's ever seen. That's a win."
 
-Found gold on this map comes only from the To find lists. Any card a hero takes is a printed card by number; give the usual instructions (`lantern.md`, Searching and finds of the rules).
+**Expected loot** for the scorecard: 136 for 4 heroes and 116 for 3.
 
 # PART 4: AUTHOR NOTES
 
@@ -390,3 +359,34 @@ Tokens needed: M1 for the cake, M5 for Puddifoot, boss token B1 for Gertrude, th
 |---|---|---|---|
 | 3 | Gertrude: 21 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | Gertrude: 29 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | Gertrude: 38 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn |
 | 4 | Gertrude: 45 hit points, armour class 12, +4 to hit, 1d6+4, two attacks a turn | Gertrude: 57 hit points, armour class 12, +4 to hit, 2d6+4, two attacks a turn | Gertrude: 79 hit points, armour class 12, +4 to hit, 1d6+11, two attacks a turn |
+
+## Notes moved out of play (second pass)
+
+- **Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 20 gold for each hero, plus 56 for what a typical party finds: two thirds of the 40 gold placed (27) and a third of the 88 shop price of the one-use cards (29). That is 136 for 4 heroes and 116 for 3. Kit finds are not counted.
+- Nature lines no longer repeat "attacks the nearest hero every turn": it is the rule for every foe (`lantern.md`, A foe's turn).
+- Opponent numbers no longer explain To hit, Saves and Damage (`lantern.md`, Rolls), or repeat the Ranged foe rule (`lantern.md`, A foe's turn).
+
+## Loot table (values are on the kit page; places are in the To find lists)
+
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader. Gold and cards come only from the To find lists.
+
+| Area | Find | Value |
+|---|---|---|
+| A1 | 5 gold, Puddifoot's expenses | - |
+| A1 | Card 23, Flash powder | 3 |
+| A2 | 6 gold | - |
+| A2 | 6 gold, Dollop's apron (after F1) | - |
+| A2 | Card 24, Smoke pellet (after F1) | 2 |
+| A2 | Card 19, Alchemist's fire | 3 |
+| A2 | Card 22, Flask of oil | 1 |
+| A2 | The map's own kit find (one of the mission's 2): Silver cake knife (blank card) | 15 |
+| A3 | 10 gold, from the groom | - |
+| A3 | Card 20, Holy water | 3 |
+| A3 | Card 14, Healing potion | 5 |
+| A4 | 9 gold | - |
+| A4 | Card 28, Potion of water breathing | 3 |
+| A5 | 4 gold | - |
+| A5 | Card 25, Potion of climbing | 3 |
+| A5 | Card 21, Caltrops | 1 |
+
+**Rarest find: Silver cake knife.** Crumbwell's locked counter drawer: a silver cake knife, unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver knife"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Silver cake knife.** Main or off hand, magic. A dagger: 1d4 + DEX, plus 1 to hit and damage, throw 4 squares. Glows near a curse. **Value 15.** An unknown item can't be used until it's identified.
