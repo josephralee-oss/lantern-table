@@ -360,7 +360,7 @@ const ROUTE = { get: [['The Mole King\'s Mine', 2], ['The Giant\'s Pantry', 2], 
 const STEP_KIND = { '2.1': ['get', 2], '2.2': ['locate', 3], '2.3': ['get', 3], '2.4b': ['get', 4], '2.5': ['locate', 4], '2.6': ['get', 4], '2.7': ['locate', 4] };
 function routeSave(save) {
   if (opt.route !== 'on' || !save) return save;
-  const step = (/^Next step:\s*([0-9.]+b?)/m.exec(save) || [])[1], played = (/^Missions played:(.*)$/m.exec(save) || [, ''])[1], kind = STEP_KIND[step];
+  const step = (/^Next step:\s*(\d\.\d+b?)/m.exec(save) || [])[1], played = (/^Missions played:(.*)$/m.exec(save) || [, ''])[1], kind = STEP_KIND[step];
   let out = save.replace(/^Group:\s*adults and older children\./m, 'Group: groups including younger children.'), note = out !== save ? 'group set to groups including younger children' : '';
   if (kind) {
     const next = ROUTE[kind[0]].filter(([name, lv]) => lv <= kind[1] && !played.includes(name)).map(x => x[0]);
