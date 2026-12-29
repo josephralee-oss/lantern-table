@@ -33,7 +33,7 @@ const BASE = `https://raw.githubusercontent.com/josephralee-oss/lantern-table/${
 const PAGE = /^(?:[a-z0-9-]+\/){0,2}[a-z0-9-]+\.md$/;
 const BARRED = /^(test|build|app|author)\/|^(PROGRESS|CLASHES|REPORT|MOVED|DESIGN|FILEMAP)\.md$/i;
 async function page(name) {
-  if (!PAGE.test(name) || BARRED.test(name)) return null;
+  if (!PAGE.test(name) || (BARRED.test(name) && name !== 'author/map-guide.md')) return null;     // the map guide is a game page: Lantern builds a mission with no map file from it
   for (let i = 0; i < 8; i++) {
     try { const r = await fetch(BASE + name, { headers: { 'cache-control': 'no-cache' } }); if (r.ok) return await r.text(); if (r.status === 404) return null; } catch {}
     await new Promise(z => setTimeout(z, i === 0 ? 3000 : 30000));
@@ -184,7 +184,7 @@ async function sendPlay(said, extra, kind, saveText, lastReply) {
   fightJustEnded = false;
   if (!due) return lantern(msg, kind);
   let note = aside(noteAsk(first, said)); if (note.length < 800) note = aside(noteAsk(first, said));
-  if (note.length < 800) { cutsAbandoned++; fs.appendFileSync(T, `\n[app] no usable handover note (${note.length} characters): nothing was put away.\n`); return lantern(msg, kind); }
+  if (note.length < 800) { cutsAbandoned++; fs.appendFileSync(T, `\n[app] no usable handover note (${note.length} characters): nothing was put away. What Lantern wrote instead:\n\n${note}\n`); return lantern(msg, kind); }
   const fe = /FIGHT ENDED:\s*\**\s*(F\d+)/i.exec(note); if (!first && fe) fightsDone.add(fe[1].toUpperCase());
   const before = rows[rows.length - 1].sent, { kept, away } = keptPages();
   playCut = true; costBase += sessCost; sessCost = 0; delete sessions.lantern;
