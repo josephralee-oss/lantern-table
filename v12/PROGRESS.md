@@ -93,7 +93,7 @@ Rules for this pass:
 |---|---|---|---|
 | R1 | lantern.md sections 8 to 12 | 1 | done 28 Dec 23:21 UTC: read in full, 7 edits, clashes 21 to 25 |
 | R2 | kit-10.md: deck and spell cards as tables; faces checked | 1 | done 28 Dec 23:22 UTC: read in full. Deck rewritten as four tables with every card's effect and value (all 36 printed values checked against the old list by script); spell table split into who has it and what it does (34 rows); intro trimmed; tile grids left exactly as printed. Clashes 26 to 29 |
-| R3 | Maps, in-play part first, then parts 1 and 3 | 18 (one or two a session) | in progress. Done: talking-map-shop (29 Dec 00:18 UTC), valley-road (29 Dec 00:15 UTC), the-ridge (29 Dec 00:12 UTC), thornwick-mill and wake-at-crowfoot (29 Dec 00:08 UTC), pirates-of-the-duck-pond and runaway-wedding-cake (29 Dec 00:03 UTC), goblin-market (28 Dec 23:59 UTC), dragons-tax-bill (28 Dec 23:26 UTC). To do, in this order: library-lost-things, clockwork-informant, giants-pantry, mole-kings-mine, siege-lantern-tavern, then the four in aside/ |
+| R3 | Maps, in-play part first, then parts 1 and 3 | 18 (one or two a session) | in progress. Done: library-lost-things (29 Dec 00:22 UTC), talking-map-shop (29 Dec 00:18 UTC), valley-road (29 Dec 00:15 UTC), the-ridge (29 Dec 00:12 UTC), thornwick-mill and wake-at-crowfoot (29 Dec 00:08 UTC), pirates-of-the-duck-pond and runaway-wedding-cake (29 Dec 00:03 UTC), goblin-market (28 Dec 23:59 UTC), dragons-tax-bill (28 Dec 23:26 UTC). To do, in this order: clockwork-informant, giants-pantry, mole-kings-mine, siege-lantern-tavern, then the four in aside/ |
 | R4 | stage-heroes.md, stage-levelup.md, heroes/*.md | 8 | to do |
 | R5 | campaign.md and the three tables | 4 | to do |
 | R6 | stage-setup.md, stage-base.md | 2 | to do |
@@ -145,3 +145,5 @@ Things Joe has had to point out, so check each is truly closed: only the DM file
 - 29 Dec 00:15 UTC. valley-road done: 22,786 -> 19,893. Lost only the 'Level 2' column and stray 'Level 2' lines. The dusk times moved from The longer nights to the Clock section. 8 of 18 maps done. Next: talking-map-shop (hero level 3 onwards: expect bigger opponent tables).
 
 - 29 Dec 00:18 UTC. talking-map-shop done: 21,526 -> 19,113. Lost only repeats ('Move 6 squares' on each foe, now said once; stray 'Level 3' lines). For maps with several hero levels the opponent numbers are two tables: one of token, attack and attacks a turn; one of opponent by hero level. Use the same for library, clockwork, giants-pantry, mole-kings-mine. 9 of 18 done. Next: library-lost-things.
+
+- 29 Dec 00:22 UTC. library-lost-things done: 21,903 -> 19,210. Lost only repeats and the empty 'Level N' headings. Two clashes found and decided (33 swarms falter or fight on; 34 wrong blank-card example). Waves and summoning are now When/What tables. 'only where the table says so' now reads 'only where the rating row says so'. 10 of 18 done. Next: clockwork-informant (Draft).
