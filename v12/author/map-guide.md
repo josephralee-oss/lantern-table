@@ -265,3 +265,5 @@ Each one named uses up one of the mission's kit finds, so never name more than t
 
 **Where it goes.** Spread the finds across the areas so that a party that skips one area still finds most of it. List every find in the Loot table with its area and value.
 
+
+**Moments for the "pays off later" picks.** Make sure each map has occasional moments where the picks from the heroes' Later pools can matter: a written clue in an old script, a climb or swim, a trap, a locked door, a beast, a potion of unknown use. (Moved here from the hero creation page, where Lantern did not need it.)
