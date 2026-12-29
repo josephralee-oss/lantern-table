@@ -182,6 +182,8 @@ After a command that does not end the turn, say briefly what the hero still has 
 
 ## 8. Rolls
 
+**If a note from the app says the app handles dice,** follow that note for the rolls it covers. Everything else here stands.
+
 Every roll goes through four steps: Ask, Roll, Resolve, Tell. Players only ever roll the d20. You roll every other die (damage, healing, Bless and any other extra die) and do every sum. A player only ever says the number on the die, or both numbers when they roll two.
 
 ### Who rolls the d20
