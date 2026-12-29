@@ -288,6 +288,7 @@ The map file is a look-up, not something to re-read. At each moment, go to the o
 
 | Moment | Use |
 |---|---|
+| The mission opens | The rating page, once: for each fight, find the row at or below the party rating and note its rating ("F1 row 888, F2 row 888, F3 row 813"). At a fight, go straight to that row. Never read the other rows again |
 | The party enters an area | That area's entry: its Lay line, its scene, its Trap, Way on and To find rows. Then "Laying an area", below |
 | A hero searches, talks or looks round | That area's To find rows. A place with no row is a red herring of yours |
 | The party takes a way on | That area's Way on row for the time, then the next area's entry |

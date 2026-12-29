@@ -38,3 +38,14 @@ Old paths are on `level1`. New paths are under `v12/` on `rewrite-full`. Nothing
 - Rating pages are unchanged.
 - A new or re-sized map file should be written in the four-part layout (`author/map-guide.md`, section 2), with the Easy, Normal and Hard fight tables in Part 4.
 - `dev/GUIDE.md` sections 4, 5 and 8 name old files and DM section numbers.
+
+## Added 29 December: things the app could do (for the app chat)
+
+| What | Why | Size of the gain |
+|---|---|---|
+| Send only the rating rows a mission uses | The party rating is fixed for a mission, so only one row a fight is ever used. The whole rating page is 9,000 to 35,000 characters and is re-read on every reply | About 4 to 17 cents a game, by size alone. `v12/build/make_bundle.py` has a `rows_only` function that shows the cut; `v12/test/bundle-dragon-4-rows.md` is the result |
+| Send Part 2 of the map only during play, Part 1 until the opening is told, Part 3 at the ending, never Part 4 | Part 4 is author notes and is about a third of some map files | About 5 cents a game |
+| The per-message effort beta (header `mid-conversation-output-config-2026-07-01`) | Changes effort for one hard turn without breaking the cache. Sonnet 5.6 supports it | Untested: see `v12/test/README.md` |
+| Hold the fight facts (hit points, squares, turn order) and hand them back each turn | One micro test: 35% less thinking at that moment | Untested over a whole game |
+| Hand the STATE line back at the top of the next turn | Lantern writes it at the end of every fight reply | Untested |
+| Read `[PAUSE]` and wait for the table | Lets Lantern lay an area in one reply instead of three | Two calls saved for each area laid |
