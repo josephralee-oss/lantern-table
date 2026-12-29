@@ -150,7 +150,7 @@ Every character printed must be `.` or another square a creature can stand on. A
 
 Foe numbers only ever come from the simulator. Never choose, round or nudge one by hand.
 
-Foes are blocked by each other (Joe's ruling of 29 December). The simulator on this branch has that as its default: `OPT = {'foeblock': True}` near the top of `dev/sim/mapsim.py`. Check the line is there before sizing.
+Foes pass through each other's squares, as heroes pass through friends. That is the simulator's default: `OPT = {}` near the top of `dev/sim/mapsim.py`. Check nothing has set `foeblock` before sizing.
 
 1. **Give the search somewhere to start.** In `dev/sim/cal2.json`, copy the entry of any map at the same hero level to a new key `<name>@<hero level>` (The Stargazer's Tower started from `clockwork@4`). It is only a starting point for the search: the choice does not change the answer.
 2. **Find the sizing factors and the curve** (about 10 to 20 minutes on two cores; run it in the background and wait for `DONE` in the log; `stepcurve.py` in the next step prints `done` when it finishes):
@@ -249,4 +249,4 @@ Say so in the map file, as the model does, and do not guess:
 
 - **3 heroes.** Run step 5 again with `H=3` for a 3-hero page.
 - **Other hero levels.** Each needs its own step 5 and its own page.
-- **A fight worked out without the simulator.** There is no formula. If one is ever written, it must allow for foes blocking each other, which depends on the room: measured on 29 December, blocking was worth about a quarter of a hero down a mission in the Giant's Pantry and most of a whole hero in the Talking Map Shop.
+- **A fight worked out without the simulator.** There is no formula.

@@ -323,7 +323,7 @@ Every option with an end square, every "move to", and every foe's move must pass
 | Each step | To any of the 8 neighbouring squares, diagonals included: 1 |
 | Entering Difficult, Climb or Swim | 2 |
 | A link (kit page) | Stairs 1. Ladder, shaft or trapdoor 2 |
-| Other creatures | A hero passes through a friend's square, never an enemy's, and never ends on either. A foe passes through nobody: other foes block it just as heroes do, so it goes round or waits behind them. A foe may end on a fallen hero's square (Going down) |
+| Other creatures | A hero passes through a friend's square, never an enemy's, and never ends on either. A foe moves the same way: it passes through another foe's square, never a hero's, and never ends on either. A foe may end on a fallen hero's square (Going down) |
 | Between tiles | Open meets open: anywhere along the edge. Any doorway: only straight through its middle square, never diagonally. Any wall: no way through |
 | Total | The cheapest path must be within the creature's speed |
 | To touch something | To search, open, take, give, help or heave, be on it or beside it. To pick up, be on its square. Shooting, throwing, spells and shouting use range |
