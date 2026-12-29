@@ -223,6 +223,8 @@ const BL = /^\s*(ROLL |DAMAGE|HIT:|MISS:|CRIT:|ONE:|PASS:|FAIL:)/;
 const picksOf = (text) => { const p = {}, b = {}; let cur = ''; for (const l of text.split(/\r?\n/)) { const m = /^\s*PICK ([A-D]):\s*(.+)$/.exec(l); if (m) { cur = m[1]; p[cur] = m[2].trim(); b[cur] = []; } else if (cur && BL.test(l)) b[cur].push(l.trim()); else if (l.trim() !== '') cur = ''; } for (const k of Object.keys(b)) if (!b[k].length || !/^ROLL /.test(b[k][0])) delete b[k]; else b[k] = b[k].join('\n'); p._blocks = b; return p; };
 const stripPicks = (text) => { const out = []; let cur = false; for (const l of text.split(/\r?\n/)) { if (/^\s*PICK [A-D]:/.test(l)) { cur = true; continue; } if (cur && BL.test(l)) continue; if (l.trim() !== '') cur = false; out.push(l); } return out.join('\n'); };
 
+// which lettered choice a short message picks, if exactly one: "Lantern, B", "Lantern, B. Hilda talks to Tilly", "Lantern, Pip takes C"
+const pickLetter = (said) => { const t = said.trim(); if (t.split(/\s+/).length > 14 || /\?/.test(t)) return null; const m = [...t.matchAll(/(?:^[Ll]antern[,.:]?\s+(?:[Oo]ption\s+|[Cc]hoice\s+)?|\b(?:picks?|takes?|chooses?|option|choice|goes with|go with|goes for|go for)\s+)([A-D])(?=[.,!:;]|\s*$|\s+[-(])/g)]; const set = new Set(m.map(x => x[1])); return set.size === 1 ? [...set][0] : null; };
 // one chat: from "Hello Lantern" to the end of the adventure (or the reply limit)
 async function playChat(saveText) {
   let done = '', reply = await lantern('Hello Lantern', 'play'), queue = [], lastHeard = '', pending = '', firstExtra = saveText ? 'YOUR SAVE from last time (for you to read; the app pastes it when you say "Lantern, PASTE SAVE"):\n' + saveText : '';
@@ -272,8 +274,7 @@ async function playChat(saveText) {
         }
         handled.dice_passed++;
       }
-      const letter = (/^\s*lantern[,.:]?\s*(?:option\s+|choice\s+)?([A-D])[.!]?\s*$/i.exec(said) || [])[1];
-      const L = letter && letter.toUpperCase();
+      const L = pickLetter(said);
       if (L && picks[L] && !queue.length && PICKROLL && opt.dice === 'handler' && picks._blocks[L]) {
         handled.pick = (handled.pick || 0) + 1; log('Table hears at once', picks[L]);
         armed = { L, line: picks[L], block: picks._blocks[L], said }; heard = picks[L]; lastHeard = heard;
