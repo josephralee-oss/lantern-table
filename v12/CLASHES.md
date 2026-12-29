@@ -158,3 +158,10 @@ No serious fault. 20 of the 26 fixes from test 2 confirmed in play.
 | 116 | `stage-ending.md`, The party rating | Two rounding ties in the scorecard gave ratings of 960, 964 or 969 | Nearer step, higher when halfway; rating worked exactly and rounded once, halves up |
 | 117 | Small wording | The round call read like initiative; "where is everyone" named no foes; unclear who goes first after a fight | Round call says "Hit points:"; foes listed in a fight; next turn is the hero after the one who acted last |
 | 118 | NOT CHANGED, for Joe | Thornwick Mill: Rubble and Player 3 both on Heron D2; Crake described as seen from the green though the hedge rule hides Lynx B1. Goblin Market: long grass "gives partial cover" (the rules know half and three-quarters only). Cloak of Elvenkind value 18 on its map, 20 on the kit page | Squares and cover feed the simulator, so left alone and listed for Joe. The cloak is not a clash: the kit page says a map's own value wins |
+
+## From the simulator check (29 December, midday)
+
+| No. | Where | The fault | Decided |
+|---|---|---|---|
+| 119 | `lantern.md`, Starting a fight | v12 had every foe roll its own initiative. The simulator (and Lantern in the play tests it was matched to) uses one roll for the leader and one shared by all the other foes | v12 now says so. Fewer rolls too. Left as it is: heroes roll a plain d20 in v12; the simulator gives them +1 to +3. Small, and ties going to heroes roughly offsets it |
+| 120 | The step raise | I told Joe the step raise should go into the rules. Wrong: the newest decision (27 December, late, `dev/sim/steptest/RESULTS.md`) is one page per map and step, with that map's own measured raise built into the page. All 13 pages for hero levels 2 to 4 (4 heroes) are built that way | No step raise rule in v12. New maps are sized the same way: for the step they are played at, with their own measured raise built in. Not covered: steps 1.1 and 1.2 (+20 and +40 on Normal) are applied nowhere; small, left for Joe |

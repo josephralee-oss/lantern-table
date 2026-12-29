@@ -190,3 +190,17 @@ Run 2 played a whole first mission (102 replies) and the next chat to the second
 ## Flow test 3 (29 December, read at 11:47 UTC)
 
 Run 3 played Ashes at Thornwick Mill whole (119 replies) and the next chat through a first fight of Goblin Market (59 replies). Verdict: stable, nothing serious, 2 wrong sums in about 200. Rule gaps and clashes fixed as 98 to 117; 118 lists three map points left for Joe. Flow test 4 NOT started: Joe moved the priority to hero level 4 and the simulator at 11:45, so the next whole-game runs will be hero level 4 tests.
+
+## Map-making proof (started 29 December, 12:15 UTC). Joe's order, confirmed
+
+1. Simulator checks. DONE 12:40.
+   - It runs in the cloud workspace: worktree /home/claude/lt-level1 (branch level1), `cd dev/sim`, `PYTHONPATH=.`.
+   - Same numbers: with the old movement rule (OPT foeblock) Pantry 2.6 gives 0.61 / 1.58 / 2.91 against the recorded 0.61 / 1.49 / 2.83, Map Shop 2.5 gives 1.06 / 1.82 / 3.18 against 1.13 / 1.78 / 3.14 (2,000 missions each at 600, 1000, 1450).
+   - FINDING: with the live rule (foes pass through each other, the simulator's default since 28 Dec) the same pages give Pantry 0.69 / 1.76 / 3.08 and Map Shop 1.70 / 2.35 / 3.69. The pages are too hard now. The re-size of all 13 maps is needed before M11 to M16.
+   - My rulings against the simulator: two-attack foes match (move, then attack; second attack to an adjacent hero or lost). Companions are not modelled, which matches "never attack, never attacked, do not block". Initiative: fixed to the simulator's group roll (clash 119).
+   - Hero numbers: the level-up tables in v12 match rules/level-up.md on level1.
+2. Step raise: NOT added (clash 120). Pages carry their own map's raise.
+3. NEXT: write one new map by hand in v12 layout (a hero level 4 mission with no map yet, from the campaign page's Mission pool), with its simulator module, sizing under the live movement rule, rating page, campaign line; and `v12/build/maplint.py`, a checker that refuses a map that breaks the layout (four parts, fixed tables, every square on its tile per kit-10.md grids, tokens within the kit, rating page fights match).
+4. Then the guides: rewrite `v12/author/map-guide.md` for the whole chain (dev/GUIDE.md section 8 and 3 are the old how-to); list other how-to-make guides needed (rating page, simulator module, test, save, hero page, campaign entry).
+5. Then a fresh agent (Agent tool, allowed by Joe "agent in this window is fine") makes a DIFFERENT map from the guide alone; check with maplint and the simulator.
+6. Report to Joe BEFORE starting the M11 to M16 test prompts or the re-size.
