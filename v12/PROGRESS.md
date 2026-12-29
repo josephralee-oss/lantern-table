@@ -237,3 +237,9 @@ All 15 fight pages for hero levels 2 to 4 re-sized with foes passing (reports: `
   - Valley Road (K3S, K3M, K3W, 6 fights): real 12 drops, simulator 12.9. 5 of 6 in range; K3W F1 out (real 6, simulator 1.4), the known four-natural-20s fight.
   - The Ridge (J9, H5, 4 fights): real 6, simulator 3.1. All 4 in range, but the Hunt-Warden fight ran above the simulator both times (2 against 0.75, 4 against 1.85, each a 17% chance).
   - F1 and F2 (also The Ridge) not mirrored: the tool has no record of the commit they read.
+
+## 29 Dec, 16:45 UTC: Game A against Game B; campaign test built
+
+- Game B (handler settles players' dice) against Game A (Lantern does all dice), The Dragon's Tax Bill, one game each: 121 and 122 Lantern calls, fight writing about 43,000 tokens each, $3.33 and $3.24 at list prices (Claude Code's estimate). No token or call saving from the hand-off; 25 player rolls answered at once. Both games already have the old dice saving (dice numbers supplied with the message, no dice tool round trips).
+- `cchost.mjs` now has: `picks=on` (a line for each choice, read out at once, `note-picks.md`), `missions=N` and `save=latest` (campaign, the save carried from chat to chat, `players-campaign.md`), `cuts=on` (stable version 1's two cuts: at play start and after each fight except the last, with a handover note; setup, base and campaign pages put away, map Part 1 and Part 4 dropped, fought fights' sections dropped). All tested with scripted stand-ins only.
+- Joe: choices carrying their own roll left out for now.

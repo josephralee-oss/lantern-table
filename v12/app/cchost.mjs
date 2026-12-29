@@ -19,7 +19,7 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
 const label = args[0];
-const opt = { dice: 'handler', max: '160', model: 'claude-sonnet-5-6', effort: 'low', handler: 'claude-haiku-5-5', players: 'claude-haiku-5-5', branch: 'rewrite-full', seed: '1', picks: 'off', missions: '0', save: '' };
+const opt = { dice: 'handler', max: '160', model: 'claude-sonnet-5-6', effort: 'low', handler: 'claude-haiku-5-5', players: 'claude-haiku-5-5', branch: 'rewrite-full', seed: '1', picks: 'off', missions: '0', save: '', cuts: 'off' };
 for (const a of args.slice(1)) { const i = a.indexOf('='); if (i > 0) opt[a.slice(0, i)] = a.slice(i + 1); }
 let outDir = '';
 const fail = (m) => { console.error('STOPPED: ' + m); try { if (outDir) fs.appendFileSync(path.join(outDir, 'errors.txt'), '\n--- STOPPED: ' + m + '\n'); } catch {} process.exit(2); };
@@ -51,7 +51,7 @@ const tray = (head) => [head + ' (use each list in order, left to right, and nev
 const lanternRules = await need('lantern.md');
 const handlerRules = await need('app/handler.md');
 const CAMPAIGN = Math.max(0, Math.min(12, parseInt(opt.missions, 10) || 0));
-const PICKS = opt.picks === 'on';
+const PICKS = opt.picks === 'on', CUTS = opt.cuts === 'on';
 const playersBrief = await need(CAMPAIGN ? 'app/players-campaign.md' : 'app/players-brief.md');
 const picksNote = PICKS ? await need('app/note-picks.md') : '';
 const diceNote = opt.dice === 'handler' ? await need('app/note-dice.md') : '';
@@ -123,15 +123,71 @@ async function lantern(message, kind) {
     fs.appendFileSync(path.join(outDir, 'thinking.md'), `\n## Lantern call ${lanternCalls}\n\n${r.thought || '[none handed over]'}\n`);
     sessCost = r.turn_cost || sessCost; lastCost = costBase + sessCost;
     if (r.compacted) fs.appendFileSync(T, `\n[app] WARNING: Claude Code tidied the chat on its own at Lantern call ${lanternCalls}. Results after this point are not like the API.\n`);
-    if (!isFetch) { replies++; log(`Lantern ${replies}`, r.text); return r.text; }
+    if (!isFetch) {
+      replies++; log(`Lantern ${replies}`, r.text);
+      const inFight = /^\s*STATE:/m.test(r.text); if (wasFight && !inFight) { fightJustEnded = true; fightsEnded++; } wasFight = inFight;
+      return r.text;
+    }
     const names = fetchLine[1].split(',').map(x => x.trim().replace(/^`|`$/g, '')).filter(Boolean);
     const parts = [];
-    for (const nm of names) { const p = await page(nm); parts.push(p ? `=== PAGE ${nm} ===\n${p}` : `=== PAGE ${nm} === (the app has no page of that name)`); }
+    for (const nm of names) { const p = await page(nm); if (p) pagesGiven.set(nm, p); parts.push(p ? `=== PAGE ${nm} ===\n${p}` : `=== PAGE ${nm} === (the app has no page of that name)`); }
     fs.appendFileSync(T, `\n[app] pages given to Lantern: ${names.join(', ')}\n`);
     msg = parts.join('\n\n') + '\n\n[The app: those are the pages you asked for. Now give Lantern\'s reply to the players.]';
   }
   fail('Lantern asked for pages six times in a row.');
 }
+
+// ---- putting things away (cuts=on): the two cuts of stable version 1 ----
+// 1. when play starts: the setup chat and the setup pages go. 2. after each fight except the last: the chat since the last cut and that fight's sections go.
+// Each time Lantern first writes itself a handover note; then a fresh conversation starts from the rules, the pages still needed, the save and the note.
+const pagesGiven = new Map(); let playCut = false, wasFight = false, fightJustEnded = false, fightsEnded = 0, cutsAbandoned = 0; const fightsDone = new Set(), cutLog = [];
+const AWAY = /^(stage-setup|stage-setup-widgets|stage-heroes|stage-base|stage-levelup|stage-ending|campaign|campaign-[a-z]+)\.md$/;
+const isMap = (n) => /^maps\//.test(n) && !/-rating-/.test(n), isRating = (n) => /-rating-/.test(n);
+const fightsOnMap = () => { const n = [...pagesGiven.keys()].find(isMap); if (!n) return 0; const t = pagesGiven.get(n), a = t.indexOf('# PART 2'), b = t.indexOf('# PART 3'); return ((a >= 0 ? t.slice(a, b > a ? b : undefined) : t).match(/^### F\d+\./gm) || []).length; };
+const dropSections = (text, re) => text.split(/\n(?=#{2,3} )/).filter(p => !re.test(p.split('\n')[0])).join('\n');
+function keptPages() {
+  const kept = [], away = [];
+  for (const [n, t0] of pagesGiven) {
+    if (AWAY.test(n)) { away.push(n); continue; }
+    let t = t0;
+    if (isMap(n)) { const a = t.indexOf('# PART 2'), b = t.indexOf('# PART 4'); if (a >= 0) t = t.slice(0, t.indexOf('\n')) + '\n\n' + t.slice(a, b > a ? b : undefined); for (const f of fightsDone) t = dropSections(t, new RegExp(`^### ${f}\\.`)); }
+    if (isRating(n)) for (const f of fightsDone) t = dropSections(t, new RegExp(`^## ${f}\\.`));
+    kept.push(`=== PAGE ${n}${t === t0 ? '' : ' (only the parts still needed)'} ===\n${t}`);
+  }
+  return { kept, away };
+}
+const noteAsk = (first, said) => `[From the app, not the players. The players have just said: ${said}\n\n` + (first
+  ? 'Before the adventure begins, the app is going to put away everything said so far, the setup, hero and base pages, the campaign pages, and Part 1 and Part 4 of the map page. Write a handover note for yourself, to be read in place of this conversation. Start with these two lines exactly:\nRATING PLAYED: the party rating this adventure is being played at, as a number\nSTEP: the campaign step this adventure is'
+  : 'A fight has just ended. The app is going to put away everything said since your last handover note, that note itself, and that fight\'s section of the map page and of the rating page. Write a new handover note for yourself, to be read in place of all of it. It must stand on its own, so carry forward whatever in your earlier note still matters. Start with these three lines exactly:\nFIGHT ENDED: the fight\'s label on the map page, such as F1\nRATING PLAYED: the number\nSTEP: the campaign step')
+  + `\n\nWhat you will still have in front of you afterwards, so DO NOT copy or describe any of it: your rules; the save the players pasted (if there was one); the kit page, the play page and the hero pages; and Part 2 and Part 3 of the map page with the rating rows, for ${first ? 'every fight' : 'the fights still to come'}.\n\nWhat the note is for: only what is true now and is written nowhere in those. Put in, briefly:\n1. Each hero: who plays them, and what has changed since the save or since hero creation (every choice made at creation or level-up with what it does, gold, every card gained, used up, bought, sold or passed on, anything written on a card or blank card with its number, words and value, injuries), and hit points, spell slots, once-only abilities used, Fate tokens and conditions as they stand now.\n2. The table now: tiles laid and how they join, every token still on it with its square and what it is, each hero's square, companions.\n3. The clock: the time now, the deadline, and any timed event still to come.\n4. What you have decided and never said aloud: the kit finds and exactly where each is hidden, the specials, the next free blank card number, anything else the players must not hear yet.\n5. The running counts your ending rules need for the scorecard and the rating, as numbers, with the figures recorded when the party set out.\n6. The story so far in a few lines: who was met and what was said that matters, what the party knows and carries, promises made, how any fight ended and what became of each foe, which places are searched out.\n7. Whose turn is next, the mode and difficulty, who is playing, the dice choice, and which tips have been given.\n8. Anything you will need from what is being put away, and only that.\n\nNo advice to yourself, no retelling of scenes, nothing the pages or the save already say. Write only the note. Do not speak to the players.]`;
+function aside(question) {
+  const r = call('lantern', opt.model, opt.effort, question); lanternCalls++;
+  rows.push({ mission, n: lanternCalls, reply: null, kind: 'note', fight: false, blocks: 0, written: r.written, thinking: r.thinking, spoken_chars: 0, sent: r.fresh + r.saved + r.reread, reread: r.reread, ms: r.ms, first_ms: r.first_ms, compacted: r.compacted, cost_so_far: Math.round((costBase + (r.turn_cost || sessCost)) * 10000) / 10000 });
+  fs.appendFileSync(path.join(outDir, 'lantern.jsonl'), JSON.stringify(rows[rows.length - 1]) + '\n'); sessCost = r.turn_cost || sessCost; lastCost = costBase + sessCost;
+  return r.text;
+}
+// send the players' words to Lantern, putting things away first when it is time
+async function sendPlay(said, extra, kind, saveText, lastReply) {
+  const msg = said + (extra || '');
+  if (!CUTS || cutsAbandoned >= 2) return lantern(msg, kind);
+  const first = !playCut;
+  const due = first ? ([...pagesGiven.keys()].some(isRating) && /^\s*A\.\s/m.test(lastReply || '')) : (fightJustEnded && fightsEnded < fightsOnMap());
+  if (!first && fightJustEnded && !due) fs.appendFileSync(T, `\n[app] the last fight on the map has ended: nothing put away, so the ending has everything.\n`);
+  fightJustEnded = false;
+  if (!due) return lantern(msg, kind);
+  let note = aside(noteAsk(first, said)); if (note.length < 800) note = aside(noteAsk(first, said));
+  if (note.length < 800) { cutsAbandoned++; fs.appendFileSync(T, `\n[app] no usable handover note (${note.length} characters): nothing was put away.\n`); return lantern(msg, kind); }
+  const fe = /FIGHT ENDED:\s*\**\s*(F\d+)/i.exec(note); if (!first && fe) fightsDone.add(fe[1].toUpperCase());
+  const before = rows[rows.length - 1].sent, { kept, away } = keptPages();
+  playCut = true; costBase += sessCost; sessCost = 0; delete sessions.lantern;
+  const opening = ['[The app: the earlier part of this game has been put away to save space. You are Lantern, and the game is in progress: carry straight on, exactly as if nothing had happened. Never mention this message or the note.' + (away.length ? ` Put away until the adventure ends: ${away.join(', ')}. The moment the adventure ends, before the scorecard, the rating change or the save, ask for the pages your rules name for the ending with a FETCH line: never work from memory.` : '') + (fightsDone.size ? ` Fights already fought and put away: ${[...fightsDone].join(', ')}.` : '') + ' The pages below are word for word: do not fetch them again.]',
+    kept.join('\n\n'), '=== THE SAVE THE PLAYERS PASTED WHEN THIS CHAT BEGAN ===\n' + (saveText || '(a new game: there was no save)'), '=== YOUR OWN HANDOVER NOTE, WRITTEN A MOMENT AGO ===\n' + note, '=== THE PLAYERS NOW SAY ===\n' + msg].join('\n\n');
+  const out = await lantern(opening, kind), after = rows[rows.length - 1].sent;
+  cutLog.push({ mission, after_reply: replies - 1, kind: first ? 'play start' : 'after ' + (fe ? fe[1] : 'a fight'), carried_before: before, carried_after: after, note_chars: note.length });
+  fs.appendFileSync(T, `\n[app] ${first ? 'play has started' : 'a fight has ended'}: the chat so far was put away${away.length ? ', with ' + away.join(', ') : ''}. Lantern was carrying ${before} tokens and now carries ${after}. Its handover note (${note.length} characters):\n\n${note}\n`);
+  return out;
+}
+
 // what the players hear: no hand-off blocks, no STATE or DICE line
 function spoken(text) {
   const out = []; let inBlock = false;
@@ -205,10 +261,10 @@ async function playChat(saveText) {
       const L = letter && letter.toUpperCase();
       if (L && picks[L] && !queue.length) {
         handled.pick = (handled.pick || 0) + 1; log('Table hears at once', picks[L]);
-        reply = await lantern(`${said}\n\n[The app: the table has already heard your line for ${L}: "${picks[L]}" Carry on from it; do not say it again.]`, 'after pick'); queue = []; pending = picks[L]; lastHeard = picks[L];
+        reply = await sendPlay(said, `\n\n[The app: the table has already heard your line for ${L}: "${picks[L]}" Carry on from it; do not say it again.]`, 'after pick', saveText, reply); queue = []; pending = picks[L]; lastHeard = picks[L];
       } else {
         if (L && PICKS && !picks[L]) handled.pick_missing = (handled.pick_missing || 0) + 1;
-        reply = await lantern(said, 'play'); queue = [];
+        reply = await sendPlay(said, '', 'play', saveText, reply); queue = [];
       }
       if (replies - startReplies >= MAX) done = 'reply limit reached';
       continue outer;
@@ -232,7 +288,7 @@ if (CAMPAIGN && opt.save) {
   saveText = fs.readFileSync(f, 'utf8').trim(); console.log(`Continuing from ${f}`);
 }
 for (let k = 0; k < Math.max(1, CAMPAIGN); k++) {
-  mission = firstMission + k; startReplies = replies; delete sessions.lantern; delete sessions.players; costBase += sessCost; sessCost = 0;
+  mission = firstMission + k; startReplies = replies; delete sessions.lantern; delete sessions.players; costBase += sessCost; sessCost = 0; pagesGiven.clear(); playCut = false; wasFight = false; fightJustEnded = false; fightsEnded = 0; fightsDone.clear();
   if (CAMPAIGN) { fs.appendFileSync(T, `\n\n# Adventure ${mission}\n`); console.log(`--- Adventure ${mission} ---`); }
   const r = await playChat(saveText); done = r.done;
   if (!CAMPAIGN) break;
@@ -242,9 +298,9 @@ for (let k = 0; k < Math.max(1, CAMPAIGN); k++) {
 }
 
 // ---- the summary ----
-const real = rows.filter(r => r.kind !== 'fetch'), avg = (xs, k) => xs.length ? Math.round(xs.reduce((s, r) => s + (r[k] || 0), 0) / xs.length) : 0, sum = (xs, k) => xs.reduce((s, r) => s + (r[k] || 0), 0);
+const real = rows.filter(r => r.kind !== 'fetch' && r.kind !== 'note'), avg = (xs, k) => xs.length ? Math.round(xs.reduce((s, r) => s + (r[k] || 0), 0) / xs.length) : 0, sum = (xs, k) => xs.reduce((s, r) => s + (r[k] || 0), 0);
 const fight = real.filter(r => r.fight), calm = real.filter(r => !r.fight);
-const summary = { label, dice: opt.dice, model: opt.model, effort: opt.effort, handler_model: opt.handler, ended: done, lantern_replies: replies, lantern_calls: lanternCalls, page_fetch_calls: rows.length - real.length,
+const summary = { label, dice: opt.dice, model: opt.model, effort: opt.effort, handler_model: opt.handler, ended: done, lantern_replies: replies, lantern_calls: lanternCalls, page_fetch_calls: rows.filter(r => r.kind === 'fetch').length, note_calls: rows.filter(r => r.kind === 'note').length, cuts: cutLog,
   handled_without_lantern: handled, written_total: sum(rows, 'written'), thinking_total: sum(rows, 'thinking'),
   fight_replies: fight.length, fight_written_avg: avg(fight, 'written'), fight_thinking_avg: avg(fight, 'thinking'), fight_spoken_chars_avg: avg(fight, 'spoken_chars'),
   other_replies: calm.length, other_written_avg: avg(calm, 'written'), other_thinking_avg: avg(calm, 'thinking'), other_spoken_chars_avg: avg(calm, 'spoken_chars'),
