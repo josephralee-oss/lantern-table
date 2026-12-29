@@ -186,3 +186,7 @@ Things Joe has had to point out, so check each is truly closed: only the DM file
 ## Flow test 2 (29 December, read at 07:50 UTC)
 
 Run 2 played a whole first mission (102 replies) and the next chat to the second mission's first turn (24 replies). The serious fault of run 1 is fixed. It found 1 serious fault, 13 rule gaps and 11 clashes, none in arithmetic. All fixed the same hour: clashes 72 to 97. Bundles rebuilt. Flow test 3 started to confirm, with a different mission and heroes.
+
+## Flow test 3 (29 December, read at 11:47 UTC)
+
+Run 3 played Ashes at Thornwick Mill whole (119 replies) and the next chat through a first fight of Goblin Market (59 replies). Verdict: stable, nothing serious, 2 wrong sums in about 200. Rule gaps and clashes fixed as 98 to 117; 118 lists three map points left for Joe. Flow test 4 NOT started: Joe moved the priority to hero level 4 and the simulator at 11:45, so the next whole-game runs will be hero level 4 tests.

@@ -168,7 +168,7 @@ The duck race starts at four, down the millstream. The game opens at one o'clock
 | The drain from the pond to the culvert | Ten minutes |
 | The dry culvert up to the hatch under the mill | Ten minutes |
 
-Played straight, the party opens the sluice at about half past two. A fight, a search and a proper conversation take their usual times: ten, ten and fifteen minutes. Searching a red herring takes five.
+Played straight, the party opens the sluice at about half past two. A fight, a search and a proper conversation take their usual times: ten, ten and fifteen minutes.
 
 ## Areas
 

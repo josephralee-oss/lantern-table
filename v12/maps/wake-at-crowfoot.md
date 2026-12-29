@@ -168,7 +168,7 @@ The mourners' coach leaves at dawn, and Pell leaves with it, never to be seen ag
 | Down into the vault | Five minutes |
 | The ossuary passage to the lane | Ten minutes |
 
-Played straight, the party finds the vault copy at about one in the morning. A fight, a thorough search of a room and a proper conversation take their usual times: ten, ten and fifteen minutes. Searching a red herring takes five.
+Played straight, the party finds the vault copy at about one in the morning. A fight, a thorough search of a room and a proper conversation take their usual times: ten, ten and fifteen minutes.
 
 ## Areas
 

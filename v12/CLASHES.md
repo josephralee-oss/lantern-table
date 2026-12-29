@@ -130,3 +130,31 @@ Each was decided so the work could go on. "Was" is what the level1 files said.
 | 95 | `maps/wake-at-crowfoot.md`, Start against A1 | Pell "holding the torn will" on Raven A2, and the will on the coffin lid | The will is on the coffin lid (A1 and its To find row agree). The words are gone from Start |
 | 96 | `campaign.md`, Kit finds, against `kit-10.md` | Cloak of Elvenkind: the campaign page left out "Foes have disadvantage to spot you" | Added, to match the kit page |
 | 97 | Smaller points from run 2 | The clock drifted five minutes from rounding; the table was asked to clear areas nobody had called full; the pages table and the route disagreed on when the hero pages and rating page are fetched | Round only what is said, never the record. "Never ask the table to clear an area when a new one is laid." The pages table now says hero pages before the setup sheet and the rating page straight after the map file |
+
+## Found by flow test 3 (29 December, `test/smoke-report-3.md`)
+
+No serious fault. 20 of the 26 fixes from test 2 confirmed in play.
+
+| No. | Where | The fault | Decided |
+|---|---|---|---|
+| 98 | `lantern.md`, ending the fight | No page said what a foe at 0 hit points is. Lantern invented a knockout attack that lengthened a fight by two rounds, then refused a request to tie the man up | A foe at 0 is beaten by any attack and its token comes off; dead or out cold is story only. After the fight a beaten person is bound with no option, roll or time, and can be questioned if the map lets it talk. (A sleeping foe still cannot be tied up: clash 76) |
+| 99 | `lantern.md`, Traps | A trap on a ladder whose square is on a tile not yet laid could never be found from above | A check within 4 squares of a ladder, shaft, stairs or trapdoor covers its whole length |
+| 100 | `lantern.md`, Tips; `stage-ending.md`, field 16 | The count of times through the tips was lost: tips ran a fourth round and the save had the wrong count | Two numbers kept together in the record ("tips: last 9, round 2") and saved as that line |
+| 101 | `lantern.md`, Time | Unclear whether a travel option's time includes the ten minutes for the new area | It does. Any other way into a new area says its ten minutes in the option |
+| 102 | `lantern.md`, Ask | A roll sent with the choice, before Lantern asked | It stands as the d20. If a second d20 is needed, ask for it. The table never decides advantage for itself |
+| 103 | `lantern.md`, Card rules; `stage-ending.md`, field 13 | Bardic Inspiration was run as a choice after the roll; the Ask rule folds it in before. The saved line lost its ten-minute limit | Used before the d20, folded in, then spent whatever the die shows. The save keeps any limit of time or uses |
+| 104 | `lantern.md`, People | No difficulty for talking at a foe | The find number for the hero level, unless the map gives one |
+| 105 | `lantern.md`, Starting a fight | What a hero adds to initiative | A plain d20, plus or minus only what a trait or injury names |
+| 106 | `lantern.md`, Closing a mission | Only one map has a "The goal is met" line | Fallback rule: with no such line, the goal is met when the Win or Partial exit's condition comes true. The maps were not given new lines |
+| 107 | `lantern.md`, A foe's turn | A foe moved between its two attacks. Heroes cannot | A foe moves, then attacks. A second attack goes to another hero already in reach, or is lost. FOR JOE AND THE SIMULATOR: check this matches how the simulator plays two-attack foes |
+| 108 | `lantern.md`, People and Options | A named person told the party something not in her To find row; options named people nobody had mentioned | A person tells what their entry gives and plain local facts, never what the map keeps for a search. An option names only what the party has seen or heard of |
+| 109 | `stage-base.md`, Specials | A special on sale was the chosen map's own kit find | The maps' own finds are listed on the base page as never to be offered |
+| 110 | `stage-base.md`, Trade | "How much is it?" closed the sale | A price question gets only the price |
+| 111 | `maps/goblin-market.md`, Start | "One starting card from each hero": a later chat cannot tell which cards were starting cards | "One carried card". The limits that follow are unchanged |
+| 112 | Four maps' Clock against `lantern.md`, Time | Goblin Market, Duck Pond, Wedding Cake and the Wake still said "Searching a red herring takes five", undoing clash 83 | Sentence deleted from all four, in both map versions |
+| 113 | `stage-base.md`, step 5, against the wake word rule | "Tell me which one, by letter": the table said "A" and was rightly ignored | "Say Lantern, and the letter" |
+| 114 | `lantern.md`, Dark places | Corin's hero page says he sees in the dark; the rule named only Hilda and Sereth | Corin added |
+| 115 | `stage-setup.md`, pages table | Map file fetched early when information is bought; rating page fetched later than "straight after" | Table now allows both: sooner for bought information, and the rating page any time before the opening |
+| 116 | `stage-ending.md`, The party rating | Two rounding ties in the scorecard gave ratings of 960, 964 or 969 | Nearer step, higher when halfway; rating worked exactly and rounded once, halves up |
+| 117 | Small wording | The round call read like initiative; "where is everyone" named no foes; unclear who goes first after a fight | Round call says "Hit points:"; foes listed in a fight; next turn is the hero after the one who acted last |
+| 118 | NOT CHANGED, for Joe | Thornwick Mill: Rubble and Player 3 both on Heron D2; Crake described as seen from the green though the hedge rule hides Lynx B1. Goblin Market: long grass "gives partial cover" (the rules know half and three-quarters only). Cloak of Elvenkind value 18 on its map, 20 on the kit page | Squares and cover feed the simulator, so left alone and listed for Joe. The cloak is not a clash: the kit page says a map's own value wins |

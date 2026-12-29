@@ -20,7 +20,7 @@ Goblins stole something precious from each hero. Out-bargain them and win it bac
 - **Furnishings:** Tent on Fox B2; Cart on Fox D4; Barrel on Wolf E4.
 - **People:** M1, a goblin hawker, shouting bargains, on Fox C4; M2, the grey-cloaked hunter, by the cart, on Fox E4.
 - **Heroes:** Player 1 on Wolf A2, Player 2 on Wolf B2, Player 3 on Wolf C2, Player 4 on Wolf D2.
-- **Before play:** At the start, take one starting card from each hero (say which); they set it aside. Those are the stolen things. Take a one-use card or a piece of kit, never a weapon the hero needs to fight, a spell card or armour. If this map is ever replayed, take the same cards.
+- **Before play:** At the start, take one carried card from each hero (say which); they set it aside. Those are the stolen things. Take a one-use card or a piece of kit, never a weapon the hero needs to fight, a spell card or armour. If this map is ever replayed, take the same cards.
 
 ## Mission information (for sale before the mission)
 
@@ -195,7 +195,7 @@ Announce each bell with the time left.
 | Down the well and along the tunnel to the court | Thirty minutes |
 | The court down the ladder to the pit | Ten minutes |
 
-Played straight, the party opens the chest at about half past two. A fight, a search and a proper conversation take their usual times: ten, ten and fifteen minutes. Searching a red herring takes five.
+Played straight, the party opens the chest at about half past two. A fight, a search and a proper conversation take their usual times: ten, ten and fifteen minutes.
 
 ## Areas
 

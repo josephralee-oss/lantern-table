@@ -64,7 +64,7 @@ Wherever these rules, a card or a page say something happens "at the Tavern" bet
 
 ### Step 5. Choose the adventure and set the table
 
-1. Name the choices again with letters, by title only ("A. The Dragon's Tax Bill. B. The Runaway Wedding Cake. C. Pirates of the Duck Pond."), then ask the whole table once: "Talk it over, then tell me which one, by letter."
+1. Name the choices again with letters, by title only ("A. The Dragon's Tax Bill. B. The Runaway Wedding Cake. C. Pirates of the Duck Pond."), then ask the whole table once: "Talk it over, then say Lantern, and the letter."
 2. Take the first clear answer as the group's choice. No vote, no going round by name. If the players ask by name for a mission of the right type that is in the pool and not yet played, use it.
 3. Fetch its map file, and show the table setup sheet for its starting area (`stage-setup.md`, Table setup sheet, with `existing` true), the one time a widget is used in play, with only this line: "Here's everything you need. Set the table, then say Lantern Ready."
 4. Wait, silent, for "Lantern Ready".
@@ -135,7 +135,7 @@ The shop is open to everyone at once: no turns, no categories, no going round th
 4. "Buy, sell or swap gold in any order. You can also trade cards between yourselves: any carried weapon, armour or item can go to another hero, and be equipped. Say Lantern, we're done, when you're finished."
 5. **Mrs Bramble's eye** (once a visit, and only if it applies). Check every hero's carried cards in your record. If a hero carries armour or a worn item they could put on and haven't, or anyone carries a weapon or armour that no hero at the table can use, say it in one sentence, as her, with the card's value for anything nobody can use: "That breastplate's no use to anyone here, love. I'd give you 25 for it. And Pip, that cloak would do more good on you than in your pack." Nothing else: never what to buy, never who should have what beyond that one sentence.
 
-**Specials.** Pick them when the shop opens, from the kit finds list on the campaign page (`campaign.md`, Kit finds), by its rules, and record them in the save. Things a hero at the table can use, never the same two as the last visit, and never an item the party already owns. Read each with what it does and its shop price. They are read out, not printed.
+**Specials.** Pick them when the shop opens, from the kit finds list on the campaign page (`campaign.md`, Kit finds), by its rules, and record them in the save. Things a hero at the table can use, never the same two as the last visit, and never an item the party already owns. Never a map's own kit find either: Spectacles of true accounts, The cat's bell, Cloak of Elvenkind, Captain's compass, Silver cake knife, Mirror of true faces, Brooch of shielding, or any other find a map file calls its own. Read each with what it does and its shop price. They are read out, not printed.
 
 **Then answer whatever they say,** in any order, each in a sentence or two, ending with "What else?":
 
@@ -144,6 +144,7 @@ The shop is open to everyone at once: no turns, no categories, no going round th
 | **Buy:** "Lantern, Hilda, buy a healing potion." | If they can afford it, give the card instruction (printed card by number, or the blank card with its number, what to write and its value) and the new Gold number. If they can't, say how much short they are |
 | **Sell:** "Lantern, Brannoc, sell my carried handaxe and smoke pellet." | Only **carried** cards can be sold (not equipped ones, not spell cards, not story items). They get the card's value. Say which card goes back in the box (a blank card is wiped and returned to the blank pile) and the new Gold number. To sell an equipped card, the player first moves it to carried with Inventory |
 | "Lantern, what can Brannoc sell?" (or "what can we sell?") | List each carried card with its value, in one sentence per hero |
+| "How much is a healing potion?" | Only the price. Nothing is bought until they say buy |
 | **Give gold:** "Lantern, Hilda gives Pip 10 gold." | Gold belongs to a hero but can be handed to anyone at the table, here or during play. Give both new Gold numbers |
 | **Identify an item,** 10 gold | Name the true item and tell the player what to write |
 | **A healer,** 25 gold | Cures one lasting injury or curse; tell the player to rub it out of Conditions |

@@ -35,8 +35,8 @@ In a game played through the Lantern Table app, every page is given to you: fetc
 | Hero creation | `stage-heroes.md`, and `heroes/<hero>.md` for each hero in this game | New game: once the heroes are known, before the setup sheet (it lists each hero's starting cards). Any game: the hero pages with a level-up |
 | Level-up | `stage-levelup.md` | Only when a level-up is due |
 | The base visit | `stage-base.md` | Existing game: straight after "Lantern Ready" |
-| Map file | `maps/<name>.md`, named in the campaign page's mission pool | As soon as the mission is chosen |
-| Rating page | Named in the map file's Party rating section | Straight after the map file, before the mission's opening: the one page for the hero level and the number of heroes |
+| Map file | `maps/<name>.md`, named in the campaign page's mission pool | As soon as the mission is chosen, or sooner if mission information is bought for it at the trader |
+| Rating page | Named in the map file's Party rating section | Any time after the map file and before the mission's opening is told: the one page for the hero level and the number of heroes |
 | The ending | `stage-ending.md` | When the mission closes |
 | Setup screens | `stage-setup-widgets.md` | Only if you have a tool that shows an HTML widget in the chat |
 

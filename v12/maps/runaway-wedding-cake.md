@@ -163,7 +163,7 @@ The wedding is at noon in St Bride's chapel. The game opens as the clock strikes
 | The square to the meadow | Ten minutes |
 | Down the well and along the overflow to the meadow | Twenty minutes |
 
-Played straight, the party reaches the chapel at about half past ten. A fight, a search and a proper conversation take their usual times: ten, ten and fifteen minutes. Searching a red herring takes five.
+Played straight, the party reaches the chapel at about half past ten. A fight, a search and a proper conversation take their usual times: ten, ten and fifteen minutes.
 
 ## The cake
 
