@@ -218,3 +218,10 @@ Run 3 played Ashes at Thornwick Mill whole (119 replies) and the next chat throu
 Simulator's "failed" rate (not separated into party beaten and timed event failed): Stargazer 0 / 8% / 32% at 600 / 1000 / 1450; Circus 0 / 8% / 33%; Clockwork (its page, foes blocking) 0 / 3% / 17%.
 
 NEXT, only on Joe's word: the M11 to M16 test prompts; the guide for an AI-to-AI test; fixing the 10 older maps the checker flags.
+
+## 29 Dec, 14:30 UTC: handler test built
+
+- `v12/app/handler.md` (the handler's instructions), `note-dice.md` (what Lantern is told when the app does dice), `players-brief.md`, `cchost.mjs` (carries messages between players, handler and Lantern through Claude Code and keeps the numbers).
+- `lantern.md` Rolls: one line, "if a note from the app says the app handles dice, follow that note".
+- Plumbing tested with scripted stand-ins: silence without the wake word, continue, repeat, a player's roll and a foe's roll settled by the handler, pages fetched, game end. No live run yet.
+- On Joe's PC: `tools\players\host-trial.bat` (25 replies) and `host-games.bat` (game A then game B). Waiting for Joe to start them.
