@@ -19,7 +19,7 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
 const label = args[0];
-const opt = { dice: 'handler', max: '160', model: 'claude-sonnet-5-6', effort: 'low', handler: 'claude-haiku-5-5', players: 'claude-haiku-5-5', branch: 'rewrite-full', seed: '1' };
+const opt = { dice: 'handler', max: '160', model: 'claude-sonnet-5-6', effort: 'low', handler: 'claude-haiku-5-5', players: 'claude-haiku-5-5', branch: 'rewrite-full', seed: '1', picks: 'off', missions: '0', save: '' };
 for (const a of args.slice(1)) { const i = a.indexOf('='); if (i > 0) opt[a.slice(0, i)] = a.slice(i + 1); }
 let outDir = '';
 const fail = (m) => { console.error('STOPPED: ' + m); try { if (outDir) fs.appendFileSync(path.join(outDir, 'errors.txt'), '\n--- STOPPED: ' + m + '\n'); } catch {} process.exit(2); };
@@ -50,7 +50,10 @@ const tray = (head) => [head + ' (use each list in order, left to right, and nev
 // ---- the three sets of instructions ----
 const lanternRules = await need('lantern.md');
 const handlerRules = await need('app/handler.md');
-const playersBrief = await need('app/players-brief.md');
+const CAMPAIGN = Math.max(0, Math.min(12, parseInt(opt.missions, 10) || 0));
+const PICKS = opt.picks === 'on';
+const playersBrief = await need(CAMPAIGN ? 'app/players-campaign.md' : 'app/players-brief.md');
+const picksNote = PICKS ? await need('app/note-picks.md') : '';
 const diceNote = opt.dice === 'handler' ? await need('app/note-dice.md') : '';
 const PLUMB = [
   '=== HOW THIS GAME REACHES YOU ===',
@@ -60,7 +63,7 @@ const PLUMB = [
     ? 'Dice you roll yourself (damage, healing, a foe\'s roll, initiative for the foes, a roll the players ask you to make): never run a command. Take the next unused number from the matching list in the app\'s DICE FOR YOU note on the latest message, in order, and end your reply with one line: DICE: followed by each roll and what it was for.'
     : 'Dice that stay with you (see the app\'s note below): never run a command. Take the next unused number from the matching list in the app\'s DICE FOR YOU note on the latest message, in order, and end your reply with one line: DICE: followed by each roll and what it was for.',
 ].join('\n');
-const lanternSystem = lanternRules + '\n\n' + PLUMB + (diceNote ? '\n\n' + diceNote : '') + '\n';
+const lanternSystem = lanternRules + '\n\n' + PLUMB + (diceNote ? '\n\n' + diceNote : '') + (picksNote ? '\n' + picksNote : '') + '\n';
 
 // ---- where results go ----
 const stamp = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19);
@@ -108,17 +111,17 @@ function call(who, model, effort, message, keep = true) {
 }
 
 // ---- the game ----
-const rows = []; let lanternCalls = 0, replies = 0, handled = { silent: 0, continue: 0, repeat: 0, wake: 0, dice: 0, dice_passed: 0 }, lastCost = 0, done = '';
+const rows = []; let lanternCalls = 0, replies = 0, handled = { silent: 0, continue: 0, repeat: 0, wake: 0, dice: 0, dice_passed: 0 }, lastCost = 0, mission = 1, startReplies = 0, costBase = 0, sessCost = 0;
 async function lantern(message, kind) {
   let msg = message + '\n\n[' + tray('DICE FOR YOU') + ']';
   for (let hops = 0; hops < 6; hops++) {
     const r = call('lantern', opt.model, opt.effort, msg); lanternCalls++;
     const fetchLine = /^\s*FETCH\s+(.+)$/im.exec(r.text);
     const isFetch = fetchLine && r.text.replace(fetchLine[0], '').trim().length < 40;
-    rows.push({ n: lanternCalls, reply: isFetch ? null : replies + 1, kind: isFetch ? 'fetch' : kind, fight: /^\s*STATE:/m.test(r.text), blocks: (r.text.match(/^\s*ROLL /gm) || []).length, written: r.written, thinking: r.thinking, spoken_chars: spoken(r.text).length, sent: r.fresh + r.saved + r.reread, reread: r.reread, ms: r.ms, first_ms: r.first_ms, compacted: r.compacted, cost_so_far: r.turn_cost });
+    rows.push({ mission, n: lanternCalls, reply: isFetch ? null : replies + 1, kind: isFetch ? 'fetch' : kind, fight: /^\s*STATE:/m.test(r.text), blocks: (r.text.match(/^\s*ROLL /gm) || []).length, written: r.written, thinking: r.thinking, spoken_chars: spoken(r.text).length, sent: r.fresh + r.saved + r.reread, reread: r.reread, ms: r.ms, first_ms: r.first_ms, compacted: r.compacted, cost_so_far: Math.round((costBase + (r.turn_cost || sessCost)) * 10000) / 10000 });
     fs.appendFileSync(path.join(outDir, 'lantern.jsonl'), JSON.stringify(rows[rows.length - 1]) + '\n');
     fs.appendFileSync(path.join(outDir, 'thinking.md'), `\n## Lantern call ${lanternCalls}\n\n${r.thought || '[none handed over]'}\n`);
-    lastCost = r.turn_cost || lastCost;
+    sessCost = r.turn_cost || sessCost; lastCost = costBase + sessCost;
     if (r.compacted) fs.appendFileSync(T, `\n[app] WARNING: Claude Code tidied the chat on its own at Lantern call ${lanternCalls}. Results after this point are not like the API.\n`);
     if (!isFetch) { replies++; log(`Lantern ${replies}`, r.text); return r.text; }
     const names = fetchLine[1].split(',').map(x => x.trim().replace(/^`|`$/g, '')).filter(Boolean);
@@ -135,7 +138,7 @@ function spoken(text) {
   for (const l of text.split(/\r?\n/)) {
     if (/^\s*ROLL /.test(l)) { inBlock = true; continue; }
     if (inBlock) { if (/^\s*(DAMAGE|HIT:|MISS:|CRIT:|ONE:|PASS:|FAIL:)/.test(l) || l.trim() === '') continue; inBlock = false; }
-    if (/^\s*(STATE:|DICE:)/.test(l)) continue;
+    if (/^\s*(STATE:|DICE:)/.test(l) || /^\s*PICK [A-D]:/.test(l)) continue;
     out.push(l);
   }
   return out.join('\n').replace(/\n{3,}/g, '\n\n').trim();
@@ -152,53 +155,90 @@ function askHandler(blocks, playersSaid) {
   const tell = iTell < 0 ? '' : t.slice(iTell).replace(/^\s*TELL LANTERN:\s*/gm, '').replace(/\s+/g, ' ').trim();
   return { say, tell };
 }
-function players(heard) {
-  const r = call('players', opt.players, 'low', (heard || '(silence: nobody answers)') + '\n\n[' + 'YOUR DICE, only for when you are asked to roll a d20 (left to right, never reuse one): ' + list(20, 6) + ']');
+function players(heard, extra = '') {
+  const r = call('players', opt.players, 'low', (extra ? extra + '\n\n' : '') + (heard || '(silence: nobody answers)') + '\n\n[' + 'YOUR DICE, only for when you are asked to roll a d20 (left to right, never reuse one): ' + list(20, 6) + ']');
   log('Players', r.text); return r.text;
 }
 const WAKE = /^\s*["']?\s*lantern\b/i;
-const ENDED = (t) => /start a new chat|new chat/i.test(t) && /Shards home/i.test(t);
+const ENDED = (t) => CAMPAIGN ? (/```/.test(t) && /new chat/i.test(t)) : (/start a new chat|new chat/i.test(t) && /Shards home/i.test(t));
+const saveOf = (t) => { const m = [...t.matchAll(/```[a-z]*\n([\s\S]*?)```/g)]; return m.length ? m[m.length - 1][1].trim() : ''; };
+const picksOf = (text) => { const p = {}; for (const m of text.matchAll(/^\s*PICK ([A-D]):\s*(.+)$/gm)) p[m[1]] = m[2].trim(); return p; };
 
-console.log(`Host test ${label}: dice on the ${opt.dice}. Results: ${outDir}`);
-let reply = await lantern('Hello Lantern', 'play'), queue = [], lastHeard = '';
-outer: while (!done) {
-  // split a reply at [PAUSE] lines: the players hear one part at a time
-  if (!queue.length) queue = reply.split(/^\s*\[PAUSE\]\s*$/m).map(p => p.trim()).filter(Boolean);
-  let blocks = opt.dice === 'handler' ? blocksOf(reply) : [];
-  let heard = spoken(queue.shift() || '');
-  // rolls the handler makes without waiting (foes, or Lantern rolling for a player)
-  if (blocks.length && blocks.every(b => /\(app rolls\)/i.test(b)) && !queue.length) {
-    const h = askHandler(blocks, null); handled.dice += blocks.length;
-    heard = (heard + '\n\n' + (h.say || '')).trim(); fs.appendFileSync(T, `\n[handler] said: ${h.say}\n[handler] told Lantern: ${h.tell}\n`);
-    log('Table hears', heard);
-    reply = await lantern(`[The app settled the rolls. ${h.tell}]`, 'after dice'); queue = [];
-    if (replies >= MAX) { done = 'reply limit reached'; break; }
-    lastHeard = heard; continue;
-  }
-  if (heard !== reply.trim()) log('Table hears', heard || '(nothing)');
-  lastHeard = heard || lastHeard;
-  for (let guard = 0; guard < 8; guard++) {
-    if (ENDED(reply)) { done = 'finished: the save was given'; break outer; }
-    const said = players(heard);
-    if (!WAKE.test(said)) { handled.silent++; fs.appendFileSync(T, `\n[handler] no wake word: silent, Lantern not called\n`); heard = ''; continue; }
-    if (/^\s*lantern[,.!]?\s*$/i.test(said)) { handled.wake++; heard = 'Lantern heard. ' + lastHeard; fs.appendFileSync(T, `\n[handler] wake word only: answered, Lantern not called\n`); continue; }
-    if (/^\s*lantern[,.]?\s*repeat[.!]?\s*$/i.test(said)) { handled.repeat++; heard = lastHeard; fs.appendFileSync(T, `\n[handler] repeat: answered, Lantern not called\n`); continue; }
-    if (queue.length && /^\s*lantern[,.]?\s*continue[.!]?\s*$/i.test(said)) { handled.continue++; heard = spoken(queue.shift()); lastHeard = heard; log('Table hears', heard); fs.appendFileSync(T, `\n[handler] continue: next part read, Lantern not called\n`); continue; }
-    if (blocks.length) {
-      const h = askHandler(blocks, said);
-      if (!h.pass) {
-        handled.dice += blocks.length; fs.appendFileSync(T, `\n[handler] said: ${h.say}\n[handler] told Lantern: ${h.tell}\n`); log('Table hears', h.say);
-        reply = await lantern(`[The app settled the rolls. ${h.tell}]`, 'after dice'); queue = []; lastHeard = h.say;
-        if (replies >= MAX) done = 'reply limit reached';
-        continue outer;
-      }
-      handled.dice_passed++;
+// one chat: from "Hello Lantern" to the end of the adventure (or the reply limit)
+async function playChat(saveText) {
+  let done = '', reply = await lantern('Hello Lantern', 'play'), queue = [], lastHeard = '', pending = '', firstExtra = saveText ? 'YOUR SAVE from last time (for you to read; the app pastes it when you say "Lantern, PASTE SAVE"):\n' + saveText : '';
+  outer: while (!done) {
+    if (!queue.length) queue = reply.split(/^\s*\[PAUSE\]\s*$/m).map(p => p.trim()).filter(Boolean);
+    let blocks = opt.dice === 'handler' ? blocksOf(reply) : [];
+    const picks = PICKS ? picksOf(reply) : {};
+    const part = spoken(queue.shift() || '');
+    let heard = ((pending ? pending + '\n\n' : '') + part).trim(); pending = '';
+    if (blocks.length && blocks.every(b => /\(app rolls\)/i.test(b)) && !queue.length) {
+      const h = askHandler(blocks, null); handled.dice += blocks.length;
+      heard = (heard + '\n\n' + (h.say || '')).trim(); fs.appendFileSync(T, `\n[handler] said: ${h.say}\n[handler] told Lantern: ${h.tell}\n`);
+      log('Table hears', heard);
+      reply = await lantern(`[The app settled the rolls. ${h.tell}]`, 'after dice'); queue = [];
+      if (replies - startReplies >= MAX) { done = 'reply limit reached'; break; }
+      lastHeard = heard; continue;
     }
-    reply = await lantern(said, 'play'); queue = [];
-    if (replies >= MAX) done = 'reply limit reached';
-    continue outer;
+    if (part !== reply.trim()) log('Table hears', part || '(nothing)');
+    lastHeard = heard || lastHeard;
+    for (let guard = 0; guard < 8; guard++) {
+      if (ENDED(reply)) { done = 'finished: the save was given'; break outer; }
+      let said = players(heard, firstExtra); firstExtra = '';
+      if (!WAKE.test(said)) { handled.silent++; fs.appendFileSync(T, `\n[handler] no wake word: silent, Lantern not called\n`); heard = ''; continue; }
+      if (/^\s*lantern[,.!]?\s*$/i.test(said)) { handled.wake++; heard = 'Lantern heard. ' + lastHeard; fs.appendFileSync(T, `\n[handler] wake word only: answered, Lantern not called\n`); continue; }
+      if (/^\s*lantern[,.]?\s*repeat[.!]?\s*$/i.test(said)) { handled.repeat++; heard = lastHeard; fs.appendFileSync(T, `\n[handler] repeat: answered, Lantern not called\n`); continue; }
+      if (queue.length && /^\s*lantern[,.]?\s*continue[.!]?\s*$/i.test(said)) { handled.continue++; heard = spoken(queue.shift()); lastHeard = heard; log('Table hears', heard); fs.appendFileSync(T, `\n[handler] continue: next part read, Lantern not called\n`); continue; }
+      if (saveText && /PASTE SAVE/.test(said)) { said = saveText; fs.appendFileSync(T, `\n[app] the save was pasted for the players\n`); }
+      if (blocks.length) {
+        const h = askHandler(blocks, said);
+        if (!h.pass) {
+          handled.dice += blocks.length; fs.appendFileSync(T, `\n[handler] said: ${h.say}\n[handler] told Lantern: ${h.tell}\n`); log('Table hears at once', h.say);
+          reply = await lantern(`[The app settled the rolls. ${h.tell}]`, 'after dice'); queue = []; lastHeard = h.say; pending = h.say;
+          if (replies - startReplies >= MAX) done = 'reply limit reached';
+          continue outer;
+        }
+        handled.dice_passed++;
+      }
+      const letter = (/^\s*lantern[,.:]?\s*(?:option\s+|choice\s+)?([A-D])[.!]?\s*$/i.exec(said) || [])[1];
+      const L = letter && letter.toUpperCase();
+      if (L && picks[L] && !queue.length) {
+        handled.pick = (handled.pick || 0) + 1; log('Table hears at once', picks[L]);
+        reply = await lantern(`${said}\n\n[The app: the table has already heard your line for ${L}: "${picks[L]}" Carry on from it; do not say it again.]`, 'after pick'); queue = []; pending = picks[L]; lastHeard = picks[L];
+      } else {
+        if (L && PICKS && !picks[L]) handled.pick_missing = (handled.pick_missing || 0) + 1;
+        reply = await lantern(said, 'play'); queue = [];
+      }
+      if (replies - startReplies >= MAX) done = 'reply limit reached';
+      continue outer;
+    }
+    done = done || 'the players kept talking without reaching Lantern eight times';
   }
-  done = done || 'the players kept talking without reaching Lantern eight times';
+  return { done, reply };
+}
+
+console.log(`Host test ${label}: dice on the ${opt.dice}${PICKS ? ', a line for each choice' : ''}${CAMPAIGN ? `, campaign of up to ${CAMPAIGN} adventure(s)` : ''}. Results: ${outDir}`);
+let done = '', saveText = '', firstMission = 1;
+if (CAMPAIGN && opt.save) {
+  let f = opt.save;
+  if (f === 'latest') {
+    const all = [];
+    for (const d of fs.readdirSync(path.join(HERE, 'runs'))) if (d.startsWith(`host-${label}-`)) for (const x of fs.readdirSync(path.join(HERE, 'runs', d))) { const m = /^save-(\d+)\.txt$/.exec(x); if (m) all.push({ p: path.join(HERE, 'runs', d, x), n: +m[1], t: fs.statSync(path.join(HERE, 'runs', d, x)).mtimeMs }); }
+    all.sort((x, y) => y.t - x.t); if (!all.length) fail(`no save found for "${label}" in the runs folder. Run the first adventure first.`);
+    f = all[0].p; firstMission = all[0].n + 1;
+  } else if (!path.isAbsolute(f)) f = path.join(HERE, f);
+  if (!fs.existsSync(f)) fail('save file not found: ' + f);
+  saveText = fs.readFileSync(f, 'utf8').trim(); console.log(`Continuing from ${f}`);
+}
+for (let k = 0; k < Math.max(1, CAMPAIGN); k++) {
+  mission = firstMission + k; startReplies = replies; delete sessions.lantern; delete sessions.players; costBase += sessCost; sessCost = 0;
+  if (CAMPAIGN) { fs.appendFileSync(T, `\n\n# Adventure ${mission}\n`); console.log(`--- Adventure ${mission} ---`); }
+  const r = await playChat(saveText); done = r.done;
+  if (!CAMPAIGN) break;
+  if (!/^finished/.test(done)) { console.log(`Adventure ${mission} did not reach its save: ${done}. Stopping.`); break; }
+  saveText = saveOf(r.reply); if (!saveText) { done = 'the ending had no save block'; console.log('Stopping: ' + done); break; }
+  fs.writeFileSync(path.join(outDir, `save-${mission}.txt`), saveText + '\n'); console.log(`Adventure ${mission} finished. Save written.`);
 }
 
 // ---- the summary ----
@@ -208,6 +248,8 @@ const summary = { label, dice: opt.dice, model: opt.model, effort: opt.effort, h
   handled_without_lantern: handled, written_total: sum(rows, 'written'), thinking_total: sum(rows, 'thinking'),
   fight_replies: fight.length, fight_written_avg: avg(fight, 'written'), fight_thinking_avg: avg(fight, 'thinking'), fight_spoken_chars_avg: avg(fight, 'spoken_chars'),
   other_replies: calm.length, other_written_avg: avg(calm, 'written'), other_thinking_avg: avg(calm, 'thinking'), other_spoken_chars_avg: avg(calm, 'spoken_chars'),
+  after_pick_calls: rows.filter(r => r.kind === 'after pick').length, wait_covered_ms_avg: avg(rows.filter(r => r.kind === 'after pick' || r.kind === 'after dice'), 'ms'),
+  by_adventure: [...new Set(rows.map(r => r.mission))].map(m => { const x = real.filter(r => r.mission === m), f = x.filter(r => r.fight), c = x.filter(r => !r.fight); return { adventure: m, replies: x.length, calls: rows.filter(r => r.mission === m).length, fight_replies: f.length, fight_written_avg: avg(f, 'written'), fight_thinking_avg: avg(f, 'thinking'), other_replies: c.length, other_written_avg: avg(c, 'written'), other_thinking_avg: avg(c, 'thinking'), largest_request_tokens: Math.max(0, ...rows.filter(r => r.mission === m).map(r => r.sent)) }; }),
   largest_request_tokens: Math.max(0, ...rows.map(r => r.sent)), compacted: rows.some(r => r.compacted), list_price_usd_lantern: Math.round(lastCost * 100) / 100 };
 fs.writeFileSync(path.join(outDir, 'summary.json'), JSON.stringify(summary, null, 1));
 fs.appendFileSync(T, `\n---\n\nEnded: ${done}. ${replies} Lantern replies in ${lanternCalls} calls.\n`);
