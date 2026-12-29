@@ -243,3 +243,9 @@ All 15 fight pages for hero levels 2 to 4 re-sized with foes passing (reports: `
 - Game B (handler settles players' dice) against Game A (Lantern does all dice), The Dragon's Tax Bill, one game each: 121 and 122 Lantern calls, fight writing about 43,000 tokens each, $3.33 and $3.24 at list prices (Claude Code's estimate). No token or call saving from the hand-off; 25 player rolls answered at once. Both games already have the old dice saving (dice numbers supplied with the message, no dice tool round trips).
 - `cchost.mjs` now has: `picks=on` (a line for each choice, read out at once, `note-picks.md`), `missions=N` and `save=latest` (campaign, the save carried from chat to chat, `players-campaign.md`), `cuts=on` (stable version 1's two cuts: at play start and after each fight except the last, with a handover note; setup, base and campaign pages put away, map Part 1 and Part 4 dropped, fought fights' sections dropped). All tested with scripted stand-ins only.
 - Joe: choices carrying their own roll left out for now.
+
+## 29 Dec, 17:50 UTC: campaign adventure 1 (Thornwick Mill, Normal, rating 900) and its mirror
+
+- Played by `cchost.mjs` with cuts, players' dice on the handler and choice lines (no choice line was actually read: the matcher wanted a bare letter; fixed, and the handler AI now decides unclear picks). Win, save given at reply 88, rating 900 to 991, $3.14 at list prices (Claude Code's estimate). The script missed the ending (waited for "new chat"); fixed.
+- Mirror from the real starts, 2,000 replays each (`dev/tests/campaign-29dec/chain-CAMP1-data.jsonl`, `dev/sim/mirror_CAMP1.json`): F1 real 0 drops, simulator 0.21 (85% chance of none). F2 real 1, simulator 2.11 (44% chance of 1 or fewer). Whole mission for the simulator's own fresh party at 900: 1.59.
+- Earlier Thornwick games: C6 (old rules, rating 1000) 0 drops; flow test 3 (v12) 1 drop.
