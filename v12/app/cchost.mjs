@@ -19,7 +19,7 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
 const label = args[0];
-const opt = { dice: 'handler', max: '160', model: 'claude-sonnet-5-6', effort: 'low', handler: 'claude-haiku-5-5', players: 'claude-haiku-5-5', branch: 'rewrite-full', seed: '1', picks: 'off', missions: '0', save: '', cuts: 'off', records: '', recorder: 'claude-sonnet-5-6', record: '' };
+const opt = { dice: 'handler', max: '160', model: 'claude-sonnet-5-6', effort: 'low', handler: 'claude-haiku-5-5', players: 'claude-haiku-5-5', branch: 'rewrite-full', seed: '1', picks: 'off', missions: '0', save: '', cuts: 'off', records: '', recorder: 'claude-sonnet-5-6', record: '', route: 'off' };
 for (const a of args.slice(1)) { const i = a.indexOf('='); if (i > 0) opt[a.slice(0, i)] = a.slice(i + 1); }
 let outDir = '';
 const fail = (m) => { console.error('STOPPED: ' + m); try { if (outDir) fs.appendFileSync(path.join(outDir, 'errors.txt'), '\n--- STOPPED: ' + m + '\n'); } catch {} process.exit(2); };
@@ -353,8 +353,26 @@ async function playChat(saveText) {
   return { done, reply };
 }
 
+
+// ---- the test route (route=on): keep the campaign on missions that have a finished, sized map ----
+// The save is edited before it is pasted: the group that lets those maps be offered, and the Next adventures line. The save Lantern gave is kept untouched beside it.
+const ROUTE = { get: [['The Mole King\'s Mine', 2], ['The Giant\'s Pantry', 2], ['The Hollow Moon Circus', 4]], locate: [['The Talking Map Shop', 3], ['The Library of Lost Things', 3], ['The Clockwork Informant', 4], ['The Stargazer\'s Tower', 4]] };
+const STEP_KIND = { '2.1': ['get', 2], '2.2': ['locate', 3], '2.3': ['get', 3], '2.4b': ['get', 4], '2.5': ['locate', 4], '2.6': ['get', 4], '2.7': ['locate', 4] };
+function routeSave(save) {
+  if (opt.route !== 'on' || !save) return save;
+  const step = (/^Next step:\s*([0-9.]+b?)/m.exec(save) || [])[1], played = (/^Missions played:(.*)$/m.exec(save) || [, ''])[1], kind = STEP_KIND[step];
+  let out = save.replace(/^Group:\s*adults and older children\./m, 'Group: groups including younger children.'), note = out !== save ? 'group set to groups including younger children' : '';
+  if (kind) {
+    const next = ROUTE[kind[0]].filter(([name, lv]) => lv <= kind[1] && !played.includes(name)).map(x => x[0]);
+    if (next.length && /^Next adventures:.*$/m.test(out)) { out = out.replace(/^Next adventures:.*$/m, 'Next adventures: ' + next.join('; ')); note += (note ? '; ' : '') + 'Next adventures set to ' + next.join('; '); }
+    else if (!next.length) note += (note ? '; ' : '') + `no finished map is left for step ${step}: Lantern's own choices stand`;
+  }
+  if (note) fs.appendFileSync(T, `\n[app] the save was edited for the test route before pasting (${note}). The save as Lantern gave it is kept in the save file.\n`);
+  return out;
+}
+
 console.log(`Host test ${label}: dice on the ${opt.dice}${PICKS ? ', a line for each choice' : ''}${CAMPAIGN ? `, campaign of up to ${CAMPAIGN} adventure(s)` : ''}. Results: ${outDir}`);
-let done = '', saveText = '', firstMission = 1;
+let done = '', saveText = '', firstMission = 1; const madeUp = [];
 if (CAMPAIGN && opt.save) {
   let f = opt.save;
   if (f === 'latest') {
@@ -366,14 +384,16 @@ if (CAMPAIGN && opt.save) {
       for (const d of dirs) { const tp = path.join(HERE, 'runs', d, 'transcript.md'); if (!fs.existsSync(tp)) continue; const tt = fs.readFileSync(tp, 'utf8'), sv = saveOf(tt); if (/LANTERN TABLE SAVE/.test(sv)) { const n = Math.max(1, (tt.slice(0, tt.lastIndexOf(sv.slice(0, 200))).match(/^# Adventure \d+/gm) || []).length); const out = path.join(HERE, 'runs', d, `save-${n}-recovered.txt`); all.push({ p: out, n }); saveText = sv; firstMission = n + 1; console.log(`Continuing from the save in ${tp}`); break; } }
       if (!all.length) fail(`no save found for "${label}" in the runs folder. Run the first adventure first.`);
     } else { f = all[0].p; firstMission = all[0].n + 1; }
-  } else if (!path.isAbsolute(f)) f = path.join(HERE, f);
+  } else { if (!path.isAbsolute(f)) f = path.join(HERE, f); const mm = /save-(\d+)/.exec(path.basename(f)); if (mm) firstMission = +mm[1] + 1; }
   if (!saveText) { if (!fs.existsSync(f)) fail('save file not found: ' + f); saveText = fs.readFileSync(f, 'utf8').trim(); console.log(`Continuing from ${f}`); }
 }
 for (let k = 0; k < Math.max(1, CAMPAIGN); k++) {
   mission = firstMission + k; startReplies = replies; delete sessions.lantern; delete sessions.players; costBase += sessCost; sessCost = 0; pagesGiven.clear(); playCut = false; wasFight = false; fightJustEnded = false; fightsEnded = 0; fightsDone.clear();
   if (CAMPAIGN) { fs.appendFileSync(T, `\n\n# Adventure ${mission}\n`); console.log(`--- Adventure ${mission} ---`); }
   const tStart = fs.statSync(T).size;
-  const r = await playChat(saveText); done = r.done;
+  const pasted = routeSave(saveText); if (pasted !== saveText) fs.writeFileSync(path.join(outDir, `save-${mission - 1}-route.txt`), pasted + '\n');
+  const r = await playChat(pasted); done = r.done;
+  if (pagesGiven.has('author/map-guide.md') || pagesGiven.has('stage-build.md')) { madeUp.push(mission); fs.appendFileSync(T, `\n[app] adventure ${mission} was built by Lantern on the spot (no map file): do not read it as a balance result.\n`); console.log(`Adventure ${mission} was built on the spot: not a balance result.`); }
   if (RECORDS) { try { recordAdventure(fs.readFileSync(T, 'utf8').slice(tStart), mission, outDir); } catch (e) { console.log('The records could not be written: ' + (e && e.message)); fs.appendFileSync(path.join(outDir, 'errors.txt'), `\n--- records\n${e && e.stack}\n`); } }
   if (!CAMPAIGN) break;
   if (!/^finished/.test(done)) { console.log(`Adventure ${mission} did not reach its save: ${done}. Stopping.`); break; }
@@ -384,7 +404,7 @@ for (let k = 0; k < Math.max(1, CAMPAIGN); k++) {
 // ---- the summary ----
 const real = rows.filter(r => r.kind !== 'fetch' && r.kind !== 'note'), avg = (xs, k) => xs.length ? Math.round(xs.reduce((s, r) => s + (r[k] || 0), 0) / xs.length) : 0, sum = (xs, k) => xs.reduce((s, r) => s + (r[k] || 0), 0);
 const fight = real.filter(r => r.fight), calm = real.filter(r => !r.fight);
-const summary = { label, dice: opt.dice, model: opt.model, effort: opt.effort, handler_model: opt.handler, ended: done, lantern_replies: replies, lantern_calls: lanternCalls, page_fetch_calls: rows.filter(r => r.kind === 'fetch').length, note_calls: rows.filter(r => r.kind === 'note').length, cuts: cutLog,
+const summary = { label, dice: opt.dice, model: opt.model, effort: opt.effort, handler_model: opt.handler, ended: done, lantern_replies: replies, lantern_calls: lanternCalls, built_on_the_spot: madeUp, page_fetch_calls: rows.filter(r => r.kind === 'fetch').length, note_calls: rows.filter(r => r.kind === 'note').length, cuts: cutLog,
   handled_without_lantern: handled, written_total: sum(rows, 'written'), thinking_total: sum(rows, 'thinking'),
   fight_replies: fight.length, fight_written_avg: avg(fight, 'written'), fight_thinking_avg: avg(fight, 'thinking'), fight_spoken_chars_avg: avg(fight, 'spoken_chars'),
   other_replies: calm.length, other_written_avg: avg(calm, 'written'), other_thinking_avg: avg(calm, 'thinking'), other_spoken_chars_avg: avg(calm, 'spoken_chars'),
