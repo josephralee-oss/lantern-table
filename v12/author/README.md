@@ -9,6 +9,7 @@ Rules for every guide and every game file: `file-formats.md`.
 | A new map: the map file, its simulator file, its rating page and its line in the campaign | `make-a-map.md` | `build/maplint.py` | Written 29 December 2026 while building The Stargazer's Tower, then tested: a fresh agent built The Hollow Moon Circus from it alone, and the 14 gaps it reported were fixed |
 | A good map: what the opponents, fights, traps, clocks and loot should be | `map-guide.md` | | Design reference. Read with `make-a-map.md` |
 | Any game page: the layout rules, one home for each rule, how pages point at each other | `file-formats.md` | `test/linkcheck.py` | Written 28 December 2026 |
+| A test: whole games AI against AI, a person playing through the chat handler, one moment replayed; what comes back, how to read it, mirroring the fights | `run-a-test.md` | `dev/sim/mirrortest.py` | Written 29 December 2026 after the first campaign run. The older test-file way is in `dev/GUIDE.md` section 6 |
 
 ## Still to write
 
@@ -17,7 +18,6 @@ Each of these has been done by hand at least once, so there is an example to wri
 | To make | Best example today | Why it needs a guide |
 |---|---|---|
 | A rating page for another hero level or for 3 heroes | `make-a-map.md`, step 5, run again | The steps are the same, but which party the simulator uses at each campaign step is only in `dev/sim/loadout.py` |
-| An AI-to-AI test of a map | `test/smoke-report-3.md` for how one is run and reported | The fight record must keep one fixed form, or the simulator cannot replay the fights. Needed before tests M11 to M16 |
 | A standard save for a campaign step | `dev/tests/saves/standard-2.5.txt` and `dev/tests/saves/mksaves2.py` | A map test must start from the expected party for its step, with the kit locked |
 | A change to a rule | `CLASHES.md`, the entries from 72 on | One home for each rule; log the decision; rebuild the test bundles; run the link check |
 | A hero, or a pick for a hero | `heroes/pip.md`, `stage-heroes.md`, `stage-levelup.md` | A pick lives in three places that must agree, and the simulator's party must be told |
