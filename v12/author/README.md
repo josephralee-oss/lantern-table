@@ -1,0 +1,39 @@
+# The "how to make" guides
+
+For whoever adds to the game: a person or an AI. One guide for each kind of thing. Each is the whole job in order, with the checks that must pass. If you are about to make something and there is no guide for it here, write the guide first, from the best existing example, and add it to this table. That is what stops the files drifting apart.
+
+Rules for every guide and every game file: `file-formats.md`.
+
+| To make | Guide | Checker | State |
+|---|---|---|---|
+| A new map: the map file, its simulator file, its rating page and its line in the campaign | `make-a-map.md` | `build/maplint.py` | Written 29 December 2026. Proven on The Stargazer's Tower |
+| A good map: what the opponents, fights, traps, clocks and loot should be | `map-guide.md` | | Design reference. Read with `make-a-map.md` |
+| Any game page: the layout rules, one home for each rule, how pages point at each other | `file-formats.md` | `test/linkcheck.py` | Written 28 December 2026 |
+
+## Still to write
+
+Each of these has been done by hand at least once, so there is an example to write the guide from. None has a guide yet.
+
+| To make | Best example today | Why it needs a guide |
+|---|---|---|
+| A rating page for another hero level or for 3 heroes | `make-a-map.md`, step 5, run again | The steps are the same, but which party the simulator uses at each campaign step is only in `dev/sim/loadout.py` |
+| An AI-to-AI test of a map | `test/smoke-report-3.md` for how one is run and reported | The fight record must keep one fixed form, or the simulator cannot replay the fights. Needed before tests M11 to M16 |
+| A standard save for a campaign step | `dev/tests/saves/standard-2.5.txt` and `dev/tests/saves/mksaves2.py` | A map test must start from the expected party for its step, with the kit locked |
+| A change to a rule | `CLASHES.md`, the entries from 72 on | One home for each rule; log the decision; rebuild the test bundles; run the link check |
+| A hero, or a pick for a hero | `heroes/pip.md`, `stage-heroes.md`, `stage-levelup.md` | A pick lives in three places that must agree, and the simulator's party must be told |
+| A card or a kit find | `kit-10.md`, `campaign.md` (Kit finds) | Value and price have one home each; a find must be usable by someone at the table |
+| A campaign mission with no map yet | `campaign.md`, Mission pool | The pool row, the audience and the "in a few words" line feed the app |
+
+## Bringing the older maps into line
+
+`maplint.py` was written after the first 16 maps. Run on them on 29 December 2026, 6 passed and 10 had real departures from the layout. None stops a game, and none has been changed. The list, so they can be fixed when each map is next opened:
+
+| Map | What the checker found |
+|---|---|
+| Goblin Market, Library of Lost Things, Pirates of the Duck Pond, Runaway Wedding Cake, Wake at Crowfoot Inn | The header line does not say the hero level |
+| Thornwick Mill (both fights), the Ridge (F2), Wake at Crowfoot Inn (F2) | A fight with no Token and Square table |
+| The Ridge | Two areas with no trap count, an area of four faces, an area with four traps at hero level 2, an area with no way on |
+| Valley Road | An area with no way on |
+| Talking Map Shop | A person or furnishing placed on Owl D1, which is shelves on the printed tile |
+
+The two journey maps (the Ridge and the Valley Road) are laid out as a road, not as rooms, so some of this may be right for them: decide when a third journey map is made.
