@@ -93,7 +93,8 @@ Rules for this pass:
 |---|---|---|---|
 | R1 | lantern.md sections 8 to 12 | 1 | done 28 Dec 23:21 UTC: read in full, 7 edits, clashes 21 to 25 |
 | R2 | kit-10.md: deck and spell cards as tables; faces checked | 1 | done 28 Dec 23:22 UTC: read in full. Deck rewritten as four tables with every card's effect and value (all 36 printed values checked against the old list by script); spell table split into who has it and what it does (34 rows); intro trimmed; tile grids left exactly as printed. Clashes 26 to 29 |
-| R3 | Maps, in-play part first, then parts 1 and 3 | 18 (one or two a session) | in progress. Done: siege-lantern-tavern (29 Dec 00:40 UTC), mole-kings-mine (29 Dec 00:35 UTC), giants-pantry (29 Dec 00:32 UTC), clockwork-informant (29 Dec 00:29 UTC), library-lost-things (29 Dec 00:22 UTC), talking-map-shop (29 Dec 00:18 UTC), valley-road (29 Dec 00:15 UTC), the-ridge (29 Dec 00:12 UTC), thornwick-mill and wake-at-crowfoot (29 Dec 00:08 UTC), pirates-of-the-duck-pond and runaway-wedding-cake (29 Dec 00:03 UTC), goblin-market (28 Dec 23:59 UTC), dragons-tax-bill (28 Dec 23:26 UTC). To do, in this order: then the four in aside/ |
+| R3 | Maps: Parts 2 and 3 (in play, ending) | 18 | DONE 29 Dec 00:47 UTC. All 18 read in full and rewritten by hand, each checked by assemble_map.py |
+| R3b | Maps: Part 1 (synopsis, hook, start sheet, mission information, App block) | 18 | TO DO. Not yet read in this pass: the assembler kept Part 1 as the first pass left it. Read each (they are short), tidy wording, check the Start squares against Part 2, leave the App block's data alone |
 | R4 | stage-heroes.md, stage-levelup.md, heroes/*.md | 8 | to do |
 | R5 | campaign.md and the three tables | 4 | to do |
 | R6 | stage-setup.md, stage-base.md | 2 | to do |
