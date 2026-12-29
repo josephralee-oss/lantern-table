@@ -23,7 +23,7 @@ Find the wizard's cat before the tower folds itself shut.
 
 ## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
+Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
 
 1. **The opponent.** Sable, the wizard's sacked apprentice, and two animated brooms that sweep anyone in their way.
 2. **The challenge.** The tower is folding shut and its rooms keep swapping round. You'll have half an hour before the doors move again.

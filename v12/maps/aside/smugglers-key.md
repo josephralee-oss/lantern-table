@@ -23,7 +23,7 @@ A drenched stranger slides a humming glass key across the table. "You're late." 
 
 ## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
+Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
 
 1. **The opponent.** Grey-cloaked treasure hunters led by a sharp-tongued woman called Vasse. They search room by room.
 2. **The challenge.** The strongbox can only be reached at low tide, and the tide turns at midnight. Two hours, no more.

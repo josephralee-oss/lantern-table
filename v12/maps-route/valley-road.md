@@ -1,6 +1,6 @@
 # The Valley Road
 
-Map file: `valley-road` · Slot: Journey (step 1.3, the long easy road) · Level 2 · Audience: All ages · Journey and chase, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7, fights sized by the fight simulator · Traps added 22 December 2026, re-sized with them 23 December 2026
+Map file: `valley-road` · Slot: Journey (step 1.3, the long easy road) · Hero level 2 · Audience: All ages · Journey and chase, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7, fights sized by the fight simulator · Traps added 22 December 2026, re-sized with them 23 December 2026
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -25,7 +25,7 @@ Each area of this map is laid on its own: when the party moves on, clear the boa
 
 ## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the pedlar at the campfire for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the pedlar's voice.
+Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
 
 1. **The opponent.** Folk in hoods have been asking up and down this valley about a light that isn't a lamp. They've got dogs with them, if you can call them dogs. Expect two fights, and maybe a third if you go looking for it.
 2. **The challenge.** Three days on foot, and the nights are long and cold. You'll not get a proper night's sleep with that howling in the hills.

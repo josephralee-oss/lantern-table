@@ -1,6 +1,6 @@
 # The Talking Map Shop
 
-Map file: `talking-map-shop` · Slot: Locate · Level 3 (levels 4 and 5 to follow) · Audience: Young family · Puzzle and comedy, about 60 minutes · Map version 1 · Status: Ready · Traps added 23 December 2026, not yet play-tested · Built on map guide v7, fights sized by the fight simulator
+Map file: `talking-map-shop` · Slot: Locate · Hero levels 3 and 4 (hero level 4 for 4 heroes only; hero level 5 to follow) · Audience: Young family · Puzzle and comedy, about 60 minutes · Map version 1 · Status: Ready · Traps added 23 December 2026, not yet play-tested · Built on map guide v7, fights sized by the fight simulator
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -23,7 +23,7 @@ A mapmaker's maps argue with each other about where the shard is.
 
 ## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
+Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
 
 1. **The opponent.** Mistress Quill's maps have started talking, and her doodles have got loose in the workroom. And someone in a hood was seen on her roof. Expect two fights.
 2. **The challenge.** The maps are boasters, every one. Listen for the true bit, and don't take the first answer you get.

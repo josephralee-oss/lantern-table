@@ -1,6 +1,6 @@
 # The Ridge
 
-Map file: `the-ridge` · Slot: Journey (step 1.3, the short hard road) · Level 2 · Audience: All ages · Climb and ambush, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v8, fights sized by the fight simulator on 24 December 2026
+Map file: `the-ridge` · Slot: Journey (step 1.3, the short hard road) · Hero level 2 · Audience: All ages · Climb and ambush, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v8, fights sized by the fight simulator on 24 December 2026
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -25,7 +25,7 @@ Each area of this map is laid on its own: when the party moves on, clear the boa
 
 ## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the pedlar at the campfire for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the pedlar's voice.
+Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
 
 1. **The opponent.** Those hooded folk are a day behind you, and they move faster than you'd think. And the ridge has its own lot: little grey fellows who throw rocks at anything that climbs.
 2. **The challenge.** One long day, straight up and over, no stopping. Whatever you spend on the way up, you'll not get back before the top.

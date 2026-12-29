@@ -1,6 +1,6 @@
 # Pirates of the Duck Pond
 
-Map file: `pirates-of-the-duck-pond` · Slot: Opening · Comedy, about 70 minutes · Map version 4 · Status: Ready · Built on the current map guide (December 2026), level 1, sized by the fight simulator with traps
+Map file: `pirates-of-the-duck-pond` · Slot: Opening · Comedy, about 70 minutes · Map version 4 · Status: Ready · Built on the current map guide (December 2026), hero level 1, sized by the fight simulator with traps
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -23,7 +23,7 @@ Tiny pirates have taken the duck pond, and the prize duck with it.
 
 ## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
+Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
 
 1. **The opponent.** Captain Nibblesworth and his teacup-sized pirates, some with pea-shooters, plus a grumpy miller and his mill hands. Expect two fights.
 2. **The challenge.** Most of it happens on and around water: boats, a millstream and a pond full of very angry ducks.

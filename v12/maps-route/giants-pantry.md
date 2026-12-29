@@ -1,6 +1,6 @@
 # The Giant's Pantry
 
-Map file: `giants-pantry` · Slot: Get (steps 2.1, 2.3, 2.4b and 2.6) · Levels 2 to 4 · Audience: Young family · Stealth and comedy, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7
+Map file: `giants-pantry` · Slot: Get (steps 2.1, 2.3, 2.4b and 2.6) · Hero levels 2 to 4 · Audience: Young family · Stealth and comedy, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -23,7 +23,7 @@ A sleeping giant uses the shard as a nightlight.
 
 ## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
+Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
 
 1. **The opponent.** The giant's no trouble, bless him. But there are rats in his scullery that think they own the place, and I've heard hooded folk were asking the way to his house. Expect two fights.
 2. **The challenge.** You'll be the size of mice in there, and there's a cat. Go quietly across that kitchen, and don't make a racket by the bed: a giant's hand comes down hard.

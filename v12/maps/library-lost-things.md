@@ -23,7 +23,7 @@ A runaway atlas saw where the shard fell. Catch it before the books fly south.
 
 ## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
+Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
 
 1. **The opponent.** A hooded man with a black lantern is hunting the atlas, with ink imps and a cloud of paper moths. How many depends on how many of you go.
 2. **The challenge.** The atlas won't come to anyone it doesn't trust, and the lost books fly south at first light.

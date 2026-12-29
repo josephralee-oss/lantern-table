@@ -1,6 +1,6 @@
 # The Siege of the Lantern Tavern
 
-Map file: `siege-lantern-tavern` · Slot: Defence (step 2.4) · Level 4 · Audience: All ages · Siege, combat only, about 90 minutes · Map version 6.3 · Status: Draft, play-tested six times (G1 to G6 on versions 1 to 6) · Built on map guide v8 with hand-set numbers (not sized by the fight simulator, see Combat difficulty)
+Map file: `siege-lantern-tavern` · Slot: Defence (step 2.4) · Hero level 4 · Audience: All ages · Siege, combat only, about 90 minutes · Map version 6.3 · Status: Draft, play-tested six times (G1 to G6 on versions 1 to 6) · Built on map guide v8 with hand-set numbers (not sized by the fight simulator, see Combat difficulty)
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -16,7 +16,7 @@ The shards in the Tavern's lantern have been calling out ever since shard 3 was 
 
 ## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each. The party can buy at most three of the four. Read the line as written, in the trader's voice.
+Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
 
 1. **The opponent.** They're coming for your lantern, the lot of them. Acolytes, wolves, and something worse at the back, out of the wood.
 2. **The challenge.** It'll be a long night, and you'll not get to sleep through any of it. Make every quiet moment count.

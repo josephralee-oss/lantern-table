@@ -1,6 +1,6 @@
 # Goblin Market
 
-Map file: `goblin-market` · Slot: Opening · Trickster, about 70 minutes · Map version 4 · Status: Ready · Built on the current map guide (December 2026), level 1, sized by the fight simulator with traps
+Map file: `goblin-market` · Slot: Opening · Trickster, about 70 minutes · Map version 4 · Status: Ready · Built on the current map guide (December 2026), hero level 1, sized by the fight simulator with traps
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -24,7 +24,7 @@ Goblins stole something precious from each hero. Out-bargain them and win it bac
 
 ## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
+Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
 
 1. **The opponent.** Queen Nettlequick and her goblins run the market, and her gang boss does the stealing. Some of his lot carry slings. A grey-cloaked hunter is bidding for your things.
 2. **The challenge.** Nothing in the market costs gold. Every trade costs a memory, and the queen wants one in particular. Don't pay it if you can help it.

@@ -1,6 +1,6 @@
 # The Mole King's Mine
 
-Map file: `mole-kings-mine` · Slot: Get (steps 2.1, 2.3, 2.4b and 2.6) · Levels 2 and 3 (level 4 to follow) · Audience: Young family · Bargaining and comedy, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7, fights sized by the fight simulator
+Map file: `mole-kings-mine` · Slot: Get (steps 2.1, 2.3, 2.4b and 2.6) · Hero levels 2 to 4 (hero level 4 for 4 heroes only) · Audience: Young family · Bargaining and comedy, about 60 minutes · Map version 1 · Status: Ready, not yet play-tested · Built on map guide v7, fights sized by the fight simulator
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -23,7 +23,7 @@ The Mole King's miners dug it up and won't give it back.
 
 ## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
+Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
 
 1. **The opponent.** The Mole King's harmless, he just likes his things. But I hear beetles have got into his mine, and someone in a hood was asking which way the throne room faces. Expect two fights.
 2. **The challenge.** There's a flooded tunnel on the way, and something big asleep in it. Walk soft over that plank and don't go splashing.

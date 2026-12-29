@@ -1167,7 +1167,7 @@ Each card shows its level ("Cantrip · free" or "Level 1 · slot"), Concentratio
 
 # The Dragon's Tax Bill
 
-Map file: `dragons-tax-bill` · Slot: Opening (step 1.1 or 1.2) · Level 1 only · Audience: All ages · Comedy, about 75 minutes · Map version 4 · Status: Ready, not yet play-tested · Built on map guide v7
+Map file: `dragons-tax-bill` · Slot: Opening (step 1.1 or 1.2) · Hero level 1 only · Audience: All ages · Comedy, about 75 minutes · Map version 4 · Status: Ready, not yet play-tested · Built on map guide v7
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 

@@ -94,7 +94,7 @@ Rules for this pass:
 | R1 | lantern.md sections 8 to 12 | 1 | done 28 Dec 23:21 UTC: read in full, 7 edits, clashes 21 to 25 |
 | R2 | kit-10.md: deck and spell cards as tables; faces checked | 1 | done 28 Dec 23:22 UTC: read in full. Deck rewritten as four tables with every card's effect and value (all 36 printed values checked against the old list by script); spell table split into who has it and what it does (34 rows); intro trimmed; tile grids left exactly as printed. Clashes 26 to 29 |
 | R3 | Maps: Parts 2 and 3 (in play, ending) | 18 | DONE 29 Dec 00:47 UTC. All 18 read in full and rewritten by hand, each checked by assemble_map.py |
-| R3b | Maps: Part 1 (synopsis, hook, start sheet, mission information, App block) | 18 | TO DO. Not yet read in this pass: the assembler kept Part 1 as the first pass left it. Read each (they are short), tidy wording, check the Start squares against Part 2, leave the App block's data alone |
+| R3b | Maps: Part 1 (synopsis, hook, start sheet, mission information, App block) | 18 | DONE 29 Dec 00:48 UTC. All 18 read. They were already short and in a fixed shape, so little changed: the copied mission-information rule replaced by a pointer (clash 51), headers say hero level and match the rating pages (clash 50). Start squares checked against Part 2 for the six opening maps: no clash |
 | R4 | stage-heroes.md, stage-levelup.md, heroes/*.md | 8 | to do |
 | R5 | campaign.md and the three tables | 4 | to do |
 | R6 | stage-setup.md, stage-base.md | 2 | to do |
@@ -162,3 +162,5 @@ Things Joe has had to point out, so check each is truly closed: only the DM file
 - 29 Dec 00:44 UTC. maps/aside: brambleford-well done (11,062 -> 9,574) and scarecrow-strike done (8,372 -> 7,510). Nothing lost; the 1 and 2 hero rows of Brambleford's fight tables moved to its author notes (ruling 13, clash 48). These four are older-format maps (hero levels 1 to 6 in the tables, no rating page, no traps, no Nature lines, scarecrow has no Fights section): layout only, and each map's Part 4 notes now list what a rebuild still needs. Next: smugglers-key and wizards-lost-familiar, then R4.
 
 - 29 Dec 00:45 UTC. R3 DONE: all 18 maps read in full and rewritten by hand (14 in the pool, 4 in maps/aside). smugglers-key 8,404 -> 7,719; wizards-lost-familiar 8,431 -> 7,472; the only loss in each is the 'never less than 2' explanation of To hit, which is a rule in lantern.md. Both still place card 35, Scroll of Revival (noted in their Part 4 for the rebuild). NEXT: R4 (stage-heroes.md, stage-levelup.md, heroes/*.md): read each in full, rewrite by hand, make each open with a plain order of steps, point the tier pool's Alchemist's fire entry to the kit page, check every number against the old file with a script before saving.
+
+- 29 Dec 00:48 UTC. R3b done (see table). NEXT: R4 stage-heroes.md (18,186), stage-levelup.md (18,093), heroes/*.md (about 5,400 each).

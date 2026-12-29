@@ -1,6 +1,6 @@
 # The Clockwork Informant
 
-Map file: `clockwork-informant` · Slot: Locate · Level 4 (levels 3 and 5 to follow) · Audience: All ages · Puzzle and adventure, about 90 minutes · Map version 1 · Status: Draft · Built 27 December 2026, not yet play-tested · Built on map guide v8, fights sized by the fight simulator
+Map file: `clockwork-informant` · Slot: Locate · Hero level 4 (hero levels 3 and 5 to follow) · Audience: All ages · Puzzle and adventure, about 90 minutes · Map version 1 · Status: Draft · Built 27 December 2026, not yet play-tested · Built on map guide v8, fights sized by the fight simulator
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -23,7 +23,7 @@ A broken clockwork spy knows where the shard fell, if someone can make it talk.
 
 ## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
+Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
 
 1. **The opponent.** Old Pendle's toy soldiers have come to life in his workshop, and someone in a hood has gone up his clock tower with three brass dogs. Expect two fights.
 2. **The challenge.** That bird of his needs three parts before it'll say a word, and one of them is in the shop. Look among the cuckoos.

@@ -23,7 +23,7 @@ The well-keeper went down the well, and something down there croaks.
 
 ## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
+Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
 
 1. **The opponent.** Old Gulp, a giant toad the size of a cart, and toads the size of dogs for company: how many depends on how many of you go. Gulp isn't wicked, he's cold.
 2. **The challenge.** A boy is trapped down the well, the cistern is dark and flooding, and Gulp won't move off what he's sitting on.

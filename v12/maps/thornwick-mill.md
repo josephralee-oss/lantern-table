@@ -1,6 +1,6 @@
 # Ashes at Thornwick Mill
 
-Map file: `thornwick-mill` · Slot: Opening (step 1.1 or 1.2) · Level 1 only · Audience: Grown-up · Dark mystery, about 75 minutes · DRAFT for Joe, 10 December 2026 · Built on map guide v7
+Map file: `thornwick-mill` · Slot: Opening (step 1.1 or 1.2) · Hero level 1 only · Audience: Grown-up · Dark mystery, about 75 minutes · DRAFT for Joe, 10 December 2026 · Built on map guide v7
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -24,7 +24,7 @@ A mill burned with the miller inside, and an innocent man hangs at noon.
 
 ## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
+Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
 
 1. **The opponent.** The magistrate's steward, a man called Crake, with the village constables behind him and hired roughs on his payroll. The magistrate himself never lifts a finger.
 2. **The challenge.** A race against the gallows: a tinker hangs at noon, and the witnesses are scared, lying or hiding. Expect two fights.

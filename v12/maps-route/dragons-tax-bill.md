@@ -1,6 +1,6 @@
 # The Dragon's Tax Bill
 
-Map file: `dragons-tax-bill` · Slot: Opening (step 1.1 or 1.2) · Level 1 only · Audience: All ages · Comedy, about 75 minutes · Map version 4 · Status: Ready, not yet play-tested · Built on map guide v7
+Map file: `dragons-tax-bill` · Slot: Opening (step 1.1 or 1.2) · Hero level 1 only · Audience: All ages · Comedy, about 75 minutes · Map version 4 · Status: Ready, not yet play-tested · Built on map guide v7
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -23,7 +23,7 @@ Collect a dragon's unpaid taxes, and keep your eyebrows.
 
 ## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
+Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
 
 1. **The opponent.** Somebody high up at the Counting House has hired thugs to stop you on the road, and he won't leave the rest to them. Expect two fights.
 2. **The challenge.** Ember Peak is a long climb against the clock, and the dragon blocks the cave mouth. You'll want another way in, or very good manners.

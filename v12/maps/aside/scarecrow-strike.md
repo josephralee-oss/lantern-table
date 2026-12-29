@@ -23,7 +23,7 @@ The scarecrows have gone on strike, and the crows have moved in.
 
 ## Mission information (for sale before the mission)
 
-Four pieces of information about this mission, sold by the trader for 10 gold each, while this mission is one of the choices. The party can buy at most three of the four. Read the line as written, in the trader's voice (Mrs Bramble at the Lantern Tavern).
+Sold before the mission, one line at a time (`stage-base.md`, Mission information). Read a bought line word for word.
 
 1. **The opponent.** Old Grizzlebeak, a crow as big as a dog, and his swarms. He loves a bargain he can cheat.
 2. **The challenge.** The crows' nest is high up on the old mill. Climbing and keeping the swarms off you is the hard part.
