@@ -93,7 +93,7 @@ Rules for this pass:
 |---|---|---|---|
 | R1 | lantern.md sections 8 to 12 | 1 | done 28 Dec 23:21 UTC: read in full, 7 edits, clashes 21 to 25 |
 | R2 | kit-10.md: deck and spell cards as tables; faces checked | 1 | done 28 Dec 23:22 UTC: read in full. Deck rewritten as four tables with every card's effect and value (all 36 printed values checked against the old list by script); spell table split into who has it and what it does (34 rows); intro trimmed; tile grids left exactly as printed. Clashes 26 to 29 |
-| R3 | Maps, in-play part first, then parts 1 and 3 | 18 (one or two a session) | in progress. Done: pirates-of-the-duck-pond and runaway-wedding-cake (29 Dec 00:03 UTC), goblin-market (28 Dec 23:59 UTC), dragons-tax-bill (28 Dec 23:26 UTC). To do, in this order: wake-at-crowfoot, thornwick-mill, the-ridge, valley-road, talking-map-shop, library-lost-things, clockwork-informant, giants-pantry, mole-kings-mine, siege-lantern-tavern, then the four in aside/ |
+| R3 | Maps, in-play part first, then parts 1 and 3 | 18 (one or two a session) | in progress. Done: thornwick-mill and wake-at-crowfoot (29 Dec 00:08 UTC), pirates-of-the-duck-pond and runaway-wedding-cake (29 Dec 00:03 UTC), goblin-market (28 Dec 23:59 UTC), dragons-tax-bill (28 Dec 23:26 UTC). To do, in this order: the-ridge, valley-road, talking-map-shop, library-lost-things, clockwork-informant, giants-pantry, mole-kings-mine, siege-lantern-tavern, then the four in aside/ |
 | R4 | stage-heroes.md, stage-levelup.md, heroes/*.md | 8 | to do |
 | R5 | campaign.md and the three tables | 4 | to do |
 | R6 | stage-setup.md, stage-base.md | 2 | to do |
@@ -135,3 +135,5 @@ Dragons result: Parts 2 and 3 went from 24,818 to 21,107 characters. Check: no c
 10. Earlier, still standing: dice and damage rules in one place, ready for the app to take over; 17 rulings applied; search online before saying something cannot be done; cover every file, do not narrow the scope; no bare "level"; no em dashes.
 
 Things Joe has had to point out, so check each is truly closed: only the DM file was rewritten; thinking was not measured; files re-homed but not read; "No" against rewriting in the file table; log times invented.
+
+- 29 Dec 00:08 UTC. All six opening maps done (dragons, goblin, cake, pirates, crowfoot, thornwick). They share one template, so the same table shapes fit. The remaining maps (the-ridge onwards) are for higher hero levels and may have multi-row opponent tables, waves and special sections: read each with care, keep a hero level column in the opponent table. Also added to lantern.md: 'Which part of the map file to use, and when' (Joe asked whether maps and other pages have a 'how to process this'). When doing R4 to R6, check each stage page opens with its own short order of steps (stage-base has steps 1 to 6; stage-ending parts 1 to 9; check stage-setup, stage-heroes, stage-levelup say plainly what to do first, next, last).

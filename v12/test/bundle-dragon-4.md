@@ -281,6 +281,22 @@ Then what each player must write (Your record). The story never mentions dice co
 - Give at least two of the heroes' "later" abilities a moment to matter (old writing for Linguist, a lock for Lock and trap lore).
 - Failure moves the story on in a worse direction, never to a dead end. Keep secrets until earned: if the map says a clue needs a skill or a companion, keep it that way.
 
+### Which part of the map file to use, and when
+
+The map file is a look-up, not something to re-read. At each moment, go to the one entry that moment needs.
+
+| Moment | Use |
+|---|---|
+| The party enters an area | That area's entry: its Lay line, its scene, its Trap, Way on and To find rows. Then "Laying an area", below |
+| A hero searches, talks or looks round | That area's To find rows. A place with no row is a red herring of yours |
+| The party takes a way on | That area's Way on row for the time, then the next area's entry |
+| A fight starts | That fight's entry (where and when, the token table, the special rules) and its one row on the rating page. Then "Starting a fight" |
+| A foe acts | Its row in Opponent numbers only if the rating row does not give the number, and its Nature line only when a Morale check is due or it is beaten |
+| A round starts | Any special rule of that fight marked "Each round", and the wave timetable |
+| Time passes | The Clock section: the deadline for the setting, and the times special to this map |
+| The goal may be met | The Clock section's "The goal is met" line |
+| The shard, the location or a find of the map's own comes up | Its own section |
+
 ### Laying an area
 
 Lay a whole area at once, when the heroes enter it or can see into it. Never lay what they cannot yet see. The table needs time to do each step, so each of steps 1 to 3 ends "When they're ready, say Lantern, continue."

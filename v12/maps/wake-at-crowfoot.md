@@ -49,136 +49,130 @@ For the Lantern Table app's screens, which read it through the game server. Lant
 
 Ambrose Pell, the Crowfoot family's solicitor, who has been quietly stealing the inn's rents for years and poisoned Edwin when he found out. He is charming, helpful and very keen to point everyone at Edwin's niece Mercy, who inherits the inn. He came with hired men dressed as coach guards, and a bruiser called Shanks who drives the coach and keeps a pack of yard dogs to stop anyone leaving before dawn.
 
-**Tone.** This is a Grown-up mystery. It is dark, cold and tense, but nobody is killed on the page: beaten foes are knocked senseless, tied up or give up. Keep the mourners' grief real, and let suspicion fall on everyone.
+**Tone.** A Grown-up mystery. It is dark, cold and tense, but nobody is killed on the page: beaten foes are knocked senseless, tied up or give up. Keep the mourners' grief real, and let suspicion fall on everyone.
 
 ## Opponent numbers
 
-This map is played at level 1 only. These are each opponent's plain numbers. In a fight, the numbers in the fight's rating row replace them. Never make up an opponent's numbers. To hit means its attack bonus: it needs the hero's armour class minus that bonus (never less than 2). Saves is its bonus on every saving throw. Damage is per attack, with the dice rolled honestly.
+Hero level 1 only. These are each opponent's plain numbers; in a fight the rating row's numbers replace them. Every attack is hand to hand.
 
-### Yard dog (each dog is one token, in F1)
+| Opponent | Token | Attack | Move | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+|---|---|---|---|---|---|---|---|---|---|
+| Yard dog (F1). **Pack hunter** | One token each | Bite | 8 squares | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
+| Shanks, the coachman (F1) | One token | A coach whip and a cudgel | 6 squares | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
+| Coach guard (F2) | One token each | A short club | 6 squares | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
+| Ambrose Pell (F2) | One token, M1 | Swordstick | 6 squares | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
+| The ossuary swarm (F3) | Boss token B1, one token for the whole swarm | A heaving mass of rats, bites | 6 squares | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
 
-Attack: bite, melee. Move 8 squares. **Pack hunter.**
+Anyone else who fights (a mourner, the sexton, a dog nobody mentioned) uses the coach guard's numbers.
 
-**Pack hunters.** A foe the map marks Pack hunter attacks with advantage when another foe that is not incapacitated stands next to the same hero.
+**Nature lines**
 
-**Nature:** Half-starved and loyal to Shanks. A dog fights until it is beaten, and fights on when Shanks falls. A dog attacks the nearest hero every turn.
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
-
-### Shanks, the coachman (one token, in F1)
-
-Attack: a coach whip and a cudgel, melee, two blows a turn. Move 6 squares. Leader: a city bruiser in a borrowed coachman's coat, who doesn't know one end of a horse from the other.
-
-**Nature:** Paid, and enjoys it. He never flees: he fights until he is beaten. He attacks the nearest hero every turn. Beaten and tied up, or frightened, he admits Pell hired him a month ago, before Edwin was ever ill.
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
-
-### Coach guard (each is one token, in F2)
-
-Attack: a short club, melee. Move 6 squares.
-
-**Nature:** Paid, not loyal. He fights until he is beaten, and fights on when Pell falls, for fear of not being paid. He attacks the nearest hero every turn.
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
-
-### Ambrose Pell (one token, M1, in F2)
-
-Attack: swordstick, melee, two blows a turn. Move 6 squares. Leader. Would rather lie than fight, until he is cornered.
-
-**Nature:** Cornered and desperate. Once his name is out, he never gives up and never flees: he fights until he is beaten. He attacks the nearest hero every turn. Beaten and tied up, he is suddenly very calm, and asks for a lawyer.
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
-
-### The ossuary swarm (boss token B1, in F3)
-
-Attack: a heaving mass of rats, bites, two attacks a turn. Move 6 squares. Beast: one token for the whole swarm.
-
-**Nature:** Hungry, and afraid of light. Held back by bright flame, it stays in the bone niches. Once it boils out, it fights until it is beaten, and attacks the nearest hero every turn. Beaten, it scatters into the niches.
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
-
-Anyone else who fights (a mourner, the sexton, a dog nobody mentioned): use the coach guard's numbers.
+| Who | Nature |
+|---|---|
+| Yard dog | Half-starved and loyal to Shanks. A dog fights until it is beaten, and fights on when Shanks falls |
+| Shanks | Leader: a city bruiser in a borrowed coachman's coat, who doesn't know one end of a horse from the other. Paid, and enjoys it. He never flees. Beaten and tied up, or frightened, he admits Pell hired him a month ago, before Edwin was ever ill |
+| Coach guard | Paid, not loyal. He fights until he is beaten, and fights on when Pell falls, for fear of not being paid |
+| Ambrose Pell | Leader. Would rather lie than fight, until he is cornered. Cornered and desperate: once his name is out, he never gives up and never flees. Beaten and tied up, he is suddenly very calm, and asks for a lawyer |
+| The ossuary swarm | Hungry, and afraid of light. Held back by bright flame, it stays in the bone niches. Once it boils out, it fights until it is beaten. Beaten, it scatters into the niches |
 
 ## Fights
 
-Each fight below gives where and when it happens, where the tokens go, its special rules and what follows it. Who fights, and with what numbers, comes from the Party rating section. Never add or remove anyone.
+Who fights, and with what numbers, comes from the Party rating section. Each entry here gives the place, the squares, the special rules and what follows.
 
 ### F1. Shanks and the yard dogs (on every route)
 
 **Where and when:** A3, in the coach yard (Ram), the first time any hero leaves the inn by either door. Both doors give onto the yard: the front door round the side, the kitchen door straight out. Pell has told Shanks that nobody leaves before the coach, and Shanks lets the dogs off their chains the moment someone tries. Talking does not stop him: he is paid to keep the gate.
 
-**Placing tokens:** Shanks on Ram C4, by the gate, then his dogs on Ram B4, Ram D4, Ram C5, Ram A4, Ram E4, Ram E3, in that order. The coach (a Cart token) stands on Ram A2 and takes no part. Heroes, coming out of the kitchen door: Player 1 on Ram C1, Player 2 on Ram B2, Player 3 on Ram C2, Player 4 on Ram D2.
-
-**Special rules for this fight:**
+| Token | Square |
+|---|---|
+| Shanks | Ram C4, by the gate |
+| His dogs, in this order | Ram B4, Ram D4, Ram C5, Ram A4, Ram E4, Ram E3 |
+| The coach (a Cart token). It takes no part | Ram A2 |
+| Heroes, coming out of the kitchen door: Player 1, 2, 3, 4 | Ram C1, Ram B2, Ram C2, Ram D2 |
 
 - **The yard walls** (Ram A1, B1, D1, E1, A5, B5, D5, E5) block the way.
-- **The dogs are pack hunters** (their entry): count every dog standing next to a hero, every attack.
-
-**After the fight.** Shanks's coat holds 5 gold and card 24, Smoke pellet. He talks (his Nature line). The dogs, untied from their master, slink off to the stable.
+- **The dogs are pack hunters:** count every dog standing beside a hero, every attack.
+- **After the fight:** Shanks's coat holds 5 gold and card 24, Smoke pellet. He talks. The dogs, untied from their master, slink off to the stable.
 
 ### F2. Ambrose Pell unmasked (on every route)
 
 **Where and when:** wherever Pell is when the party names him with proof (the vault copy of the will, or the ledger with the wax and the poison), or when the party catches him in the vault at the hour set by the clock. Once his name is out, he draws his swordstick and calls his coach guards, and the fight begins. This is the climax: the win needs Pell beaten or taken.
 
-**Placing tokens, in the taproom (Raven):** the coffin stays on its table (Raven A3). Pell on Raven C2, then his coach guards on Raven B1, Raven D1, Raven A2, Raven E2, Raven A1, Raven C1, in that order. Heroes: Player 1 on Raven B5, Player 2 on Raven C5, Player 3 on Raven D4, Player 4 on Raven E4. The mourners crowd back against the walls and take no part.
+| In the taproom (Raven) | Square |
+|---|---|
+| The coffin stays on its table | Raven A3 |
+| Pell | Raven C2 |
+| His coach guards, in this order | Raven B1, Raven D1, Raven A2, Raven E2, Raven A1, Raven C1 |
+| Heroes: Player 1, 2, 3, 4 | Raven B5, Raven C5, Raven D4, Raven E4 |
+| The mourners | Crowd back against the walls and take no part |
 
-**Placing tokens, in the vault (Adder):** Pell on Adder C4, by Martha's tomb, then his coach guards on Adder B4, Adder D4, Adder A4, Adder E4, Adder B5, Adder D5, in that order. Heroes, coming down the steps: Player 1 on Adder A2, Player 2 on Adder B2, Player 3 on Adder C2, Player 4 on Adder D2.
+| In the vault (Adder) | Square |
+|---|---|
+| Pell | Adder C4, by Martha's tomb |
+| His coach guards, in this order | Adder B4, Adder D4, Adder A4, Adder E4, Adder B5, Adder D5 |
+| Heroes, coming down the steps: Player 1, 2, 3, 4 | Adder A2, Adder B2, Adder C2, Adder D2 |
 
-**Special rules for this fight:**
-
-- **In the taproom:** the settles (Raven B2, D2) are difficult to cross; the bar (Raven A4, B4, C4) can be climbed to stand Raised; the hearth (Raven E1) blocks the way.
-- **In the vault:** the stone coffins (Adder C1, B3, D3, C5) can be climbed to stand Raised; the statues in the corners block the way and the view.
+- **In the taproom:** the settles (Raven B2, D2) are difficult to cross. The bar (Raven A4, B4, C4) can be climbed to stand Raised. The hearth (Raven E1) blocks the way.
+- **In the vault:** the stone coffins (Adder C1, B3, D3, C5) can be climbed to stand Raised. The statues in the corners block the way and the view.
 - **Pell's lantern** is story only: he swings it about, but it changes nothing in the fight.
-- **When Pell falls** the fight goes on: his guards keep fighting until they are beaten. The fight ends when no foe is left standing.
+- **When Pell falls** the fight goes on: his guards keep fighting until they are beaten.
 
 ### F3. The ossuary swarm (optional)
 
-**Where and when:** A5, in the ossuary passage (Bat). The swarm nests in the bone niches, and boils out at anyone who searches the niches or lingers in the passage. **This fight is optional.** The party never has to use the ossuary passage: the vault steps go back up to the chapel. There are two ways past it without a fight, and Lantern offers them as choices once the party hears it:
+**Where and when:** A5, in the ossuary passage (Bat). The swarm nests in the bone niches, and boils out at anyone who searches the niches or lingers in the passage. The party never has to use the ossuary passage: the vault steps go back up to the chapel.
 
-- **Bright flame.** A lit lantern, a torch or a burning flask of oil held up ahead keeps the swarm back: the party can walk the passage while it lasts.
-- **Quietly.** A hero leads the party through with a Stealth check, difficulty 10, for the whole party. On a fail the swarm boils out, and the fight begins.
+**Two ways past without a fight.** Offer both as options once the party hears it.
 
-**Placing tokens:** the swarm (boss token B1) covering Bat B4, C4, B5 and C5. Heroes, coming along the passage from the vault: Player 1 on Bat B2, Player 2 on Bat C2, Player 3 on Bat D2, Player 4 on Bat E2.
+| Way | How | On a failure |
+|---|---|---|
+| Bright flame | A lit lantern, a torch or a burning flask of oil held up ahead keeps the swarm back: the party can walk the passage while it lasts | No check |
+| Quietly | A hero leads the party through: one Stealth check, difficulty 10, for the whole party | The swarm boils out, and the fight begins |
 
-**Special rules for this fight:**
+| Token | Square |
+|---|---|
+| The swarm (boss token B1) | Bat B4, C4, B5 and C5 |
+| Heroes, coming along the passage from the vault: Player 1, 2, 3, 4 | Bat B2, Bat C2, Bat D2, Bat E2 |
 
 - **The rubble** (Bat C3) is difficult to cross. **The fallen block** (Bat D4), beside the swarm, blocks the way and gives cover.
-- **It never flees** once the fight has begun (a lone beast never does, `lantern.md`, Fights: it fights until it is beaten.
+- **It never flees** once the fight has begun.
 
 ## Party rating
 
-Every fight is built from the party rating in the save. This map's rating pages, one for each hero level and party size:
+| Party | Rating page |
+|---|---|
+| Hero level 1, 3 heroes | `maps/wake-at-crowfoot-rating-1-3.md` |
+| Hero level 1, 4 heroes | `maps/wake-at-crowfoot-rating-1-4.md` |
 
-- Hero level 1, 3 heroes: `maps/wake-at-crowfoot-rating-1-3.md`
-- Hero level 1, 4 heroes: `maps/wake-at-crowfoot-rating-1-4.md`
+In each fight's table, take the row with the highest rating at or below the party rating (the first row if the rating is lower than every row). Set the fight up exactly as the row says. Then add extra hit points to the foe the row names: (party rating minus the row's rating) divided by the row's rating per extra hit point, rounded.
 
-On the page for this party, in the fight's table, take the row with the highest rating at or below the party rating (the first row if the rating is lower than every row). Set the fight up exactly as the row says. Then add extra hit points to the foe the row names: (party rating minus the row's rating) divided by the row's rating per extra hit point, rounded. Anything the row does not give comes from Opponent numbers and the fight's own notes.
-
-**Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 20 gold for each hero, plus 55 for what a typical party finds: two thirds of the 40 gold placed (27) and a third of the 86 shop price of the one-use cards (28). That is 135 for 4 heroes and 115 for 3. Kit finds are not counted.
+**Expected loot** (for the scorecard at the ending): 135 for 4 heroes and 115 for 3.
 
 ## Clock
 
 The mourners' coach leaves at dawn, and Pell leaves with it, never to be seen again. The game opens at ten at night.
 
-- **Easy:** no time limit. The coach cannot leave: the horses have gone lame, and Pell is stuck until morning is long over. He still slips out to the vault at three.
-- **Normal:** the coach leaves at six: eight hours. At three in the morning Pell slips out to the vault himself, to burn the copy of the will Edwin hid there.
-- **Hard:** the coach leaves at four: six hours. Pell slips out to the vault at one.
+| Setting | Deadline | Pell slips out to the vault |
+|---|---|---|
+| Easy | No time limit. The coach cannot leave: the horses have gone lame, and Pell is stuck until morning is long over | At three |
+| Normal | The coach leaves at six: eight hours | At three in the morning, to burn the copy of the will Edwin hid there |
+| Hard | The coach leaves at four: six hours | At one |
 
-To win, Pell must be named with proof and beaten or taken before the coach leaves. If the party is in the vault when Pell comes, F2 happens there. If Pell reaches the vault while the party is elsewhere, he burns the copy, and the ledger with the wax and the poison is the only proof left.
+**To win,** Pell must be named with proof and beaten or taken before the coach leaves.
 
-Times: a fight, ten minutes. Searching a room thoroughly, ten minutes; searching a red herring, five minutes. A proper conversation, fifteen minutes. Up the road or the lane to the churchyard, a quarter of an hour. Down into the vault, five minutes. The ossuary passage to the lane, ten minutes. Played straight, the party finds the vault copy at about one in the morning.
+- If the party is in the vault when Pell comes, F2 happens there.
+- If Pell reaches the vault while the party is elsewhere, he burns the copy, and the ledger with the wax and the poison is the only proof left.
+
+| Takes time on this map | How long |
+|---|---|
+| Up the road or the lane to the churchyard | A quarter of an hour |
+| Down into the vault | Five minutes |
+| The ossuary passage to the lane | Ten minutes |
+
+Played straight, the party finds the vault copy at about one in the morning. A fight, a thorough search of a room and a proper conversation take their usual times: ten, ten and fifteen minutes. Searching a red herring takes five.
 
 ## Areas
+
+Offer each area's finds as search options, mixed with red herrings of your own.
 
 ### A1. Taproom and kitchen (Raven, Heron; Ground)
 
@@ -186,21 +180,17 @@ Times: a fight, ten minutes. Searching a room thoroughly, ten minutes; searching
 
 Black crepe over the lamps, Edwin in an open coffin on the big table, and a dozen mourners drinking too fast. The torn will lies on the coffin lid.
 
-**Traps:** 1, the cellar flap behind the bar (Raven A5), left unbolted, that drops whoever steps on it into the beer cellar.
-
-**Ways on:**
-
-- The front door (Raven A3, beside the coffin) round to the coach yard and the road, and the lane up to the churchyard: a quarter of an hour.
-- The kitchen stairs (Stairs 1 up on Heron D4) to the rooms above.
-- The kitchen's back door (Heron C5) straight into the coach yard.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- The will on the coffin: "the one who poisoned me is", then a ragged tear. The tear is fresh, with a smear of red sealing wax on the edge, the same red as the solicitor's seal.
-- Edwin's cup, still by the coffin: it smells faintly of garlic. A Medicine check (difficulty 12) says arsenic, given slowly, over weeks: someone close to him.
-- Joan, the widow (a proper conversation): Edwin hid his papers "where Martha can keep them". Martha was his first wife, in the family vault under the chapel.
-- The kitchen dresser: card 18, Antitoxin, and Edwin's rent ledger, written in another hand for the last six years.
-- Joan's sickroom basket in the kitchen: card 14, Healing potion.
+| | |
+|---|---|
+| Trap (1) | The cellar flap behind the bar (Raven A5), left unbolted, that drops whoever steps on it into the beer cellar |
+| Way on | The front door (Raven A3, beside the coffin) round to the coach yard and the road, and the lane up to the churchyard: a quarter of an hour |
+| Way on | The kitchen stairs (Stairs 1 up on Heron D4) to the rooms above |
+| Way on | The kitchen's back door (Heron C5) straight into the coach yard |
+| To find | The will on the coffin: "the one who poisoned me is", then a ragged tear. The tear is fresh, with a smear of red sealing wax on the edge, the same red as the solicitor's seal |
+| To find | Edwin's cup, still by the coffin: it smells faintly of garlic. A Medicine check (difficulty 12) says arsenic, given slowly, over weeks: someone close to him |
+| To find | Joan, the widow (a proper conversation): Edwin hid his papers "where Martha can keep them". Martha was his first wife, in the family vault under the chapel |
+| To find | The kitchen dresser: card 18, Antitoxin, and Edwin's rent ledger, written in another hand for the last six years |
+| To find | Joan's sickroom basket in the kitchen: card 14, Healing potion |
 
 ### A2. The rooms above (Hawk, Wren; Upper 1)
 
@@ -208,18 +198,14 @@ Black crepe over the lamps, Edwin in an open coffin on the big table, and a doze
 
 A narrow landing of guest rooms. Pell has taken the best one. Edwin's bedroom is at the end, still smelling of his pipe.
 
-**Traps:** 1, a spring needle in the lock of Pell's travelling desk (Hawk D2). It stings and leaves the finger numb, nothing worse.
-
-**Ways on:**
-
-- Down the stairs (Stairs 1 down on Hawk B2) to the kitchen.
-- Out of Pell's window (Hawk's east doorway) onto the stable roof and down into the yard: a dexterity (Acrobatics) check, difficulty 12.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- Pell's travelling desk (Hawk D2), locked (thieves' tools, Sleight of Hand difficulty 12, or forced, which he will notice): a stick of red sealing wax, a burnt scrap of paper, and a bottle of rat poison, nearly empty. Pell says it's for the inn's rats, which is half true. Card 22, Flask of oil, for his travelling lamp.
-- Edwin's bedside: a letter to Mercy, never sent, saying he means to have words with the solicitor "about the rents".
-- Under Edwin's mattress: 12 gold he was putting by for Mercy.
+| | |
+|---|---|
+| Trap (1) | A spring needle in the lock of Pell's travelling desk (Hawk D2). It stings and leaves the finger numb, nothing worse |
+| Way on | Down the stairs (Stairs 1 down on Hawk B2) to the kitchen |
+| Way on | Out of Pell's window (Hawk's east doorway) onto the stable roof and down into the yard: a dexterity (Acrobatics) check, difficulty 12 |
+| To find | Pell's travelling desk (Hawk D2), locked (thieves' tools, Sleight of Hand difficulty 12, or forced, which he will notice): a stick of red sealing wax, a burnt scrap of paper, and a bottle of rat poison, nearly empty. Pell says it's for the inn's rats, which is half true. Card 22, Flask of oil, for his travelling lamp |
+| To find | Edwin's bedside: a letter to Mercy, never sent, saying he means to have words with the solicitor "about the rents" |
+| To find | Under Edwin's mattress: 12 gold he was putting by for Mercy |
 
 ### A3. Coach yard and lane (Ram, Hare; Ground)
 
@@ -227,18 +213,14 @@ A narrow landing of guest rooms. Pell has taken the best one. Edwin's bedroom is
 
 The mourners' coach (the Cart token on Ram A2) and Shanks, the coachman, with his dogs on chains by the gate. **F1 happens here.**
 
-**Traps:** 1, a poacher's mantrap in the lane under the leaves (Hare B3).
-
-**Ways on:**
-
-- Back into the kitchen, or round to the front door.
-- Out of the gate to the road and up to the churchyard.
-- The lane through the wood (Hare's east edge) up to the churchyard, the back way: a quarter of an hour.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- Pell's trunk, strapped to the coach: card 23, Flash powder, and his travelling purse with 15 gold, which he will miss.
-- The coach lamps: card 19, Alchemist's fire, a flask of lamp spirit "for emergencies".
+| | |
+|---|---|
+| Trap (1) | A poacher's mantrap in the lane under the leaves (Hare B3) |
+| Way on | Back into the kitchen, or round to the front door |
+| Way on | Out of the gate to the road and up to the churchyard |
+| Way on | The lane through the wood (Hare's east edge) up to the churchyard, the back way: a quarter of an hour |
+| To find | Pell's trunk, strapped to the coach: card 23, Flash powder, and his travelling purse with 15 gold, which he will miss |
+| To find | The coach lamps: card 19, Alchemist's fire, a flask of lamp spirit "for emergencies" |
 
 ### A4. Churchyard and chapel (Swan, Otter; Ground)
 
@@ -246,18 +228,14 @@ The mourners' coach (the Cart token on Ram A2) and Shanks, the coachman, with hi
 
 A cold little chapel, and leaning stones running down to the river. The Crowfoot vault is under the chapel floor.
 
-**Traps:** 1, a rotten board over a freshly dug grave (Otter B2).
-
-**Ways on:**
-
-- Back down the road or the lane.
-- The vault steps behind the altar (Stairs 2 down on Swan C2).
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- The sexton, asleep in the porch: he has the vault key, and he saw a lantern going up the lane the week Edwin fell ill. He will lend his own lantern too.
-- The poor box: 4 gold, and a guilty conscience for whoever takes it.
-- The sexton's shed: card 21, Caltrops (he uses them on the rabbits), and card 25, Potion of climbing.
+| | |
+|---|---|
+| Trap (1) | A rotten board over a freshly dug grave (Otter B2) |
+| Way on | Back down the road or the lane |
+| Way on | The vault steps behind the altar (Stairs 2 down on Swan C2) |
+| To find | The sexton, asleep in the porch: he has the vault key, and he saw a lantern going up the lane the week Edwin fell ill. He will lend his own lantern too |
+| To find | The poor box: 4 gold, and a guilty conscience for whoever takes it |
+| To find | The sexton's shed: card 21, Caltrops (he uses them on the rabbits), and card 25, Potion of climbing |
 
 ### A5. The Crowfoot vault (Adder, Bat; Cellar)
 
@@ -265,23 +243,21 @@ A cold little chapel, and leaning stones running down to the river. The Crowfoot
 
 Stone coffins in rows, and Martha Crowfoot's tomb at Adder B3 with a loose lid. Pell comes here at the hour the clock sets, with a lantern and a tinderbox, and his coach guards. **F2 can happen here. F3 can happen in the ossuary.**
 
-**Traps:** 1, the loose lid of Martha's tomb (Adder B3), which slides and falls on a careless hand.
-
-**Ways on:**
-
-- Up the steps (Stairs 2 up on Adder C2).
-- The ossuary passage out of Bat's south edge, which comes up among the trees on the lane: ten minutes.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- Martha's tomb (Adder B3): a sealed copy of Edwin's will, the whole of it. The name is Ambrose Pell.
-- Beside the will in Martha's tomb: a black jet brooch (the map's own kit find, Loot).
-- Grave goods in the ossuary niches, past the swarm: card 20, Holy water, and 4 gold in old coins.
+| | |
+|---|---|
+| Trap (1) | The loose lid of Martha's tomb (Adder B3), which slides and falls on a careless hand |
+| Way on | Up the steps (Stairs 2 up on Adder C2) |
+| Way on | The ossuary passage out of Bat's south edge, which comes up among the trees on the lane: ten minutes |
+| To find | Martha's tomb (Adder B3): a sealed copy of Edwin's will, the whole of it. The name is Ambrose Pell |
+| To find | Beside the will in Martha's tomb: a black jet brooch, the map's own kit find (below) |
+| To find | Grave goods in the ossuary niches, past the swarm: card 20, Holy water, and 4 gold in old coins |
 
 ## Links between levels
 
-- Stairs 1: down on Hawk B2, up on Heron D4.
-- Stairs 2: down on Swan C2, up on Adder C2.
+| Link | Down | Up |
+|---|---|---|
+| Stairs 1 | Hawk B2 | Heron D4 |
+| Stairs 2 | Swan C2 | Adder C2 |
 
 ## Twist
 
@@ -289,41 +265,28 @@ The will names the man who read it out. Pell snuffed the candles himself and tor
 
 ## The shard (only when this is the party's second mission, step 1.2)
 
-When this map is played first (step 1.1) there is no shard here: skip this section.
+Played first (step 1.1), there is no shard here: skip this section.
 
-When it is played second, the first shard of the lantern is on this map, and the party must have it by the end. Edwin found it in the autumn, in the lane, and kept it on his watch chain: it is why his taproom lamps never quite went out. There is one shard. Put it in the first of these places the party reaches, and never say it could have been somewhere else:
+Played second, the first shard of the lantern is on this map, and the party must have it by the end. Edwin found it in the autumn, in the lane, and kept it on his watch chain: it is why his taproom lamps never quite went out. There is one shard. Put it in the first of these places the party reaches, and never say it could have been somewhere else.
 
-1. **A discovery, on Edwin.** A hero who looks closely at the body in the coffin sees his watch chain, and on it a sliver of crystal, faintly lit, where a seal should be. Joan says he would want them to have it.
-2. **At the climax, on Pell.** If the party has not found it when F2 starts, Pell took it from the coffin, thinking it a jewel. It falls from his waistcoat when he falls.
-3. **If it is still not found,** Mercy presses it into a hero's hand in the closing scene: "Uncle would have wanted you to have this."
-
-The moment a hero picks it up, read **the shard script** from the campaign page (`campaign.md`, section The first shard), word for word. In the closing scene, after the reward, read **the level-up notice** from the same section. The party carries the shard with them, wrapped in a cloth, and the save counts it: "Shards home: 1". On this map [place] is the Crowfoot: "As you leave the Crowfoot, ...".
-
-## Loot
-
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader. Gold and cards come only from the To find lists.
-
-| Area | Find | Value |
+| Order | Where | How |
 |---|---|---|
-| A1 | Card 18, Antitoxin | 3 |
-| A1 | Card 14, Healing potion | 5 |
-| A2 | 12 gold | - |
-| A2 | Card 22, Flask of oil | 1 |
-| A3 | 5 gold, Shanks's coat (after F1) | - |
-| A3 | Card 24, Smoke pellet (after F1) | 2 |
-| A3 | 15 gold | - |
-| A3 | Card 23, Flash powder | 3 |
-| A3 | Card 19, Alchemist's fire | 3 |
-| A4 | 4 gold | - |
-| A4 | Card 21, Caltrops | 1 |
-| A4 | Card 25, Potion of climbing | 3 |
-| A5 | The map's own kit find (one of the mission's 2): Brooch of shielding (blank card) | 15 |
-| A5 | Card 20, Holy water | 3 |
-| A5 | 4 gold | - |
+| 1 | A discovery, on Edwin | A hero who looks closely at the body in the coffin sees his watch chain, and on it a sliver of crystal, faintly lit, where a seal should be. Joan says he would want them to have it |
+| 2 | At the climax, on Pell | If the party has not found it when F2 starts, Pell took it from the coffin, thinking it a jewel. It falls from his waistcoat when he falls |
+| 3 | If it is still not found | Mercy presses it into a hero's hand in the closing scene: "Uncle would have wanted you to have this." |
 
-**Rarest find: Brooch of shielding.** Beside the will in Martha's tomb: a black jet brooch, unknown until identified. Edwin's copy says the finder may keep it. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown jet brooch"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Brooch of shielding.** Worn, magic. Once a mission, a reaction when you are hit: halve the damage. **Value 15.** An unknown item can't be used until it's identified.
+- The moment a hero picks it up, read **the shard script** from the campaign page (The first shard), word for word.
+- In the closing scene, after the reward, read **the level-up notice** from the same section.
+- The party carries the shard with them, wrapped in a cloth, and the save counts it: "Shards home: 1".
+- On this map [place] is the Crowfoot: "As you leave the Crowfoot, ...".
 
-The Mending salve that used to be on this map has been taken out: it was too much for a level 1 map.
+## The map's own kit find
+
+One of the mission's 2 kit finds. Beside the will in Martha's tomb (A5): a black jet brooch, unknown until identified. Edwin's copy says the finder may keep it. The hero takes a blank card and writes "Unknown jet brooch" (kit page, Unknown items). Once identified, they write:
+
+**Brooch of shielding.** Worn, magic. Once a mission, a reaction when you are hit: halve the damage. **Value 15.**
+
+Gold and cards on this map come only from the To find lists.
 
 ## The longer nights
 
@@ -335,13 +298,13 @@ Joan Crowfoot says the taproom lamps burn lower every night, "as if the dark has
 
 | Exit | What happens | Reward |
 |---|---|---|
-| Win | The heroes prove it was Pell (the vault copy, or the ledger with the wax and the poison) in front of the mourners, and Pell is beaten or taken before the coach leaves. Pell goes to the magistrate and Mercy keeps the inn. | 20 gold each |
-| Partial | The truth comes out, but Pell escapes on the coach, or Mercy is hurt before she is cleared. | 10 gold each |
-| Lose | The coach leaves with Pell on it and nobody knows, or the party is beaten in a fight. The village blames Mercy. | Nothing |
+| Win | The heroes prove it was Pell (the vault copy, or the ledger with the wax and the poison) in front of the mourners, and Pell is beaten or taken before the coach leaves. Pell goes to the magistrate and Mercy keeps the inn | 20 gold each |
+| Partial | The truth comes out, but Pell escapes on the coach, or Mercy is hurt before she is cleared | 10 gold each |
+| Lose | The coach leaves with Pell on it and nobody knows, or the party is beaten in a fight. The village blames Mercy | Nothing |
 
 Example win speech: "Well done. Edwin Crowfoot can rest: his murderer is in chains, his niece keeps the inn, and the Crowfoot will always have a room for you. That's a win."
 
-Found gold on this map comes only from the To find lists. Any card a hero takes is a printed card by number; give the usual instructions (`lantern.md`, Searching and finds of the rules).
+**Expected loot** for the scorecard: 135 for 4 heroes and 115 for 3.
 
 # PART 4: AUTHOR NOTES
 
@@ -387,3 +350,35 @@ Tokens needed: M1 to M3 for the people (M1 is Pell, and stays his token in F2), 
 |---|---|---|---|
 | 3 | the swarm: 21 hit points, armour class 12, +4 to hit, 1d6+1, two attacks a turn | the swarm: 28 hit points, armour class 12, +4 to hit, 1d6+2, two attacks a turn | the swarm: 36 hit points, armour class 12, +4 to hit, 1d6+3, two attacks a turn |
 | 4 | the swarm: 51 hit points, armour class 12, +4 to hit, 1d6+6, two attacks a turn | the swarm: 66 hit points, armour class 12, +4 to hit, 1d6+9, two attacks a turn | the swarm: 86 hit points, armour class 12, +4 to hit, 2d6+9, two attacks a turn |
+
+## Notes moved out of play (second pass)
+
+- **Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 20 gold for each hero, plus 55 for what a typical party finds: two thirds of the 40 gold placed (27) and a third of the 86 shop price of the one-use cards (28). That is 135 for 4 heroes and 115 for 3. Kit finds are not counted.
+- Nature lines no longer repeat "attacks the nearest hero every turn": it is the rule for every foe (`lantern.md`, A foe's turn).
+- Opponent numbers no longer explain To hit, Saves and Damage (`lantern.md`, Rolls), or repeat the Ranged foe rule (`lantern.md`, A foe's turn).
+
+## Loot table (values are on the kit page; places are in the To find lists)
+
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader. Gold and cards come only from the To find lists.
+
+| Area | Find | Value |
+|---|---|---|
+| A1 | Card 18, Antitoxin | 3 |
+| A1 | Card 14, Healing potion | 5 |
+| A2 | 12 gold | - |
+| A2 | Card 22, Flask of oil | 1 |
+| A3 | 5 gold, Shanks's coat (after F1) | - |
+| A3 | Card 24, Smoke pellet (after F1) | 2 |
+| A3 | 15 gold | - |
+| A3 | Card 23, Flash powder | 3 |
+| A3 | Card 19, Alchemist's fire | 3 |
+| A4 | 4 gold | - |
+| A4 | Card 21, Caltrops | 1 |
+| A4 | Card 25, Potion of climbing | 3 |
+| A5 | The map's own kit find (one of the mission's 2): Brooch of shielding (blank card) | 15 |
+| A5 | Card 20, Holy water | 3 |
+| A5 | 4 gold | - |
+
+**Rarest find: Brooch of shielding.** Beside the will in Martha's tomb: a black jet brooch, unknown until identified. Edwin's copy says the finder may keep it. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown jet brooch"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Brooch of shielding.** Worn, magic. Once a mission, a reaction when you are hit: halve the damage. **Value 15.** An unknown item can't be used until it's identified.
+
+The Mending salve that used to be on this map has been taken out: it was too much for a level 1 map.
