@@ -206,3 +206,9 @@ Run 3 played Ashes at Thornwick Mill whole (119 replies) and the next chat throu
 6. Report to Joe BEFORE starting the M11 to M16 test prompts or the re-size.
 
 **CHANGE at 12:22 UTC, from Joe: foes do NOT pass through each other (clash 121).** So: size the new map with the simulator's old rule switched on (`M.OPT['foeblock']=True`, or the FOEBLOCK switch where a script reads it; check each script actually applies it). The 13-map re-size is no longer needed for the movement rule. Where this file or the wake message says "live movement rule (foes pass)", read "foes block".
+
+**Step 3 done, 12:50 UTC.** The Stargazer's Tower (Locate, step 2.5, hero level 4, 4 heroes): `v12/maps/stargazers-tower.md`, its rating page, `dev/sim/stargazer.py` (the simulator is on this branch under dev/sim, identical to level1's except `OPT = {'foeblock': True}`, the new map and its entries in cal2.json, curves2.json and pages2.TITLE). Sized with foes blocking: factors 4.145 / 2.189 / 3.004; plain check 0.67 / 1.55 / 2.85; own raise for step 2.5 is 295; with the expected party 0.63 / 1.51 / 2.92 against 0.5 / 1.5 / 3.0. Mission pool row updated (Draft). `v12/build/maplint.py` written: the new map passes; of the 16 older maps, 6 pass and 10 have real departures from the layout (missing hero level in the header, fights with no token table, journey maps with no way on, a person on a shelf square in the Map Shop). Those are a to-do, not fixed.
+
+**Step 4 done, 12:50 UTC.** `v12/author/make-a-map.md`: the whole chain in 8 steps with commands and the checker's list.
+
+**Micro tests, batch 1 complete (14 jobs, 130 replays, none failed).** The rerun on the larger rules file matched the first run (thinking 1,563 against 1,565 exploring; 3,279 against 3,164 fight start; 2,404 against 2,524 single attack), so the extra rules cost no thinking. Free tool at high effort: 3,489 and 4,593, against the API's 1,370 and 1,066 at default effort.

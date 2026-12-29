@@ -158,7 +158,7 @@ Foes are blocked by each other (Joe's ruling of 29 December). The simulator on t
    CN=1000 CS=50 python3 stepcurve.py <name> <step>
    python3 stepraise.py <name> <step>
    ```
-   The raise is the number printed for `Normal 1000`, rounded to 5.
+   Start with the number printed for `Normal 1000`, rounded to 5. The numbers jump about from one rating to the next (The Stargazer's Tower printed 294 at 1000 and 400 at 1050), so the check in the next step decides: if the middle number is off, try the average of the Normal rows from 900 to 1100 and keep whichever checks closer to 1.5.
 4. **Write the page and check it:**
    ```
    python3 kitpages.py <name> <hero level> 0 off=<raise>
@@ -170,11 +170,18 @@ Foes are blocked by each other (Joe's ruling of 29 December). The simulator on t
 5. **If the check fails,** the cause is almost never the numbers. Look for a doorway that foes clog, heroes who start too far from a timed event to reach it, or a fight with too few squares. Change the squares in the map file and the simulator file together, and size again. Never edit the page.
 6. **Copy the page** to `v12/maps/<slug>-rating-<hero level>-<heroes>.md`. In its header, replace the simulator's standard note with one paragraph saying: the date, that foes block each other, the campaign step it is sized for, the raise built in, and the three check numbers.
 
-One map takes about half an hour of computer time from step 2 to step 4.
+One map takes about half an hour of computer time. The Stargazer's Tower: factors 2.5 minutes, curve 11 minutes, raise curve 9 minutes, each check about 1 minute. Its results: raise 295, check 0.63, 1.51 and 2.92.
 
 ## Step 6. Add the mission to the campaign
 
-In `v12/campaign.md`, Mission pool, the mission's row: put the full synopsis from the map file in the Synopsis column, `maps/<slug>.md` in the Map file column, `Ready` in Status, and the App block's "In a few words" in the last column. The three must match the map file word for word.
+In `v12/campaign.md`, Mission pool, change the mission's row:
+
+| Column | Put |
+|---|---|
+| Synopsis | The App block's Description, then "Likely reward: " and the App block's Reward, word for word |
+| Map file | `maps/<slug>.md` |
+| Status | `Draft` until the map has been played and compared with the simulator. Then `Ready` |
+| In a few words | The App block's "In a few words", word for word |
 
 ## Step 7. Check everything again
 

@@ -4,7 +4,7 @@ Plays a mission's fights on the real tiles, back to back, with the real starting
 melee and ranged foes, the DM file's Easy or Normal rules at 0 hit points, and the map lab's player script.
 Party: the level 2 baseline party from map lab 1 (Hilda, Pip, Tamsin, Sereth)."""
 import random, re, heapq, sys
-OPT = {}
+OPT = {'foeblock': True}   # LOCAL, 29 Dec: Joe ruled foes do not pass through each other (v12 clash 121)
 STATS = {}
 R = random.Random()
 def d(n, s): return sum(R.randint(1, s) for _ in range(n))

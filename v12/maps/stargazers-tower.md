@@ -364,7 +364,7 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 
 **Plain foes, sized by the fight simulator (29 December 2026, hero level 4, 4 heroes).** Every foe has the same plain base (armour 14 and +5 to hit at hero level 4). A gargoyle, spitter or smudge is the base; a leader (Old Grimspout, Brother Snuff) has twice its hit points and two attacks; Ursa is a beast, with three times a follower's hit points and two attacks. F1 and F2 are on every route. The black candle in F2 is counted in the sums as a reach challenge with a deadline at the end of round 2, which can also be done from up to 6 squares. Brother Snuff always has at least three smudges. F3 is optional, asleep, and guards a reward: sized on its own. Every foe is on the board at the start of every fight: this map has no reinforcements. Foes are blocked by each other (clash 121): the simulator was run with its `foeblock` switch on.
 
-**Sized for step 2.5.** The page has the expected party at step 2.5 built in (this map's own measured raise, given on the rating page).
+**Sized for step 2.5.** The page has the expected party at step 2.5 built in: +295 rating, this map's own measured raise. With that party the page checks at 0.63 heroes down at 600, 1.51 at 1000 and 2.92 at 1450, against targets of 0.5, 1.5 and 3. The plain page (the simulator's own party, no raise) checks at 0.67, 1.55 and 2.85. Sizing factors: 4.145 (main), 2.189 (climax), 3.004 (optional).
 
 This build has not been play-tested. Only hero level 4 with 4 heroes is sized.
 
@@ -380,7 +380,7 @@ Every square named for a token, a find or a fight has been checked against the p
 
 ## Simulator file
 
-`sim-new/stargazer.py`. Its squares and trap counts must match this file: F1 foes Hawk C4, B3, E5, D3, A5, B5, D5 and heroes Hawk C1, Raven C5, B5, D5; F2 foes Swan C2, Wolf B2, Wolf B4, Swan B4, D4, A2, E2, C4, heroes Wolf D2, E2, D3, E3, challenge squares Swan B1 and D1, deadline 2, remote 6; F3 Ursa Bat C4, heroes Bat D1, D2, C2, E2, asleep. Traps counted before F1: 2 (A1, A2). Before F2: 2 (A3). Before F3: 1 (A5). A4's trap comes after the fights start and is not counted.
+`dev/sim/stargazer.py`. Its squares and trap counts must match this file: F1 foes Hawk C4, B3, E5, D3, A5, B5, D5 and heroes Hawk C1, Raven C5, B5, D5; F2 foes Swan C2, Wolf B2, Wolf B4, Swan B4, D4, A2, E2, C4, heroes Wolf D2, E2, D3, E3, challenge squares Swan B1 and D1, deadline 2, remote 6; F3 Ursa Bat C4, heroes Bat D1, D2, C2, E2, asleep. Traps counted before F1: 2 (A1, A2). Before F2: 2 (A3). Before F3: 1 (A5). A4's trap comes after the fights start and is not counted.
 
 ## Expected loot
 
