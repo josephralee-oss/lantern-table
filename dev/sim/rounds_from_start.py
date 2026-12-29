@@ -31,6 +31,7 @@ nfo = len(S['fs']); tot_hp = sum(h['max'] for h in r['heroes'])
 print(f"  whole fight: rounds real {REAL['rounds']} sim {mean([a['rounds'] for a in A]):.1f} | hit points lost real {REAL['hp_lost']} sim {mean([sum(a['dmg'].values()) for a in A]):.1f} (of {tot_hp}) | heroes down real {REAL['drops']} sim {mean([a['drops'] for a in A]):.2f}")
 print(f"  leader beaten by the end of round: real {REAL['lead']} | sim: " + ', '.join(f"r{k} {100 * sum(1 for a in A if a['lead'] is not None and a['lead'] <= k) / N:.0f}%" for k in (1, 2, 3, 4)))
 print('  who took the damage, sim share: ' + ', '.join(f"{k} {100 * sum(a['by'][k] for a in A) / max(1, sum(sum(a['by'].values()) for a in A)):.0f}%" for k in ('Hilda', 'Pip', 'Tamsin', 'Sereth')) + f" | real: {REAL['by']}")
+print(f"  biggest single round of damage by the heroes: real {max(REAL['fdmg'])} | sim average biggest round {mean([max(a['fdmg'].values() or [0]) for a in A]):.1f}, as big or bigger in {100 * sum(1 for a in A if max(a['fdmg'].values() or [0]) >= max(REAL['fdmg'])) / N:.0f}% | fight over in the real number of rounds or fewer: {100 * sum(1 for a in A if a['rounds'] <= REAL['rounds']) / N:.0f}%")
 print('  round | heroes lost: real, sim avg (sim chance of real or less) | foes lost: real, sim avg | foes standing after: real, sim avg')
 for k in range(1, len(REAL['dmg']) + 1):
     rd, rf, ra = REAL['dmg'][k - 1], REAL['fdmg'][k - 1], REAL['alive'][k - 1]
