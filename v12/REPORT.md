@@ -89,7 +89,7 @@ The in-play set for one mission (rules, route, play page, kit page, the map's Pa
 |---|---|---|
 | 45 | The Siege: does the Smother go over the wall, or only through a gate? | Through a gate only |
 | 44 | The Siege: Mistress Pell's square on the watchtower | Seal B1 (the printed tile has a fence on A1) |
-| 56 | Two different picks are both called Undead bane. Rename one? | Both kept, with a note on Pip's page |
+| 56 | Two different picks were both called Undead bane | Settled by Joe, 29 December: Pip's level-up pick renamed Stern turning (clash 71) |
 | 60 | "Setting" now means Easy, Normal or Hard, so "difficulty" only means the number to roll. Keep? | Applied on the pages; the save's field is unchanged |
 | 69 | The simulator sizes fights at ratings 600, 1000 and 1450. The party rating starts at 500, 900, 1450 and settles at 700, 1100, 1450. Intended? | Left alone |
 | 36 | A hero still on death saves when a fight ends is steadied at once, with no roll | Applied |

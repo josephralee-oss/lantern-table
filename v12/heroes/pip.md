@@ -74,5 +74,5 @@ In the order of Pip's Level-up pool (`stage-levelup.md`). Entries 11 to 15 only 
 | 11 | Wide blessing | Traits | Bless reaches four friends instead of three. | "Wide blessing. Always on. Bless reaches four." |
 | 12 | Warding flare | Abilities | Once a fight, flash a holy light when a foe attacks you: it rolls with disadvantage. | "Warding flare. Once a fight, reaction, a foe attacks you. I'll ask." |
 | 13 | Healing hands | Abilities | Once a mission, a healing spell heals the most it possibly can instead of rolling. | "Healing hands. Once a mission, a healing spell heals full. Say: Lantern, Healing hands." |
-| 14 | Undead bane | Traits | Your Turn Undead difficulty is 2 higher. (This is not the creation pick of the same name, which adds damage: Pip can have both, so never skip this entry because he has that one.) | "Undead bane. Always on. Turn Undead difficulty plus 2." |
+| 14 | Stern turning | Traits | Your Turn Undead difficulty is 2 higher. | "Stern turning. Always on. Turn Undead difficulty plus 2." |
 | 15 | Steady faith | Traits | Advantage on saves to keep concentrating on a spell. | "Steady faith. Always on. Advantage to keep concentration." |

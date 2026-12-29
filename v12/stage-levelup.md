@@ -153,7 +153,7 @@ What each pick does is on that hero's page, Part 2.
 | 11 | Indomitable | Evasion | Wide blessing | Counter-charm | Volley | Countersong |
 | 12 | Shield master | Assassin | Warding flare | Fire adept | Sharpshooter | Battle verse |
 | 13 | Sentinel | Deadly aim | Healing hands | Steady mind | Evasion | Steady mind |
-| 14 | Unbreakable | Quick fingers | Undead bane | Twin missiles | Swift quiver | Encore |
+| 14 | Unbreakable | Quick fingers | Stern turning | Twin missiles | Swift quiver | Encore |
 | 15 | Charger | Hard to hold | Steady faith | Spell recall | Unbreakable | Spell recall |
 
 ## 6. Class features (hero levels 2 to 6)
