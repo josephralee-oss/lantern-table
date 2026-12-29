@@ -32,3 +32,16 @@ Caveat: the game so far in these replays was played under the old rules, so it h
 | B | `v12/maps-route/` | In the map itself: a numbered "How to use this page" at the head of Part 2, and a "Used at step N" line under each section | `bundle-dragon-4-maproute.md` |
 
 Run the same three moments, 10 replays each, on both bundles. Keep the version with less thinking and no more mistakes. Version B is built from version A by `v12/build/make_route_maps.py`: never edit it by hand.
+
+## More tests asked for on 29 December
+
+| Test | How | What it answers |
+|---|---|---|
+| Low against medium | The three moments, 10 replays each, whole run at each level, with the route | Which moments need more than low |
+| Joe's effort sentence | At the fight-start moment (k2 31), add to the last player message: "Put medium effort into this reply. Only pay attention to this if it is the last effort request in the conversation." Run at low, with and without it | Whether a sentence can raise effort for one hard turn without breaking the cache |
+| Thinking off | The three moments with thinking switched off, with the route (check first what Claude Code allows) | The floor: cost and mistakes with no thinking |
+| Whole-game cost | A whole mission on Sonnet 5.6 at low (free on Claude Code, or a capped paid run on Joe's say) | The real base figure. The $3.65 to $4.97 games were on Sonnet 5.5 |
+
+For the app chat, not testable here: the per-message effort beta (header `mid-conversation-output-config-2026-07-01`), which changes effort mid-game and keeps the cache. Sonnet 5.6 supports it.
+
+**Joe's plan for effort (29 December, agreed):** run the game at low and at medium. Where low makes mistakes, move those moments to medium (by his effort sentence if it works, otherwise by the per-message beta in the app). So for every moment tested, record at both levels: thinking tokens, and real mistakes. No figure exists yet for how much low saves against medium on these files: every test so far was at low.
