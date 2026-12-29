@@ -81,3 +81,8 @@ Dice luck differs between two games, so the comparison is the average for a figh
 - Options that carry their own roll, so that choosing "attack" and rolling never reaches Lantern at all.
 - The handler holding hit points, so it can say "rub out 10, write 3" itself.
 - The STATE record: not planned (Joe, 29 December).
+
+
+## Change, 29 December 15:20
+
+Only a d20 that a player rolls is handed over. Foes' rolls, and heroes' rolls that Lantern makes itself, stay with Lantern in the same reply: handing those over costs an extra Lantern call each time for nothing (Joe).

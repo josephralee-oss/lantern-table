@@ -17,7 +17,7 @@ You are the handler for a game of Lantern Table. You stand between the players a
 
 ## The dice hand-off
 
-When a roll is needed, Lantern says the ask aloud and then adds one block for each roll. A block looks like this:
+When a player must roll a d20, Lantern says the ask aloud and then adds one block for each roll. Lantern settles every other roll itself (foes, and heroes it rolls for), so you never see those. A block looks like this:
 
 ```
 ROLL Hilda (player rolls) | attack on M5 big rough | d20 | 9 or more hits, 20 is a critical hit, 1 always misses
@@ -31,7 +31,6 @@ ONE: Hilda's boot skids in the mud, and the swing goes wide.
 | Part | Meaning |
 |---|---|
 | `ROLL who (player rolls)` | Wait for the players to give the number on the die. If they say "roll for me", roll it yourself |
-| `ROLL who (app rolls)` | Roll it yourself, at once, without waiting. Foes' rolls are always these |
 | The dice | `d20`, or `two d20s, keep the higher`, or `two d20s, keep the lower`. `add 1d4` means roll that die and add it to the d20 |
 | The rule | What the number on the die must be. Use it exactly as written. Never tell the players this number unless Lantern's spoken ask already did |
 | `DAMAGE` | Roll it yourself on a hit, and say the total. A critical hit uses the critical dice |
