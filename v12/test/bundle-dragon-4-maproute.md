@@ -534,7 +534,7 @@ Nobody ever dies. At 0 hit points, say plainly what has happened and have the to
 
 ### Sleep, and ending the fight
 
-- **Sleep:** the caster picks a corner where four squares meet, within 12 squares. You name the four squares. Each creature the caster chooses there makes a wisdom save or is incapacitated until the end of its next turn, then saves again or sleeps for up to a minute (concentration). A sleeper is unconscious: attacks on it have advantage and it fails strength and dexterity saves. Damage ends the spell on it, and so does someone beside it using an action to shake it awake. A hero beside a sleeping or helpless foe can use their action to tie it up, with no roll: it is beaten, and its token comes off. This never works on a foe marked "stays" in the STATE line: it wakes as the rope touches it.
+- **Sleep:** the caster picks a corner where four squares meet, within 12 squares. You name the four squares. Each creature the caster chooses there makes a wisdom save or is incapacitated until the end of its next turn, then saves again or sleeps for up to a minute (concentration). A sleeper is unconscious: attacks on it have advantage and it fails strength and dexterity saves. Damage ends the spell on it, and so does someone beside it using an action to shake it awake. A sleeping foe cannot be tied up, disarmed or carried off: trying wakes it, and it fights on. It is beaten only by bringing it to 0 hit points or by its Morale.
 - **The fight ends** when no foe is left on the board and no wave is still to come. Say what each player must write. Add ten minutes. Go back to hero order.
 
 ## 11. Options
