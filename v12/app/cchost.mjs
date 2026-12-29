@@ -19,10 +19,11 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
 const label = args[0];
-const opt = { dice: 'handler', max: '160', model: 'claude-sonnet-5-6', effort: 'low', handler: 'claude-haiku-5-5', players: 'claude-haiku-5-5', branch: 'rewrite-full', seed: '1', picks: 'off', missions: '0', save: '', cuts: 'off' };
+const opt = { dice: 'handler', max: '160', model: 'claude-sonnet-5-6', effort: 'low', handler: 'claude-haiku-5-5', players: 'claude-haiku-5-5', branch: 'rewrite-full', seed: '1', picks: 'off', missions: '0', save: '', cuts: 'off', records: '', recorder: 'claude-sonnet-5-6', record: '' };
 for (const a of args.slice(1)) { const i = a.indexOf('='); if (i > 0) opt[a.slice(0, i)] = a.slice(i + 1); }
 let outDir = '';
 const fail = (m) => { console.error('STOPPED: ' + m); try { if (outDir) fs.appendFileSync(path.join(outDir, 'errors.txt'), '\n--- STOPPED: ' + m + '\n'); } catch {} process.exit(2); };
+if (opt.records === '') opt.records = (parseInt(opt.missions, 10) > 0 || opt.record) ? 'on' : 'off';
 if (!label || !/^[a-z0-9][a-z0-9-]{0,39}$/.test(label)) fail('usage: node cchost.mjs <label> [dice=handler|lantern] [max=160] ...');
 if (!['handler', 'lantern'].includes(opt.dice)) fail('dice must be handler or lantern');
 if (!/^[A-Za-z0-9._-]+$/.test(opt.branch)) fail('bad branch');
@@ -75,7 +76,8 @@ const lanternSystem = lanternRules + '\n\n' + PLUMB + (diceNote ? '\n\n' + diceN
 const stamp = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19);
 outDir = path.join(HERE, 'runs', `host-${label}-${opt.dice}-${stamp}`);
 fs.mkdirSync(outDir, { recursive: true });
-const sys = { lantern: path.join(outDir, 'system-lantern.md'), handler: path.join(outDir, 'system-handler.md'), players: path.join(outDir, 'system-players.md') };
+const sys = { lantern: path.join(outDir, 'system-lantern.md'), handler: path.join(outDir, 'system-handler.md'), players: path.join(outDir, 'system-players.md'), recorder: path.join(outDir, 'system-recorder.md') };
+const RECORDS = opt.records === 'on'; if (RECORDS) fs.writeFileSync(sys.recorder, await need('app/recorder.md'));
 fs.writeFileSync(sys.lantern, lanternSystem); fs.writeFileSync(sys.handler, handlerRules); fs.writeFileSync(sys.players, playersBrief);
 const T = path.join(outDir, 'transcript.md');
 process.on('uncaughtException', (e) => { try { fs.appendFileSync(path.join(outDir, 'errors.txt'), `\n--- crashed\n${e && e.stack || e}\n`); } catch {} console.error(e); process.exit(3); });
@@ -192,6 +194,46 @@ async function sendPlay(said, extra, kind, saveText, lastReply) {
   cutLog.push({ mission, after_reply: replies - 1, kind: first ? 'play start' : 'after ' + (fe ? fe[1] : 'a fight'), carried_before: before, carried_after: after, note_chars: note.length });
   fs.appendFileSync(T, `\n[app] ${first ? 'play has started' : 'a fight has ended'}: the chat so far was put away${away.length ? ', with ' + away.join(', ') : ''}. Lantern was carrying ${before} tokens and now carries ${after}. Its handover note (${note.length} characters):\n\n${note}\n`);
   return out;
+}
+
+
+// ---- the records (records=on): after each adventure a recorder AI writes one record per fight and one for the adventure ----
+// The luck figures are worked out here in code from the dice actually rolled. Everything goes in data.jsonl, in the fixed form the simulator's mirror reads.
+const chunksOf = (text) => { const parts = text.split(/\n(?=\*\*Lantern \d+:\*\*\n)/); return parts.map(p => ({ n: +(/^\*\*Lantern (\d+):\*\*/.exec(p) || [0, 0])[1], text: p, fight: /^\s*STATE:/m.test(p) })); };
+const d20sOf = (text) => { const hero = [], foe = []; for (const m of text.matchAll(/\*\*Players:\*\*\n\n([^\n]*)/g)) for (const x of m[1].matchAll(/\broll(?:ed)?\s+(?:a\s+|an\s+)?(\d{1,2})\b(?:\s*(?:and|,)\s*(?:a\s+|an\s+)?(\d{1,2})\b)?/gi)) { hero.push(+x[1]); if (x[2]) hero.push(+x[2]); } const seen = new Set(); for (const m of text.matchAll(/^\s*DICE:.*$/gm)) { if (seen.has(m[0])) continue; seen.add(m[0]); for (const x of m[0].matchAll(/\bd20\s+(\d{1,2})\b/g)) foe.push(+x[1]); } const ok = (a) => a.filter(v => v >= 1 && v <= 20), mean = (a) => a.length ? Math.round(a.reduce((p, c) => p + c, 0) / a.length * 10) / 10 : null; return { hero_d20s: ok(hero), hero_d20_avg: mean(ok(hero)), lantern_d20s: ok(foe), lantern_d20_avg: mean(ok(foe)) }; };
+function askRecorder(what, text) {
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    const r = call('recorder', opt.recorder, 'medium', `${what}\n\n=== THE TRANSCRIPT ===\n\n${text}`, false);
+    const a = r.text.indexOf('{'), b = r.text.lastIndexOf('}');
+    try { return JSON.parse(r.text.slice(a, b + 1)); } catch { fs.appendFileSync(path.join(outDir, 'records-failed.txt'), `\n--- ${what.slice(0, 80)} (attempt ${attempt})\n${r.text}\n`); }
+  }
+  return null;
+}
+function recordAdventure(text, missionNo, intoDir) {
+  const out = path.join(intoDir, 'data.jsonl'), ch = chunksOf(text), spans = []; let cur = null, gap = 0;
+  ch.forEach((c, i) => { if (c.fight) { if (!cur) { cur = { a: i, b: i }; spans.push(cur); } cur.b = i; gap = 0; } else if (cur && ++gap > 2) cur = null; });
+  console.log(`Records for adventure ${missionNo}: ${spans.length} fight(s) and the adventure...`);
+  const brief = [];
+  spans.forEach((sp, k) => {
+    const slice = ch.slice(Math.max(0, sp.a - 2), sp.b + 2).map(c => c.text).join('\n'), luck = d20sOf(ch.slice(sp.a, sp.b + 1).map(c => c.text).join('\n'));
+    const rec = askRecorder(`Write the FIGHT record for the fight in this part of the transcript (fight number ${k + 1} of this adventure; Lantern replies ${ch[sp.a].n} to ${ch[sp.b].n}). If the transcript holds parts of other fights, ignore them.`, slice);
+    if (rec) { Object.assign(rec, { chain: `${label}-${missionNo}`, adventure_no: missionNo, replies: [ch[sp.a].n, ch[sp.b].n], luck }); fs.appendFileSync(out, JSON.stringify(rec) + '\n'); brief.push(`${rec.fight || 'F?'} ${rec.name || ''}: ${rec.end ? rec.end.drops : '?'} down, ${rec.end ? rec.end.rounds : '?'} rounds, hit points lost ${rec.hp_lost} (${rec.hp_share}), hero d20s ${luck.hero_d20_avg}, Lantern's d20s ${luck.lantern_d20_avg}`); }
+    else brief.push(`fight ${k + 1}: the recorder gave no usable record (see records-failed.txt)`);
+  });
+  const adv = askRecorder(`Write the ADVENTURE record for this whole adventure (adventure number ${missionNo} of the campaign).`, text.length > 600000 ? text.slice(0, 600000) : text);
+  if (adv) { Object.assign(adv, { chain: `${label}-${missionNo}`, adventure_no: missionNo, luck: d20sOf(text) }); fs.appendFileSync(out, JSON.stringify(adv) + '\n'); brief.push(`Adventure: ${adv.adventure || ''}, ${adv.result}, rating ${adv.rating_in} to ${adv.rating_out}, found ${(adv.found || []).length}, missed ${(adv.missed || []).length}, bought ${(adv.base || []).filter(x => x.kind === 'buy').length}, possible problems ${(adv.problems || []).length}`); }
+  else brief.push('adventure: the recorder gave no usable record (see records-failed.txt)');
+  fs.appendFileSync(path.join(intoDir, 'records.md'), `\n## Adventure ${missionNo}\n\n${brief.map(b => '- ' + b).join('\n')}\n`);
+  brief.forEach(b => console.log('  ' + b));
+}
+// record=<run folder name or path>: write the records for a run that has already been played, then stop
+if (opt.record) {
+  const dir = path.isAbsolute(opt.record) ? opt.record : path.join(HERE, 'runs', opt.record), tp = path.join(dir, 'transcript.md');
+  if (!fs.existsSync(tp)) fail('no transcript at ' + tp);
+  const tt = fs.readFileSync(tp, 'utf8'), heads = [...tt.matchAll(/^# Adventure (\d+)\s*$/gm)];
+  if (!heads.length) recordAdventure(tt, parseInt(opt.missions, 10) || 1, dir);
+  else heads.forEach((h, i) => recordAdventure(tt.slice(h.index, i + 1 < heads.length ? heads[i + 1].index : undefined), +h[1], dir));
+  console.log(`Records written to ${path.join(dir, 'data.jsonl')} and records.md`); process.exit(0);
 }
 
 // what the players hear: no hand-off blocks, no STATE or DICE line
@@ -330,7 +372,9 @@ if (CAMPAIGN && opt.save) {
 for (let k = 0; k < Math.max(1, CAMPAIGN); k++) {
   mission = firstMission + k; startReplies = replies; delete sessions.lantern; delete sessions.players; costBase += sessCost; sessCost = 0; pagesGiven.clear(); playCut = false; wasFight = false; fightJustEnded = false; fightsEnded = 0; fightsDone.clear();
   if (CAMPAIGN) { fs.appendFileSync(T, `\n\n# Adventure ${mission}\n`); console.log(`--- Adventure ${mission} ---`); }
+  const tStart = fs.statSync(T).size;
   const r = await playChat(saveText); done = r.done;
+  if (RECORDS) { try { recordAdventure(fs.readFileSync(T, 'utf8').slice(tStart), mission, outDir); } catch (e) { console.log('The records could not be written: ' + (e && e.message)); fs.appendFileSync(path.join(outDir, 'errors.txt'), `\n--- records\n${e && e.stack}\n`); } }
   if (!CAMPAIGN) break;
   if (!/^finished/.test(done)) { console.log(`Adventure ${mission} did not reach its save: ${done}. Stopping.`); break; }
   saveText = saveOf(r.reply); if (!saveText) { done = 'the ending had no save block'; console.log('Stopping: ' + done); break; }
