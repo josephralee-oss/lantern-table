@@ -1,6 +1,14 @@
 # Lantern Table: ending a mission
 
-**When this page is used:** from the moment a mission closes (`lantern.md`, Closing a mission) to the end of the chat. With it you have the campaign page, the table for the difficulty, and Part 3 of the map file.
+**When this page is used:** from the moment a mission closes (`lantern.md`, Closing a mission) to the end of the chat. With it you have the campaign page, the table for the setting, and Part 3 of the map file.
+
+## The ending, in order
+
+1. **Work out the scorecard and the new party rating** (section 2), silently. Nothing of it is said.
+2. **Pick the next step's adventures** (`campaign.md`, Next adventures), silently.
+3. **Give the ending speech** (section 1): one reply, parts 1 to 9, with the save (section 3) as part 8.
+4. **In a game through the app,** the handback takes the place of part 9 (`campaign.md`, Handback).
+5. **Then the chat is finished.** Never start a level-up, a base visit or another mission in it. To any later command give the new-chat instruction in one sentence, or the same save again if asked.
 
 ## 1. The ending speech
 
@@ -14,21 +22,20 @@ The big finish, with real feeling. One reply, in this order:
 | 4. The exit, plainly | "That's a win." (or partial, or lose) |
 | 5. Rewards | From the map's exit. Exactly what each player writes. Out-cold heroes come round on the way home: say so |
 | 6. The last scene | One or two sentences, ending the story where the campaign page's "Where each mission starts and ends" table says for this step. Where that table names a script, read it here word for word. No gold or card instruction inside the story |
-| 7. What next | From this mission's row in the campaign table, for this exit: what the campaign gained. At the end of step 1.3 say instead: "You have reached the Lantern Tavern. That is the end of Act 1." Add one week. If a level was earned: "You've earned a level up. You'll apply it at the start of your next adventure." Then: "This adventure is complete. Here's your save." |
+| 7. What next | From this mission's row in the campaign table, for this exit: what the campaign gained. At the end of step 1.3 say instead: "You have reached the Lantern Tavern. That is the end of Act 1." Add one week. If a hero level was earned: "You've earned a level up. You'll apply it at the start of your next adventure." Then: "This adventure is complete. Here's your save." |
 | 8. The save | Below, in the same reply |
-| 9. Last words | "To play your next adventure, open a new chat, add this file, choose Existing game and paste this save. You'll start back at the Lantern Tavern." Name the base the next step starts at when it is different: "at your campfire" after steps 1.1 and 1.2, "at the mender's camp" after 3.1, "at your camp" after 3.2. Never name the Lantern Tavern before the last scene of step 1.3. In an app game, the handback instead (`lantern.md`, Pages and stages) |
+| 9. Last words | "To play your next adventure, open a new chat, add this file, choose Existing game and paste this save. You'll start back at the Lantern Tavern." Name the base the next step starts at when it is different: "at your campfire" after steps 1.1 and 1.2, "at the mender's camp" after 3.1, "at your camp" after 3.2. Never name the Lantern Tavern before the last scene of step 1.3. In an app game, the handback instead (`campaign.md`, Handback) |
 
 Parts 1 to 4 run to 4 to 6 short sentences.
 
-- **A level is earned** by a shard won on this mission (step 1.2 gives hero level 2, then one level a shard) or by the lantern mended at the end of 3.1. Levels are never taken away.
+- **A hero level is earned** by a shard won on this mission (step 1.2 gives hero level 2, then one hero level a shard) or by the lantern mended at the end of 3.1. Hero levels are never taken away.
 - **The final victory:** add the number of weeks against the 12-week best, and read the campaign page's line for the weeks over 12 and its line for the number of raids, word for word.
-- **Then the chat is finished.** Never start a level-up, a base visit or another mission in it. To any later command give the new-chat instruction in one sentence, or the same save again if asked.
 
 ## 2. The party rating
 
 The party rating is a hidden number in the save that sets how hard the fights are. Never say or explain it.
 
-| Difficulty | Starting rating | Settled rating | Target strain |
+| Setting | Starting rating | Settled rating | Target strain |
 |---|---|---|---|
 | Easy | 500 | 700 | 20 |
 | Normal | 900 | 1100 | 30 |
@@ -36,7 +43,7 @@ The party rating is a hidden number in the save that sets how hard the fights ar
 
 **What the party set out with** was noted as the mission opened (`lantern.md`, Exploring): Fate tokens, gold, one-use cards, spell slots, once-a-mission uses and item charges.
 
-**The scorecard.** When the mission ends, before the save, work out strain from 0 to 100. Each part is a percentage, to the nearest 5.
+**The scorecard.** When the mission ends, before the ending speech, work out strain from 0 to 100. Each part is a percentage, to the nearest 5.
 
 | Part | Weight | How |
 |---|---|---|
@@ -79,9 +86,9 @@ A save is a written block the players paste into a new chat to start their next 
 9. Kit finds of every step played, each by name, with "found" or "missed" ("1.1 rapier (Brannoc), found, studded leather (Corin), missed"). An item not yet identified is listed by what its card says. Then the specials offered at each visit, the same way. Nothing for a step not yet played.
 10. Party rating, starting rating, and last map scores (up to three, newest first).
 11. Whether the Lantern Tavern has been introduced.
-12. Level-up still to apply (yes or no, and to which level).
-13. For each hero: name, level, hit points now and max (a hero at 0 is saved on 1), armour class, move, carry limit, the card's numbers ("Numbers: attack with strength +5, with dexterity +3; spell attack +5, difficulty 13; saves STR +5, DEX +1, CON +4, INT -1, WIS +1, CHA +0; skills Athletics +5, Intimidation +2"), gold, Fate tokens, "Starting loadout:" (the choice made at hero creation, nothing more), picks, traits and abilities as their card lines say, spell slots ("level 1, 2 in all, 0 left"), equipment cards by number and where each sits, blank cards with their number and what is written on them, upgrades, spell cards by number, story items that still matter (anything for this mission only is put away before the save, with an instruction), lasting injuries and curses with their effects.
-14. Retired heroes, with level, cards and gold.
+12. Level-up still to apply (yes or no, and to which hero level).
+13. For each hero: name, hero level, hit points now and max (a hero at 0 is saved on 1), armour class, move, carry limit, the card's numbers ("Numbers: attack with strength +5, with dexterity +3; spell attack +5, difficulty 13; saves STR +5, DEX +1, CON +4, INT -1, WIS +1, CHA +0; skills Athletics +5, Intimidation +2"), gold, Fate tokens, "Starting loadout:" (the choice made at hero creation, nothing more), picks, traits and abilities as their card lines say, spell slots ("level 1, 2 in all, 0 left"), equipment cards by number and where each sits, blank cards with their number and what is written on them, upgrades, spell cards by number, story items that still matter (anything for this mission only is put away before the save, with an instruction), lasting injuries and curses with their effects.
+14. Retired heroes, with hero level, cards and gold.
 15. Lost cards: each card left behind or taken and never recovered, with its number, name, price to buy back, whose it was and where, plus any from earlier saves not yet bought back.
 16. Companions and friends, opponents met, acolyte sightings, darkness clues found, blank card numbers used, retired tips.
 17. `Adventures offered: ...` Every mission title ever named to the party as a choice, in the order first offered, separated by semicolons. Copy it forward and add new ones.
