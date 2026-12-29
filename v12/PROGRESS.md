@@ -225,3 +225,7 @@ NEXT, only on Joe's word: the M11 to M16 test prompts; the guide for an AI-to-AI
 - `lantern.md` Rolls: one line, "if a note from the app says the app handles dice, follow that note".
 - Plumbing tested with scripted stand-ins: silence without the wake word, continue, repeat, a player's roll and a foe's roll settled by the handler, pages fetched, game end. No live run yet.
 - On Joe's PC: `tools\players\host-trial.bat` (25 replies) and `host-games.bat` (game A then game B). Waiting for Joe to start them.
+
+## 29 Dec, 14:55 UTC: re-size with foes passing, all three batches in
+
+All 15 fight pages for hero levels 2 to 4 re-sized with foes passing (reports: `v12/test/resize-A.md`, `-B.md`, `-C.md`). Every middle number is within 0.2 of 1.5 (furthest: Map Shop hero level 4 at 1.67, Mine 2.1 at 1.65, Pantry 2.1 at 1.64). Results merged into `dev/sim/cal2.json` and `curves2.json`; bundles rebuilt. Left open: Easy runs high at hero level 4 (0.75 to 1.11 against 0.5); The Ridge and The Valley Road pages came out harder than before.
