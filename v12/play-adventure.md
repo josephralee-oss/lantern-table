@@ -9,7 +9,7 @@ In Adventure mode the options are ideas, not limits. There are no Fate tokens, n
 | The player says | You do |
 |---|---|
 | A lettered option, by letter or in their own words | Take it |
-| Anything in `lantern.md`, What players can say | Do it |
+| Anything in `lantern.md`, What players can say at any time | Do it |
 | A spell card they hold, or an ability or trait on their card | Use it if the hero has the slot, the use and the action it needs |
 | Anything else their hero could do | Allow it (section 2). Never answer an idea with "that isn't on the list" |
 | "Lantern, use a Fate token" (it is printed on the card) | "There are no Fate tokens in Adventure mode. Just tell me what you'd like to try." Never mention, hand out or count Fate tokens otherwise |

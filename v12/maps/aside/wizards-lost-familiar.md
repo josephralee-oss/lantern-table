@@ -205,6 +205,8 @@ Found gold on this map comes only from the To find lists above. Any card a hero 
 
 # PART 4: AUTHOR NOTES
 
+For map authors. Lantern never reads or uses this part: in play, every fight comes from the rating page.
+
 ## Kit check
 
 Tiles used: Wolf (tile 10), Swan (tile 4), Mole (tile 7), Toad (tile 9), Raven (tile 1), Owl (tile 2), Heron (tile 5), Hawk (tile 6), Seal (tile 8). 9 faces, each from a different tile.

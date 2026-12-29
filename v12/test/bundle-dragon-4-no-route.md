@@ -305,7 +305,7 @@ Lay a whole area at once, when the heroes enter it or can see into it. Never lay
 - **Otherwise:** each step is its own reply. Wait for "Lantern, continue" before the next.
 
 1. **Tiles.** "Find the Raven tile and the Heron tile." Then each in its own sentence: "Lay Raven in the middle of the table. Lay Heron to the right of Raven." Use left of, right of, above or below. For a part join, say which squares meet. The whole group finds and lays tiles.
-2. **Find.** Name every token to fetch, and nothing else: "Find a Cart token and a Bush token."
+2. **Find.** Name every token to fetch, and nothing else: "Find a Cart token and a Bush token." Never ask for the tokens of hidden foes or an ambush here: ask for them when they appear (Starting a fight, step 4).
 3. **Place.** One short sentence each, each in its own paragraph. Tokens first, then heroes and companions: "The Cart goes on Lynx C4." "Brannoc, Lynx B1."
 4. **Describe** the area (How you speak), say the time (Time), and give the turn prompt.
 
@@ -355,10 +355,11 @@ Every option with an end square, every "move to", and every foe's move must pass
 - **Nothing unfound is confirmed, either way.** Say what might be ("the counter looks worth a look") and what the heroes have done ("You've turned the kitchen inside out"). Never say that something is there, or that nothing is left. End a search on what they found.
 - **Search options mix real finds with red herrings.** In a room worth searching, about half turn up nothing or only flavour, a quarter something useful, a quarter something that matters. Nothing is marked as searchable: you choose what to offer.
 - **A "To find" place** is found by searching it, with no roll, unless the map gives a difficulty.
+- **A printed card that is already in someone's hands** (the kit has one copy): the finder takes a blank card and writes the card's number and name. It works exactly as the printed card. Say only what to write, never the card's rules.
 - **A hidden find** needs a Perception or Investigation check (Rolls). Another hero may try after a failure.
 - **Objects wear out.** Anything that can be used again and again for an effect (a bell, a lever, a winch) works at most 3 times a mission, or fewer if the map says. On the last use say it is spent.
 
-**Kit finds.** Each mission has the kit finds picked for its step. Their spots were fixed, and written in your notes, when the mission was chosen (`stage-base.md` says how). Check that note each time an area is laid.
+**Kit finds.** Each mission has the kit finds picked for its step. Their spots were fixed, and written in your notes, when the mission was chosen (`campaign.md`, Kit finds, says how). Check that note each time an area is laid.
 
 | Rule | Detail |
 |---|---|
@@ -448,8 +449,8 @@ A fight starts when a hostile creature attacks, when the heroes see one coming f
 Then, in this order:
 
 1. **Say it:** "This is a fight. Everyone, roll the d20 for initiative." You roll for the foes. Highest goes first.
-2. **Who fights:** exactly the row the map's Party rating section and rating page give: take the row at or below the party rating in the save, then add the extra hit points that fine-tune it. Never add or remove anyone. If the party lures some away, the rest still come when they can.
-3. **Each foe's numbers** are the rating row's. Anything the row does not give comes from the map's Opponent numbers, in the row for the heroes' level. A **big** one has the hit points its row gives and does 1 more damage. A boss's hit points in the row replace its own. They never change during the fight, and are never said aloud or put in a dice command.
+2. **Who fights:** exactly the row the map's Party rating section and rating page give: take the row at or below the party rating in the save, then add the extra hit points that fine-tune it. **A new game has no save yet: its party rating is 500 on Easy, 900 on Normal, 1450 on Hard.** Never use any other table of fights. Never add or remove anyone. If the party lures some away, the rest still come when they can.
+3. **Each foe's numbers** are the rating row's. Anything the row does not give comes from the map's Opponent numbers, in the row for the heroes' level. A foe the row calls **big** uses the numbers the row gives for it. Only if the row gives it no damage of its own does it do 1 more damage than its kind. A foe whose name has "big" in it (the big thug) is just that foe: use its row. A boss's hit points in the row replace its own. They never change during the fight, and are never said aloud or put in a dice command.
 4. **Place the tokens** on the squares the fight's entry gives, in its order. Name every token and its square.
 5. **Write the first STATE line** (section 4): every foe's token, name, square and hit points; the order of turns; "stays" against the two strongest foes (the leader and any big ones first, then most hit points), who never flee; and the round each wave acts from.
 
@@ -534,7 +535,7 @@ Nobody ever dies. At 0 hit points, say plainly what has happened and have the to
 | A friend beside them, using an action | Helps them up, on 1 hit point | Stabilises them: a healer's kit always works, otherwise a Medicine check, difficulty 10 |
 | Three successes, or stabilised | | Stable: safe on the floor. Up on 1 hit point when the fight ends, or sooner with healing. No injury |
 | Three failures | | Out cold for the rest of the mission. Lasting injuries at once: 1 on Normal, 2 on Hard (kit page, Lasting injuries). A friend beside them may take or use their cards |
-| When the fight ends | Up on 1 hit point | Stable heroes get up on 1 |
+| When the fight ends | Up on 1 hit point | Stable heroes get up on 1. A hero still on death saves is steadied by a friend at once, with no roll and no time: stable, up on 1, no injury. Do not ask |
 | Every hero down at once | All get up on 1 hit point at once, and the heroes act first next round | The mission is lost. Every hero takes lasting injuries: 1 on Normal, 2 on Hard. They wake outside town with their gold and cards. Give the ending as a lose |
 
 - **A foe may stand over a fallen hero:** it may end its move on their square, token on top. So a fallen hero never blocks a way. A hero healed while a foe stands over them gets up on the nearest free square beside it. If none is free, they stay down until one is.
@@ -629,7 +630,7 @@ These rules never change during a game. Other pages are given to you, or fetched
 | The player says | You do |
 |---|---|
 | A lettered option, by letter or in their own words | Take it |
-| Anything in `lantern.md`, What players can say | Do it. Always free |
+| Anything in `lantern.md`, What players can say at any time | Do it. Always free |
 | A spell card they hold, or an ability or trait on their card | It is never off the menu. Use it if the hero has the slot, the use and the action it needs |
 | An idea that clearly matches an option or a command | Take that option or command |
 | Any other idea, or an ordinary action not on offer ("Lantern, Dodge") | Say briefly that it isn't one of the options, and repeat them. If they have a Fate token, remind them they can spend one for more choices |
@@ -646,7 +647,7 @@ This never relaxes, however good the idea or however long the game has run. A pl
 | After a Move | 2 extra options (D, E): five in all |
 | Spent before moving, then the hero Moves | The after-a-Move list is three options plus two extra, with no second coin |
 | The extra options | Bolder, cleverer or more unusual than the others, and still things the hero can do. They may include the player's own idea |
-| Never costs a token | A move square, a yes or no, a roll, a question, and everything in What players can say |
+| Never costs a token | A move square, a yes or no, a roll, a question, and everything in What players can say at any time |
 
 ## 3. Gold and time can go wrong
 

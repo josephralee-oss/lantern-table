@@ -195,7 +195,7 @@ Kit finds are lasting equipment the heroes find on missions, on top of gold and 
 - Pick only items a hero at the table can use (the Who column), and spread them: over each pair of missions, every hero should be able to use at least one find.
 - Never pick the same item twice in a campaign. The exceptions are plain kit, a masterwork weapon and a plus 1 weapon, which may be picked once for each hero, and a second time for a hero's second weapon.
 - Never pick a starting upgrade the hero already chose at the new game.
-- Anything a map file names uses up one of the step's kit finds: a named spot ("a fine kit find in the chest behind the leader") takes the pick of that tier, and a map's own item (its rarest find) takes the place of one pick. Lantern chooses where all the others are (rules, `lantern.md`, Your record).
+- Anything a map file names uses up one of the step's kit finds: a named spot ("a fine kit find in the chest behind the leader") takes the pick of that tier, and a map's own item (its rarest find) takes the place of one pick. Lantern chooses where all the others are (Where they go, below).
 - Two specials for each visit to the trader, at a camp or the Tavern (one on Easy), never an item among the finds and never the same two as the visit before.
 - The shop price is what it costs to buy, and Lantern reads it out. The value is what the trader pays if the card is sold.
 
@@ -246,6 +246,18 @@ Kit finds are lasting equipment the heroes find on missions, on top of gold and 
 | Headband of Intellect | Sereth | Worn, magic. Intelligence 19 | 160 | 40 |
 | Amulet of Health | Anyone | Worn, magic. Constitution 19 | 160 | 40 |
 | Spell focus plus 1 | Pip, Sereth, Tamsin, Corin | Worn, magic. Plus 1 to spell attacks and to the difficulty of the hero's spells | 120 | 30 |
+
+### Where they go
+
+**Kit finds on the map.** Each mission has the kit finds the save lists for its step, and **you choose where they are**. Choose when the mission is offered at the base (in a new game, when hero creation is finished), silently, and do not move them afterwards, so that mission information the players buy is true. **Write each find's spot down in your notes when you choose it** (the area and the furnishing or tile square), and check that note each time an area is laid out, so that every find is really placed where a search can turn it up. A find that never made it onto the board is your mistake, not the players': if one is missed that way, place it in the next area they search.
+
+| Rule | Detail |
+|---|---|
+| Kinds of place | Obvious loot (a chest in plain view, perhaps locked or trapped). Guarded (behind or carried by the foes of a must-do fight, who use it). On the tile (a printed feature). In a furnishing. Hidden |
+| Mixing | No two kit finds in the same kind of place or the same area. Plain kit in easy places, rare and great kit guarded or hidden. At most one hidden. Never only behind an optional fight |
+| The map names a spot or an item | That comes first, and uses up one of the mission's kit finds |
+| A character may also hand one over | As thanks, or in a trade |
+| Mission information | When a player buys the rarest find line, read the map's line. If the map has no find of its own, say what the best kit find for this step is and roughly where |
 
 ## The final victory
 

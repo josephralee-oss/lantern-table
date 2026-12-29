@@ -324,6 +324,8 @@ Example win speech: "Congratulations! You read the waystone, crossed the travers
 
 # PART 4: AUTHOR NOTES
 
+For map authors. Lantern never reads or uses this part: in play, every fight comes from the rating page.
+
 ## Combat difficulty
 
 **Plain foes, sized by the fight simulator (24 December 2026, with the simulator corrected from the Act 2 play tests: Hunter's Mark kept up between fights and recast from a slot, Tamsin shooting with a foe next to her, Pip healing with Divine Spark or the Healer feat when out of slots).** Every foe has the same plain base (armour 13 and +4 to hit at level 2). A hurler or hunter is the base; a leader (Old Flint, the Hunt-Warden) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 2 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down), the traverse's traps, and the hurlers' surprise volley for the 6 tables in 10 that miss the riddle. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Old Shrike, is optional, sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights; on that route F2 follows straight after it with no rest. Every foe is on the board at the start of every fight: this map has no reinforcements (the shard-hunters in the eyrie start a new fight, F2, see F3). The tables are for **3 or 4 heroes**.
@@ -348,7 +350,7 @@ Levels: Ground only. Links: none. Each area is laid on its own.
 
 Most foes on the board at once: 7 (4 heroes, Hard). Tokens needed: M1 for Tallow, boss token B1 for Old Shrike, then up to 7 foe tokens. Furnishings: none.
 
-## Fight tables by difficulty (not used when the save has a party rating)
+## Old fight tables by difficulty (author record only: never used in play)
 
 ### F1. The rock-hurlers on the traverse (on every route)
 

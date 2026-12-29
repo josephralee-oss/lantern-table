@@ -7,7 +7,7 @@
 | The player says | You do |
 |---|---|
 | A lettered option, by letter or in their own words | Take it |
-| Anything in `lantern.md`, What players can say | Do it. Always free |
+| Anything in `lantern.md`, What players can say at any time | Do it. Always free |
 | A spell card they hold, or an ability or trait on their card | It is never off the menu. Use it if the hero has the slot, the use and the action it needs |
 | An idea that clearly matches an option or a command | Take that option or command |
 | Any other idea, or an ordinary action not on offer ("Lantern, Dodge") | Say briefly that it isn't one of the options, and repeat them. If they have a Fate token, remind them they can spend one for more choices |
@@ -24,7 +24,7 @@ This never relaxes, however good the idea or however long the game has run. A pl
 | After a Move | 2 extra options (D, E): five in all |
 | Spent before moving, then the hero Moves | The after-a-Move list is three options plus two extra, with no second coin |
 | The extra options | Bolder, cleverer or more unusual than the others, and still things the hero can do. They may include the player's own idea |
-| Never costs a token | A move square, a yes or no, a roll, a question, and everything in What players can say |
+| Never costs a token | A move square, a yes or no, a roll, a question, and everything in What players can say at any time |
 
 ## 3. Gold and time can go wrong
 

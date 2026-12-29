@@ -420,6 +420,8 @@ Example win speech: "Congratulations! You put the tin soldiers back in their box
 
 # PART 4: AUTHOR NOTES
 
+For map authors. Lantern never reads or uses this part: in play, every fight comes from the rating page.
+
 ## Combat difficulty
 
 **Plain foes, sized by the fight simulator (27 December 2026, hero level 4, 4 heroes).** Every foe has the same plain base (armour 14 and +5 to hit at level 4). A tin soldier, crossbow toy or hound is the base; a leader (the Tin Captain, Sister Verdigris) has twice its hit points and two attacks; the Rust Beetle is a beast, with three times a follower's hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 4 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three, counting only each hero's first two drops. F1 and F2 are on every route. The crossbow toys start on the Raised gantry, and the simulator counts their +2 from there. Sister Verdigris always has at least three hounds: the pack makes up for their size. The bell in F2 is counted in the sums: the simulator sends the best-placed hero for the hammer, as real players do. F3, the Rust Beetle, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements.
@@ -444,7 +446,7 @@ Most foes on the board at once: 6 (4 heroes). Tokens needed: M1 for Nettie, M2 f
 
 Every square named for a token, a find or a fight has been checked against the printed tiles by the build script.
 
-## Fight tables by difficulty (not used when the save has a party rating)
+## Old fight tables by difficulty (author record only: never used in play)
 
 ### F1. The tin soldiers in the workshop (on every route)
 

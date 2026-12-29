@@ -53,7 +53,7 @@ Levels 5 and 6 are not set yet. Saves: followers +0, leaders +1 or +2.
 
 **Range, speed and abilities.** Say in the attack whether it is melee or has a range ("shortbow, range 16"), give its Move, and say if it flies, burrows or swims. Write any special ability plainly in its note, with a difficulty for any save. These all count towards how hard it is (section 6).
 
-**Foe types: Ranged and Pack hunter (tested December 2026).** Most fights should mix hand-to-hand foes with one of these. Mark them in the foe's entry, and copy the rule line from the rules (`lantern.md`) (section 4g) so Lantern has it in front of it:
+**Foe types: Ranged and Pack hunter (tested December 2026).** Most fights should mix hand-to-hand foes with one of these. Mark them in the foe's entry, and copy the rule line from the rules (`lantern.md`, A foe's turn) so Lantern has it in front of it:
 - **Ranged:** shoots the nearest hero it can see; steps back out of reach first if a hero is next to it (giving a free swing), or shoots at disadvantage if it cannot. Give the range ("range 12"). **Start ranged foes on Raised squares** where the area has them (a gallery, a stage, a cart), written into the fight's start positions: they get +2 to hit from there (`lantern.md`, Moving), and the fight simulator sizes the fight with that in.
 - **Pack hunter:** attacks with advantage when another foe that is not incapacitated is next to the same hero. Best for animals and swarms, in groups of three or more.
 Both are sized in the fight simulator like everything else, so never add one to a fight without re-sizing it.
@@ -141,7 +141,7 @@ Since December 2026 every fight is sized by the **fight simulator**, not by a ta
 
 An optional fight (one lone beast) is sized to cost about as much as the main fight, whenever the party chooses it.
 
-**Running the simulator** (for map designers, not Lantern): the steps and commands are in the development guide, `dev/GUIDE.md`.
+**Running the simulator** (for map designers, not Lantern): the steps and commands are in the development guide, `dev/GUIDE.md` (in the repository's dev folder, outside v12).
 
 **What the simulator needs from a map.** For each fight: its board (tiles and faces), every foe's starting square in order, the four heroes' starting squares, the leader's name, the followers' kind and types (Ranged with its range, Pack hunter with its minimum of 3), and how many traps the party passes on the way in. Write all of these in the map file first (Placing tokens, Traps); the simulator reads them from the map's own module.
 
@@ -149,7 +149,7 @@ An optional fight (one lone beast) is sized to cost about as much as the main fi
 
 **What it gives back.** For each level and for 3 and 4 heroes:
 
-- **The rating pages** (`maps/[map]-rating-[level]-[heroes].md`): for each fight, rows that climb in small steps, each a complete fight (every foe's hit points, damage and attacks), with the rating it is sized for and the rating per extra hit point for fine tuning. Lantern takes the row at or below the party rating and adds the extra hit points (the map's Party rating section says how).
+- **The rating pages** (`maps/<map>-rating-<level>-<heroes>.md`): for each fight, rows that climb in small steps, each a complete fight (every foe's hit points, damage and attacks), with the rating it is sized for and the rating per extra hit point for fine tuning. Lantern takes the row at or below the party rating and adds the extra hit points (the map's Party rating section says how).
 - **The fight tables** in the map file: the Easy, Normal and Hard columns are the rows at 600, 1000 and 1450, and the map's Combat difficulty says what was sized and when.
 - **A check:** heroes down at 600, 1000 and 1450 against the target, and the hit points lost in each fight as a share of the party's. A map is ready when every setting lands within about a tenth of its target.
 
@@ -254,7 +254,7 @@ Loot changes how hard the next mission is: gold buys potions, and the supplies p
 
 **Values.** The Value column of a map's Loot table is what the trader pays: a quarter of the shop price, rounded up. Buying costs the shop price.
 
-**Kit finds.** Lantern picks every mission's kit finds at the new game and keeps them in the save: 2 a mission, and 3 at level 3 (the table on the campaign page). Lantern also chooses where they are, by the rules in the rules (`lantern.md`) (section 8c): obvious loot, guarded by a must-do fight, on the tile, in a furnishing, or hidden behind a check, no two in the same kind of place. **Most maps need say nothing about them.**
+**Kit finds.** Lantern picks every mission's kit finds at the new game and keeps them in the save: 2 a mission, and 3 at level 3 (the table on the campaign page). Lantern also chooses where they are, by the rules on the campaign page (`campaign.md`, Kit finds, Where they go): obvious loot, guarded by a must-do fight, on the tile, in a furnishing, or hidden behind a check, no two in the same kind of place. **Most maps need say nothing about them.**
 
 A map file may name a spot or an item where the story wants one:
 

@@ -50,15 +50,7 @@ From Act 2 the heroes' home is the **Lantern Tavern**, a crooked old inn on the 
 
 **A hero with 4 injuries can retire.** At the next Lantern Tavern visit, straight after the rest, say: "Hilda has taken four lasting injuries. She can rest at the Tavern for good, and her player can take a new hero, or she can carry on as she is." Offer as options **Carry on** and every one of the six heroes who is free (not at the table and not retired), with their setup descriptions. If they pick a hero, make the new hero at the party's level: the hero creation picks (`stage-heroes.md`), then every level-up up to the party's level (`stage-levelup.md`), with their starting cards and starting gold. The retired hero's cards and gold go to one side, kept in the save, and can't be used again. A hero who carries on is offered this again at each visit while they still have 4 injuries.
 
-**Kit finds on the map.** Each mission has the kit finds the save lists for its step, and **you choose where they are**. Choose when the mission is offered at the Tavern, silently, and do not move them afterwards, so that mission information the players buy is true. **Write each find's spot down in your notes when you choose it** (the area and the furnishing or tile square), and check that note each time an area is laid out, so that every find is really placed where a search can turn it up. A find that never made it onto the board is your mistake, not the players': if one is missed that way, place it in the next area they search.
-
-| Rule | Detail |
-|---|---|
-| Kinds of place | Obvious loot (a chest in plain view, perhaps locked or trapped). Guarded (behind or carried by the foes of a must-do fight, who use it). On the tile (a printed feature). In a furnishing. Hidden |
-| Mixing | No two kit finds in the same kind of place or the same area. Plain kit in easy places, rare and great kit guarded or hidden. At most one hidden. Never only behind an optional fight |
-| The map names a spot or an item | That comes first, and uses up one of the mission's kit finds |
-| A character may also hand one over | As thanks, or in a trade |
-| Mission information | When a player buys the rarest find line, read the map's line. If the map has no find of its own, say what the best kit find for this step is and roughly where |
+**Kit finds on the map.** Choose where this mission's kit finds are when the mission is offered, by the rules in `campaign.md`, Kit finds (Where they go).
 
 ## 2. The campfire in Act 1 (steps 1.1 to 1.3)
 

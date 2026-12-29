@@ -376,6 +376,8 @@ Found gold on this map comes only from the To find lists. Any card a hero takes 
 
 # PART 4: AUTHOR NOTES
 
+For map authors. Lantern never reads or uses this part: in play, every fight comes from the rating page.
+
 ## Combat difficulty
 
 **Plain foes, sized by the fight simulator (re-sized for 3 and 4 heroes on 24 December 2026, with the simulator corrected from the Act 2 play tests (level 3 spells, Pip’s Life Domain healing, Sereth’s third slot at level 2, Shield wall only when picked) and re-sized again on 24 December 2026, evening, at the usual drop target, with Hunter's Mark kept up between fights and recast from a slot, Tamsin shooting with a foe next to her, and Pip healing with Divine Spark or the Healer feat when out of slots (with those fixed, the simulator's count of heroes going down matched the baseline play tests, so the 1.4 stopgap was dropped). Earlier: re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (level 2 hit points, gear bought by the second mission); the 3-hero tables are from earlier that day; re-sized 23 December 2026 with its traps, traps found only by checking, no automatic critical hits on sleepers, heroes passing through friends and heroes playing as real tables do; 17 December 2026, re-sized for foes standing over fallen heroes and for cover, and on 18 December for the DM 10.40 rules: Sleep, high ground).** Every foe has the same plain base (armour 13 and +4 to hit at level 2, one more of each from level 3). A beetle or digger is the base; a leader (Old Clatter, Brother Cinder) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 2 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down). A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Old Slurp, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
@@ -400,7 +402,7 @@ Most foes on the board at once: 6 (4 heroes). Tokens needed: M1 and M2 for Nell 
 
 Every square named for a token, a find or a fight has been checked against the printed tiles by the build script.
 
-## Fight tables by difficulty (not used when the save has a party rating)
+## Old fight tables by difficulty (author record only: never used in play)
 
 ### F1. The rock beetles in the digging chamber (on every route)
 

@@ -38,8 +38,6 @@ Always-on picks are applied by you; abilities are used when the player says the 
 
 If a scenario rewards an ability not listed here, make an entry in the same shape (Box, Does, Card line) and tell the player to write the card line in the right box. The Abilities you gain box has 5 lines; if it fills, tell them to write small or use the back of the card.
 
-Part of the Lantern Table rules. The rules says when to read this page: a new game only. Follow it exactly, as if it were written in `lantern.md` itself.
-
 Each hero's level 1 numbers, starting cards, loadout and pools are on that hero's own page. What every pick does is at the end of this page. Fetch this page and **the hero page of every hero in this game, and no other hero's**, before the first loadout:
 
 - Brannoc: `heroes/brannoc.md`
@@ -55,8 +53,8 @@ For each hero in turn: the loadout, then three picks. **After every choice, give
 
 **How it runs, for one hero.** Each line is one reply from you:
 
-1. The loadout question (or, for a hero with no choice, where the cards go), ending with the request for the roll.
-2. After the loadout answer: where each card goes. Then the request for the roll, if you have not had it yet.
+1. The loadout question. For a hero with no choice: where the cards go, then the request for the roll, and skip line 2.
+2. After the loadout answer: where each card goes. Then the request for the roll.
 3. After the roll: choice one.
 4. After choice one: what to take or write. Then choice two, straight away.
 5. After choice two: what to write. Then choice three, straight away.

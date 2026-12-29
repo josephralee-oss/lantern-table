@@ -329,6 +329,8 @@ Example win speech: "Congratulations! You've won back the prize duck, beaten a g
 
 # PART 4: AUTHOR NOTES
 
+For map authors. Lantern never reads or uses this part: in play, every fight comes from the rating page.
+
 ## Combat difficulty
 
 **Plain foes, sized by the fight simulator (re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (level 2 hit points, gear bought by the second mission); the 3-hero tables are from earlier that day; re-sized again 23 December 2026 for traps found only by checking, heroes passing through friends, and heroes playing as real tables do (focus on the leader, Hilda holds the front, group initiative); earlier that day 2026 for no automatic critical hits on sleepers; 22 December 2026, for the DM 10.40 rules: Sleep, high ground, ranged foes and traps).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A pirate gang or a mill hand is the base; a leader (the captain, Grout) has twice its hit points and two attacks; Mangle is a beast, with three times a follower's hit points and two attacks. Half of the captain's gangs are pea gunners. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Mangle, is optional: sized by the simulator on its own to cost about one hero down at rating 1000 on Normal, on top of the mission (it guards nothing), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
@@ -349,7 +351,7 @@ Tiles used: Stag (tile 3), Wolf (tile 10), Otter (tile 11), Fox (tile 1), Toad (
 
 Tokens needed: M5 for Mrs Waddle, a Special token for the Saucy Spoon and one for the sluice lever, boss token B1 for Mangle, then up to 5 foe tokens.
 
-## Fight tables by difficulty (not used when the save has a party rating)
+## Old fight tables by difficulty (author record only: never used in play)
 
 ### F1. Captain Nibblesworth comes ashore (on every route)
 

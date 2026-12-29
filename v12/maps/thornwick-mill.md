@@ -314,6 +314,8 @@ Example win speech: "Well done. An innocent man walks free, Hob Thornwick lives,
 
 # PART 4: AUTHOR NOTES
 
+For map authors. Lantern never reads or uses this part: in play, every fight comes from the rating page.
+
 ## Combat difficulty
 
 **Plain foes, sized by the fight simulator (re-sized for 4 heroes on 23 December 2026, evening: how fights really start (every way in, talk fights, sleeping beasts giving a first strike) and the party's real kit (level 2 hit points, gear bought by the second mission); the 3-hero tables are from earlier that day; re-sized again 23 December 2026 for traps found only by checking, heroes passing through friends, and heroes playing as real tables do (focus on the leader, Hilda holds the front, group initiative); earlier that day 2026 for no automatic critical hits on sleepers; 17 December 2026, re-sized for foes standing over fallen heroes and for cover, on 18 December for the DM 10.40 rules: Sleep, high ground, and on 22 December for traps and the optional fight).** Every foe has the same plain base (armour 12 and +4 to hit at level 1). A rough or constable is the base; a leader (the big rough, Crake) has twice its hit points and two attacks. The fights were sized by playing them thousands of times in the fight simulator on this map's own boards and starting squares, with the agreed level 1 party, foes always going for the nearest hero and free to stand over a fallen one (`lantern.md`, Going down), and the map's traps taken off the heroes before each fight. A rating of 600 should cost about half a hero down a mission, 1000 about one and a half, and 1450 about three (three quarters of that with 3 heroes), counting only each hero's first two drops. F1 and F2 are on every route. F3, Malice, is optional: sized by the simulator on its own to cost about two and a half heroes down at rating 1000 on Normal, on top of the mission (it guards a reward), scaled with the rating like the main fights, whenever the party chooses to fight it. Every foe is on the board at the start of every fight: this map has no reinforcements. The tables are for **3 or 4 heroes**.
@@ -336,7 +338,7 @@ Most foes on the board at once: 6 (4 heroes). Tokens needed: M1 to M3 for the pe
 
 Every square named for a token, a find or a fight has been checked against the printed tiles by the build script.
 
-## Fight tables by difficulty (not used when the save has a party rating)
+## Old fight tables by difficulty (author record only: never used in play)
 
 ### F1. The ash-rakers at the burned mill (on every route)
 
