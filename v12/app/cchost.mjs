@@ -51,9 +51,9 @@ const tray = (head) => [head + ' (use each list in order, left to right, and nev
 const lanternRules = await need('lantern.md');
 const handlerRules = await need('app/handler.md');
 const CAMPAIGN = Math.max(0, Math.min(12, parseInt(opt.missions, 10) || 0));
-const PICKS = opt.picks === 'on', CUTS = opt.cuts === 'on';
+const PICKROLL = opt.picks === 'roll', PICKS = opt.picks === 'on' || PICKROLL, CUTS = opt.cuts === 'on';
 const playersBrief = await need(CAMPAIGN ? 'app/players-campaign.md' : 'app/players-brief.md');
-const picksNote = PICKS ? await need('app/note-picks.md') : '';
+const picksNote = PICKS ? (await need('app/note-picks.md')) + (PICKROLL ? await need('app/note-pickrolls.md') : '') : '';
 const diceNote = opt.dice === 'handler' ? await need('app/note-dice.md') : '';
 const PLUMB = [
   '=== HOW THIS GAME REACHES YOU ===',
@@ -218,15 +218,18 @@ function players(heard, extra = '') {
 const WAKE = /^\s*["']?\s*lantern\b/i;
 const ENDED = (t) => CAMPAIGN ? (/```/.test(t) && /new chat/i.test(t)) : (/start a new chat|new chat/i.test(t) && /Shards home/i.test(t));
 const saveOf = (t) => { const m = [...t.matchAll(/```[a-z]*\n([\s\S]*?)```/g)]; return m.length ? m[m.length - 1][1].trim() : ''; };
-const picksOf = (text) => { const p = {}; for (const m of text.matchAll(/^\s*PICK ([A-D]):\s*(.+)$/gm)) p[m[1]] = m[2].trim(); return p; };
+const BL = /^\s*(ROLL |DAMAGE|HIT:|MISS:|CRIT:|ONE:|PASS:|FAIL:)/;
+// each choice's line, and the roll block under it when the choice carries its roll
+const picksOf = (text) => { const p = {}, b = {}; let cur = ''; for (const l of text.split(/\r?\n/)) { const m = /^\s*PICK ([A-D]):\s*(.+)$/.exec(l); if (m) { cur = m[1]; p[cur] = m[2].trim(); b[cur] = []; } else if (cur && BL.test(l)) b[cur].push(l.trim()); else if (l.trim() !== '') cur = ''; } for (const k of Object.keys(b)) if (!b[k].length || !/^ROLL /.test(b[k][0])) delete b[k]; else b[k] = b[k].join('\n'); p._blocks = b; return p; };
+const stripPicks = (text) => { const out = []; let cur = false; for (const l of text.split(/\r?\n/)) { if (/^\s*PICK [A-D]:/.test(l)) { cur = true; continue; } if (cur && BL.test(l)) continue; if (l.trim() !== '') cur = false; out.push(l); } return out.join('\n'); };
 
 // one chat: from "Hello Lantern" to the end of the adventure (or the reply limit)
 async function playChat(saveText) {
   let done = '', reply = await lantern('Hello Lantern', 'play'), queue = [], lastHeard = '', pending = '', firstExtra = saveText ? 'YOUR SAVE from last time (for you to read; the app pastes it when you say "Lantern, PASTE SAVE"):\n' + saveText : '';
   outer: while (!done) {
     if (!queue.length) queue = reply.split(/^\s*\[PAUSE\]\s*$/m).map(p => p.trim()).filter(Boolean);
-    let blocks = opt.dice === 'handler' ? blocksOf(reply) : [];
-    const picks = PICKS ? picksOf(reply) : {};
+    const picks = PICKS ? picksOf(reply) : { _blocks: {} };
+    let blocks = opt.dice === 'handler' ? blocksOf(stripPicks(reply)) : [], armed = null;
     const part = spoken(queue.shift() || '');
     let heard = ((pending ? pending + '\n\n' : '') + part).trim(); pending = '';
     if (blocks.length && blocks.every(b => /\(app rolls\)/i.test(b)) && !queue.length) {
@@ -246,6 +249,18 @@ async function playChat(saveText) {
       if (/^\s*lantern[,.!]?\s*$/i.test(said)) { handled.wake++; heard = 'Lantern heard. ' + lastHeard; fs.appendFileSync(T, `\n[handler] wake word only: answered, Lantern not called\n`); continue; }
       if (/^\s*lantern[,.]?\s*repeat[.!]?\s*$/i.test(said)) { handled.repeat++; heard = lastHeard; fs.appendFileSync(T, `\n[handler] repeat: answered, Lantern not called\n`); continue; }
       if (queue.length && /^\s*lantern[,.]?\s*continue[.!]?\s*$/i.test(said)) { handled.continue++; heard = spoken(queue.shift()); lastHeard = heard; log('Table hears', heard); fs.appendFileSync(T, `\n[handler] continue: next part read, Lantern not called\n`); continue; }
+      if (armed) {     // a choice that carried its roll was picked, the table heard the ask, and this is the players' answer
+        const h = askHandler([armed.block], said), heardNote = `\n\n[The app: the table has already heard your line for ${armed.L}: "${armed.line}"`;
+        if (!h.pass) {
+          handled.dice += 1; handled.pick_roll = (handled.pick_roll || 0) + 1; fs.appendFileSync(T, `\n[handler] said: ${h.say}\n[handler] told Lantern: ${h.tell}\n`); log('Table hears at once', h.say);
+          reply = await sendPlay(armed.said, `${heardNote} The player then rolled and the app settled it: ${h.tell} The table has heard that too. Carry on from there: do not ask for this roll, and do not tell it again.]`, 'after pick and roll', saveText, reply); pending = h.say; lastHeard = h.say;
+        } else {
+          handled.dice_passed++;
+          reply = await sendPlay(armed.said, `${heardNote} Asked to roll, the players did not roll. They said: ${said}]`, 'after pick', saveText, reply);
+        }
+        queue = []; if (replies - startReplies >= MAX) done = 'reply limit reached';
+        continue outer;
+      }
       if (saveText && /PASTE SAVE/.test(said)) { said = saveText; fs.appendFileSync(T, `\n[app] the save was pasted for the players\n`); }
       if (blocks.length) {
         const h = askHandler(blocks, said);
@@ -259,6 +274,11 @@ async function playChat(saveText) {
       }
       const letter = (/^\s*lantern[,.:]?\s*(?:option\s+|choice\s+)?([A-D])[.!]?\s*$/i.exec(said) || [])[1];
       const L = letter && letter.toUpperCase();
+      if (L && picks[L] && !queue.length && PICKROLL && opt.dice === 'handler' && picks._blocks[L]) {
+        handled.pick = (handled.pick || 0) + 1; log('Table hears at once', picks[L]);
+        armed = { L, line: picks[L], block: picks._blocks[L], said }; heard = picks[L]; lastHeard = heard;
+        fs.appendFileSync(T, `\n[handler] choice ${L} carries its roll: Lantern not called yet\n`); continue;
+      }
       if (L && picks[L] && !queue.length) {
         handled.pick = (handled.pick || 0) + 1; log('Table hears at once', picks[L]);
         reply = await sendPlay(said, `\n\n[The app: the table has already heard your line for ${L}: "${picks[L]}" Carry on from it; do not say it again.]`, 'after pick', saveText, reply); queue = []; pending = picks[L]; lastHeard = picks[L];
@@ -304,7 +324,7 @@ const summary = { label, dice: opt.dice, model: opt.model, effort: opt.effort, h
   handled_without_lantern: handled, written_total: sum(rows, 'written'), thinking_total: sum(rows, 'thinking'),
   fight_replies: fight.length, fight_written_avg: avg(fight, 'written'), fight_thinking_avg: avg(fight, 'thinking'), fight_spoken_chars_avg: avg(fight, 'spoken_chars'),
   other_replies: calm.length, other_written_avg: avg(calm, 'written'), other_thinking_avg: avg(calm, 'thinking'), other_spoken_chars_avg: avg(calm, 'spoken_chars'),
-  after_pick_calls: rows.filter(r => r.kind === 'after pick').length, wait_covered_ms_avg: avg(rows.filter(r => r.kind === 'after pick' || r.kind === 'after dice'), 'ms'),
+  after_pick_calls: rows.filter(r => r.kind === 'after pick').length, after_pick_and_roll_calls: rows.filter(r => r.kind === 'after pick and roll').length, wait_covered_ms_avg: avg(rows.filter(r => /^after /.test(r.kind)), 'ms'),
   by_adventure: [...new Set(rows.map(r => r.mission))].map(m => { const x = real.filter(r => r.mission === m), f = x.filter(r => r.fight), c = x.filter(r => !r.fight); return { adventure: m, replies: x.length, calls: rows.filter(r => r.mission === m).length, fight_replies: f.length, fight_written_avg: avg(f, 'written'), fight_thinking_avg: avg(f, 'thinking'), other_replies: c.length, other_written_avg: avg(c, 'written'), other_thinking_avg: avg(c, 'thinking'), largest_request_tokens: Math.max(0, ...rows.filter(r => r.mission === m).map(r => r.sent)) }; }),
   largest_request_tokens: Math.max(0, ...rows.map(r => r.sent)), compacted: rows.some(r => r.compacted), list_price_usd_lantern: Math.round(lastCost * 100) / 100 };
 fs.writeFileSync(path.join(outDir, 'summary.json'), JSON.stringify(summary, null, 1));

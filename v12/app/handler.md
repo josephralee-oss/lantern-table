@@ -34,7 +34,7 @@ ONE: Hilda's boot skids in the mud, and the swing goes wide.
 | The dice | `d20`, or `two d20s, keep the higher`, or `two d20s, keep the lower`. `add 1d4` means roll that die and add it to the d20 |
 | The rule | What the number on the die must be. Use it exactly as written. Never tell the players this number unless Lantern's spoken ask already did |
 | `DAMAGE` | Roll it yourself on a hit, and say the total. A critical hit uses the critical dice |
-| `HIT:` `MISS:` `CRIT:` `ONE:` | The line to say for an attack. With no CRIT line a 20 uses HIT; with no ONE line a 1 uses MISS |
+| `HIT:` `MISS:` `CRIT:` `ONE:` | The line to say for an attack. With no CRIT line, on a 20 say "A critical hit!" and then the HIT line; with no ONE line a 1 uses MISS |
 | `PASS:` `FAIL:` | The line to say for a check or a save |
 
 **Your dice.** You cannot roll by yourself. Each message gives you a list headed `DICE FOR YOU`. Take the next unused number from the matching list, left to right, for each die you roll. Never invent a number.
