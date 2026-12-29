@@ -49,171 +49,151 @@ For the Lantern Table app's screens, which read it through the game server. Lant
 
 Brother Cinder, a hooded acolyte with a cold black lantern, and his hooded diggers. They are tunnelling up from below to snatch the stone from the throne and put it out for good. The mine has its own trouble too: Old Clatter and his rock beetles, who broke into the digging chamber and chased the miners out, and Old Slurp, a huge grumpy water worm who sleeps in the flooded tunnel.
 
-**Tone.** This is a Young family map, a comedy about a short-sighted king who wants the best deal in the world. Nobody dies on this map. A beaten beetle rolls onto its back and waves its legs until it is turned over and sent home. A beaten hooded one is tied up with a miner's rope. King Grubb is never an enemy: he is greedy, proud and very fair once a deal is struck.
+**Tone.** A Young family map, a comedy about a short-sighted king who wants the best deal in the world. Nobody dies on this map.
 
 ## Opponent numbers
 
-Use the row for the heroes' level. These are each opponent's plain numbers. In a fight, the numbers in the fight's rating row replace them. Never make up an opponent's numbers. To hit means its attack bonus: it needs the hero's armour class minus that bonus (never less than 2). Saves is its bonus on every saving throw. Damage is per attack, with the dice rolled honestly.
+Use the row for the heroes' level. These are each opponent's plain numbers; in a fight the rating row's numbers replace them. Every attack is hand to hand, and every opponent moves 6 squares.
 
-### Rock beetle (each beetle is one token)
+| Opponent | Token | Attack | Attacks a turn |
+|---|---|---|---|
+| Rock beetle | One token each | Pincers | one attack |
+| Old Clatter, the big rock beetle | One token | Pincers | two attacks |
+| Hooded digger | One token each | A short pick | one attack |
+| Brother Cinder | One token | An iron pick | two attacks |
+| Old Slurp, the water worm | Boss token B1 | A great sucking mouth. Swims as easily as it moves | two attacks |
 
-Attack: pincers, melee. Move 6 squares.
-
-**Nature:** Hungry for the shiny ore in the walls, and cross at being disturbed. Never flees or gives up: it fights until it is beaten, and fights on when Old Clatter falls. A beaten beetle rolls onto its back. It attacks the nearest hero every turn.
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+| Opponent | Hero level | Armour class | Hit points | To hit | Damage | Saves |
 |---|---|---|---|---|---|---|
-| 2 | 13 | 13 | +4 | 1d6+2 | one attack | +1 |
-| 3 | 14 | 18 | +5 | 1d6+3 | one attack | +1 |
-| 3 | 14 | 18 | +5 | 1d6+3 | one attack | +1 |
-| 4 | 14 | 22 | +5 | 1d6+4 | one attack | +2 |
+| Rock beetle | 2 | 13 | 13 | +4 | 1d6+2 | +1 |
+| Rock beetle | 3 | 14 | 18 | +5 | 1d6+3 | +1 |
+| Rock beetle | 4 | 14 | 22 | +5 | 1d6+4 | +2 |
+| Old Clatter | 2 | 13 | 26 | +4 | 1d6+2 | +1 |
+| Old Clatter | 3 | 14 | 36 | +5 | 1d6+3 | +1 |
+| Old Clatter | 4 | 14 | 44 | +5 | 1d6+4 | +2 |
+| Hooded digger | 2 | 13 | 13 | +4 | 1d6+2 | +1 |
+| Hooded digger | 3 | 14 | 18 | +5 | 1d6+3 | +1 |
+| Hooded digger | 4 | 14 | 22 | +5 | 1d6+4 | +2 |
+| Brother Cinder | 2 | 13 | 26 | +4 | 1d6+2 | +1 |
+| Brother Cinder | 3 | 14 | 36 | +5 | 1d6+3 | +1 |
+| Brother Cinder | 4 | 14 | 44 | +5 | 1d6+4 | +2 |
+| Old Slurp | 2 | 13 | 39 | +4 | 1d6+2 | +1 |
+| Old Slurp | 3 | 14 | 54 | +5 | 1d6+3 | +1 |
+| Old Slurp | 4 | 14 | 66 | +5 | 1d6+4 | +2 |
 
-### Old Clatter, the big rock beetle
+Anyone else who fights (a stray bat nobody mentioned) uses the rock beetle's numbers.
 
-Attack: pincers, melee, two nips a turn. Move 6 squares. Leader. As big as a wheelbarrow, with a shell like a cooking pot.
+**Nature lines**
 
-**Nature:** Stubborn. He never flees and never gives up: he fights until he is beaten. He attacks the nearest hero every turn.
+| Who | Nature |
+|---|---|
+| Rock beetle | Hungry for the shiny ore in the walls, and cross at being disturbed. Never flees or gives up: it fights until it is beaten, and fights on when Old Clatter falls. A beaten beetle rolls onto its back and waves its legs until it is turned over and sent home |
+| Old Clatter | Leader. As big as a wheelbarrow, with a shell like a cooking pot. Stubborn. He never flees and never gives up |
+| Hooded digger | Silent and obedient. Never flees or gives up, and fights on when Brother Cinder falls. A beaten hooded one is tied up with a miner's rope. Tied up and asked, a digger says only: "The dark is coming. Even down here." |
+| Brother Cinder | Leader. Cold and certain. He never flees, never gives up and cannot be talked out of it. Beaten, he says: "You can't keep the light. Not for ever." **The black lantern** is story only: on his first turn he lifts it and the glow-worms go dim, but it changes nothing in the fight and costs him nothing |
+| Old Slurp | Grumpy, not wicked. Asleep in the deep water, he is no danger at all. Woken, he fights until he is beaten, then sinks to the bottom and sulks. He is not meant to be fought: before a hero dives in or attacks him, say plainly that he is as long as a cart and that this is the hardest fight in the mine |
 
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 2 | 13 | 26 | +4 | 1d6+2 | two attacks | +1 |
-| 3 | 14 | 36 | +5 | 1d6+3 | two attacks | +1 |
-| 3 | 14 | 36 | +5 | 1d6+3 | two attacks | +1 |
-| 4 | 14 | 44 | +5 | 1d6+4 | two attacks | +2 |
-
-### Hooded digger (each digger is one token)
-
-Attack: a short pick, melee. Move 6 squares.
-
-**Nature:** Silent and obedient. Never flees or gives up, and fights on when Brother Cinder falls. It attacks the nearest hero every turn. Tied up and asked, a digger says only: "The dark is coming. Even down here."
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 2 | 13 | 13 | +4 | 1d6+2 | one attack | +1 |
-| 3 | 14 | 18 | +5 | 1d6+3 | one attack | +1 |
-| 3 | 14 | 18 | +5 | 1d6+3 | one attack | +1 |
-| 4 | 14 | 22 | +5 | 1d6+4 | one attack | +2 |
-
-### Brother Cinder
-
-Attack: an iron pick, melee, two blows a turn. Move 6 squares. Leader. **The black lantern** is story only: on his first turn he lifts it and the glow-worms go dim, but it changes nothing in the fight and costs him nothing.
-
-**Nature:** Cold and certain. He never flees, never gives up and cannot be talked out of it: he fights until he is beaten. He attacks the nearest hero every turn. Beaten, he says: "You can't keep the light. Not for ever."
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 2 | 13 | 26 | +4 | 1d6+2 | two attacks | +1 |
-| 3 | 14 | 36 | +5 | 1d6+3 | two attacks | +1 |
-| 3 | 14 | 36 | +5 | 1d6+3 | two attacks | +1 |
-| 4 | 14 | 44 | +5 | 1d6+4 | two attacks | +2 |
-
-### Old Slurp, the water worm (boss token B1)
-
-Attack: a great sucking mouth, melee, two gulps a turn. Move 6 squares. Swims as easily as it moves.
-
-**Nature:** Grumpy, not wicked. Asleep in the deep water, he is no danger at all. Woken, he fights until he is beaten, then sinks to the bottom and sulks. He is not meant to be fought: before a hero dives in or attacks him, say plainly that he is as long as a cart and that this is the hardest fight in the mine. Woken, he attacks the nearest hero every turn.
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 2 | 13 | 39 | +4 | 1d6+2 | two attacks | +1 |
-| 3 | 14 | 54 | +5 | 1d6+3 | two attacks | +1 |
-| 3 | 14 | 54 | +5 | 1d6+3 | two attacks | +1 |
-| 4 | 14 | 66 | +5 | 1d6+4 | two attacks | +2 |
-
-### King Grubb the Ninth, the Mole King
-
-Not an opponent, and never fought. If a hero attacks him, his miners bundle the party out of the hall and the bargain is off: say so plainly before it happens, and ask "Lantern, yes or no?".
-
-Anyone else who fights (a stray bat nobody mentioned): use the rock beetle's numbers.
+**Not an opponent: King Grubb the Ninth, the Mole King.** Never an enemy and never fought: he is greedy, proud and very fair once a deal is struck. If a hero attacks him, his miners bundle the party out of the hall and the bargain is off: say so plainly before it happens, and ask "Lantern, yes or no?".
 
 ## Fights
 
-Each fight below gives where and when it happens, where the tokens go, its special rules and what follows it. Who fights, and with what numbers, comes from the Party rating section. Never add or remove anyone.
+Who fights, and with what numbers, comes from the Party rating section. Each entry here gives the place, the squares, the special rules and what follows.
 
 ### F1. The rock beetles in the digging chamber (on every route)
 
 **Where and when:** A2, on Newt, as soon as the heroes come down the ladder. The beetles have chased the miners out and are chewing the ore out of the walls. They turn on anyone who comes in. Talking does not stop them.
 
-**Placing tokens:** Old Clatter on Newt C4. His beetles go on Newt B4, D4, E4, B5, C5, E5, in that order. Heroes: Player 1 on Newt C1, Player 2 on Newt D1, Player 3 on Newt A1, Player 4 on Newt B1.
+| Token | Square |
+|---|---|
+| Old Clatter | Newt C4 |
+| His beetles, in this order | Newt B4, D4, E4, B5, C5, E5 |
+| Heroes: Player 1, 2, 3, 4 | Newt C1, Newt D1, Newt A1, Newt B1 |
 
 **Starting distance:** the nearest beetle starts 3 squares from the heroes. Nobody starts next to a hero.
 
-**Special rules for this fight:**
-
-- **The pit** in the middle of the chamber (Newt C2, D2, C3, D3) is 2 squares deep. It never cuts the room in two: anyone can walk round it along the west side (Newt A2, A3, B2, B3) or the east side (Newt E2, E3). Anyone who goes in, hero or foe, takes 1d6 damage from the fall and needs their whole move to climb out. Never say a foe or a hero has no way across.
-- **When Old Clatter falls** the fight goes on: the beetles keep fighting until they are beaten. The fight ends when no foe is left.
-
-**After the fight.** The miners creep back, cheering, and one of them, Digby, offers to lead the party to the King (A4). Old Clatter's shell has a lump of real silver stuck in it: 10 gold.
-
-**Level 2**
-
-**Level 3**
+| Special rule | Detail |
+|---|---|
+| The pit in the middle of the chamber (Newt C2, D2, C3, D3) | 2 squares deep. Anyone who goes in, hero or foe, takes 1d6 damage from the fall and needs their whole move to climb out |
+| The way round the pit | It never cuts the room in two: anyone can walk round it along the west side (Newt A2, A3, B2, B3) or the east side (Newt E2, E3). Never say a foe or a hero has no way across |
+| When Old Clatter falls | The fight goes on: the beetles keep fighting until they are beaten |
+| After the fight | The miners creep back, cheering, and one of them, Digby, offers to lead the party to the King (A4). Old Clatter's shell has a lump of real silver stuck in it: 10 gold |
 
 ### F2. Brother Cinder in the Mole King's hall (on every route)
 
 **Where and when:** A4, on Eel. The moment the stone leaves the throne (given by the King or taken), or when the party has been in the hall for thirty minutes, whichever comes first, the floor at the south end of the hall cracks open and the hooded diggers climb out, with Brother Cinder behind them. They go for the stone.
 
-**Placing tokens:** Brother Cinder on Eel C5. His diggers go on Eel B5, D5, B4, D4, E4, A4, in that order. Heroes: Player 1 on Eel C1, Player 2 on Eel B1, Player 3 on Eel D1, Player 4 on Eel C2. If the heroes are elsewhere in the hall, put them on those squares anyway: they rush to the throne.
+| Token | Square |
+|---|---|
+| Brother Cinder | Eel C5 |
+| His diggers, in this order | Eel B5, D5, B4, D4, E4, A4 |
+| Heroes: Player 1, 2, 3, 4. If they are elsewhere in the hall, put them on these squares anyway: they rush to the throne | Eel C1, Eel B1, Eel D1, Eel C2 |
 
 **Starting distance:** the nearest digger starts 2 squares from the heroes, and Brother Cinder 3. Nobody starts next to a hero.
 
-**Special rules for this fight:**
-
-- **The shard.** Whoever holds it keeps it unless they are knocked down. A hero who drops to 0 hit points drops it on their square; any hero next to it can pick it up as part of their move. A foe never picks it up: Brother Cinder wants it put out, not carried.
-- **King Grubb and the miners** take no part. They hide behind the throne (the Barrel on Eel C3) and shout advice. Nobody attacks them.
-- **The black lantern** is story only (his entry).
-- **When Brother Cinder falls** the fight goes on: the diggers keep fighting until they are beaten. The fight ends when no foe is left.
-
-**After the fight.** If the bargain was not yet struck, King Grubb is so grateful that he gives the stone for nothing ("You saved it, you keep it. That's fair"), and the party wins anyway. Brother Cinder's pocket has 16 gold and card 20, Holy water.
-
-**Level 2**
-
-**Level 3**
+| Special rule | Detail |
+|---|---|
+| The shard | Whoever holds it keeps it unless they are knocked down. A hero who drops to 0 hit points drops it on their square; any hero next to it can pick it up as part of their move. A foe never picks it up: Brother Cinder wants it put out, not carried |
+| King Grubb and the miners | Take no part. They hide behind the throne (the Barrel on Eel C3) and shout advice. Nobody attacks them |
+| When Brother Cinder falls | The fight goes on: the diggers keep fighting until they are beaten |
+| After the fight | If the bargain was not yet struck, King Grubb is so grateful that he gives the stone for nothing ("You saved it, you keep it. That's fair"), and the party wins anyway. Brother Cinder's pocket has 16 gold and card 20, Holy water |
 
 ### F3. Old Slurp (only if the party chooses it)
 
-**Where and when:** A3, on Toad. Old Slurp sleeps in the deep water (Toad row 3), and the King's crown lies on the bottom under the plank. The fight starts only if a hero attacks him, dives for the crown without sneaking, or fails the sneak (see The crown, in A3). A party that crosses the plank and leaves the water alone never meets Old Slurp.
+**Where and when:** A3, on Toad. Old Slurp sleeps in the deep water (Toad row 3), and the King's crown lies on the bottom under the plank. The fight starts only if a hero attacks him, dives for the crown without sneaking, or fails the sneak (The crown, in A3). A party that crosses the plank and leaves the water alone never meets Old Slurp.
 
-**Placing tokens:** Old Slurp (boss token B1), in the deep water, covering Toad D3, E3, D4 and E4. The hero who woke him is where they were.
+| Token | Square |
+|---|---|
+| Old Slurp (boss token B1), in the deep water | Toad D3, E3, D4 and E4 |
+| The hero who woke him | Where they were |
 
 **Starting distance:** the hero who woke him is 1 or 2 squares from him. This is the one fight on this map that can start at arm's length, because the party chose to wake him.
 
-**Special rules for this fight:**
-
-- **The deep water** (Toad A3, B3, D3, E3) is swimming: it costs 2 squares of move for each square, and a hero in it has disadvantage on attacks. Old Slurp swims freely. The plank (Toad C3) is open floor.
-- The fight ends when Old Slurp is beaten. Then the crown and his wallow are free.
-
-**Level 2**
-
-**Level 3**
+| Special rule | Detail |
+|---|---|
+| The deep water (Toad A3, B3, D3, E3) | Swimming: it costs 2 squares of move for each square, and a hero in it has disadvantage on attacks. Old Slurp swims freely |
+| The plank (Toad C3) | Open floor |
+| After the fight | The crown and his wallow are free |
 
 ## Party rating
 
-Every fight is built from the party rating in the save. This map's rating pages, one for each hero level and party size:
+| Party | Rating page |
+|---|---|
+| Hero level 2, 3 heroes | `maps/mole-kings-mine-rating-2-3.md` |
+| Hero level 2, 4 heroes | `maps/mole-kings-mine-rating-2-4.md` |
+| Hero level 3, 3 heroes | `maps/mole-kings-mine-rating-3-3.md` |
+| Hero level 3, 4 heroes | `maps/mole-kings-mine-rating-3-4.md` |
+| Hero level 4, 4 heroes | `maps/mole-kings-mine-rating-4-4.md` |
 
-- Hero level 2, 3 heroes: `maps/mole-kings-mine-rating-2-3.md`
-- Hero level 2, 4 heroes: `maps/mole-kings-mine-rating-2-4.md`
-- Hero level 3, 3 heroes: `maps/mole-kings-mine-rating-3-3.md`
-- Hero level 3, 4 heroes: `maps/mole-kings-mine-rating-3-4.md`
-- Hero level 4, 4 heroes: `maps/mole-kings-mine-rating-4-4.md`
+In each fight's table, take the row with the highest rating at or below the party rating (the first row if the rating is lower than every row). Set the fight up exactly as the row says. Then add extra hit points to the foe the row names: (party rating minus the row's rating) divided by the row's rating per extra hit point, rounded.
 
-On the page for this party, in the fight's table, take the row with the highest rating at or below the party rating (the first row if the rating is lower than every row). Set the fight up exactly as the row says. Then add extra hit points to the foe the row names: (party rating minus the row's rating) divided by the row's rating per extra hit point, rounded. Anything the row does not give comes from Opponent numbers and the fight's own notes.
-
-**Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 25 gold for each hero, plus 49 for what a typical party finds: two thirds of the 32 gold placed (21) and a third of the 84 shop price of the one-use cards (28). That is 149 for 4 heroes and 124 for 3. Kit finds are not counted. Level 2 has no loot budget in the map guide yet: this map matches the Giant's Pantry.
+**Expected loot** (for the scorecard at the ending): 149 for 4 heroes and 124 for 3.
 
 ## Clock
 
 The hooded ones are tunnelling up from below. The game opens at nine in the evening, at the mine mouth.
 
-- **Easy:** no time limit. The hooded ones dig slowly tonight.
-- **Normal:** they break into the hall at ten to one: three hours and fifty minutes.
-- **Hard:** they break in at midnight: three hours.
+| Setting | Deadline |
+|---|---|
+| Easy | No time limit. The hooded ones dig slowly tonight |
+| Normal | They break into the hall at ten to one: three hours and fifty minutes |
+| Hard | They break in at midnight: three hours |
 
-If the clock runs out before the party has reached the hall, the hooded ones break in, take the stone and are gone down their tunnel before the party arrives: that is a loss. If the party is already in the hall, F2 starts at once.
+| If the clock runs out | What happens |
+|---|---|
+| Before the party has reached the hall | The hooded ones break in, take the stone and are gone down their tunnel before the party arrives: that is a loss |
+| With the party already in the hall | F2 starts at once |
 
-Times: a fight, ten minutes. Searching an area, ten minutes. A proper conversation, fifteen minutes. Climbing down the ladder or back up, ten minutes. Crossing the flooded tunnel by the plank, ten minutes. Striking a bargain with the King, fifteen minutes.
+| Takes time on this map | How long |
+|---|---|
+| Climbing down the ladder or back up | Ten minutes |
+| Crossing the flooded tunnel by the plank | Ten minutes |
+| Striking a bargain with the King | Fifteen minutes |
+
+A fight, a search and a proper conversation take their usual times: ten, ten and fifteen minutes.
 
 ## Areas
+
+Offer each area's finds as search options, mixed with red herrings of your own.
 
 ### A1. The mine mouth (Bear; Ground)
 
@@ -221,18 +201,14 @@ Times: a fight, ten minutes. Searching an area, ten minutes. A proper conversati
 
 A hole in the hillside with a painted sign: "MOLE KING'S MINE. NO SURFACE FOLK. THIS MEANS YOU." A cart of rubble stands by the entrance (the Crate), and a small mole in a miner's helmet is sitting on the lookout, very worried.
 
-**Traps:** 1, a loose prop timber at the mine mouth (Bear C3) that brings down a shower of grit.
-
-**Ways on:**
-
-- Down the ladder (Ladder 1 down on Bear C5) into the mine.
-- Back down the hill, the way the party came.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- Nell the mole, spoken to kindly (a proper conversation): beetles broke into the digging chamber this morning and the miners all ran up to the King's hall. King Grubb has the glowing stone in his throne and is "ever so proud of it". He never gives anything away, "but he can't resist a good swap". And she heard scratching under the hall floor last night, "like somebody digging up from below, and we're the only diggers down here". She will come along as a companion if asked. She stays out of fights.
-- The rubble cart: a miner's lost purse, 6 gold.
-- The sign: very rude, and spelled wrong.
+| | |
+|---|---|
+| Trap (1) | A loose prop timber at the mine mouth (Bear C3) that brings down a shower of grit |
+| Way on | Down the ladder (Ladder 1 down on Bear C5) into the mine |
+| Way on | Back down the hill, the way the party came |
+| To find | Nell the mole, spoken to kindly (a proper conversation): beetles broke into the digging chamber this morning and the miners all ran up to the King's hall. King Grubb has the glowing stone in his throne and is "ever so proud of it". He never gives anything away, "but he can't resist a good swap". And she heard scratching under the hall floor last night, "like somebody digging up from below, and we're the only diggers down here". She will come along as a companion if asked. She stays out of fights |
+| To find | The rubble cart: a miner's lost purse, 6 gold |
+| Nothing | The sign: very rude, and spelled wrong |
 
 ### A2. The digging chamber (Newt; Cellar)
 
@@ -240,49 +216,42 @@ A hole in the hillside with a painted sign: "MOLE KING'S MINE. NO SURFACE FOLK. 
 
 A cave of picks and lanterns, with a deep pit in the middle where the miners dug too far. Rubble lies everywhere. The walls sparkle with ore, and the beetles are munching it. **F1 happens here.**
 
-**Traps:** 2, a runaway ore cart on a slope of rail (Newt B4), and a rotten plank at the pit's edge (Newt B2).
-
-**Ways on:**
-
-- South, down the sloping tunnel at Newt C5, to the flooded tunnel (A3).
-- Back up the ladder.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- Old Clatter's shell, after F1: 10 gold in silver.
-- The miners' tool rack: card 21, Caltrops (a bag of iron nails), and card 22, Flask of oil (lamp oil).
-- The edge of the pit: card 25, Potion of climbing (a miner's flask of "Sticky Boots").
-- Digby the miner, after F1 (a proper conversation): the quickest way to the King is across the flooded tunnel by the plank. "Mind Old Slurp. He's asleep in the deep bit. Don't splash." The King lost his crown in that water last week when Slurp tipped his boat over, and he has been in a sulk ever since.
+| | |
+|---|---|
+| Trap (2) | A runaway ore cart on a slope of rail (Newt B4) |
+| Trap | A rotten plank at the pit's edge (Newt B2) |
+| Way on | South, down the sloping tunnel at Newt C5, to the flooded tunnel (A3) |
+| Way on | Back up the ladder |
+| To find | Old Clatter's shell, after F1: 10 gold in silver |
+| To find | The miners' tool rack: card 21, Caltrops (a bag of iron nails), and card 22, Flask of oil (lamp oil) |
+| To find | The edge of the pit: card 25, Potion of climbing (a miner's flask of "Sticky Boots") |
+| To find | Digby the miner, after F1 (a proper conversation): the quickest way to the King is across the flooded tunnel by the plank. "Mind Old Slurp. He's asleep in the deep bit. Don't splash." The King lost his crown in that water last week when Slurp tipped his boat over, and he has been in a sulk ever since |
 
 ### A3. The flooded tunnel (Toad; Cellar)
 
 **Lay:** Toad below Newt. The sloping tunnel from Newt C5 comes in at Toad C1.
 
-A long tunnel with an underground stream across the middle (Toad row 3), deep and dark, with one narrow plank over it (Toad C3). Glow-worms hang from the roof like fairy lights. Something very large is breathing under the water. Boss token B1 is Old Slurp, on Toad D3, under the surface. On first sight, say plainly that a huge water worm is fast asleep in the deep water. **F3 happens here, only if he wakes.**
+A long tunnel with an underground stream across the middle (Toad row 3), deep and dark, with one narrow plank over it (Toad C3). Glow-worms hang from the roof like fairy lights. Something very large is breathing under the water (boss token B1, Old Slurp, on Toad D3, under the surface). On first sight, say plainly that a huge water worm is fast asleep in the deep water. **F3 happens here, only if he wakes.**
 
 **Getting across.** Crossing the plank is safe: Old Slurp sleeps through footsteps. No check.
 
 **The crown.** King Grubb's crown lies on the bottom, under the plank. A hero can get it three ways:
 
-- **Sneak:** dive for it quietly. One hero makes a dexterity (Stealth) check, difficulty 10 on Easy, 12 on Normal, 14 on Hard. One try only. Pass: they come up with the crown and Old Slurp sleeps on. Fail: he wakes, and **F3** starts.
-- **Lure:** float something tasty down the stream for him (the miners' lunch from A2, or any food a hero carries) and fish the crown out while he follows it. No check; it takes ten minutes.
-- **Fight:** wake him on purpose and beat him (**F3**).
+| Way | How | Result |
+|---|---|---|
+| Sneak | Dive for it quietly. One hero makes a dexterity (Stealth) check, difficulty 10 on Easy, 12 on Normal, 14 on Hard. One try only. A potion of water breathing, or a hero who can swim well (Athletics +4 or better), gives advantage | Pass: they come up with the crown and Old Slurp sleeps on. Fail: he wakes, and **F3** starts |
+| Lure | Float something tasty down the stream for him (the miners' lunch from A2, or any food a hero carries) and fish the crown out while he follows it. No check | It takes ten minutes |
+| Fight | Wake him on purpose and beat him (**F3**) | The crown is free |
 
-A potion of water breathing or a hero who can swim well (Athletics +4 or better) gets advantage on the sneak.
-
-**Traps:** 1, a slimy stepping stone beside the plank (Toad B2).
-
-**Ways on:**
-
-- South, through the doorway at Toad C5, into the King's hall (A4).
-- Back up the sloping tunnel to the digging chamber.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- The crown, by one of the three ways above (a story item, not a card; see A4).
-- **Old Slurp's wallow** (the deep water at Toad E3, only once he is beaten or lured away): a fine kit find. Lantern puts the step's fine find here.
-- A sunken lunch box: card 28, Potion of water breathing (a jar of fish-gill pickle; it really works).
-- The glow-worms: very pretty. They do not want to come.
+| | |
+|---|---|
+| Trap (1) | A slimy stepping stone beside the plank (Toad B2) |
+| Way on | South, through the doorway at Toad C5, into the King's hall (A4) |
+| Way on | Back up the sloping tunnel to the digging chamber |
+| To find | The crown, by one of the three ways above (a story item, not a card; see A4) |
+| To find | **Old Slurp's wallow** (the deep water at Toad E3, only once he is beaten or lured away): a fine kit find. Put the step's fine find here |
+| To find | A sunken lunch box: card 28, Potion of water breathing (a jar of fish-gill pickle; it really works) |
+| Nothing | The glow-worms: very pretty. They do not want to come |
 
 ### A4. The Mole King's hall (Eel; Cellar)
 
@@ -290,73 +259,56 @@ A potion of water breathing or a hero who can swim well (Athletics +4 or better)
 
 A long hall hung with tapestries of famous tunnels. At the south end, on a throne made of an upturned wheelbarrow (the Barrel on Eel C3), sits King Grubb the Ninth: a very old, very short-sighted mole in a velvet cloak, holding a magnifying glass. Set in the back of the throne, glowing like a little moon, is the shard (the Special token on Eel C3, with the throne). The miners crowd round him. **F2 happens here.**
 
-- **People:** M2, King Grubb, on his throne at Eel C3. The miners are scenery.
-- **Furnishings:** Barrel on Eel C3, the throne; Table on Eel E2, the King's snack table.
+| | |
+|---|---|
+| People | M2, King Grubb, on his throne at Eel C3. The miners are scenery |
+| Furnishings | Barrel on Eel C3, the throne. Table on Eel E2, the King's snack table |
+| Trap (2) | A digger's tripwire across the hall doorway (Eel C1) |
+| Trap | A cracked lump of roof ready to fall (Eel D4) |
+| Way on | Back north through the doorway at Eel C1 to the flooded tunnel |
+| To find | The throne: the shard, once the bargain is struck (The shard) |
+| To find | Brother Cinder's pocket, once he is beaten: 16 gold, and card 20, Holy water |
+| To find | The King's snack table: card 14, Healing potion (a mug of hot worm broth; the King insists) |
+| To find | The hole in the floor, once F2 is over: card 19, Alchemist's fire (a jar of the hooded ones' blasting powder), and card 24, Smoke pellet |
+| Nothing | The tapestries: famous tunnels. Nothing useful, but the King will tell you about each one if asked |
 
-**Traps:** 2, a digger's tripwire across the hall doorway (Eel C1), and a cracked lump of roof ready to fall (Eel D4).
+**The bargain.** King Grubb will swap the stone for something he likes better.
 
-**Ways on:**
-
-- Back north through the doorway at Eel C1 to the flooded tunnel.
-
-**The bargain.** King Grubb will swap the stone for something he likes better. Any one of these works, with no check:
-
-- **His crown,** from the flooded tunnel (A3). He weeps with joy: "My crown! Take the shiny pebble, take it!"
-- **Something magic:** any kit find or any card with a shop price of 40 or more, given to him for keeps.
-- **Something wonderful and shiny** worth 30 gold or more (gold counts: he loves gold).
-
-A hero can also talk him round: tell him the truth about the lantern and the long nights (a proper conversation, then Persuasion, difficulty 11 on Easy, 13 on Normal, 15 on Hard; advantage if Nell is with the party). One try only. If it fails he folds his arms: "No swap, no stone." The other ways still work.
-
-Anything a player thinks of that a greedy, fair, short-sighted king would like should be given a fair chance. Taking the stone without a bargain is possible (it sits loose in the throne), but the miners chase the party out and Nell is very upset: the party still wins if it gets away with it, but see Exits and rewards.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- The throne: the shard, once the bargain is struck (see The shard).
-- Brother Cinder's pocket, once he is beaten: 16 gold, and card 20, Holy water.
-- The King's snack table: card 14, Healing potion (a mug of hot worm broth; the King insists).
-- The hole in the floor, once F2 is over: card 19, Alchemist's fire (a jar of the hooded ones' blasting powder), and card 24, Smoke pellet.
-- The tapestries: famous tunnels. Nothing useful, but the King will tell you about each one if asked.
+| Way | Check | Result |
+|---|---|---|
+| His crown, from the flooded tunnel (A3) | None | He weeps with joy: "My crown! Take the shiny pebble, take it!" |
+| Something magic: any kit find or any card with a shop price of 40 or more, given to him for keeps | None | The swap is made |
+| Something wonderful and shiny worth 30 gold or more (gold counts: he loves gold) | None | The swap is made |
+| Talking him round: tell him the truth about the lantern and the long nights (a proper conversation) | Persuasion, difficulty 11 on Easy, 13 on Normal, 15 on Hard; advantage if Nell is with the party. One try only | On a fail he folds his arms: "No swap, no stone." The other ways still work |
+| Anything else a player thinks of that a greedy, fair, short-sighted king would like | Give it a fair chance | |
+| Taking the stone without a bargain (it sits loose in the throne) | None | The miners chase the party out and Nell is very upset. The party still wins the stone if it gets away with it, but see Part 3 |
 
 ## Links between levels
 
-- Ladder 1: down on Bear C5, up on Newt C1.
+| Link | Down | Up |
+|---|---|---|
+| Ladder 1 | Bear C5 | Newt C1 |
 
 ## The shard
 
 The shard is the Special token on the throne, Eel C3. The Mole King's miners dug it out of the deep seam in the autumn. Nobody in the mine knows what it is except Brother Cinder. A hero picks it up as an action once the bargain is struck (or takes it without one), and from then on that hero carries it: say who.
 
-- **Where it goes when the mission ends:** home to the Lantern Tavern with the party, where it goes into the lantern frame (campaign page, The shard goes home). Never write it on a hero's card or list it as a card.
-- **What the save says:** one more in "Shards home", and nothing among any hero's cards or story items. The King's crown, if it was not given to him, goes back to him anyway at the end: the miners make sure of it.
-- **At step 2.4b** the thing in the throne is the stolen lantern with every shard in it, not a single shard: the hooded ones hid it in the deep seam, and the miners dug it up. Everything else is the same.
+| | |
+|---|---|
+| Where it goes when the mission ends | Home to the Lantern Tavern with the party, where it goes into the lantern frame (campaign page, The shard goes home). Never write it on a hero's card or list it as a card |
+| What the save says | One more in "Shards home", and nothing among any hero's cards or story items |
+| The King's crown | A story item, not loot. If it was not given to him, it goes back to him anyway at the end: the miners make sure of it |
+| At step 2.4b | The thing in the throne is the stolen lantern with every shard in it, not a single shard: the hooded ones hid it in the deep seam, and the miners dug it up. Everything else is the same |
 
 ## Twist
 
 The King is not guarding the stone. He would swap it for almost anything he thought was a better deal. Brother Cinder knows that too, and has decided not to bargain.
 
-## Loot
-
-Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader. Gold and cards come only from the To find lists.
-
-| Area | Find | Value |
-|---|---|---|
-| A1 | 6 gold, the miner's lost purse | - |
-| A2 | 10 gold, silver in Old Clatter's shell (after F1) | - |
-| A2 | Card 21, Caltrops | 1 |
-| A2 | Card 22, Flask of oil | 1 |
-| A2 | Card 25, Potion of climbing | 3 |
-| A3 | Card 28, Potion of water breathing | 3 |
-| A3 | The mission's fine kit find, in Old Slurp's wallow (once he is beaten or lured away) | as the find |
-| A4 | 16 gold, Brother Cinder's pocket (after F2) | - |
-| A4 | Card 20, Holy water (after F2) | 3 |
-| A4 | Card 14, Healing potion | 5 |
-| A4 | Card 19, Alchemist's fire (after F2) | 3 |
-| A4 | Card 24, Smoke pellet (after F2) | 2 |
-
-The King's crown is a story item, not loot: it goes back to the King whatever happens.
-
 ## The longer nights
 
 The miners say the deep seam has gone cold, and the glow-worms in the flooded tunnel dim earlier every evening. King Grubb is short-sighted, but even he has noticed: "It's darker than it used to be. And I should know."
+
+Gold and cards on this map come only from the To find lists.
 
 # PART 3: THE ENDING
 
@@ -364,15 +316,15 @@ The miners say the deep seam has gone cold, and the glow-worms in the flooded tu
 
 | Exit | What happens | Reward |
 |---|---|---|
-| Win | The heroes leave the mine with the shard before the hooded ones break in, or beat them when they do, and the King got a swap he is happy with. | 25 gold each |
-| Partial | The heroes leave with the shard but took it without a bargain, and the miners chase them out shouting. Mole folk never trade with them again. | 12 gold each |
-| Lose | The party is beaten in a fight, or gives up, or the hooded ones break in before the party reaches the hall. Brother Cinder wraps the stone in black cloth and goes back down his tunnel. The heroes wake at the mine mouth with Nell tutting at them. | Nothing |
+| Win | The heroes leave the mine with the shard before the hooded ones break in, or beat them when they do, and the King got a swap he is happy with | 25 gold each |
+| Partial | The heroes leave with the shard but took it without a bargain, and the miners chase them out shouting. Mole folk never trade with them again | 12 gold each |
+| Lose | The party is beaten in a fight, or gives up, or the hooded ones break in before the party reaches the hall. Brother Cinder wraps the stone in black cloth and goes back down his tunnel. The heroes wake at the mine mouth with Nell tutting at them | Nothing |
 
-On Easy the campaign table brings the shard home even on a loss. Tell it like this: the hooded ones dig their tunnel too close to Old Slurp's water, and he flushes them back out of it in a great wave, stone and all. The miners find the stone in the stream next morning, and King Grubb sends it up to the heroes with a note: "Too much trouble. Keep it."
+**On Easy the campaign table brings the shard home even on a loss.** Tell it like this: the hooded ones dig their tunnel too close to Old Slurp's water, and he flushes them back out of it in a great wave, stone and all. The miners find the stone in the stream next morning, and King Grubb sends it up to the heroes with a note: "Too much trouble. Keep it."
 
 Example win speech: "Congratulations! You cleared the beetles out of the digging chamber, struck a bargain with the Mole King and saw off Brother Cinder in the middle of his throne room. The miners are singing, and you have the shard. That's a win."
 
-Found gold on this map comes only from the To find lists. Any card a hero takes is a printed card by number; give the usual instructions (`lantern.md`, Searching and finds of the rules).
+**Expected loot** for the scorecard: 149 for 4 heroes and 124 for 3.
 
 # PART 4: AUTHOR NOTES
 
@@ -436,3 +388,32 @@ Every square named for a token, a find or a fight has been checked against the p
 |---|---|---|---|
 | 3 | Old Slurp: 56 hit points, armour class 14, +5 to hit, 2d4+1, two attacks a turn | Old Slurp: 73 hit points, armour class 14, +5 to hit, 1d6+5, two attacks a turn | Old Slurp: 86 hit points, armour class 14, +5 to hit, 1d6+7, two attacks a turn |
 | 4 | Old Slurp: 118 hit points, armour class 14, +5 to hit, 2d6+7, two attacks a turn | Old Slurp: 143 hit points, armour class 14, +5 to hit, 2d6+10, two attacks a turn | Old Slurp: 158 hit points, armour class 14, +5 to hit, 1d6+15, two attacks a turn |
+
+## Notes moved out of play (second pass)
+
+- Each opponent table had the hero level 3 row twice, with the same numbers. Now once.
+- The empty "Level 2" and "Level 3" headings left in each fight are removed.
+- **Expected loot** (for the end-of-map scorecard, `stage-ending.md`, The party rating): 25 gold for each hero, plus 49 for what a typical party finds: two thirds of the 32 gold placed (21) and a third of the 84 shop price of the one-use cards (28). That is 149 for 4 heroes and 124 for 3. Kit finds are not counted. Level 2 has no loot budget in the map guide yet: this map matches the Giant's Pantry.
+- Nature lines no longer repeat "attacks the nearest hero every turn": it is the rule for every foe (`lantern.md`, A foe's turn).
+- Opponent numbers no longer explain To hit, Saves and Damage (`lantern.md`, Rolls), or repeat the Ranged foe rule (`lantern.md`, A foe's turn).
+
+## Loot table (values are on the kit page; places are in the To find lists)
+
+Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader. Gold and cards come only from the To find lists.
+
+| Area | Find | Value |
+|---|---|---|
+| A1 | 6 gold, the miner's lost purse | - |
+| A2 | 10 gold, silver in Old Clatter's shell (after F1) | - |
+| A2 | Card 21, Caltrops | 1 |
+| A2 | Card 22, Flask of oil | 1 |
+| A2 | Card 25, Potion of climbing | 3 |
+| A3 | Card 28, Potion of water breathing | 3 |
+| A3 | The mission's fine kit find, in Old Slurp's wallow (once he is beaten or lured away) | as the find |
+| A4 | 16 gold, Brother Cinder's pocket (after F2) | - |
+| A4 | Card 20, Holy water (after F2) | 3 |
+| A4 | Card 14, Healing potion | 5 |
+| A4 | Card 19, Alchemist's fire (after F2) | 3 |
+| A4 | Card 24, Smoke pellet (after F2) | 2 |
+
+The King's crown is a story item, not loot: it goes back to the King whatever happens.
