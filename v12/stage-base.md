@@ -4,7 +4,7 @@
 
 ## 1. The visit, in order
 
-Every chat after the first adventure begins at the base. Run these six steps in this order, pausing with "Say Lantern, continue" after each. Keep the first two short: they are the way in, not a scene. Sections 2 and 3 say what changes at a camp.
+Every chat after the first adventure begins at the base. Run these six steps in this order, pausing with "Say Lantern, continue" after each. Step 4 is the one exception: "Lantern, we're done" is its pause, so go straight on to step 5. Keep the first two short: they are the way in, not a scene. Sections 2 and 3 say what changes at a camp.
 
 | Step | What happens | Detail |
 |---|---|---|
@@ -154,17 +154,7 @@ The shop is open to everyone at once: no turns, no categories, no going round th
 
 These are the prices to buy. The value on a card is only what the trader pays for it.
 
-**Potions and flasks** (printed cards; if every copy is in use, write it on a blank card)
-
-| Card | Price | Card | Price | Card | Price |
-|---|---|---|---|---|---|
-| 21 Caltrops | 4 | 23 Flash powder | 10 | 31 Scroll: Invisibility | 20 |
-| 22 Flask of oil | 4 | 25 Potion of climbing | 12 | 26 Potion of resistance | 24 |
-| 24 Smoke pellet | 6 | 28 Potion of water breathing | 12 | 27 Potion of heroism | 30 |
-| 18 Antitoxin | 10 | 29 Oil of slipperiness | 16 | 30 Potion of fire breath | 40 |
-| 19 Alchemist's fire | 10 | 14 Healing potion | 20 | 17 Greater healing | 50 |
-| 20 Holy water | 10 | | | 35 Scroll of Revival | 50 |
-| | | | | 36 Mending salve | 50 |
+**Potions and flasks** (printed cards; if every copy is in use, write it on a blank card): the Price column of the kit page's One-use cards table.
 
 **Weapons and armour** (written on blank cards from 40 up, with their value)
 

@@ -332,7 +332,7 @@ x....
 
 ## 6. The deck
 
-Identical items share a number and are printed as several copies: two card 9s are two handaxes. Never treat one card as a pair. Value is what the trader pays for the card. It is never the price to buy: buying prices are on the trader card and in `stage-base.md`.
+Identical items share a number and are printed as several copies: two card 9s are two handaxes. Never treat one card as a pair. Value is what the trader pays for the card. It is never the price to buy: buying prices are on the trader card, in the Price column below for one-use cards, and in `stage-base.md` for everything else.
 
 **Weapons and armour (printed)**
 
@@ -362,28 +362,28 @@ Identical items share a number and are printed as several copies: two card 9s ar
 | 15 | Wand | Main hand. Sereth's spell focus | 3 |
 | 33 | Lute | Worn. Corin's spell focus | 8 |
 
-**One-use cards (printed).** Used up when used: the card goes back in the box. Drinking a potion is a bonus action. Everything else here takes the action.
+**One-use cards (printed).** Used up when used: the card goes back in the box. Drinking a potion is a bonus action. Everything else here takes the action. Value is what the trader pays; Price is what it costs to buy, and is the "shop price" the scorecard uses.
 
-| Card | Name | Copies | What it does | Value |
-|---|---|---|---|---|
-| 14 | Healing potion | 8 | Heal 2d4+2 | 5 |
-| 17 | Greater healing | 1 | Heal 4d4+4 | 13 |
-| 18 | Antitoxin | 1 | Ends poison. Advantage on poison saves for an hour | 3 |
-| 19 | Alchemist's fire | 1 | Thrown flask. On a hit: 1d4 fire now, and 1d4 more at the start of each of the target's turns until it, or a creature beside it, spends an action putting it out. A swarm or a paper creature cannot put it out | 3 |
-| 20 | Holy water | 1 | Thrown flask. On a hit: 2d6 radiant to undead or fiends | 3 |
-| 21 | Caltrops | 1 | Cover one square beside you. A creature entering makes a DEX save, difficulty 13, or takes 1 damage and stops moving | 1 |
-| 22 | Flask of oil | 1 | Thrown flask. On a hit: the next fire damage the target takes is 5 more | 1 |
-| 23 | Flash powder | 1 | Creatures within 2 squares of a point within 4 squares make a CON save, difficulty 12, or are blinded until the end of their next turn | 3 |
-| 24 | Smoke pellet | 1 | A cloud 2 squares across, heavily obscured until the end of your next turn | 2 |
-| 25 | Potion of climbing | 1 | Climb at full speed for an hour. Advantage on climbing checks | 3 |
-| 26 | Potion of resistance | 2 | Half damage from one type (you name it from the story) for one fight | 6 |
-| 27 | Potion of heroism | 1 | 10 temporary hit points, and plus 1d4 to attacks and saves, for one fight | 8 |
-| 28 | Potion of water breathing | 1 | Breathe underwater and swim at full speed for an hour | 3 |
-| 29 | Oil of slipperiness | 1 | For an hour: cannot be grappled or restrained, advantage to escape bonds | 4 |
-| 30 | Potion of fire breath | 1 | For an hour, up to three times, as a bonus action: a target within 6 squares makes a DEX save, difficulty 13, or takes 4d6 fire, half on a success | 10 |
-| 31 | Scroll: Invisibility | 1 | Only Sereth, or a hero with Scroll reader, can use it | 5 |
-| 35 | Scroll of Revival | 3 | An action, beside a friend who is out cold: they get up on 1 hit point, injuries and all | 13 |
-| 36 | Mending salve | 3 | An action, on yourself or a friend beside you: cures one lasting injury. Rub it out of Conditions | 13 |
+| Card | Name | Copies | What it does | Value | Price |
+|---|---|---|---|---|---|
+| 14 | Healing potion | 8 | Heal 2d4+2 | 5 | 20 |
+| 17 | Greater healing | 1 | Heal 4d4+4 | 13 | 50 |
+| 18 | Antitoxin | 1 | Ends poison. Advantage on poison saves for an hour | 3 | 10 |
+| 19 | Alchemist's fire | 1 | Thrown flask. On a hit: 1d4 fire now, and 1d4 more at the start of each of the target's turns until it, or a creature beside it, spends an action putting it out. A swarm or a paper creature cannot put it out | 3 | 10 |
+| 20 | Holy water | 1 | Thrown flask. On a hit: 2d6 radiant to undead or fiends | 3 | 10 |
+| 21 | Caltrops | 1 | Cover one square beside you. A creature entering makes a DEX save, difficulty 13, or takes 1 damage and stops moving | 1 | 4 |
+| 22 | Flask of oil | 1 | Thrown flask. On a hit: the next fire damage the target takes is 5 more | 1 | 4 |
+| 23 | Flash powder | 1 | Creatures within 2 squares of a point within 4 squares make a CON save, difficulty 12, or are blinded until the end of their next turn | 3 | 10 |
+| 24 | Smoke pellet | 1 | A cloud 2 squares across, heavily obscured until the end of your next turn | 2 | 6 |
+| 25 | Potion of climbing | 1 | Climb at full speed for an hour. Advantage on climbing checks | 3 | 12 |
+| 26 | Potion of resistance | 2 | Half damage from one type (you name it from the story) for one fight | 6 | 24 |
+| 27 | Potion of heroism | 1 | 10 temporary hit points, and plus 1d4 to attacks and saves, for one fight | 8 | 30 |
+| 28 | Potion of water breathing | 1 | Breathe underwater and swim at full speed for an hour | 3 | 12 |
+| 29 | Oil of slipperiness | 1 | For an hour: cannot be grappled or restrained, advantage to escape bonds | 4 | 16 |
+| 30 | Potion of fire breath | 1 | For an hour, up to three times, as a bonus action: a target within 6 squares makes a DEX save, difficulty 13, or takes 4d6 fire, half on a success | 10 | 40 |
+| 31 | Scroll: Invisibility | 1 | Only Sereth, or a hero with Scroll reader, can use it | 5 | 20 |
+| 35 | Scroll of Revival | 3 | An action, beside a friend who is out cold: they get up on 1 hit point, injuries and all | 13 | 50 |
+| 36 | Mending salve | 3 | An action, on yourself or a friend beside you: cures one lasting injury. Rub it out of Conditions | 13 | 50 |
 
 **A thrown flask** (cards 19, 20, 22) is the hero's action and a ranged attack with dexterity, up to 4 squares. The card is used up, hit or miss. Never run it as a save.
 

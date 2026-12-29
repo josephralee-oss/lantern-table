@@ -263,7 +263,7 @@ A failed check earns a warning snort of flame: the speaker makes a dexterity sav
 |---|---|
 | Trap (1) | A loose rock on the high goat-track ledge (Badger E2), that rolls when stepped on |
 | Way on | The rocky passage at Bear C5, past the dragon, down to the hoard |
-| Way on | A smoke vent among the high rocks (Shaft 1 down on Badger E1), found by a search here or pointed out by Farmer Pennick: a climb down of ten minutes into the side cave. Each hero makes a constitution save (difficulty 10) against the smoke or takes 1d4 damage. It gets the party in without meeting the dragon |
+| Way on | A smoke vent among the high rocks (Shaft 1 down on Badger E1). If Farmer Pennick has told the party about it, it is known: lay Shaft 1 with the area's other tokens and offer the climb. Otherwise it is found only by a search here. A climb down of ten minutes into the side cave. Each hero makes a constitution save (difficulty 10) against the smoke or takes 1d4 damage. It gets the party in without meeting the dragon |
 | To find | Scorchmaw's sign: KNOCK FIRST. COLLECTORS WILL BE EATEN. |
 | To find | Old bones by the entrance (they are sheep): the last collector's satchel, dropped as he ran, with 8 gold and card 25, Potion of climbing |
 

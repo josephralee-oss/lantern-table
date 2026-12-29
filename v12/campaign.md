@@ -229,7 +229,7 @@ Kit finds are lasting equipment the heroes find on missions, on top of gold and 
 | Blessed holy symbol | Pip | "Sacred Flame plus 1 damage, range 18" on card 12 | 60 | 15 |
 | Fine lute | Corin | "Vicious Mockery plus 1 damage" on card 33 | 60 | 15 |
 | Barbed arrows | Tamsin | "Plus 1 damage" on card 32 | 60 | 15 |
-| Cloak of Elvenkind | Anyone | Worn, magic. Advantage on Stealth | 80 | 20 |
+| Cloak of Elvenkind | Anyone | Worn, magic. Advantage on Stealth. Foes have disadvantage to spot you | 80 | 20 |
 | Bag of Holding | Anyone | Worn, magic. Carried cards kept in it do not count towards the carry limit | 80 | 20 |
 | Boots of striding | Anyone | Worn, magic. Move 1 more square | 80 | 20 |
 | Spell scroll, level 2 | Sereth | A level 2 spell of your choosing for him: cast once, or copy | 40 | 10 |

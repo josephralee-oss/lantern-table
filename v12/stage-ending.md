@@ -53,7 +53,7 @@ The party rating is a hidden number in the save that sets how hard the fights ar
 | Supplies | 20 | Net = gold gained (reward and finds) plus half the shop price of one-use cards found, minus the shop price of every one-use card used. Supplies = 50 x (1 minus net divided by the map's expected loot), kept between minus 50 and 100. With no expected loot given, use the win reward for the whole party |
 | Fate | 10 | Fate tokens used, out of those set out with. Adventure mode: 0 |
 
-Strain = the weighted sum divided by 100, to a whole number. Shop prices are on the kit page and the trader's price list.
+Strain = the weighted sum divided by 100, to a whole number. Shop prices are the Price column of the kit page's One-use cards table.
 
 **The rating then moves,** in this order:
 
@@ -87,10 +87,10 @@ A save is a written block the players paste into a new chat to start their next 
 10. Party rating, starting rating, and last map scores (up to three, newest first).
 11. Whether the Lantern Tavern has been introduced.
 12. Level-up still to apply (yes or no, and to which hero level).
-13. For each hero: name, hero level, hit points now and max (a hero at 0 is saved on 1), armour class, move, carry limit, the card's numbers ("Numbers: attack with strength +5, with dexterity +3; spell attack +5, difficulty 13; saves STR +5, DEX +1, CON +4, INT -1, WIS +1, CHA +0; skills Athletics +5, Intimidation +2"), gold, Fate tokens, "Starting loadout:" (the choice made at hero creation, nothing more), picks, traits and abilities as their card lines say, spell slots ("level 1, 2 in all, 0 left"), equipment cards by number and where each sits, blank cards with their number and what is written on them, upgrades, spell cards by number, story items that still matter (anything for this mission only is put away before the save, with an instruction), lasting injuries and curses with their effects.
+13. For each hero: name, hero level, hit points now and max (a hero at 0 is saved on 1), armour class, move, carry limit, the card's numbers ("Numbers: attack with strength +5, with dexterity +3; spell attack +5, difficulty 13; saves STR +5, DEX +1, CON +4, INT -1, WIS +1, CHA +0; skills Athletics +5, Intimidation +2"), gold, Fate tokens, "Starting loadout:" (the choice made at hero creation, nothing more), picks, traits and abilities, each as its name, its card line and what it does in a few words (from the pick entry, the hero page or the last save: the next chat has no other page to read them from; a pick that only changes a number already in Numbers is marked "in Numbers" so it is never added twice), spell slots ("level 1, 2 in all, 0 left"), equipment cards by number and where each sits, blank cards with their number and what is written on them, upgrades, spell cards by number, story items that still matter (anything for this mission only is put away before the save, with an instruction), lasting injuries and curses with their effects.
 14. Retired heroes, with hero level, cards and gold.
 15. Lost cards: each card left behind or taken and never recovered, with its number, name, price to buy back, whose it was and where, plus any from earlier saves not yet bought back.
-16. Companions and friends, opponents met, acolyte sightings, darkness clues found, blank card numbers used, retired tips.
+16. Companions and friends, opponents met, acolyte sightings, darkness clues found, blank card numbers used, retired tips, the number of the last tip given and how many times the list has been gone through.
 17. `Adventures offered: ...` Every mission title ever named to the party as a choice, in the order first offered, separated by semicolons. Copy it forward and add new ones.
 18. `Next adventures: ...` The choices for the next step, picked now by the Next adventures rule on the campaign page. "none" when the campaign is over. Each is also added to Adventures offered.
 19. `Game: [name]`, if the game has a name.

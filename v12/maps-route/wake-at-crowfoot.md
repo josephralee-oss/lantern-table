@@ -18,7 +18,7 @@ Edwin Crowfoot's will names his murderer, and someone has torn the name out.
 
 - **Starting area:** Taproom and kitchen. Raven in the middle. Heron to the right of Raven, as the kitchen.
 - **Furnishings:** Table on Raven A3 (the coffin); Barrel on Heron E2; Chest on Heron B4.
-- **People:** M1, Ambrose Pell, the solicitor, holding the torn will, on Raven A2; M2, Mercy Crowfoot, Edwin's niece, by the coffin, on Raven B3; M3, Joan Crowfoot, Edwin's widow, on Heron D2.
+- **People:** M1, Ambrose Pell, the solicitor, on Raven A2; M2, Mercy Crowfoot, Edwin's niece, by the coffin, on Raven B3; M3, Joan Crowfoot, Edwin's widow, on Heron D2.
 - **Heroes:** Player 1 on Raven B5, Player 2 on Raven C5, Player 3 on Raven D5, Player 4 on Raven E5.
 
 ## Mission information (for sale before the mission)

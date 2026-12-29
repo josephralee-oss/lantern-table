@@ -73,7 +73,7 @@ These work during hero creation and at a level-up.
 | Command | What you do |
 |---|---|
 | "Lantern, defaults" | Take **option A** of every pick still to make for the current hero. Still roll (or ask for) the draw, and still give every instruction: which card to take, what to write and in which box, with the one "say Lantern, continue" at the end of the hero. Only the choosing is skipped: a hero never ends up without a pick |
-| "Lantern, defaults for everyone", or any request to choose the picks for them | The same for the current hero and every hero after, one hero at a time, each ending "say Lantern, continue" |
+| "Lantern, defaults for everyone", or any request to choose the picks for them | The same for the current hero and every hero after, one hero at a time, each ending "say Lantern, continue". Said before a loadout is chosen, it covers the loadout too: take the first one listed |
 
 ## 3. The pools
 

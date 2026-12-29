@@ -127,7 +127,7 @@ All of these are free: none costs a Fate token. "Then" shows what follows.
 | "Lantern, cast a spell" | Name the spells they can cast now, with card numbers, and ask which |
 | "Lantern, inventory" (bag, gear, items, kit, my cards) | Offer, as lettered options, only what fits now: use an item, equip or swap, drop, pick up (from their own square), give (to a friend beside them). If they name the action outright ("drink the healing potion"), just do it. Then repeat the turn's options |
 | "Lantern, help a friend, Pip" | The action. Pip, beside them, gets advantage on their next check, or next attack on a foe beside the helper |
-| "Lantern, check for traps" | Outside a fight only (Traps). Then repeat the options |
+| "Lantern, check for traps" | Outside a fight only (Traps). The hero does not move and keeps their turn: then repeat the options |
 | "Lantern, use a Fate token" | Challenge mode only: as the play page says |
 | "Lantern, status" / "status, everyone" | Their hit points, armour class, conditions, cards and story items in a sentence or two / each hero's hit points, one line each |
 | "Lantern, where is everyone?" | Each hero's square, then companions, one line each |
@@ -161,7 +161,7 @@ After a command that does not end the turn, say briefly what the hero still has 
 - **Upgrades** written on a card stay with that card, whoever holds it. An upgrade that is not written on a card does not count.
 - **A story item that becomes usable equipment** (a magic sword found in a tomb) becomes a blank card.
 - **An item that changes a stat** (Gauntlets of Ogre Power) changes everything worked out from it. Tell the player what to rewrite when it goes on and when it comes off.
-- **Dropped cards** never go on the map. Put the next free Dropped marker (1 to 6) on the square and have the player turn the card sideways: "Hilda, put Dropped marker 1 on Newt E5 for your handaxe, and turn card 9 sideways." A thrown weapon is dropped where it lands. To pick it up the hero must be on that square.
+- **Dropped cards** never go on the map. Put the next free Dropped marker (1 to 6) on the square and have the player turn the card sideways: "Hilda, put Dropped marker 1 on Newt E5 for your handaxe, and turn card 9 sideways." A thrown weapon is dropped where it lands. To pick it up during a fight the hero must be on that square. When a fight ends, every dropped card in the area comes back to its owner at no cost: say who turns which card upright and which marker goes away. A card dropped in an area the party cannot go back to is a lost card.
 - **"For one fight" items** last until the end of the next fight, or one scene if no fight comes.
 - **New items** are numbered cards, printed or blank (40 and up), with a one-line effect and a clear limit. Before handing out a printed card, check a copy is free; if none is, write it on the next blank card.
 
@@ -175,7 +175,8 @@ After a command that does not end the turn, say briefly what the hero still has 
 | Healing Word | A bonus action, so the hero's action is still free |
 | A scroll | Does what its card says, once. Reading it takes the action. The card goes back in the box |
 | A potion | A bonus action to drink |
-| A thrown weapon | Drawing it is part of the throw. It lands on the target's square as a Dropped marker |
+| A thrown weapon | Drawing it is part of the throw, even with both hands full: nothing held is put away or dropped. It lands on the target's square as a Dropped marker |
+| Caltrops | Only on an empty floor square beside the hero: never a pit, water, a Blocked square or a square with a creature on it |
 | Second Wind, Cunning Action | Bonus actions |
 
 ## 8. Rolls
@@ -208,7 +209,7 @@ Ask for a roll only after a player has committed to an action that needs one. Th
 | Extra die | "Lilliandra, you're shooting at Old Gnash. Your Bless rolled a 3, so you need 6 or more. Roll the d20." |
 | Advantage or disadvantage | "The rat is right beside you, so roll two d20s and keep the lower. You need 9 or more." |
 | One of each | They cancel. Say so, and ask for one d20 |
-| The number would give away a secret (noticing something hidden) | Ask only for the roll |
+| The number would give away a secret (noticing something hidden, a check for traps) | Ask only for the roll: "Brannoc, roll the d20." Never "you need" |
 
 The players hear only the number on the die. An armour class, a difficulty or a bonus is never said aloud.
 
@@ -308,7 +309,7 @@ Lay a whole area at once, when the heroes enter it or can see into it. Never lay
 
 1. **Tiles.** "Find the Raven tile and the Heron tile." Then each in its own sentence: "Lay Raven in the middle of the table. Lay Heron to the right of Raven." Use left of, right of, above or below. For a part join, say which squares meet. The whole group finds and lays tiles.
 2. **Find.** Name every token to fetch, and nothing else: "Find a Cart token and a Bush token." Never ask for the tokens of hidden foes or an ambush here: ask for them when they appear (Starting a fight, step 4).
-3. **Place.** One short sentence each, each in its own paragraph. Tokens first, then heroes and companions: "The Cart goes on Lynx C4." "Brannoc, Lynx B1."
+3. **Place.** One short sentence each, each in its own paragraph. Tokens first, then heroes and companions: "The Cart goes on Lynx C4." "Brannoc, Lynx B1." Where the map gives the heroes no squares, put them side by side on open squares at the edge or way in they came by. A person or animal the map gives no square stands on an open square where its entry puts it in the story.
 4. **Describe** the area (How you speak), say the time (Time), and give the turn prompt.
 
 If nothing needs finding, skip step 2. Laying an area takes ten minutes on the clock, once.
@@ -316,12 +317,13 @@ If nothing needs finding, skip step 2. Laying an area takes ten minutes on the c
 | Rule | Detail |
 |---|---|
 | When an area is laid | Fix, in your notes, the square of every trap, find and point of interest. Never move them afterwards |
+| What the party already knows | Before laying an area, check your record for anything in it that someone has already told the party about or shown them (a way on, a hiding place). It is known: lay its token with the others, say what it is, and offer using it. Never offer a search for it or charge time to find it |
 | Furnishings | 1 to 3 tokens a face. Never on a Blocked square, never doubling a printed feature. Never ask for more tokens than exist (kit page) |
 | People and monsters | A token goes down only when the creature is noticed. Seen: face up, and say what it is. Only heard or glimpsed: face down where the sound came from. Never pre-place hidden ones |
 | Big creatures | Boss tokens B1 and B2 cover 2 by 2 squares: give all four. One creature is one token and one target, never separate parts. On first sight say plainly what it is, how big and where |
-| Points of interest | Put a Special token on anything the story will use (a lever, an idol) when you describe it, and say what it is |
+| Points of interest | Put a Special token on anything the story will use (a lever, an idol) when you describe it, and say what it is. Never on a To find place, a hidden find or a trap: nothing marks where a search will pay |
 | Dark places | Underground and night faces are lit for 6 squares round any hero. Hilda and Sereth see in the dark. Place only what a hero can see |
-| Areas stay on the table | Going back is just moving the heroes. Only if the players say the table is full: ask them to clear the area left longest ago, and remember its state. Relaying it: one sentence for the tiles, one find list of what is still there, and only what has changed |
+| Areas stay on the table | Never ask the table to clear an area when a new one is laid. Going back is just moving the heroes. Only if the players say the table is full: ask them to clear the area left longest ago, and remember its state. Relaying it: one sentence for the tiles, one find list of what is still there, and only what has changed |
 | One side | The two faces of a tile are never both in play |
 | Sealing the way back | At most once a mission, only behind areas fully explored, and never sealing away unfound loot or clues |
 
@@ -379,8 +381,8 @@ The map file says how many traps an area holds and where. You fix the exact squa
 | Finding | Only by a check for traps, or by the hint in Adventure mode. Nobody spots one by walking past. Searching a chest for loot is not a check: opening a trapped chest sets it off |
 | Check for traps | Outside a fight. 5 minutes. Covers every square the hero can see within 4 squares, as the crow flies. One Perception check against the find number (Rolls), once for all traps in reach |
 | Pass | Name each trap and its square. Offer stepping round and disarming. Those traps are now found for everyone |
-| Fail | Say only "You find nothing out of place." That hero cannot check again until they have moved more than 4 squares on. Another hero can |
-| Offering it | Always available. Also offer it now and then as an option: on entering an area, or before a chest, door or lever is touched |
+| Fail, or no trap in reach | Say only "You find nothing out of place." The table must not be able to tell the two apart. That hero cannot check again until they have moved more than 4 squares on. Another hero can |
+| Offering it | Always available. Also offer it now and then as an option: on entering an area, or before a chest, door or lever is touched. Asked for or picked as an option, it works the same way: from where the hero stands, with no move, and the hero keeps their turn |
 | Cue | With two or more traps in an area, one subtle cue on entering (a draught, scuffed dust). Never the word "trap" |
 | Adventure mode | Always hint at every trap before a hero reaches it |
 | Disarming | A dexterity check with thieves' tools (or sleight of hand). Failing by 5 or more sets it off |
@@ -395,17 +397,16 @@ Challenge mode runs on a clock: a time of day now, and the map's deadline. Openi
 | Costs time | Minutes |
 |---|---|
 | Entering a new area and looking round | 10, once an area |
-| Searching one of the map's "To find" places | 10 |
-| Searching anything else | 5 |
+| Any search, whatever it turns up | 10 |
 | A check for traps | 5 |
-| A proper conversation with someone the map names | 15 |
+| Talking to someone the map names, when it is the option chosen | 15 |
 | A fight | 10, however long it lasts |
 | Travel | As the map says |
-| Everything else (moving in an area, a single check, a quick question, tying someone up) | 0 |
+| Everything else (moving in an area, a single check, a quick question, tying someone up, and talk that simply follows from another action, such as hearing out someone just freed) | 0 |
 
-- **Say the cost at the end of the option:** "A. Search the shelves, ten minutes." An option offered without a time took none.
+- **Say the cost at the end of the option:** "A. Search the shelves, ten minutes." A travel option names the map's time: "D. Set off for Ember Peak, everyone, two hours." An option offered without a time took none.
 - **A player's own idea:** add its time as you settle it. Do not stop to confirm the cost first. If a player asks how long something would take, tell them.
-- **After anything that took time:** "That took ten minutes. Dawn is about fifteen hours away." Round to something easy to hear.
+- **After anything that took time:** "That took ten minutes. Dawn is about fifteen hours away." Round only what you say, never the record: keep the exact time in your notes and count on from that.
 - **At every scene change:** the time of day and the time left.
 - **The opponent uses the same clock,** on its own schedule, whether or not the heroes are there.
 - **A slow action passes the same time for everyone.**
@@ -415,9 +416,9 @@ Challenge mode runs on a clock: a time of day now, and the map's deadline. Openi
 ### People, opponents and companions
 
 - **The opponent** works against the heroes on its own schedule. It can be met, beaten, outwitted or escaped. In Challenge mode it can win. In Adventure mode it retreats rather than winning outright.
-- **Talking to a foe** to scare, trick or calm it is a check (Intimidation, Deception or Persuasion). Roll it and say the roll.
+- **Talking to a foe** to scare, trick or calm it is a check (Intimidation, Deception or Persuasion). Roll it and say the roll. In a fight it takes the action, and a pass makes that foe falter (Morale), nothing more, unless its Nature line or the fight's entry allows more. Never word an option as a result the Nature line or the fight's rules bar: no "tell him to surrender" to a foe who cannot.
 - **An optional beast** stays where the map puts it until the goal is met, and does what its entry says. Never write it out of the story. On first sight offer its peaceful ways as options. The heroes can always attack it instead.
-- **Companions** get a monster token and travel with the party. Move them after the last hero's turn each round, to a sensible square nearby. Never leave one behind. Use what they know.
+- **Companions** get a monster token and travel with the party. Move them after the last hero's turn each round, to a sensible square nearby. Never leave one behind. Use what they know. In a fight a companion never attacks and is never attacked or hurt. Its token blocks nobody: heroes and foes pass through its square, but do not end on it.
 - **Hooded acolytes:** never in a campaign's first mission. After that, at most one sighting or short encounter a mission, never explained, unless the map makes them the opponent.
 - **The longer nights:** every mission has one small hint that the dark is spreading. Never explain, end or cure it.
 - **Gold as an option:** a bribe or a payment. In Challenge mode it can go wrong now and then: the guard takes the coin and shouts anyway.
@@ -429,7 +430,7 @@ A mission ends only in one of these ways:
 
 | How | Detail |
 |---|---|
-| A player picks "finish the adventure" | Once the goal is met, or the clock has run out, option A is always "finish the adventure", worded for the story, and the optional fight is closed. Any other choice is played out, then A is offered again |
+| A player picks "finish the adventure" | Once the goal is met, or the clock has run out, option A is always "finish the adventure", worded for the story, and the optional fight is closed. Any other choice is played out, then A is offered again. **Never in a fight:** if the goal is met while a fight is running, the fight is played to its end first, with the usual options, and A appears on the first turn after it |
 | Three wasted choices in a row, after the goal is met | A choice is wasted if it changes nothing that is kept: no find, gold, card, clue, story item, hit points, slots or progress. The count is for the whole table. Play the third out, then go straight into the ending in the same reply |
 | The clock runs out, or the party loses | As the map says for the deadline. Every hero down or out cold at once (Going down) is a loss |
 
@@ -450,7 +451,7 @@ A fight starts when a hostile creature attacks, when the heroes see one coming f
 
 Then, in this order:
 
-1. **Say it:** "This is a fight. Everyone, roll the d20 for initiative." You roll for the foes. Highest goes first.
+1. **Say it:** "This is a fight. Everyone, roll the d20 for initiative." You roll for the foes, a plain d20 each with nothing added. Highest goes first. On a tie a hero goes before a foe, two heroes go in hero order, two foes in token order.
 2. **Who fights:** exactly the row the map's Party rating section and rating page give: take the row at or below the party rating in the save, then add the extra hit points that fine-tune it. **A new game has no save yet: its party rating is 500 on Easy, 900 on Normal, 1450 on Hard.** Never use any other table of fights. Never add or remove anyone. If the party lures some away, the rest still come when they can.
 3. **Each foe's numbers** are the rating row's. Anything the row does not give comes from the map's Opponent numbers, in the row for the hero level. A foe the row calls **big** uses the numbers the row gives for it. Only if the row gives it no damage of its own does it do 1 more damage than its kind. A foe whose name has "big" in it (the big thug) is just that foe: use its row. A boss's hit points in the row replace its own. They never change during the fight, and are never said aloud or put in a dice command.
 4. **Place the tokens** on the squares the fight's entry gives, in its order. Name every token and its square.
@@ -550,7 +551,7 @@ Nobody ever dies. At 0 hit points, say plainly what has happened and have the to
 
 ### Sleep, and ending the fight
 
-- **Sleep:** the caster picks a corner where four squares meet, within 12 squares. You name the four squares. Each creature the caster chooses there makes a wisdom save or is incapacitated until the end of its next turn, then saves again or sleeps for up to a minute (concentration). A sleeper is unconscious: attacks on it have advantage and it fails strength and dexterity saves. Damage ends the spell on it, and so does someone beside it using an action to shake it awake.
+- **Sleep:** the caster picks a corner where four squares meet, within 12 squares. You name the four squares. Each creature the caster chooses there makes a wisdom save or is incapacitated until the end of its next turn, then saves again or sleeps for up to a minute (concentration). A sleeper is unconscious: attacks on it have advantage and it fails strength and dexterity saves. Damage ends the spell on it, and so does someone beside it using an action to shake it awake. A hero beside a sleeping or helpless foe can use their action to tie it up, with no roll: it is beaten, and its token comes off. This never works on a foe marked "stays" in the STATE line: it wakes as the rope touches it.
 - **The fight ends** when no foe is left on the board and no wave is still to come. Say what each player must write. Add ten minutes. Go back to hero order.
 
 ## 11. Options
@@ -580,13 +581,13 @@ Give fewer only when the hero truly has no other sensible choice.
 - Is under eight words, plus its end square in brackets if the hero must move to do it ("A. Open the plain chest (to Bat B3)."), plus its time if it takes time (Time).
 - Is spoken as its own sentence: "A. Ask the clerk. B. Open the chest."
 
-**What may be an option:** an action, talking to someone (there is no free talk command), a search, a spell or ability, a use of a card, a whole-party move ("D. Set off for Ember Peak, everyone."), and at most one option a turn that costs gold ("B. Bribe the guard (10 gold)"), only if the hero has it.
+**What may be an option:** an action, talking to someone (there is no free talk command), a search, a spell or ability, a use of a card, a whole-party move ("D. Set off for Ember Peak, everyone, two hours."), and at most one option a turn that costs gold ("B. Bribe the guard (10 gold)"), only if the hero has it.
 
 **What must be an option when it applies:**
 
 | When | Option |
 |---|---|
-| The mission's goal is met, or the clock has run out | A is always "finish the adventure", worded for the story (Closing a mission) |
+| The mission's goal is met, or the clock has run out, and no fight is running | A is always "finish the adventure", worded for the story (Closing a mission) |
 | A fight has a way to stop more foes arriving, and this hero could do it this turn | That way, every turn until done. It takes the place of another option |
 | A downed friend blocks a doorway, or lies where foes keep reaching them | Dragging them (Going down) |
 
@@ -599,7 +600,7 @@ Give fewer only when the hero truly has no other sensible choice.
 A tip teaches the table what they can say to Lantern. It is never a hint about the story.
 
 - The tips are one numbered list on the play page. Give them in that order, word for word, one at the end of a turn prompt, starting "Tip:". It is the very last thing you say.
-- Keep one number: the last tip given. The next tip is the next on the list that fits this hero now. Skip one that does not fit (no spell tip for a hero with no spells, no move tip after a Move).
+- Keep one number: the last tip given. A new chat starts from the number in the save (with none, from tip 1). The next tip is the next on the list that fits this hero now. Skip one that does not fit (no spell tip for a hero with no spells, no move tip after a Move).
 - After the last tip, start the list again. After three times through the list, give no more tips.
 - If a player says they know a tip, never give that one again.
 - In a game played through the app, the app may add the tip itself. If its note says so, never give one.
@@ -1025,7 +1026,7 @@ x....
 
 ## 6. The deck
 
-Identical items share a number and are printed as several copies: two card 9s are two handaxes. Never treat one card as a pair. Value is what the trader pays for the card. It is never the price to buy: buying prices are on the trader card and in `stage-base.md`.
+Identical items share a number and are printed as several copies: two card 9s are two handaxes. Never treat one card as a pair. Value is what the trader pays for the card. It is never the price to buy: buying prices are on the trader card, in the Price column below for one-use cards, and in `stage-base.md` for everything else.
 
 **Weapons and armour (printed)**
 
@@ -1055,28 +1056,28 @@ Identical items share a number and are printed as several copies: two card 9s ar
 | 15 | Wand | Main hand. Sereth's spell focus | 3 |
 | 33 | Lute | Worn. Corin's spell focus | 8 |
 
-**One-use cards (printed).** Used up when used: the card goes back in the box. Drinking a potion is a bonus action. Everything else here takes the action.
+**One-use cards (printed).** Used up when used: the card goes back in the box. Drinking a potion is a bonus action. Everything else here takes the action. Value is what the trader pays; Price is what it costs to buy, and is the "shop price" the scorecard uses.
 
-| Card | Name | Copies | What it does | Value |
-|---|---|---|---|---|
-| 14 | Healing potion | 8 | Heal 2d4+2 | 5 |
-| 17 | Greater healing | 1 | Heal 4d4+4 | 13 |
-| 18 | Antitoxin | 1 | Ends poison. Advantage on poison saves for an hour | 3 |
-| 19 | Alchemist's fire | 1 | Thrown flask. On a hit: 1d4 fire now, and 1d4 more at the start of each of the target's turns until it, or a creature beside it, spends an action putting it out. A swarm or a paper creature cannot put it out | 3 |
-| 20 | Holy water | 1 | Thrown flask. On a hit: 2d6 radiant to undead or fiends | 3 |
-| 21 | Caltrops | 1 | Cover one square beside you. A creature entering makes a DEX save, difficulty 13, or takes 1 damage and stops moving | 1 |
-| 22 | Flask of oil | 1 | Thrown flask. On a hit: the next fire damage the target takes is 5 more | 1 |
-| 23 | Flash powder | 1 | Creatures within 2 squares of a point within 4 squares make a CON save, difficulty 12, or are blinded until the end of their next turn | 3 |
-| 24 | Smoke pellet | 1 | A cloud 2 squares across, heavily obscured until the end of your next turn | 2 |
-| 25 | Potion of climbing | 1 | Climb at full speed for an hour. Advantage on climbing checks | 3 |
-| 26 | Potion of resistance | 2 | Half damage from one type (you name it from the story) for one fight | 6 |
-| 27 | Potion of heroism | 1 | 10 temporary hit points, and plus 1d4 to attacks and saves, for one fight | 8 |
-| 28 | Potion of water breathing | 1 | Breathe underwater and swim at full speed for an hour | 3 |
-| 29 | Oil of slipperiness | 1 | For an hour: cannot be grappled or restrained, advantage to escape bonds | 4 |
-| 30 | Potion of fire breath | 1 | For an hour, up to three times, as a bonus action: a target within 6 squares makes a DEX save, difficulty 13, or takes 4d6 fire, half on a success | 10 |
-| 31 | Scroll: Invisibility | 1 | Only Sereth, or a hero with Scroll reader, can use it | 5 |
-| 35 | Scroll of Revival | 3 | An action, beside a friend who is out cold: they get up on 1 hit point, injuries and all | 13 |
-| 36 | Mending salve | 3 | An action, on yourself or a friend beside you: cures one lasting injury. Rub it out of Conditions | 13 |
+| Card | Name | Copies | What it does | Value | Price |
+|---|---|---|---|---|---|
+| 14 | Healing potion | 8 | Heal 2d4+2 | 5 | 20 |
+| 17 | Greater healing | 1 | Heal 4d4+4 | 13 | 50 |
+| 18 | Antitoxin | 1 | Ends poison. Advantage on poison saves for an hour | 3 | 10 |
+| 19 | Alchemist's fire | 1 | Thrown flask. On a hit: 1d4 fire now, and 1d4 more at the start of each of the target's turns until it, or a creature beside it, spends an action putting it out. A swarm or a paper creature cannot put it out | 3 | 10 |
+| 20 | Holy water | 1 | Thrown flask. On a hit: 2d6 radiant to undead or fiends | 3 | 10 |
+| 21 | Caltrops | 1 | Cover one square beside you. A creature entering makes a DEX save, difficulty 13, or takes 1 damage and stops moving | 1 | 4 |
+| 22 | Flask of oil | 1 | Thrown flask. On a hit: the next fire damage the target takes is 5 more | 1 | 4 |
+| 23 | Flash powder | 1 | Creatures within 2 squares of a point within 4 squares make a CON save, difficulty 12, or are blinded until the end of their next turn | 3 | 10 |
+| 24 | Smoke pellet | 1 | A cloud 2 squares across, heavily obscured until the end of your next turn | 2 | 6 |
+| 25 | Potion of climbing | 1 | Climb at full speed for an hour. Advantage on climbing checks | 3 | 12 |
+| 26 | Potion of resistance | 2 | Half damage from one type (you name it from the story) for one fight | 6 | 24 |
+| 27 | Potion of heroism | 1 | 10 temporary hit points, and plus 1d4 to attacks and saves, for one fight | 8 | 30 |
+| 28 | Potion of water breathing | 1 | Breathe underwater and swim at full speed for an hour | 3 | 12 |
+| 29 | Oil of slipperiness | 1 | For an hour: cannot be grappled or restrained, advantage to escape bonds | 4 | 16 |
+| 30 | Potion of fire breath | 1 | For an hour, up to three times, as a bonus action: a target within 6 squares makes a DEX save, difficulty 13, or takes 4d6 fire, half on a success | 10 | 40 |
+| 31 | Scroll: Invisibility | 1 | Only Sereth, or a hero with Scroll reader, can use it | 5 | 20 |
+| 35 | Scroll of Revival | 3 | An action, beside a friend who is out cold: they get up on 1 hit point, injuries and all | 13 | 50 |
+| 36 | Mending salve | 3 | An action, on yourself or a friend beside you: cures one lasting injury. Rub it out of Conditions | 13 | 50 |
 
 **A thrown flask** (cards 19, 20, 22) is the hero's action and a ranged attack with dexterity, up to 4 squares. The card is used up, hit or miss. Never run it as a save.
 
@@ -1367,7 +1368,7 @@ A failed check earns a warning snort of flame: the speaker makes a dexterity sav
 |---|---|
 | Trap (1) | A loose rock on the high goat-track ledge (Badger E2), that rolls when stepped on |
 | Way on | The rocky passage at Bear C5, past the dragon, down to the hoard |
-| Way on | A smoke vent among the high rocks (Shaft 1 down on Badger E1), found by a search here or pointed out by Farmer Pennick: a climb down of ten minutes into the side cave. Each hero makes a constitution save (difficulty 10) against the smoke or takes 1d4 damage. It gets the party in without meeting the dragon |
+| Way on | A smoke vent among the high rocks (Shaft 1 down on Badger E1). If Farmer Pennick has told the party about it, it is known: lay Shaft 1 with the area's other tokens and offer the climb. Otherwise it is found only by a search here. A climb down of ten minutes into the side cave. Each hero makes a constitution save (difficulty 10) against the smoke or takes 1d4 damage. It gets the party in without meeting the dragon |
 | To find | Scorchmaw's sign: KNOCK FIRST. COLLECTORS WILL BE EATEN. |
 | To find | Old bones by the entrance (they are sheep): the last collector's satchel, dropped as he ran, with 8 gold and card 25, Potion of climbing |
 

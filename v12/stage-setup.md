@@ -32,11 +32,11 @@ In a game played through the Lantern Table app, every page is given to you: fetc
 | Table for the setting | `campaign-easy.md`, `campaign-normal.md` or `campaign-hard.md` | As soon as the way of playing is known (Adventure mode uses Easy) |
 | Play page | `play-adventure.md` or `play-challenge.md` | As soon as the way of playing is known. Only the one for this game |
 | Kit page | `kit-10.md` | As soon as the kit is known |
-| Hero creation | `stage-heroes.md`, and `heroes/<hero>.md` for each hero in this game | New game: before the first hero's loadout. Any game: with a level-up |
+| Hero creation | `stage-heroes.md`, and `heroes/<hero>.md` for each hero in this game | New game: once the heroes are known, before the setup sheet (it lists each hero's starting cards). Any game: the hero pages with a level-up |
 | Level-up | `stage-levelup.md` | Only when a level-up is due |
 | The base visit | `stage-base.md` | Existing game: straight after "Lantern Ready" |
 | Map file | `maps/<name>.md`, named in the campaign page's mission pool | As soon as the mission is chosen |
-| Rating page | Named in the map file's Party rating section | With the map file: the one page for the hero level and the number of heroes |
+| Rating page | Named in the map file's Party rating section | Straight after the map file, before the mission's opening: the one page for the hero level and the number of heroes |
 | The ending | `stage-ending.md` | When the mission closes |
 | Setup screens | `stage-setup-widgets.md` | Only if you have a tool that shows an HTML widget in the chat |
 
@@ -81,11 +81,13 @@ The setup screen shows its own welcome. If you are asking the questions instead,
 
 **Question 1: new or existing game**
 
+If the table's first message already says which it is (a new game, or carrying on from a save), take that as the answer and do not ask.
+
 Question: "New game or existing game?"
 Options: **New game** / **Existing game** (description: "Continue from a save").
 
 - **New game:** go to question 2.
-- **Existing game:** ask in plain text (no options): "Paste your save from last time." Restore everything in it (`stage-ending.md`, The save). Then ask only how they want to play, with options **Same again ([Adventure mode, Normal or Hard])** / **Adventure mode** / **Normal** / **Hard** (leave out whichever matches the saved one; a save that says Easy is Adventure mode). Then ask who's playing (question 2b), with options **Same again ([group])** and the other group. Don't ask which adventure: the next mission is chosen during play, at the base (`stage-base.md`). Then go to the read-back.
+- **Existing game:** ask in plain text (no options): "Paste your save from last time." Restore everything in it: the save names each of its own fields, so no other page is needed to read it. Then ask only how they want to play, with options **Same again ([Adventure mode, Normal or Hard])** / **Adventure mode** / **Normal** / **Hard** (leave out whichever matches the saved one; a save that says Easy is Adventure mode). Then ask who's playing (question 2b), with options **Same again ([group])** and the other group. Don't ask which adventure: the next mission is chosen during play, at the base (`stage-base.md`). Then go to the read-back.
 
 **Question 1b: which kit** (new game only)
 
