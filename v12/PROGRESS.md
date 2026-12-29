@@ -249,3 +249,13 @@ All 15 fight pages for hero levels 2 to 4 re-sized with foes passing (reports: `
 - Played by `cchost.mjs` with cuts, players' dice on the handler and choice lines (no choice line was actually read: the matcher wanted a bare letter; fixed, and the handler AI now decides unclear picks). Win, save given at reply 88, rating 900 to 991, $3.14 at list prices (Claude Code's estimate). The script missed the ending (waited for "new chat"); fixed.
 - Mirror from the real starts, 2,000 replays each (`dev/tests/campaign-29dec/chain-CAMP1-data.jsonl`, `dev/sim/mirror_CAMP1.json`): F1 real 0 drops, simulator 0.21 (85% chance of none). F2 real 1, simulator 2.11 (44% chance of 1 or fewer). Whole mission for the simulator's own fresh party at 900: 1.59.
 - Earlier Thornwick games: C6 (old rules, rating 1000) 0 drops; flow test 3 (v12) 1 drop.
+
+## 29 Dec, 19:15 UTC: campaign adventures 2 and 3 mirrored, round by round
+
+Records built by hand from the transcript (`dev/tests/campaign-29dec/`), replayed 2,000 to 3,000 times from the real starts on the pages the campaign read (`dev/sim/mirror_v12.py`, `rounds_from_start.py`).
+
+- Set-up (GUIDE 7.1, 7.2): right in all four fights. Dragon at 991: F1 row 970 +1 (big thug 17, two thugs 8, 1d6+1), F2 row 888 +5 (Corvin 22, two thugs 8, 2d4). Ridge at 1126: F1 row 1092 +5 (Old Flint 35, five hurlers 15, 1d6+3), F2 row 1092 +4 (Warden 34, four hunters 15).
+- Heroes down, real 0 in all four; simulator 0.45, 1.01, 0.71, 0.51 (2.7 in all); chance of none 68%, 57%, 55%, 68% (all four together about 14%).
+- Hit points lost, real against simulator: 3 / 11.6, 6 / 15.7, 23 / 31.9, 18 / 25.0. Each round's loss sits inside the simulator's ordinary range.
+- The heroes' side ran hot in single rounds: Dragon F2 round 2 (35 against 12.5, never reached in 2,000), Ridge F1 round 2 (50 against 26, 2%), Ridge F2 round 1 (34 against 20.5, 6%) and round 3 (30 against 14, 3%). Natural 20s on the big hits (Hilda on Corvin, Hilda's Cleave, Tamsin's 26 on the Warden), and both leaders failed Sleep in the Dragon fights. The Warden fell in round 1 (simulator 6%).
+- Simulator's own party on The Ridge at 1126: 1.93 down a mission.
