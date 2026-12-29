@@ -212,3 +212,9 @@ Run 3 played Ashes at Thornwick Mill whole (119 replies) and the next chat throu
 **Step 4 done, 12:50 UTC.** `v12/author/make-a-map.md`: the whole chain in 8 steps with commands and the checker's list.
 
 **Micro tests, batch 1 complete (14 jobs, 130 replays, none failed).** The rerun on the larger rules file matched the first run (thinking 1,563 against 1,565 exploring; 3,279 against 3,164 fight start; 2,404 against 2,524 single attack), so the extra rules cost no thinking. Free tool at high effort: 3,489 and 4,593, against the API's 1,370 and 1,066 at default effort.
+
+**Step 5 done, 13:40 UTC.** A fresh agent built The Hollow Moon Circus (Get, step 2.6, hero level 4, 4 heroes) from `author/make-a-map.md` alone in 37 minutes (29 of them simulator time). Checker: ok. Its numbers: factors 3.037 / 2.973 / 3.159, raise 355, check 0.98 / 1.43 / 2.92; my independent re-run with another seed gave 0.96 / 1.48 / 2.94. It reported 14 gaps in the guide; all are now fixed in the guide (Get missions, exits by setting, start-area rows, open joins, pack minimum, which followers are Ranged, awake optional foes, the plain check, the page title) and one in the checker (a trap on a hero's starting square is now an ERROR). `dev/sim/pages2.py` now titles pages "hero level". Both new maps are Draft: not play-tested.
+
+Simulator's "failed" rate (not separated into party beaten and timed event failed): Stargazer 0 / 8% / 32% at 600 / 1000 / 1450; Circus 0 / 8% / 33%; Clockwork (its page, foes blocking) 0 / 3% / 17%.
+
+NEXT, only on Joe's word: the M11 to M16 test prompts; the guide for an AI-to-AI test; fixing the 10 older maps the checker flags.

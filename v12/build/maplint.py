@@ -151,6 +151,11 @@ def lint(path):
         for l in re.findall(r'^\| (?:People|Furnishings) \| ([^\n]*)', body, re.M):
             for face, cell in squares(l):
                 if char(face, cell) in BLOCKED: E.append('%s: a person or furnishing on %s %s, which is Blocked on the printed tile' % (aid, face, cell))
+    hero_sq = set(squares('\n'.join(x for x in (section(p1, 'Start') or '').split('\n') if 'Player' in x)))
+    for x in re.findall(r'^\| Players? [^\n]*', fsec, re.M): hero_sq |= set(squares(x))
+    for x in re.findall(r'^\| Trap[^\n]*', ar, re.M):
+        for face, cell in squares(x):
+            if (face, cell) in hero_sq: E.append('a trap is on %s %s, where a hero starts the mission or a fight' % (face, cell))
     # 4. tiles: each face once, never two faces of one tile
     uniq = list(dict.fromkeys(used)); tiles = [TILE[f] for f in uniq]
     for tno in set(tiles):

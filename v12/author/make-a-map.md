@@ -26,7 +26,8 @@ A playable map is five things. A map file on its own is not a map.
 | `v12/author/map-guide.md` | What makes a good map: opponents, fights, traps, clocks, loot |
 | `v12/kit-10.md`, sections 1 to 3 and 5 | The 24 tile faces as printed, what each square does, and how many of each token the kit has |
 | `v12/campaign.md`, Mission pool and Kit finds | The mission's one-line idea, and what loot a mission at this step may hold |
-| `v12/campaign-normal.md` | Which hero level a campaign step is played at, and what win, partial and lose give there |
+| `v12/campaign-easy.md`, `campaign-normal.md`, `campaign-hard.md` | Which hero level a campaign step is played at, and what win, partial and lose give there. The three settings differ (at step 2.6 a Normal partial still brings the shard home, and a Hard partial does not), so Part 3 must cover all three |
+| `v12/maps/giants-pantry.md`, section "The shard" | Only for a Get mission: see "A Get mission" below |
 | `dev/sim/stargazer.py` | The model simulator file |
 
 Never copy a story, a foe or a set piece from another map. Copy only the layout.
@@ -78,6 +79,7 @@ Part 2 is carried on every reply of the mission, so every sentence in it costs m
 **Squares.** Every token, hero, trap and find that has a place gets a square, written as the face and the square: `Hawk C4`. Check each one on the printed grid as you write it:
 
 - A token or a hero never goes on a Blocked square (wall, pillar, shelves, hearth, statue, hedge, well).
+- A trap is never on a square a hero starts a fight or the mission on.
 - At the start of a fight nobody stands next to a hero, except in an optional fight the party chose to start.
 - In a fight, list followers in the order they are placed, nearest to the heroes first. With fewer foes, only the first ones listed are placed, so the first three or four must make a sensible fight on their own.
 
@@ -85,16 +87,20 @@ Part 2 is carried on every reply of the mission, so every sentence in it costs m
 
 | Row | Rule |
 |---|---|
-| People | Who is here, with a token and a square |
-| Furnishings | Tokens to lay, within the kit's counts |
+| People | Who is here, with a token and a square. Leave this row out of the starting area: its people are in Start |
+| Furnishings | Tokens to lay, within the kit's counts. Leave this row out of the starting area: its furnishings are in Start, and naming them twice counts them twice |
 | Trap (n) | At least one an area, at most the hero level. The first row gives the count. Each trap is on a feature or a way the heroes must pass, with its square |
 | Way on | Every way out, with the link token and square if it changes level. Two where the story allows |
 | To find | What a search turns up, or what a person tells. Gold and cards come only from these rows |
 | Nothing | One or two places that look worth a search and are not |
 
+**After the areas.** A `## Links between levels` table, only if the map has more than one level. Then the map's own puzzle section (the model's is "Finding the star"), then what the party brings home, then Twist and The longer nights.
+
+**A Get mission** brings home a shard, not a clue. In place of the model's "The location" section write a "The shard" section in the shape of `giants-pantry.md`'s: where the shard is, what picking it up does (the scripts are on the campaign page: The first shard, The later shards), and what the save records. Take the exits from the campaign tables for the step, for all three settings.
+
 **The clock.** A `| Setting | Deadline |` table with Easy, Normal and Hard rows, a `**The goal is met**` line saying exactly when option A becomes "finish the adventure", a line for what happens if the clock runs out, and a table of anything that takes an unusual time. Never give a time for an empty search: every search is ten minutes.
 
-**Loot.** Follow `map-guide.md`, Loot, and the campaign page's Kit finds for the step. Then work out the expected loot and write it in the Party rating section and in Part 3, the same numbers in both: 25 gold for each hero (the win reward), plus two thirds of the gold placed, plus a third of the shop price of the one-use cards placed (prices are on the kit page). Kit finds are not counted.
+**Loot.** Follow `map-guide.md`, Loot, and the campaign page's Kit finds for the step. There is no loot budget for hero level 4 yet: match the model's totals (about 24 gold placed and about 120 gold of one-use cards at shop price, plus one fine and one rare kit find). Then work out the expected loot and write it in the Party rating section and in Part 3, the same numbers in both: 25 gold for each hero (the win reward), plus two thirds of the gold placed, plus a third of the shop price of the one-use cards placed (prices are on the kit page). Kit finds are not counted.
 
 **The Party rating section** names the rating page even though it does not exist yet.
 
@@ -112,16 +118,16 @@ The simulator plays each fight thousands of times on the map's own squares. Copy
 
 | In the file | Set it to |
 |---|---|
-| Each board | The fight's faces, with the right-hand face at `(6, 1)` or the lower face at `(1, 6)`, and the doorway between them as a pair of squares counted from the top left of the whole board |
+| Each board | The fight's faces, with the right-hand face at `(6, 1)` or the lower face at `(1, 6)`. If they meet at a doorway, give it as `doors=[((5, 3), (6, 3))]`: the two squares either side of the join, counted from the top left of the whole board. If they meet along two open edges, give `open_joins=True` and no doors |
 | `role` | `main`, `climax` or `optional` |
 | `leader`, `minion` | The names exactly as in the map's rating rows: the leader, and the follower's name in the singular and the plural |
-| `minion_kind` | `dict(pack=True)` for Pack hunters. `[None, dict(range=12)]` if every second follower is Ranged. Leave it out for plain followers |
-| `min_followers` | Only if the leader must never have fewer than this many |
+| `minion_kind` | `dict(pack=True)` for Pack hunters. `[None, dict(range=12)]` makes every second follower Ranged: the second, fourth and sixth placed, so the map's token table must name all three. Leave it out for plain followers |
+| `min_followers` | `3` for Pack hunters, always: a pack of one or two is no pack. Otherwise only if the leader must never have fewer than this many |
 | `foes` | The leader's square first, then the followers' squares in the map's order |
 | `heroes` | Player 1 to 4's squares in the map's order |
 | `challenge` | Only for a timed event a hero ends by reaching a square: the squares, the round whose end is the deadline, and `remote` if it can be done from that many squares away |
 | `traps` | For each fight, the number of traps in the areas the party passes through before it and after the fight before |
-| `asleep` | `True` for an optional beast that starts asleep |
+| `asleep` | `True` for an optional foe that starts asleep (the party gets a free first strike). Leave it out for one that is awake |
 
 Then add the map to `TITLE` in `dev/sim/pages2.py`: `'<name>': ("The Title", '<slug>')`.
 
@@ -146,8 +152,8 @@ Foe numbers only ever come from the simulator. Never choose, round or nudge one 
 
 Foes are blocked by each other (Joe's ruling of 29 December). The simulator on this branch has that as its default: `OPT = {'foeblock': True}` near the top of `dev/sim/mapsim.py`. Check the line is there before sizing.
 
-1. **Give the search somewhere to start.** In `dev/sim/cal2.json`, copy the entry of the most similar map at the same hero level to a new key `<name>@<hero level>` (The Stargazer's Tower started from `clockwork@4`).
-2. **Find the sizing factors and the curve** (about 10 to 20 minutes on two cores; run it in the background and wait for `DONE`):
+1. **Give the search somewhere to start.** In `dev/sim/cal2.json`, copy the entry of any map at the same hero level to a new key `<name>@<hero level>` (The Stargazer's Tower started from `clockwork@4`). It is only a starting point for the search: the choice does not change the answer.
+2. **Find the sizing factors and the curve** (about 10 to 20 minutes on two cores; run it in the background and wait for `DONE` in the log; `stepcurve.py` in the next step prints `done` when it finishes):
    ```
    cd dev/sim
    NOWARM3=1 F3X=5 H=4 python3 fastsize.py <name>:<hero level> > /tmp/size.log 2>&1 &
@@ -166,9 +172,10 @@ Foes are blocked by each other (Joe's ruling of 29 December). The simulator on t
    import stepcheck as SC
    print([round(SC.drops('<name>', '<step>', r, <raise>, n=3000), 2) for r in (600, 1000, 1450)])"
    ```
-   The page is written to `/tmp/newpages/`. The three numbers are the heroes down in a mission at ratings 600, 1000 and 1450, for the party expected at the step. **The target is 0.5, 1.5 and 3.0.** The middle number must be within 0.2 of 1.5. The outer two are usually a little high and low, because Easy and Hard use the Normal raise: within 0.5 is acceptable today.
+   The page is written to `/tmp/newpages/`. The three numbers are the heroes down in a mission at ratings 600, 1000 and 1450, for the party expected at the step. **The target is 0.5, 1.5 and 3.0.** The middle number must be within 0.2 of 1.5. The outer two are usually a little high and low, because Easy and Hard use the Normal raise: within 0.5 is acceptable today. Record all three on the page whatever they are: do not hide a high Easy number.
+   To check the plain page with no raise, run `python3 kitpages.py <name> <hero level> 0 check`. Record those three numbers in the map's Part 4 too.
 5. **If the check fails,** the cause is almost never the numbers. Look for a doorway that foes clog, heroes who start too far from a timed event to reach it, or a fight with too few squares. Change the squares in the map file and the simulator file together, and size again. Never edit the page.
-6. **Copy the page** to `v12/maps/<slug>-rating-<hero level>-<heroes>.md`. In its header, replace the simulator's standard note with one paragraph saying: the date, that foes block each other, the campaign step it is sized for, the raise built in, and the three check numbers.
+6. **Copy the page** to `v12/maps/<slug>-rating-<hero level>-<heroes>.md`. Check its title says "hero level". In its header, replace the simulator's standard note with one paragraph saying: the date, that foes block each other, the campaign step it is sized for, the raise built in, and the three check numbers.
 
 One map takes about half an hour of computer time. The Stargazer's Tower: factors 2.5 minutes, curve 11 minutes, raise curve 9 minutes, each check about 1 minute. Its results: raise 295, check 0.63, 1.51 and 2.92.
 
@@ -217,6 +224,7 @@ Commit the five things together. Say in the commit message what was sized and th
 | Opponent numbers has its two tables and the Nature lines table | ERROR (the old one-table form is a warning) |
 | Every fight has Where and when, and a Token and Square table | ERROR |
 | No token or hero in a fight, at the start, or as a person or furnishing is on a Blocked square | ERROR |
+| No trap is on a square where a hero starts the mission or a fight | ERROR |
 | The rating page exists, carries the map's name, has the same fights in the same order, and its ratings rise | ERROR |
 | The clock table has Easy, Normal and Hard, and gives no time for an empty search | ERROR |
 | The clock has a "The goal is met" line | warning |

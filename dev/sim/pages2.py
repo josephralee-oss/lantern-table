@@ -3,7 +3,7 @@ import json, importlib, os, sys
 from multiprocessing import Pool
 import mapsim as M, plainmap as P, calib as C, pages as PG, resize as RS
 cal = json.load(open('cal2.json'))
-TITLE = {'stargazer': ("The Stargazer's Tower", 'stargazers-tower'), 'crowfoot': ('The Wake at Crowfoot Inn', 'wake-at-crowfoot'), 'pirates': ('Pirates of the Duck Pond', 'pirates-of-the-duck-pond'), 'cake': ('The Runaway Wedding Cake', 'runaway-wedding-cake'), 'goblin': ('Goblin Market', 'goblin-market'), 'dragon': ("The Dragon's Tax Bill", 'dragons-tax-bill'), 'thornwick': ('Ashes at Thornwick Mill', 'thornwick-mill'),
+TITLE = {'stargazer': ("The Stargazer's Tower", 'stargazers-tower'), 'circus': ('The Hollow Moon Circus', 'hollow-moon-circus'), 'crowfoot': ('The Wake at Crowfoot Inn', 'wake-at-crowfoot'), 'pirates': ('Pirates of the Duck Pond', 'pirates-of-the-duck-pond'), 'cake': ('The Runaway Wedding Cake', 'runaway-wedding-cake'), 'goblin': ('Goblin Market', 'goblin-market'), 'dragon': ("The Dragon's Tax Bill", 'dragons-tax-bill'), 'thornwick': ('Ashes at Thornwick Mill', 'thornwick-mill'),
          'pantrymap': ("The Giant's Pantry", 'giants-pantry'), 'library': ('The Library of Lost Things', 'library-lost-things'),
          'mine': ("The Mole King's Mine", 'mole-kings-mine'), 'mapshop': ('The Talking Map Shop', 'talking-map-shop'), 'valley': ('The Valley Road', 'valley-road'), 'ridge': ('The Ridge', 'the-ridge'), 'dragon_mixed': ("The Dragon's Tax Bill", 'dragons-tax-bill-mixed'), 'pantry_mixed': ("The Giant's Pantry", 'giants-pantry-mixed'), 'library_mixed': ('The Library of Lost Things', 'library-lost-things-mixed'), 'clockwork': ('The Clockwork Informant', 'clockwork-informant')}
 def key(mod, level): return f"{mod}@{level}"
@@ -60,7 +60,7 @@ def s_of_skip(cur, h, tol=0.06):
 def page(mod, level, h, s):
     MAP = importlib.import_module(mod).MAP; c = cal[key(mod, level)][str(h)]
     G = RS.G3(MAP, c[0], c[1], c[2] or 1.0); name, slug = TITLE[mod]
-    out = [f"# {name}: party rating tables, level {level}, {h} heroes", "",
+    out = [f"# {name}: party rating tables, hero level {level}, {h} heroes", "",
            f"For the map file `maps/{slug}.md`, section Party rating. Take the row with the highest rating at or below the rating played, set the fight up exactly as it says, then add extra hit points = (rating played - row rating) / rating per extra hit point, rounded, to the foe named. Everything the row doesn't give comes from the map file.", "",
            "Sized by the fight simulator on this map's own boards and starting squares (17 December 2026, foes may stand over a fallen hero): a rating of 600 should cost about half a hero down a mission, 1000 about one and a half, 1450 about three (three quarters of that with 3 heroes). The optional fight, where there is one, costs about the same as the first fight.", ""]
     for fid in [f for f in ('F1', 'F2', 'F3') if f in MAP]:

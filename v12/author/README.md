@@ -6,7 +6,7 @@ Rules for every guide and every game file: `file-formats.md`.
 
 | To make | Guide | Checker | State |
 |---|---|---|---|
-| A new map: the map file, its simulator file, its rating page and its line in the campaign | `make-a-map.md` | `build/maplint.py` | Written 29 December 2026. Proven on The Stargazer's Tower |
+| A new map: the map file, its simulator file, its rating page and its line in the campaign | `make-a-map.md` | `build/maplint.py` | Written 29 December 2026 while building The Stargazer's Tower, then tested: a fresh agent built The Hollow Moon Circus from it alone, and the 14 gaps it reported were fixed |
 | A good map: what the opponents, fights, traps, clocks and loot should be | `map-guide.md` | | Design reference. Read with `make-a-map.md` |
 | Any game page: the layout rules, one home for each rule, how pages point at each other | `file-formats.md` | `test/linkcheck.py` | Written 28 December 2026 |
 
