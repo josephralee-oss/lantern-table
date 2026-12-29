@@ -47,45 +47,51 @@ For the Lantern Table app's screens, which read it through the game server. Lant
 
 ## Opponent
 
-Old Grizzlebeak, a crow as big as a dog and twice as clever, and his flock. He stole the scarecrows' hats, which hold the charm that keeps them on their posts, so his crows can strip the fields. Stage 0: Grizzlebeak and two crow swarms (each swarm is one token). He talks, and loves a bargain he can cheat.
+Old Grizzlebeak, a crow as big as a dog and twice as clever, and his flock. He stole the scarecrows' hats, which hold the charm that keeps them on their posts, so his crows can strip the fields. He talks, and loves a bargain he can cheat.
+
+**Who fights:** Grizzlebeak and two crow swarms (each swarm is one token). This map has no rating page and no fight tables yet.
 
 ## Opponent numbers
 
-Use the row for the heroes' level, and the number for your difficulty (Easy / Normal / Hard). Never make up an opponent's numbers. To hit means its attack bonus: it needs the hero's armour class minus that bonus (never less than 2). Saves is its bonus on every saving throw. Damage is per attack, with the dice rolled honestly.
+Use the row for the heroes' level, and the number for your setting (Easy / Normal / Hard). Every attack is hand to hand.
 
-### Old Grizzlebeak
+| Opponent | Token | Attack | Move | Special |
+|---|---|---|---|---|
+| Old Grizzlebeak | One token | Beak | 8 squares. Flies | Leader. Flees, wounded, when he drops below a third of his hit points |
+| Crow swarm | One token each | Pecking | 6 squares. Flies | A swarm hit by an area spell takes double damage |
 
-Attack: beak. Move 8 squares. Leader: two attacks a turn from level 4. Flies. Flees, wounded, when he drops below a third of his hit points.
+| Opponent | Hero level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
+|---|---|---|---|---|---|---|---|
+| Old Grizzlebeak | 1 | 12 | 7 / 13 / 19 | +3 / +4 / +5 | 1d6+2 / 1d6+2 / 1d6+3 | one attack | +1 / +2 / +3 |
+| Old Grizzlebeak | 2 | 12 | 11 / 21 / 31 | +3 / +4 / +5 | 1d6+3 / 1d6+3 / 1d6+4 | one attack | +1 / +2 / +3 |
+| Old Grizzlebeak | 3 | 13 | 15 / 29 / 43 | +4 / +5 / +6 | 1d6+4 / 1d6+4 / 1d6+5 | one attack | +2 / +3 / +4 |
+| Old Grizzlebeak | 4 | 13 | 18 / 36 / 54 | +4 / +5 / +6 | 1d6+5 / 1d6+5 / 1d6+6 | two attacks | +2 / +3 / +4 |
+| Old Grizzlebeak | 5 | 14 | 22 / 44 / 66 | +5 / +6 / +7 | 1d6+6 / 1d6+6 / 1d6+7 | two attacks | +3 / +4 / +5 |
+| Old Grizzlebeak | 6 | 14 | 26 / 52 / 78 | +5 / +6 / +7 | 1d6+7 / 1d6+7 / 1d6+8 | two attacks | +3 / +4 / +5 |
+| Crow swarm | 1 | 12 | 5 / 9 / 13 | +3 / +4 / +5 | 1d6 / 1d6 / 1d6+1 | one attack | +0 / +1 / +2 |
+| Crow swarm | 2 | 12 | 7 / 14 / 21 | +3 / +4 / +5 | 1d6+1 / 1d6+1 / 1d6+2 | one attack | +0 / +1 / +2 |
+| Crow swarm | 3 | 13 | 10 / 20 / 30 | +4 / +5 / +6 | 1d6+2 / 1d6+2 / 1d6+3 | one attack | +1 / +2 / +3 |
+| Crow swarm | 4 | 13 | 13 / 25 / 37 | +4 / +5 / +6 | 1d6+3 / 1d6+3 / 1d6+4 | one attack | +1 / +2 / +3 |
+| Crow swarm | 5 | 14 | 16 / 31 / 46 | +5 / +6 / +7 | 1d6+4 / 1d6+4 / 1d6+5 | one attack | +2 / +3 / +4 |
+| Crow swarm | 6 | 14 | 18 / 36 / 54 | +5 / +6 / +7 | 1d6+5 / 1d6+5 / 1d6+6 | one attack | +2 / +3 / +4 |
 
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 7 / 13 / 19 | +3 / +4 / +5 | 1d6+2 / 1d6+2 / 1d6+3 | one attack | +1 / +2 / +3 |
-| 2 | 12 | 11 / 21 / 31 | +3 / +4 / +5 | 1d6+3 / 1d6+3 / 1d6+4 | one attack | +1 / +2 / +3 |
-| 3 | 13 | 15 / 29 / 43 | +4 / +5 / +6 | 1d6+4 / 1d6+4 / 1d6+5 | one attack | +2 / +3 / +4 |
-| 4 | 13 | 18 / 36 / 54 | +4 / +5 / +6 | 1d6+5 / 1d6+5 / 1d6+6 | two attacks | +2 / +3 / +4 |
-| 5 | 14 | 22 / 44 / 66 | +5 / +6 / +7 | 1d6+6 / 1d6+6 / 1d6+7 | two attacks | +3 / +4 / +5 |
-| 6 | 14 | 26 / 52 / 78 | +5 / +6 / +7 | 1d6+7 / 1d6+7 / 1d6+8 | two attacks | +3 / +4 / +5 |
-
-### Crow swarm (each swarm is one token)
-
-Attack: pecking. Move 6 squares. Flies. A swarm hit by an area spell takes double damage.
-
-| Level | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|
-| 1 | 12 | 5 / 9 / 13 | +3 / +4 / +5 | 1d6 / 1d6 / 1d6+1 | one attack | +0 / +1 / +2 |
-| 2 | 12 | 7 / 14 / 21 | +3 / +4 / +5 | 1d6+1 / 1d6+1 / 1d6+2 | one attack | +0 / +1 / +2 |
-| 3 | 13 | 10 / 20 / 30 | +4 / +5 / +6 | 1d6+2 / 1d6+2 / 1d6+3 | one attack | +1 / +2 / +3 |
-| 4 | 13 | 13 / 25 / 37 | +4 / +5 / +6 | 1d6+3 / 1d6+3 / 1d6+4 | one attack | +1 / +2 / +3 |
-| 5 | 14 | 16 / 31 / 46 | +5 / +6 / +7 | 1d6+4 / 1d6+4 / 1d6+5 | one attack | +2 / +3 / +4 |
-| 6 | 14 | 18 / 36 / 54 | +5 / +6 / +7 | 1d6+5 / 1d6+5 / 1d6+6 | one attack | +2 / +3 / +4 |
-
-Anyone else who fights (a bystander, a guard dog nobody mentioned): use the closest opponent above, at the same row.
+Anyone else who fights (a bystander, a guard dog nobody mentioned) uses the closest opponent above, at the same row.
 
 ## Clock
 
-The crows will have stripped the fields by sunset, at seven. The game opens at noon, seven hours. Rough times: farmyard to Crowstep Hill, half an hour; farmyard to the mill, twenty minutes up the lane; farmyard to Granny Thistle's cottage, an hour along the river. Every hour, say how much of the field is gone.
+The crows will have stripped the fields by sunset, at seven. The game opens at noon: seven hours.
+
+| Takes time on this map | How long |
+|---|---|
+| Farmyard to Crowstep Hill | Half an hour |
+| Farmyard to the mill | Twenty minutes up the lane |
+| Farmyard to Granny Thistle's cottage | An hour along the river |
+
+**Every hour,** say how much of the field is gone.
 
 ## Areas
+
+Offer each area's finds as search options, mixed with red herrings of your own.
 
 ### A1. Mallow's farmyard (Stag, Wolf; Ground)
 
@@ -93,17 +99,14 @@ The crows will have stripped the fields by sunset, at seven. The game opens at n
 
 A muddy yard, an angry farmer, and the sound of crows from the fields.
 
-**Ways on:**
-
-- The farmhouse door (Wolf C1): Mallow's kitchen, a quick look only.
-- South into the cornfield (open edges).
-- The lane north to the mill, and the river path to Granny Thistle's.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- The empty hat pegs in the barn: a single black feather on each.
-- Mallow's kitchen: a fresh apple pie (Granny Thistle would trade for it).
-- The well at Stag B3: just water.
+| | |
+|---|---|
+| Way on | The farmhouse door (Wolf C1): Mallow's kitchen, a quick look only |
+| Way on | South into the cornfield (open edges) |
+| Way on | The lane north to the mill, and the river path to Granny Thistle's |
+| To find | The empty hat pegs in the barn: a single black feather on each |
+| To find | Mallow's kitchen: a fresh apple pie (Granny Thistle would trade for it) |
+| Nothing | The well at Stag B3: just water |
 
 ### A2. Cornfield and lane (Fox, Lynx; Ground)
 
@@ -111,16 +114,13 @@ A muddy yard, an angry farmer, and the sound of crows from the fields.
 
 Empty scarecrow posts, trampled corn, and crows by the hundred. The stream crosses the field.
 
-**Ways on:**
-
-- Up the lane (Lynx) to the mill.
-- Back into the farmyard.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- A scarecrow's lost boot, with a note inside: "NO HAT, NO WORK."
-- A crow-pecked purse: 5 gold.
-- Scaring the crows off one field (an action and a loud noise) wins a quarter of an hour on the clock, once.
+| | |
+|---|---|
+| Way on | Up the lane (Lynx) to the mill |
+| Way on | Back into the farmyard |
+| To find | A scarecrow's lost boot, with a note inside: "NO HAT, NO WORK." |
+| To find | A crow-pecked purse: 5 gold |
+| To do | Scaring the crows off one field (an action and a loud noise) wins a quarter of an hour on the clock, once |
 
 ### A3. Crowstep Hill (Badger, Hare; Ground)
 
@@ -128,15 +128,12 @@ Empty scarecrow posts, trampled corn, and crows by the hundred. The stream cross
 
 The scarecrows' strike camp, on the rocks under an old oak. Six scarecrows with placards, led by Sir Strawbottom, very polite and very stubborn.
 
-**Ways on:**
-
-- Back to the farm.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- Sir Strawbottom's demands: "Proper hats. With brims. Charmed, like the old ones."
-- A scarecrow who wants to talk: the crows took the hats to the old mill.
-- The wood edge: a crow scout, watching (it flies to warn Grizzlebeak).
+| | |
+|---|---|
+| Way on | Back to the farm |
+| To find | Sir Strawbottom's demands: "Proper hats. With brims. Charmed, like the old ones." |
+| To find | A scarecrow who wants to talk: the crows took the hats to the old mill |
+| To find | The wood edge: a crow scout, watching (it flies to warn Grizzlebeak) |
 
 ### A4. The old mill (Mole, Seal; Ground)
 
@@ -144,17 +141,14 @@ The scarecrows' strike camp, on the rocks under an old oak. Six scarecrows with 
 
 A broken windmill. Sacks and shelves below; above, on the sail platform, Grizzlebeak's nest of stolen shiny things, and the hats.
 
-**Ways on:**
-
-- The mill door (Mole C1).
-- A ladder up to the sail platform (Ladder 1 down on Mole C3, up on Seal C4).
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- The nest (Seal B2): the six old hats, and 10 gold in buttons and coins.
-- Flour sacks below: a hiding place, and card 23, Flash powder.
-- A rusty bell on the platform: ringing it scatters the crows for one round.
-- Grizzlebeak's pink teacup crown, if it isn't smashed: unknown until identified.
+| | |
+|---|---|
+| Way on | The mill door (Mole C1) |
+| Way on | A ladder up to the sail platform (Ladder 1 down on Mole C3, up on Seal C4) |
+| To find | The nest (Seal B2): the six old hats, and 10 gold in buttons and coins |
+| To find | Flour sacks below: a hiding place, and card 23, Flash powder |
+| To find | A rusty bell on the platform: ringing it scatters the crows for one round |
+| To find | Grizzlebeak's pink teacup crown, if it isn't smashed: the map's own kit find (below) |
 
 ### A5. Granny Thistle's cottage (Heron, Otter; Ground)
 
@@ -162,25 +156,65 @@ A broken windmill. Sacks and shelves below; above, on the sail platform, Grizzle
 
 A hedge witch's kitchen full of drying herbs, and a goat on the roof. Granny Thistle charmed the scarecrows years ago.
 
-**Ways on:**
-
-- Back to the farm.
-
-**To find** (offer these as search options, mixed with red herrings of your own):
-
-- Granny can charm new hats (any hats will do), but she wants something: the apple pie, or help getting her goat off the roof.
-- Her shelf: card 18, Antitoxin, and card 25, Potion of climbing, for 10 gold each.
-- Her cat: no help at all.
+| | |
+|---|---|
+| Way on | Back to the farm |
+| To find | Granny can charm new hats (any hats will do), but she wants something: the apple pie, or help getting her goat off the roof |
+| To find | Her shelf: card 18, Antitoxin, and card 25, Potion of climbing, for 10 gold each |
+| Nothing | Her cat: no help at all |
 
 ## Links between levels
 
-- Ladder 1: down on Mole C3, up on Seal C4.
+| Link | Down | Up |
+|---|---|---|
+| Ladder 1 | Mole C3 | Seal C4 |
 
 ## Twist
 
 New hats won't work unless they're charmed. The heroes can win the old hats back from the crows' nest, or get Granny Thistle to charm new ones. Either way, the scarecrows only march back if someone asks them nicely.
 
-## Loot
+## The map's own kit find
+
+Grizzlebeak's pink teacup crown (A4), if it isn't smashed: unknown until identified. The hero takes a blank card and writes "Unknown pink teacup" (kit page, Unknown items). Once identified, they write:
+
+**Teacup of comfort.** Carried, magic. Once a mission, an action: pour a cup of hot tea that heals a friend next to you 1d4 + 2. **Value 10.**
+
+Gold and cards on this map come only from the To find lists.
+
+## The longer nights
+
+Granny Thistle says the crows grow bolder because dusk comes earlier every week, and her old charms are fading in the dark.
+
+# PART 3: THE ENDING
+
+## Exits and rewards
+
+| Exit | What happens | Reward |
+|---|---|---|
+| Win | The scarecrows are back on their posts before sunset, and Grizzlebeak's crows are driven off. The harvest feast goes ahead | 20 gold each |
+| Partial | The scarecrows return, but late: half the field is gone. Or Grizzlebeak escapes with the old hats | 10 gold each |
+| Lose | Sunset, and the fields are bare. Mallow can't pay, and the crows will be back next year | Nothing |
+
+# PART 4: AUTHOR NOTES
+
+For map authors. Lantern never reads or uses this part: in play, every fight comes from the rating page.
+
+## Kit check
+
+Tiles used: Stag (tile 3), Wolf (tile 10), Fox (tile 1), Lynx (tile 6), Badger (tile 4), Hare (tile 2), Mole (tile 7), Seal (tile 8), Heron (tile 5), Otter (tile 11). 10 faces, each from a different tile.
+
+Checked against the printed tiles: every join has a way through, no tile is used on both sides, and every token and link sits on a square it is allowed on.
+
+## Notes moved out of play (second pass)
+
+- "Stage 0" (an old label) is removed; the foes it named are under Who fights.
+- "Leader: two attacks a turn from level 4" is now read from the Attacks a turn column.
+- The blank-card example said "Unknown silver ring"; now "Unknown pink teacup".
+- Still to do when this map is rebuilt: a Fights section with squares, a rating page, traps, Nature lines, a clock by setting, an example win speech.
+- Nature lines no longer repeat "attacks the nearest hero every turn": it is the rule for every foe (`lantern.md`, A foe's turn).
+- Opponent numbers no longer explain To hit, Saves and Damage (`lantern.md`, Rolls), or repeat the Ranged foe rule (`lantern.md`, A foe's turn).
+
+## Loot table (values are on the kit page; places are in the To find lists)
 
 Everything worth carrying on this map, by area. Values are what a hero gets for selling it to the trader. Gold and cards come only from the To find lists.
 
@@ -194,29 +228,3 @@ Everything worth carrying on this map, by area. Values are what a hero gets for 
 | A4 | Rarest find: Teacup of comfort (blank card) | 10 |
 
 **Rarest find: Teacup of comfort.** Grizzlebeak's pink teacup crown, if it isn't smashed: unknown until identified. It goes on a blank card as an unknown item: the hero writes only "Unknown" and what it looks like ("Unknown silver ring"), with no effect and no value. Once identified (by the trader for 10 gold, by Sereth or Corin with an Arcana check, difficulty 13, outside a fight, or by Alchemist's nose for a liquid), they write the true name, the effect and the value: **Teacup of comfort.** Carried, magic. Once a mission, an action: pour a cup of hot tea that heals a friend next to you 1d4 + 2. **Value 10.** An unknown item can't be used until it's identified.
-
-## The longer nights
-
-Granny Thistle says the crows grow bolder because dusk comes earlier every week, and her old charms are fading in the dark.
-
-# PART 3: THE ENDING
-
-## Exits and rewards
-
-| Exit | What happens | Reward |
-|---|---|---|
-| Win | The scarecrows are back on their posts before sunset, and Grizzlebeak's crows are driven off. The harvest feast goes ahead. | 20 gold each |
-| Partial | The scarecrows return, but late: half the field is gone. Or Grizzlebeak escapes with the old hats. | 10 gold each |
-| Lose | Sunset, and the fields are bare. Mallow can't pay, and the crows will be back next year. | Nothing |
-
-Found gold on this map comes only from the To find lists above. Any card a hero takes is a printed card by number; give the usual instructions (`lantern.md`, Searching and finds of the rules).
-
-# PART 4: AUTHOR NOTES
-
-For map authors. Lantern never reads or uses this part: in play, every fight comes from the rating page.
-
-## Kit check
-
-Tiles used: Stag (tile 3), Wolf (tile 10), Fox (tile 1), Lynx (tile 6), Badger (tile 4), Hare (tile 2), Mole (tile 7), Seal (tile 8), Heron (tile 5), Otter (tile 11). 10 faces, each from a different tile.
-
-Checked against the printed tiles: every join has a way through, no tile is used on both sides, and every token and link sits on a square it is allowed on.

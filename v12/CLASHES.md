@@ -75,3 +75,5 @@ Each was decided so the work could go on. "Was" is what the level1 files said.
 | 45 | `maps/siege-lantern-tavern.md` | "The Smother pours over the wall without stopping" against "not over the Tavern wall: it comes in through a gate" | Through a gate only: it is the bold statement, and the barricade rule depends on it |
 | 46 | `maps/siege-lantern-tavern.md` | Ash-Captain Varn was "her" in the text and "he" in the loot table | "she" |
 | 47 | `maps/siege-lantern-tavern.md` | The scripted first two rounds of the final wave quote Normal's numbers only (100 of 120, crush 40, drink 20) | Kept, with a line saying to use the setting's own hit points and crush on Easy and Hard |
+| 48 | `maps/aside/brambleford-well.md` | Fight tables still had rows for 1 and 2 heroes | Removed (ruling 13: parties are 3 or 4 heroes). The old rows are kept in the map's author notes |
+| 49 | The four maps in `maps/aside/` | Each blank-card example said "Unknown silver ring" whatever the item was | Each now names its own item |
