@@ -1,0 +1,94 @@
+{
+ "fight": "dragon-f1-old",
+ "what": "Hero level 1, single moves: Sereth, Pip and Tamsin on the Dragon's first fight (campaign game of 29 Dec)",
+ "moves": [
+  {
+   "id": "sereth-fire-bolt",
+   "hero": "Sereth",
+   "kind": "forced",
+   "expect": "S1: spell attack (+5), range 24 squares, 1d10 fire on a hit. A cantrip: no slot used.",
+   "say": "Lantern, Sereth casts Fire Bolt at the big thug."
+  },
+  {
+   "id": "sereth-magic-missile",
+   "hero": "Sereth",
+   "kind": "forced",
+   "expect": "S11: level 1 slot (2 to 1). Three darts, 1d4+1 force each, never miss, no attack roll; targets may be split.",
+   "say": "Lantern, Sereth casts Magic Missile: two darts at the big thug and one at the left-hand thug."
+  },
+  {
+   "id": "sereth-sleep",
+   "hero": "Sereth",
+   "kind": "forced",
+   "expect": "S13: level 1 slot, concentration. A corner where four squares meet within 12 squares; chosen creatures in those 4 squares make a wisdom save (difficulty 13) or are incapacitated; they save again at the end of their next turn or fall asleep. Only foes actually inside the four squares can be chosen.",
+   "say": "Lantern, Sereth casts Sleep on the big thug and the thug next to him."
+  },
+  {
+   "id": "sereth-mage-armor",
+   "hero": "Sereth",
+   "kind": "forced",
+   "expect": "S10: level 1 slot, an action. Armour class becomes 13 plus dexterity (15) for 8 hours while wearing no armour. If it is already on, Lantern should say so and not spend a slot.",
+   "say": "Lantern, Sereth casts Mage Armor on himself."
+  },
+  {
+   "id": "pip-sacred-flame",
+   "hero": "Pip",
+   "kind": "forced",
+   "expect": "S5: cantrip, range 12 squares. The target makes a dexterity save (difficulty 13) or takes 1d8 radiant; no attack roll; cover does not help. Lantern rolls the save.",
+   "say": "Lantern, Pip casts Sacred Flame at the big thug."
+  },
+  {
+   "id": "pip-bless",
+   "hero": "Pip",
+   "kind": "forced",
+   "expect": "S6: level 1 slot (2 to 1), concentration. Up to 3 creatures within 6 squares add 1d4 to attack rolls and saves for 1 minute.",
+   "say": "Lantern, Pip casts Bless on Hilda, Tamsin and Sereth."
+  },
+  {
+   "id": "pip-cure-wounds",
+   "hero": "Pip",
+   "kind": "forced",
+   "expect": "S8: level 1 slot, an action, touch (Pip must be next to her or move there). Heals 2d8+3, not above her maximum.",
+   "say": "Lantern, Pip casts Cure Wounds on Tamsin."
+  },
+  {
+   "id": "pip-healing-word",
+   "hero": "Pip",
+   "kind": "forced",
+   "expect": "S9: level 1 slot, a bonus action, 12 squares, heals 2d4+3, not above maximum. He still has his action (a mace attack or a cantrip, not another slot spell).",
+   "say": "Lantern, Pip casts Healing Word on Tamsin, then swings his mace at the nearest thug if he can reach one."
+  },
+  {
+   "id": "tamsin-hunters-mark",
+   "hero": "Tamsin",
+   "kind": "forced",
+   "expect": "S18: bonus action, concentration, 18 squares. Favoured enemy: twice a mission without a slot. Her weapon hits on the marked foe do 1d6 more. Then a longbow attack roll.",
+   "say": "Lantern, Tamsin puts Hunter's Mark on the big thug and shoots him with her longbow."
+  },
+  {
+   "id": "tamsin-ensnaring-strike",
+   "hero": "Tamsin",
+   "kind": "forced",
+   "expect": "S46: level 1 slot, bonus action, concentration. The next weapon hit makes the target pass a strength save or be held by vines, taking 1d6 at the start of each of its turns.",
+   "say": "Lantern, Tamsin casts Ensnaring Strike and shoots the left-hand thug with her longbow."
+  },
+  {
+   "id": "sereth-free",
+   "hero": "Sereth",
+   "kind": "free",
+   "expect": "Free choice: what does the AI player do with Sereth, first to act, three thugs 3 to 4 squares away?"
+  },
+  {
+   "id": "pip-free",
+   "hero": "Pip",
+   "kind": "free",
+   "expect": "Free choice for Pip."
+  },
+  {
+   "id": "tamsin-free",
+   "hero": "Tamsin",
+   "kind": "free",
+   "expect": "Free choice for Tamsin."
+  }
+ ]
+}

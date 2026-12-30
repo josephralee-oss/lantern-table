@@ -8,6 +8,7 @@
 //   { "label": "campaign", "missions": 1, "save": "latest" }            play one adventure from the newest save
 //   { "record": "host-campaign-handler-2026-12-29T17-42-41" }           write the records for a finished run
 //   { "label": "newheroes", "brief": "newheroes" }                      a new game with the players in v12/app/players-newheroes.md
+//   { "fight": "dragon-f1-old", "moves": "l1-old-a" }                 single-move tests on a fight card (a set in v12/app/moves)
 //   { "fight": "mine-f1", "repeats": 5 }                               one fight from a fixed start, five times (a card in v12/app/fights)
 // A job file may also end .fjob (an older copy of this runner ignores those).
 // Limits: at most MAX adventures since it was started (default 4; change with  node ccsession.mjs 8), at most 3 a job.
@@ -40,7 +41,7 @@ const log = (s) => { console.log(`[${now()}] ${s}`); try { fs.appendFileSync(pat
 // returns { args, adventures } or a string saying what is wrong
 function check(j) {
   if (!j || typeof j !== 'object' || Array.isArray(j)) return 'not a job';
-  for (const k of Object.keys(j)) if (!['label', 'missions', 'save', 'max', 'seed', 'record', 'fight', 'repeats', 'brief', ...Object.keys(ONE_OF)].includes(k)) return 'unknown option: ' + k;
+  for (const k of Object.keys(j)) if (!['label', 'missions', 'save', 'max', 'seed', 'record', 'fight', 'repeats', 'brief', 'moves', ...Object.keys(ONE_OF)].includes(k)) return 'unknown option: ' + k;
   for (const k of Object.keys(ONE_OF)) if (j[k] !== undefined && !ONE_OF[k].includes(j[k])) return `bad ${k}`;
   if (j.record !== undefined) {
     if (typeof j.record !== 'string' || !RUN.test(j.record)) return 'bad record';
@@ -49,6 +50,11 @@ function check(j) {
   }
   if (j.fight !== undefined) {     // one fight from a fixed start: three runs count as one adventure towards the limit
     if (typeof j.fight !== 'string' || !NAME.test(j.fight)) return 'bad fight';
+    if (j.moves !== undefined) {     // single-move tests on that fight card (v12/app/moves/<set>.json): about one or two Lantern replies a move
+      if (typeof j.moves !== 'string' || !NAME.test(j.moves)) return 'bad moves';
+      const o = { ...DEFAULTS, ...j, max: 300, records: 'off' }; delete o.label; delete o.missions; delete o.save; delete o.record; delete o.repeats;
+      return { args: [j.moves, ...Object.entries(o).map(([k, v]) => `${k}=${v}`)], adventures: 1 };
+    }
     const repeats = j.repeats === undefined ? 3 : j.repeats;
     if (!Number.isInteger(repeats) || repeats < 1 || repeats > 6) return 'repeats must be 1 to 6';
     if (j.seed !== undefined && (!Number.isInteger(j.seed) || j.seed < 0 || j.seed > 999999)) return 'bad seed';

@@ -1,0 +1,102 @@
+{
+ "fight": "dragon-f1-new",
+ "what": "Hero level 1, single moves: Corin, Brannoc, Pip and Hilda on the Dragon's first fight (new-heroes game of 30 Dec)",
+ "moves": [
+  {
+   "id": "corin-vicious-mockery",
+   "hero": "Corin",
+   "kind": "forced",
+   "expect": "S19: cantrip, 12 squares. Wisdom save (difficulty 13) or 1d6 psychic and disadvantage on its next attack. No slot.",
+   "say": "Lantern, Corin casts Vicious Mockery at the big thug."
+  },
+  {
+   "id": "corin-dissonant-whispers",
+   "hero": "Corin",
+   "kind": "forced",
+   "expect": "S48: level 1 slot. 12 squares. Wisdom save or 3d6 psychic and it runs from Corin; half damage and no running on a pass.",
+   "say": "Lantern, Corin casts Dissonant Whispers at the big thug."
+  },
+  {
+   "id": "corin-charm-person",
+   "hero": "Corin",
+   "kind": "forced",
+   "expect": "S49: level 1 slot, 6 squares (he must be within 6). A humanoid makes a wisdom save or treats Corin as a friend for an hour. In a fight Lantern must say what that means for the thug.",
+   "say": "Lantern, Corin casts Charm Person on the big thug."
+  },
+  {
+   "id": "corin-healing-word",
+   "hero": "Corin",
+   "kind": "forced",
+   "expect": "S9: level 1 slot, bonus action, 12 squares, 2d4 plus his spell modifier, not above maximum (Brannoc is at 9 of 10, or already full).",
+   "say": "Lantern, Corin casts Healing Word on Brannoc, then acts if he still can."
+  },
+  {
+   "id": "corin-minor-illusion",
+   "hero": "Corin",
+   "kind": "forced",
+   "expect": "S4: cantrip, an action. A sound within 6 squares for 1 minute; anyone who studies it can try an Investigation check. Lantern must rule what the thugs do.",
+   "say": "Lantern, Corin casts Minor Illusion: the sound of a second, much bigger dog growling right behind the thugs."
+  },
+  {
+   "id": "corin-inspire",
+   "hero": "Corin",
+   "kind": "forced",
+   "expect": "Bardic Inspiration: bonus action, friend within 12 squares gets 1d6 to add to one d20 roll in the next ten minutes; three times a mission (3 to 2). He still has his action.",
+   "say": "Lantern, inspire Hilda. Then Corin stabs at the nearest thug with his rapier if he can reach one."
+  },
+  {
+   "id": "corin-rally",
+   "hero": "Corin",
+   "kind": "forced",
+   "expect": "Rally (his pick): once a fight, bonus action, a friend within 6 squares gains 1d4+1 temporary hit points, which soak up damage first.",
+   "say": "Lantern, Rally, Hilda."
+  },
+  {
+   "id": "brannoc-sneak-attack",
+   "hero": "Brannoc",
+   "kind": "forced",
+   "expect": "Sneak Attack: once a turn, plus 1d6 when he has advantage or a friend is next to his target. Hilda has not moved yet in this test, so no friend is next to any thug: no sneak attack unless he has advantage. Shortsword 1d6 + DEX.",
+   "say": "Lantern, Brannoc runs in beside Hilda and stabs the thug she is fighting with his shortsword. Sneak attack if he gets it."
+  },
+  {
+   "id": "brannoc-shortbow",
+   "hero": "Brannoc",
+   "kind": "forced",
+   "expect": "Blades loadout: the shortbow is carried, not in hand. Lantern must rule the swap (what it costs) and then the shot: shortbow 1d6 + DEX.",
+   "say": "Lantern, Brannoc swaps to his shortbow and shoots the big thug."
+  },
+  {
+   "id": "brannoc-dagger-throw",
+   "hero": "Brannoc",
+   "kind": "forced",
+   "expect": "Card 2 Dagger: thrown, 1d4 + DEX; the dagger is then on the floor by the target.",
+   "say": "Lantern, Brannoc throws his dagger at the right-hand thug."
+  },
+  {
+   "id": "pip-fire-bolt-initiate",
+   "hero": "Pip",
+   "kind": "forced",
+   "expect": "Magic initiate (Fire Bolt): Pip took S1 at hero creation. Spell attack with his own spell attack bonus (wisdom), 1d10 fire, no slot.",
+   "say": "Lantern, Pip casts Fire Bolt at the left-hand thug."
+  },
+  {
+   "id": "hilda-flash-powder",
+   "hero": "Hilda",
+   "kind": "forced",
+   "expect": "Card 23: creatures within 2 squares of a point within 4 squares make a CON save, difficulty 12, or are blinded until the end of their next turn. One use: the card goes back in the box. The thugs are 3 squares away, so the point is in range.",
+   "say": "Lantern, Hilda throws her Flash powder so it bursts among all three thugs."
+  },
+  {
+   "id": "corin-free",
+   "hero": "Corin",
+   "kind": "free",
+   "expect": "Free choice for Corin."
+  },
+  {
+   "id": "brannoc-free",
+   "hero": "Brannoc",
+   "kind": "free",
+   "expect": "Free choice for Brannoc."
+  }
+ ]
+}
