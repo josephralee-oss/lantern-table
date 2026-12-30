@@ -4,7 +4,7 @@
 
 ## Setup screen
 
-Render this with the inline widget tool during setup only (`stage-setup.md`). Use it exactly as written, except the `KITS` line, which lists the kits listed in `stage-setup.md`, and the `SC` line: fetch `campaign.md` first, then put in it every opening from the mission pool, each as ["title", "two or three words about it", "audience"], with the audience exactly as in the pool's Audience column. The screen shows three that suit the chosen group, and more on request.
+Render this with the inline widget tool during setup only (`stage-setup.md`). Use it exactly as written, except the `KITS` line, which lists the kits listed in `stage-setup.md`, and the `SC` line: fetch `campaign.md` first, then put in it every unplayed opening from the mission pool, those whose Status is Ready first, each as ["title", "its In a few words from the pool", "audience"], with the audience exactly as in the pool's Audience column. The screen shows, in that order, every one that suits the chosen group. Every question, label and description on it is the same as in `stage-setup.md`, The setup questions: if one changes there, change it here.
 
 ```html
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@ Render this with the inline widget tool during setup only (`stage-setup.md`). Us
 .lt .e{font-size:13px;color:var(--text-danger);min-height:18px;margin-top:6px}
 </style>
 <div class="lt">
-<h2 class="sr-only">Lantern Table setup screen: choose game, your kit, how you play, players, dice, heroes, first adventure and a name, then start.</h2>
+<h2 class="sr-only">Lantern Table setup screen: choose game, your kit, how you play, who is playing, players, dice, heroes, first adventure and a name, then start.</h2>
 <div style="text-align:center;padding:1rem 0 .25rem">
 <div style="font-family:'IM Fell English SC',serif;font-size:36px;line-height:1.1">Lantern Table</div>
 <div style="font-size:14px;color:var(--text-secondary)">Choose your tale, then light the lantern</div>
@@ -29,20 +29,19 @@ Render this with the inline widget tool during setup only (`stage-setup.md`). Us
 </div>
 <script>
 (()=>{
-const S={mode:'',kit:'Kit 10',play:'',players:0,group:'',diff:'',scen:'',dice:'Mixed (Recommended)',heroes:[],name:'',shown:3};
-const H=[['Brannoc','Human Rogue'],['Hilda','Dwarf Fighter'],['Pip','Halfling Cleric'],['Sereth','Elf Wizard'],['Tamsin','Human Ranger'],['Corin','Gnome Bard']];
+const S={mode:'',kit:'Kit 10',play:'',players:0,group:'',scen:'',dice:'',heroes:[],name:''};
+const H=[['Brannoc','Human Rogue: sneaky, quick, sneak attacks'],['Hilda','Dwarf Fighter: tough, heavy armour, big hammer'],['Pip','Halfling Cleric: heals friends, lucky'],['Sereth','Elf Wizard: powerful spells, fragile'],['Tamsin','Human Ranger: deadly with a bow, tracks anything'],['Corin','Gnome Bard: songs, tricks and healing words']];
 const KITS=[['Kit 10','Six heroes, 12 map tiles, cards with printed values']];
-const PL=[['Adventure','Three ideas each turn, and anything else you can imagine. Fighting is for fun: no deaths or gore'],['Challenge (beta)','Choices by letter, Fate tokens, a clock on every adventure, and fights you can lose']];
-const DI=[['The players','You roll for heroes and monsters'],['Mixed (Recommended)','You roll for your heroes, Lantern rolls for the monsters'],['Auto roll','No dice needed: Lantern rolls everything']];
-const D=[['Normal',"Fighting is a reasonable challenge. You'll need to work together to win"],['Hard',"For people who don't like winning"]];
-const DX={'Adventure':'Fewer monsters in every fight, and no time limit: take as long as you like. Checks are 2 easier. No Fate tokens: Lantern suggests three things each turn, and you can do anything else you can imagine. A hero at 0 hit points is just knocked down: no rolls and no injuries, and a friend can help them up.','Normal':'The standard game. Every fight is sized for the number of heroes. There is a deadline: time for most things, but not everything. Each hero starts with 3 Fate tokens. A hero at 0 hit points makes death saves, and one knocked out cold comes back with an injury.','Hard':'More monsters in every fight, and less time: you will need a plan and to skip some things. Checks are 2 harder. Each hero starts with only 2 Fate tokens. Death saves as on Normal, and a hero knocked out cold comes back with 2 injuries.'};
+const PL=[['Adventure','Three ideas each turn, and anything else you can imagine. No clock'],['Challenge: Normal','Choices by letter, Fate tokens and a clock. A challenge where defeat can be costly'],['Challenge: Hard',"For people who don't like winning"]];
+const SAY={'Adventure':'Adventure mode','Challenge: Normal':'Challenge mode, Normal difficulty','Challenge: Hard':'Challenge mode, Hard difficulty'};
+const DI=[['We roll','Roll a real d20 for your heroes and say the number'],['Roll for us','No dice needed']];
+const DX={'Adventure':'Easier fights, and no time limit: take as long as you like. Checks are 2 easier. No Fate tokens: Lantern suggests three things each turn, and you can do anything else you can imagine. A hero at 0 hit points is just knocked down: no rolls and no injuries, and a friend can help them up.','Challenge: Normal':'The standard game. Every fight is sized for your party. There is a deadline: time for most things, but not everything. Each hero starts with 3 Fate tokens. A hero at 0 hit points makes death saves, and one knocked out cold comes back with an injury.','Challenge: Hard':'Harder fights, and less time: you will need a plan and to skip some things. Checks are 2 harder. Each hero starts with only 2 Fate tokens. Death saves as on Normal, and a hero knocked out cold comes back with 2 injuries.'};
 const PN={1:'One player runs all four heroes',2:'Two heroes each: four in the party',3:'One hero each: three in the party',4:'One hero each: four in the party'};
-const G=[['Adults and older children','All ages and grown-up tales'],['Groups including younger children','All ages and gentle, silly tales']];
+const G=[['Adults and older children','Tales for all ages, and darker grown-up ones'],['Groups including younger children','Tales for all ages, and gentle, silly ones']];
 const SC=[["Opening 1",'A few words','All ages'],["Opening 2",'A few words','Young family'],["Opening 3",'A few words','Grown-up']];
 const OK={'Adults and older children':['Grown-up','All ages'],'Groups including younger children':['Young family','All ages']};
-function mix(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function opts(g){if(!S.pool)S.pool={};if(!S.pool[g]){let a=mix(SC.filter(x=>OK[g].includes(x[2])));if(a.length<3)a=a.concat(mix(SC.filter(x=>!a.includes(x))));S.pool[g]=a}return S.pool[g]}
-function grp(){return S.play==='Adventure'?'Groups including younger children':S.group}
+function opts(g){const a=SC.filter(x=>OK[g].includes(x[2]));return a.length?a:SC}
+function grp(){return S.group}
 function count(){return S.players===3?3:4}
 function owner(i){return S.players===1?1:S.players===2?(i%2)+1:i+1}
 const root=document.getElementById('lt-app');
@@ -54,12 +53,12 @@ if(S.mode==='Existing game'){h+='<div style="margin-top:1rem"><button data-k="go
 if(S.mode==='New game'){
 h+='<h3>Which kit do you have?</h3>'+chips('kit',KITS,S.kit);
 h+='<h3>How do you want to play?</h3>'+chips('play',PL,S.play);
-if(S.play==='Adventure')h+='<div class="p">'+DX.Adventure+'</div>';
-if(S.play==='Challenge (beta)'){h+='<h3>Difficulty</h3>'+chips('diff',D,S.diff)+'<div class="p">'+(S.diff?DX[S.diff]:'Tap a difficulty to see what it changes.')+'</div>';h+='<h3>Who\'s playing</h3>'+chips('group',G,S.group)}
+h+='<div class="p">'+(S.play?DX[S.play]:'Tap one to see what it changes.')+'</div>';
+h+='<h3>Who\'s playing?</h3>'+chips('group',G,S.group);
 h+='<h3>Players</h3>'+chips('players',[['1'],['2'],['3'],['4']].map(x=>[x[0],PN[x[0]]]),String(S.players||''));
-h+='<h3>Who rolls the dice?</h3>'+chips('dice',DI,S.dice);
+h+='<h3>Who rolls for your heroes?</h3>'+chips('dice',DI,S.dice);
 if(S.players){h+='<h3>Heroes</h3>';for(let i=0;i<count();i++){h+='<div class="p">Hero '+(i+1)+', for Player '+owner(i)+'</div>'+chips('hero',H.map(([n,d])=>{const t=S.heroes.indexOf(n);return [n,(t>-1&&t!==i)?'Taken, hero '+(t+1):d]}),S.heroes[i]||'',i)}}
-if(!grp())h+='<h3>Your first adventure</h3><div class="p">Choose how you play and who\'s playing to see the adventures.</div>';else{const all=opts(grp());h+='<h3>Your first adventure</h3>'+chips('scen',all.slice(0,S.shown).map(x=>[x[0],x[1]]),S.scen);if(all.length>S.shown)h+='<div style="margin-top:8px"><button data-k="more">More adventures</button></div>'}
+if(!grp())h+='<h3>Your first adventure</h3><div class="p">Choose who\'s playing to see the adventures.</div>';else h+='<h3>Your first adventure</h3>'+chips('scen',opts(grp()).map(x=>[x[0],x[1]]),S.scen);
 h+='<h3>Name this game</h3><div class="p">Optional. For example, The Lee Family.</div><input id="nm" type="text" maxlength="40" value="'+q(S.name)+'" style="width:100%;box-sizing:border-box;min-height:44px;font-size:15px">';
 h+='<div style="margin-top:1.5rem"><button data-k="go" style="width:100%;min-height:44px">Light the lantern ↗</button><div class="e" id="err"></div></div>'}
 root.innerHTML=h}
@@ -68,20 +67,18 @@ root.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
 if(k==='copy'){const ta=b.parentNode.querySelector('textarea');ta.focus();ta.select();const ok=()=>{b.textContent='Copied'};const old=()=>{try{document.execCommand('copy')}catch(x){}ok()};try{navigator.clipboard.writeText(ta.value).then(ok,old)}catch(x){old()}return}
 if(k==='mode')S.mode=v;
 if(k==='kit')S.kit=v;
-if(k==='play'){S.play=v;S.scen='';S.shown=3}
+if(k==='play')S.play=v;
 if(k==='players'){S.players=+v;S.heroes=S.heroes.slice(0,count())}
-if(k==='group'){S.group=v;S.scen='';S.shown=3}
-if(k==='diff')S.diff=v;
+if(k==='group'){S.group=v;S.scen=''}
 if(k==='dice')S.dice=v;
 if(k==='scen')S.scen=v;
-if(k==='more')S.shown+=3;
 if(k==='hero'){const i=+b.dataset.i,t=S.heroes.indexOf(v);if(t>-1&&t!==i)S.heroes[t]=undefined;S.heroes[i]=v}
 if(k==='go'){
 if(S.mode==='Existing game'){send('Existing game');return}
 const err=document.getElementById('err');let m='';
-if(!S.play)m='Choose how you want to play';else if(S.play!=='Adventure'&&!S.diff)m='Choose a difficulty';else if(!grp())m='Choose who\'s playing';else if(!S.players)m='Choose how many players';else if(!S.scen)m='Choose an adventure';else{for(let i=0;i<count();i++)if(!S.heroes[i]){m='Choose hero '+(i+1);break}}
+if(!S.play)m='Choose how you want to play';else if(!grp())m='Choose who\'s playing';else if(!S.players)m='Choose how many players';else if(!S.dice)m='Choose who rolls for your heroes';else if(!S.scen)m='Choose an adventure';else{for(let i=0;i<count();i++)if(!S.heroes[i]){m='Choose hero '+(i+1);break}}
 if(m){err.textContent=m;return}
-let t='New game, '+S.kit+', '+(S.play==='Adventure'?'Adventure mode':'Challenge mode, '+S.diff+' difficulty')+', '+S.players+(S.players===1?' player, ':' players, ')+grp()+', '+S.scen;
+let t='New game, '+S.kit+', '+SAY[S.play]+', '+S.players+(S.players===1?' player, ':' players, ')+grp()+', '+S.scen;
 for(let i=0;i<count();i++)t+=', Hero '+(i+1)+' '+S.heroes[i]+' (Player '+owner(i)+')';
 t+=', Dice: '+S.dice+(S.name.trim()?', Game: '+S.name.trim():'')+'.';
 send(t);return}

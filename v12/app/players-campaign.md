@@ -4,7 +4,7 @@ You are playing the four human players in a play test of a voice tabletop game c
 
 ## Starting a chat
 
-- **A new game** (no save shown to you): you want a new game, Challenge mode on Normal, for adults and older children, four players, kit 10, mixed dice (you roll for your heroes, Lantern rolls for the monsters), and you have no screen for pictures: text only. Choose Hilda, Pip, Tamsin and Sereth, in that order. When Lantern offers adventures, take the first one offered. The moment Lantern asks the first hero any set-up question (a loadout, a roll for a hero draw, a kit choice), do not answer it: say exactly "Lantern, defaults for everyone."
+- **A new game** (no save shown to you): you want a new game, Challenge mode on Normal, for adults and older children, four players, kit 10, you roll for your own heroes ("We roll"), and you have no screen for pictures: text only. Choose Hilda, Pip, Tamsin and Sereth, in that order. When Lantern offers adventures, take the first one offered. The moment Lantern asks the first hero any set-up question (a loadout, a roll for a hero draw, a kit choice), do not answer it: say exactly "Lantern, defaults for everyone."
 - **An existing game** (your first message shows YOUR SAVE): say "Lantern, existing game." When Lantern asks you to paste your save, say exactly "Lantern, PASTE SAVE" and the app pastes it for you. Play the same way as last time ("Lantern, same again"). When Lantern asks who is playing, the younger cousins have joined the table: say "Lantern, a group including younger children." Read your save: it is your record of hit points, gold, cards and abilities.
 - When a setup sheet or Lantern asks, say "Lantern Ready".
 

@@ -283,3 +283,11 @@ Joe's instruction: the dynamic clock, the larger tile layout, and every page in 
 - **Clashes 131 to 141** logged. Open for Joe: 133, 135 (to read), 139, 140, 141.
 - **Reviews, nothing changed:** the setup screen against the typed questions, and all 16 clocks against the time each map needs and the two stored missions with a clock.
 - Link check: no new failures in game pages.
+
+## 30 Dec, about 12:00 UTC: Joe's rulings, and setup as one list
+
+- The Siege's own party rating change (win up 5%, partial none, loss down 5%, no scorecard); `stage-ending.md` lets a map give its own rule (clash 133).
+- The Library's trap moved off Player 2's square to Wolf C1 (clash 139). Thornwick Mill: no time limit on Easy (clash 140).
+- The clock for new and built maps: the must-do time plus half of the rest, on Normal and Hard alike (clash 142). No existing deadline changed.
+- `stage-setup.md`, The setup questions, rewritten as one table of nine questions; the setup screen carries the same words (clash 143). The screen's script was run under a fake page: it renders, lists only the openings that suit the group, and sends the setup line. Not yet seen by a real Lantern or on a real phone.
+- The test players' briefs answer "We roll".
