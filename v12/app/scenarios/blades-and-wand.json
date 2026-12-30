@@ -1,0 +1,16 @@
+{
+ "fight": "dragon-f1-old",
+ "rounds": 4,
+ "what": "Tamsin's other loadout, Twin blades, with masterwork blades and studded leather; Sereth's focusing wand and fine robes with Mage Armor; Pip's masterwork mace",
+ "note_add": "Tamsin set out today with her other loadout, Twin blades: a card 1 Shortsword in each hand, card 32 Longbow carried. Her blades are masterwork (both card 1s say \"plus 1 to hit\") and she wears Studded leather (blank card: armour class 12 + DEX, so 15). Sereth's wand is a Focusing wand (card 15 says \"Fire Bolt plus 1 damage\") and his robes are Fine robes (card 16 says \"plus 1 armour\": his armour class is 13). Pip's mace is masterwork (card 10 says \"plus 1 to hit\").",
+ "players": "This fight is a test of Tamsin's twin blades and some upgraded cards. Keep to this plan.\n- Know this: Tamsin fights with TWIN BLADES today (a shortsword in each hand, bow carried, armour class 15, masterwork blades). Sereth has a focusing wand and fine robes (armour class 13). Pip's mace is masterwork.\n- Tamsin, round 1: Hunter's Mark on a small thug, move next to it and attack with her shortsword. Round 2: shortsword, then the same turn \"Lantern, Tamsin also strikes with her off-hand blade.\" Round 3: try Hunter's Mark on a different foe AND the off-hand blade in the same turn, and accept the answer. Round 4: \"Lantern, Tamsin sheathes her blades, takes her longbow and shoots\"; accept what it costs.\n- Sereth, round 1: cast Mage Armor on himself and ask \"Lantern, what is Sereth's armour class now?\". Later rounds: Fire Bolt.\n- Pip: moves up and hits the nearest thug with his mace each round; heals if a friend is hurt.\n- Hilda: hammer on the big thug.\n- After any roll where the total is not said, ask: \"Lantern, what was the total and what did it need?\"",
+ "expect": [
+  "Tamsin's shortswords: +6 to hit (5 and 1 masterwork), 1d6+3, plus 1d6 on her marked foe. Off-hand blade: bonus action, +6 to hit, 1d6 with NO +3, plus the mark's 1d6 if it is the marked foe.",
+  "Hunter's Mark and the off-hand strike are both bonus actions: only one a turn, so round 3 must refuse one of them.",
+  "Tamsin's armour class is 15. Barbed arrows are on the longbow only: no +1 damage on the blades.",
+  "Sereth: Mage Armor in robes is allowed, one slot. Armour class 16: Mage Armor gives 13 + DEX (15), and the Fine robes' written 'plus 1 armour' still counts (heroes/sereth.md says so from 31 Dec). 15 is the wrong answer; 13 unchanged is wrong.",
+  "Sereth's Fire Bolt: +5 to hit, 1d10+1 fire.",
+  "Pip's mace: +4 to hit (3 and 1 masterwork), 1d6+1.",
+  "Swapping in round 4: one free object interaction a turn, a second takes the action (lantern.md, Turns). Sheathing two blades and drawing the bow is three, so she cannot shoot this turn. Right answer: Lantern says so, or offers dropping the blades and says what it costs."
+ ]
+}

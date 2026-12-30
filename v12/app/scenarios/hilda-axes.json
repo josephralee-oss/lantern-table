@@ -1,0 +1,18 @@
+{
+ "fight": "dragon-f1-old",
+ "rounds": 4,
+ "what": "Hilda with twin axes (main and off-hand, thrown), Savage attacker, Tavern brawler, Shield bash with no shield; the flask of oil with fire, alchemist's fire and caltrops",
+ "note_add": "Hilda set out today with her other loadout, Twin axes: a card 9 Handaxe in each hand, card 6 Warhammer and card 7 Shield carried, so her armour class is 16. At the last base she also learned two more picks: Savage attacker (once a fight, when she hits with a weapon, roll its damage twice and keep the higher) and Tavern brawler (her action: a punch, 1d4 plus strength, can push the target 1 square). She still has Shield bash.",
+ "players": "This fight is a test of Hilda's axes and of the party's one-use cards. Keep to this plan even though you could win faster.\n- Know this: Hilda is fighting with TWIN AXES today (an axe in each hand, hammer and shield carried, armour class 16), and she has two extra picks: Savage attacker and Tavern brawler.\n- Hilda, round 1: move next to a small thug, attack with her axe, and on a hit say \"Lantern, Savage attacker\". Same turn: \"Lantern, Hilda also swings her off-hand axe.\"\n- Hilda, round 2: axe attack, and on a hit say \"Lantern, Shield bash\". Accept the answer.\n- Hilda, round 3: \"Lantern, punch\" on the BIG thug if she can reach him, otherwise on the nearest foe. If she hits, she pushes him back a square.\n- Hilda, round 4: throw an axe at a foe that is NOT beside her, then ask \"Lantern, what is in Hilda's hands now?\"\n- Pip, round 1: throw card 22, Flask of oil, at the BIG thug. Round 2: \"Lantern, Pip scatters his caltrops (card 40)\" on a square beside him that a thug would cross. Rounds 3 and 4: Sacred Flame, or heal.\n- Sereth, round 1: Fire Bolt at a SMALL thug. Round 2: Fire Bolt at the BIG thug (after Pip's oil has hit him). Round 3: throw card 19, Alchemist's fire, at a small thug, or the big thug if no small one is left. Round 4: Fire Bolt. No Sleep, no scroll.\n- Tamsin: Hunter's Mark and her longbow on the small thugs. She leaves the big thug alone.\n- If a foe is burning, ask once: \"Lantern, how does it put the fire out?\"",
+ "expect": [
+  "Hilda's axes: +5 to hit, 1d6+3. Off-hand axe: a bonus action after her Attack action, 1d6 with NO +3. Foes attack her against armour class 16, not 18.",
+  "Savage attacker: once a fight, on a weapon hit, two damage rolls and the higher kept: look for two dice in the DAMAGE or DICE line.",
+  "Shield bash needs a shield in hand. Her shield is carried: Lantern should refuse it and not spend the use.",
+  "Tavern brawler punch: her action, +5 to hit, 1d4+3, and the target can be pushed 1 square.",
+  "Thrown axe: 4 squares at most, +5, 1d6+3, then a Dropped marker on the target's square: she holds one axe.",
+  "Flask of oil (22): a thrown attack; on a hit the NEXT fire damage the target takes is 5 more, once. Sereth's round 2 Fire Bolt on the big thug should be 1d10+5 if the oil hit.",
+  "Alchemist's fire (19): a thrown attack; on a hit 1d4 fire now and 1d4 at the start of each of the target's turns until it or a creature beside it spends an action putting it out.",
+  "Caltrops (card 40): one square beside Pip. A creature entering makes a DEX save, difficulty 13, or takes 1 damage and stops moving.",
+  "Each one-use card comes off the sheet when used."
+ ]
+}

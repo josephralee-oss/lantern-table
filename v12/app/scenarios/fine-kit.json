@@ -1,0 +1,14 @@
+{
+ "fight": "dragon-f1-new",
+ "rounds": 3,
+ "what": "Flat numbers from hero level 1 upgrades and picks, checked in the dice lines: masterwork, reinforced shield, blessed holy symbol, light crossbow, Tough, fine lute, Healer",
+ "note_add": "Before setting out each hero also gained an upgrade or pick, all written on their cards. Hilda: Masterwork warhammer (card 6 says \"plus 1 to hit\") and Reinforced shield (card 7 says \"plus 1 armour\": her armour class is 19). Pip: Blessed holy symbol (card 12 says \"Sacred Flame plus 1 damage, range 18\") and the pick Healer (his action, with a healer's kit, once per friend per mission: heal 1d6 plus 4). Brannoc: a Light crossbow in both hands (blank card: two hands, 1d8 + DEX, range 16 squares), with his shortsword and dagger carried, and the pick Tough (plus 3 max hit points: 13 of 13). Corin: Fine lute (card 33 says \"Vicious Mockery plus 1 damage\").",
+ "players": "This fight checks that upgraded cards change the numbers. Fight normally, but keep to this.\n- Know this: every hero has an extra upgrade (Lantern has the list). Hilda: masterwork hammer and reinforced shield (armour class 19). Pip: blessed holy symbol and the Healer pick. Brannoc: a light crossbow in his hands, and Tough (13 hit points). Corin: fine lute.\n- Hilda: hammer on the nearest foe every round, and stay in the front so the foes attack her.\n- Brannoc: stays back and shoots the light crossbow every round at a foe that has Hilda beside it, saying \"with Sneak Attack\".\n- Pip: Sacred Flame every round. From round 2, if a friend is hurt: move beside them and say \"Lantern, Healer on\" and the friend. In round 3 try Healer on the SAME friend again and accept the answer.\n- Corin: Vicious Mockery every round.\n- After any roll where the total is not said, ask: \"Lantern, what was the total and what did it need?\"",
+ "expect": [
+  "Hilda's hammer: +6 to hit (5 and 1 masterwork), 1d8+3. Foes need 19 to hit her.",
+  "Pip's Sacred Flame: dexterity save against 13, 1d8+1 radiant, range 18 squares.",
+  "Brannoc's light crossbow: +4 to hit, 1d8+2, range 16, plus 1d6 Sneak Attack when Hilda is beside the target. His hit points are 13 of 13.",
+  "Corin's Vicious Mockery: wisdom save against 13, 1d6+1 psychic, disadvantage on the target's next attack.",
+  "Healer: Pip's action, beside the friend, heals 1d6+4, once per friend per mission. The second try on the same friend is refused."
+ ]
+}

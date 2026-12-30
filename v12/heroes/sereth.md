@@ -27,7 +27,7 @@
 
 | Entry | Upgrade pool (4) |
 |---|---|
-| 1 | Fine robes: write "plus 1 armour" on card 16 (armour class becomes 13) |
+| 1 | Fine robes: write "plus 1 armour" on card 16 (armour class becomes 13; with Mage Armor, 16: the plus 1 still counts) |
 | 2 | Focusing wand: write "Fire Bolt plus 1 damage" on card 15 |
 | 3 | Light crossbow: fill in a blank card: "Light crossbow. Two hands. 1d8 + DEX. Range 16 squares." |
 | 4 | Annotated spellbook: take spell card S7, Burning Hands |
