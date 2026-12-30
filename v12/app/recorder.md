@@ -20,7 +20,7 @@ The message tells you which record to write.
 
 Also add to a fight record: `"type": "fight"`, `"step"` (the campaign step, such as "1.2"), `"hp_lost"` (hit points the heroes lost in this fight, before any healing, as a number), `"hp_share"` (hp_lost divided by the heroes' total maximum hit points, to two decimal places), `"healing"` (hit points healed during the fight), `"cards_used"` (one-use cards and potions used, as a list of "who: card"), and `"problems"` (see below).
 
-Take the heroes' starting squares, hit points, slots and unused abilities as they were when the fight began, not when it ended. Take each foe's hit points from Lantern's first STATE line for the fight. A hero's `drops` counts every time a hero fell to 0 hit points.
+Take the heroes' starting squares, hit points, slots and unused abilities as they were when the fight began, not when it ended. **Never leave `max`, `ac`, `slots`, `potions` or `rating` empty.** If this part of the transcript does not say one, work it out from THE PARTY SHEET given with it (the save the players pasted, and what was bought, levelled or used since): `potions` is the number of healing potions the hero holds (cards 14 and 17 and any blank card that is one), `slots` what is left by spell level, `rating` the party rating in the save. Take each foe's hit points from Lantern's first STATE line for the fight. A hero's `drops` counts every time a hero fell to 0 hit points.
 
 ## An ADVENTURE record
 
