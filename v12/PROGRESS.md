@@ -595,3 +595,4 @@ The simulator's Tamsin stays on the bandstand and keeps being hit (11.7 attacks)
 Fight length comes right on all four and Sereth's damage on three. It meets the routine's test for a play-style change (more than two fights); waiting for Joe's go to turn it on. It does not change falls much (Mine 1.56 to 1.57; Map Shop 0.71 to 0.83).
 
 Standing after today: Pantry matched; Circus matched on damage and, with the runner switch, near on falls; Map Shop damage low by a quarter (58 against 70 with `noburn`); Mine falls still 1.56 against 0.6, the one large gap left.
+- Check on Circus repeat 2 (112 in the record, 139 by adding the turns): start hit points 156, end 101, healing 57, so 112 lost is right. The turns over-count where a blow was cut short (Tamsin's Unbreakable left her on 1 from a 12-point hit, and falls waste the excess). The Circus average is 78 hit points lost (44, 112, 77), not a range.
