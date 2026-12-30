@@ -1,0 +1,86 @@
+#!/usr/bin/env node
+// Lantern Table: session runner. Start it once (double-click start-session.bat) and leave the window open.
+// Claude drops small job files into tools\players\queue, this runs each one, and Claude reads the results itself.
+// Everything runs on the Claude plan through Claude Code: no API key is used, and any key in this window is cleared first.
+//
+// It can ONLY run the test script cchost.mjs, fetched fresh from the rewrite-full branch, and only with checked options:
+// it never runs any other command, whatever a job file says. A job file is JSON, named anything ending .sjob, for example:
+//   { "label": "campaign", "missions": 1, "save": "latest" }            play one adventure from the newest save
+//   { "record": "host-campaign-handler-2026-12-29T17-42-41" }           write the records for a finished run
+// Limits: at most MAX adventures since it was started (default 4; change with  node ccsession.mjs 8), at most 3 a job.
+// To stop it: close the window, or put a file called STOP in the queue folder.
+import fs from 'node:fs';
+import path from 'node:path';
+import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const Q = path.join(HERE, 'queue'), DONE = path.join(Q, 'done');
+fs.mkdirSync(DONE, { recursive: true });
+const MAX = Math.max(1, Math.min(12, parseInt(process.argv[2], 10) || 4));
+const SCRIPT_URL = 'https://raw.githubusercontent.com/josephralee-oss/lantern-table/rewrite-full/v12/app/cchost.mjs';
+const NAME = /^[a-z0-9][a-z0-9-]{0,39}$/;
+const RUN = /^(host|recorder)-[A-Za-z0-9-]{1,80}$/;
+const SAVE = /^(latest|save-\d{1,2}(-route)?\.txt)$/;
+const ONE_OF = { dice: ['handler', 'lantern'], picks: ['off', 'on', 'roll'], cuts: ['off', 'on'], route: ['on', 'off'], records: ['on', 'off'],
+  model: ['claude-sonnet-5-6', 'claude-sonnet-5-5'], effort: ['low', 'medium', 'high'], players: ['claude-sonnet-5-6', 'claude-haiku-5-5'],
+  handler: ['claude-haiku-5-5', 'claude-sonnet-5-6'], recorder: ['claude-sonnet-5-6'] };
+const DEFAULTS = { dice: 'handler', picks: 'roll', cuts: 'on', players: 'claude-sonnet-5-6' };
+const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+const now = () => new Date().toISOString().slice(0, 19).replace('T', ' ');
+let used = 0, done = 0, failed = 0, last = '';
+const status = (state, extra = {}) => { try { fs.writeFileSync(path.join(Q, 'session-status.json'), JSON.stringify({ time: now(), state, adventures_used: used, adventures_limit: MAX, jobs_done: done, jobs_failed: failed, last_job: last, ...extra }, null, 1)); } catch {} };
+const log = (s) => { console.log(`[${now()}] ${s}`); try { fs.appendFileSync(path.join(Q, 'session-log.txt'), `[${now()}] ${s}\n`); } catch {} };
+
+// returns { args, adventures } or a string saying what is wrong
+function check(j) {
+  if (!j || typeof j !== 'object' || Array.isArray(j)) return 'not a job';
+  for (const k of Object.keys(j)) if (!['label', 'missions', 'save', 'max', 'seed', 'record', ...Object.keys(ONE_OF)].includes(k)) return 'unknown option: ' + k;
+  for (const k of Object.keys(ONE_OF)) if (j[k] !== undefined && !ONE_OF[k].includes(j[k])) return `bad ${k}`;
+  if (j.record !== undefined) {
+    if (typeof j.record !== 'string' || !RUN.test(j.record)) return 'bad record';
+    if (!fs.existsSync(path.join(HERE, 'runs', j.record, 'transcript.md'))) return 'no such run';
+    return { args: ['recorder', 'record=' + j.record], adventures: 0 };
+  }
+  const label = j.label === undefined ? 'campaign' : j.label;
+  if (typeof label !== 'string' || !NAME.test(label)) return 'bad label';
+  const missions = j.missions === undefined ? 1 : j.missions;
+  if (!Number.isInteger(missions) || missions < 1 || missions > 3) return 'missions must be 1 to 3';
+  const max = j.max === undefined ? 260 : j.max;
+  if (!Number.isInteger(max) || max < 10 || max > 300) return 'max must be 10 to 300';
+  const save = j.save === undefined ? 'latest' : j.save;
+  if (typeof save !== 'string' || !SAVE.test(save)) return 'bad save';
+  if (j.seed !== undefined && (!Number.isInteger(j.seed) || j.seed < 0 || j.seed > 999999)) return 'bad seed';
+  const o = { ...DEFAULTS, ...j, missions, max, save }; delete o.label; delete o.record;
+  return { args: [label, ...Object.entries(o).map(([k, v]) => `${k}=${v}`)], adventures: missions };
+}
+
+async function fetchScript() {
+  const r = await fetch(SCRIPT_URL, { cache: 'no-store' });
+  if (!r.ok) throw new Error('GitHub answered ' + r.status);
+  const t = await r.text();
+  if (t.length < 20000 || !t.includes('recordAdventure')) throw new Error('the fetched file does not look like the test script');
+  fs.writeFileSync(path.join(HERE, 'ccsession-run.mjs'), t);
+}
+
+console.log(`Lantern session runner. Watching ${Q} for .sjob files. Limit: ${MAX} adventures. Close this window to stop.`);
+status('waiting');
+for (;;) {
+  if (fs.existsSync(path.join(Q, 'STOP'))) { log('STOP file found. Stopping.'); status('stopped'); break; }
+  const jobs = fs.readdirSync(Q).filter(f => f.endsWith('.sjob')).sort();
+  if (!jobs.length) { await sleep(5000); continue; }
+  const f = jobs[0]; last = f; let j = null, c;
+  try { j = JSON.parse(fs.readFileSync(path.join(Q, f), 'utf8')); c = check(j); } catch { c = 'not valid JSON'; }
+  const stamp = now().replace(/[: ]/g, '-');
+  if (typeof c === 'string') { failed++; log(`${f}: REFUSED (${c}).`); fs.renameSync(path.join(Q, f), path.join(DONE, `${stamp}-refused-${f}`)); status('waiting', { last_result: 'refused: ' + c }); continue; }
+  if (used + c.adventures > MAX) { failed++; log(`${f}: REFUSED (it would pass the limit of ${MAX} adventures for this window).`); fs.renameSync(path.join(Q, f), path.join(DONE, `${stamp}-refused-${f}`)); status('waiting', { last_result: 'refused: over the limit' }); continue; }
+  try { await fetchScript(); } catch (e) { log(`${f}: could not fetch the test script (${e.message}). Trying again in a minute.`); status('waiting', { last_result: 'fetch failed' }); await sleep(60000); continue; }
+  fs.renameSync(path.join(Q, f), path.join(DONE, `${stamp}-running-${f}`));
+  log(`${f}: starting  node cchost.mjs ${c.args.join(' ')}`); status('running', { job: j, started: now() });
+  const env = { ...process.env }; delete env.ANTHROPIC_API_KEY; delete env.ANTHROPIC_AUTH_TOKEN;
+  const r = spawnSync(process.execPath, [path.join(HERE, 'ccsession-run.mjs'), ...c.args], { cwd: HERE, env, stdio: 'inherit' });
+  used += c.adventures;
+  if (r.status === 0) { done++; log(`${f}: finished.`); } else { failed++; log(`${f}: ended with code ${r.status}.`); }
+  try { fs.renameSync(path.join(DONE, `${stamp}-running-${f}`), path.join(DONE, `${stamp}-${r.status === 0 ? 'done' : 'failed'}-${f}`)); } catch {}
+  status('waiting', { last_result: r.status === 0 ? 'finished' : 'ended with code ' + r.status });
+}
