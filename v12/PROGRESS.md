@@ -631,3 +631,11 @@ Heroes down a whole mission, the simulator's own party at the real rating (400 m
 | Circus (2.6) | 1.17 | 1.23 | 1.32 | 0 |
 
 **The Map Shop figure is wrong and must not be used.** The wall fix doubled it (1.71 to 3.23), yet replays of its first fight from real starts give 0.8 and real tables 0.4. Something in how the simulator's own party sets up or enters that fight now goes badly (probably the back line walking through the door one at a time). To find before any sizing.
+
+## 30 Dec, 21:12 UTC: decisions and the test plan agreed in principle (Joe)
+
+- **The roster stays at six heroes** (Hilda, Pip, Tamsin, Sereth, Brannoc, Corin). Joe: "stick with 6. I'm scared of the combinations." Barbarian, Druid and Paladin were discussed and not taken.
+- **Prove the simulator before it is used for sizing.** After an AI-to-AI pass, replay with the same party and check the same moves come out (rules check with the real dice and choices; choice check turn by turn with `lockstep.py`, as a score).
+- **Test each move on its own before it is in the game** (Joe: time spent on Sleep and Burning Hands "would have been avoided perhaps if we'd done some testing on the move before we added it"). Single-moment tests: a saved fight moment, one ability forced (is Lantern's ruling as the card says), the same moment free (is it chosen), and the simulator on the same board.
+- **Phase A, to see whether the method works: everything a hero level 1 party can hold, all six heroes** (about 80 to 90 things). Then, if it works, all six hero levels, with moves recalibrated or cut. Not yet started: waiting for Joe's go to build it.
+- Known limits: Brannoc and Corin have never been in an AI test or the simulator; every fight is sized for one party (Hilda, Pip, Tamsin, Sereth); the power check at hero levels 5 and 6 needs foes sized for them.
