@@ -41,7 +41,7 @@ const log = (s) => { console.log(`[${now()}] ${s}`); try { fs.appendFileSync(pat
 // returns { args, adventures } or a string saying what is wrong
 function check(j) {
   if (!j || typeof j !== 'object' || Array.isArray(j)) return 'not a job';
-  for (const k of Object.keys(j)) if (!['label', 'missions', 'save', 'max', 'seed', 'record', 'fight', 'repeats', 'brief', 'moves', ...Object.keys(ONE_OF)].includes(k)) return 'unknown option: ' + k;
+  for (const k of Object.keys(j)) if (!['label', 'missions', 'save', 'max', 'seed', 'record', 'fight', 'repeats', 'brief', 'moves', 'scenario', ...Object.keys(ONE_OF)].includes(k)) return 'unknown option: ' + k;
   for (const k of Object.keys(ONE_OF)) if (j[k] !== undefined && !ONE_OF[k].includes(j[k])) return `bad ${k}`;
   if (j.record !== undefined) {
     if (typeof j.record !== 'string' || !RUN.test(j.record)) return 'bad record';
@@ -57,6 +57,8 @@ function check(j) {
       return { args: [j.moves, ...Object.entries(o).map(([k, v]) => `${k}=${v}`)], adventures: 1 };
     }
     const repeats = j.repeats === undefined ? 3 : j.repeats;
+    if (j.scenario !== undefined && (typeof j.scenario !== 'string' || !NAME.test(j.scenario))) return 'bad scenario';     // a plan for that fight card (v12/app/scenarios)
+    if (j.brief !== undefined && (typeof j.brief !== 'string' || !BRIEFS.includes(j.brief))) return 'bad brief';
     if (!Number.isInteger(repeats) || repeats < 1 || repeats > 6) return 'repeats must be 1 to 6';
     if (j.seed !== undefined && (!Number.isInteger(j.seed) || j.seed < 0 || j.seed > 999999)) return 'bad seed';
     const o = { ...DEFAULTS, ...j, repeats, max: 300 }; delete o.label; delete o.missions; delete o.save; delete o.record;
@@ -101,6 +103,7 @@ async function fetchScript() {
   fs.writeFileSync(path.join(HERE, 'ccsession-run.mjs'), t);
 }
 
+const retried = new Set();
 console.log(`Lantern session runner. Watching ${Q} for .sjob files. Limit: ${MAX} adventures. Close this window to stop.`);
 status('waiting');
 for (;;) {
@@ -111,6 +114,7 @@ for (;;) {
   const f = jobs[0]; last = f; let j = null, c;
   try { j = JSON.parse(fs.readFileSync(path.join(Q, f), 'utf8')); c = check(j); } catch { c = 'not valid JSON'; }
   const stamp = now().replace(/[: ]/g, '-');
+  if (typeof c === 'string' && /^unknown option|^bad (brief|moves|scenario)/.test(c) && !retried.has(f)) { retried.add(f); log(`${f}: not understood (${c}). Waiting a minute in case a newer runner is on its way.`); await sleep(60000); continue; }     // GitHub can serve the old runner for a few minutes after a push
   if (typeof c === 'string') { failed++; log(`${f}: REFUSED (${c}).`); fs.renameSync(path.join(Q, f), path.join(DONE, `${stamp}-refused-${f}`)); status('waiting', { last_result: 'refused: ' + c }); continue; }
   if (used + c.adventures > MAX) { failed++; log(`${f}: REFUSED (it would pass the limit of ${MAX} adventures for this window).`); fs.renameSync(path.join(Q, f), path.join(DONE, `${stamp}-refused-${f}`)); status('waiting', { last_result: 'refused: over the limit' }); continue; }
   try { await fetchScript(); } catch (e) { log(`${f}: could not fetch the test script (${e.message}). Trying again in a minute.`); status('waiting', { last_result: 'fetch failed' }); await sleep(60000); continue; }

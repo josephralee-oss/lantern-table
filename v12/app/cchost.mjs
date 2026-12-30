@@ -19,7 +19,7 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
 const label = args[0];
-const opt = { dice: 'handler', max: '160', model: 'claude-sonnet-5-6', effort: 'low', handler: 'claude-haiku-5-5', players: 'claude-haiku-5-5', branch: 'rewrite-full', seed: '1', picks: 'off', missions: '0', save: '', cuts: 'off', records: '', recorder: 'claude-sonnet-5-6', record: '', route: '', fight: '', repeats: '1', brief: '', moves: '' };
+const opt = { dice: 'handler', max: '160', model: 'claude-sonnet-5-6', effort: 'low', handler: 'claude-haiku-5-5', players: 'claude-haiku-5-5', branch: 'rewrite-full', seed: '1', picks: 'off', missions: '0', save: '', cuts: 'off', records: '', recorder: 'claude-sonnet-5-6', record: '', route: '', fight: '', repeats: '1', brief: '', moves: '', scenario: '' };
 for (const a of args.slice(1)) { const i = a.indexOf('='); if (i > 0) opt[a.slice(0, i)] = a.slice(i + 1); }
 let outDir = '';
 const fail = (m) => { console.error('STOPPED: ' + m); try { if (outDir) fs.appendFileSync(path.join(outDir, 'errors.txt'), '\n--- STOPPED: ' + m + '\n'); } catch {} process.exit(2); };
@@ -64,6 +64,12 @@ if (opt.moves && !/^[a-z0-9][a-z0-9-]{0,39}$/.test(opt.moves)) fail('bad moves n
 const MOVESET = opt.moves ? JSON.parse(await need(`app/moves/${opt.moves}.json`)) : null;
 if (MOVESET && (!FIGHT || MOVESET.fight !== opt.fight)) fail(`moves set ${opt.moves} is for the fight card ${MOVESET && MOVESET.fight}: start it with fight=${MOVESET && MOVESET.fight}`);
 let SCRIPT = null; const MOVEMAX = 3;
+// scenario=<name>: a fight card played for a set number of rounds to a plan (v12/app/scenarios/<name>.json): the AI players are given the plan,
+// Lantern's note may carry one changed fact (note_add), and the run stops after the last planned round (or a set number of replies outside a fight).
+if (opt.scenario && !/^[a-z0-9][a-z0-9-]{0,39}$/.test(opt.scenario)) fail('bad scenario name');
+const SCEN = opt.scenario ? JSON.parse(await need(`app/scenarios/${opt.scenario}.json`)) : null;
+if (SCEN && (!FIGHT || SCEN.fight !== opt.fight)) fail(`scenario ${opt.scenario} is for the fight card ${SCEN && SCEN.fight}: start it with fight=${SCEN && SCEN.fight}`);
+const roundOf = (text) => Math.max(0, ...[...text.matchAll(/^\s*STATE:.*?\bround\s+(\d+)/gmi)].map(m => +m[1]));
 if (CAMPAIGN) {     // what the players have on paper at a real table: the trader card's prices and their deck
   const cutFrom = (t, head, stop) => { const i = t.indexOf(head); if (i < 0) return ''; const rest = t.slice(i + head.length), m = stop.exec(rest); return (head + (m ? rest.slice(0, m.index) : rest)).trim(); };
   const base = await need('stage-base.md'), kit = await need('kit-10.md');
@@ -307,7 +313,7 @@ const fightBase = { id: '', reply: '' };
 function fightOpening() {
   const { kept } = keptPages();
   return ['[The app: the earlier part of this game has been put away to save space. You are Lantern, and the game is in progress: carry straight on, exactly as if nothing had happened. Never mention this message or the note. The pages below are word for word: do not fetch them again.]',
-    kept.join('\n\n'), '=== THE SAVE THE PLAYERS PASTED WHEN THIS CHAT BEGAN ===\n' + FIGHT.save, '=== YOUR OWN HANDOVER NOTE, WRITTEN WHEN PLAY BEGAN ===\n' + FIGHT.note,
+    kept.join('\n\n'), '=== THE SAVE THE PLAYERS PASTED WHEN THIS CHAT BEGAN ===\n' + FIGHT.save, '=== YOUR OWN HANDOVER NOTE, WRITTEN WHEN PLAY BEGAN ===\n' + FIGHT.note + (SCEN && SCEN.note_add ? '\n\n**Since this note was written.** ' + SCEN.note_add : ''),
     '=== EVERYTHING SAID SINCE THAT NOTE, WORD FOR WORD (the players\' messages and your own replies, hidden lines included) ===\n' + FIGHT.since, '=== THE PLAYERS NOW SAY ===\n' + FIGHT.say].join('\n\n');
 }
 async function playChat(saveText) {
@@ -332,8 +338,9 @@ async function playChat(saveText) {
     for (let guard = 0; guard < 8; guard++) {
       if (ENDED(reply)) { done = 'finished: the save was given'; break outer; }
       if (FIGHT && fightsEnded >= 1 && !wasFight) { done = 'finished: the fight ended'; break outer; }
+      if (SCEN && ((SCEN.rounds && roundOf(reply) > SCEN.rounds) || (SCEN.replies && replies - startReplies >= SCEN.replies))) { done = 'finished: the scenario ran its length'; break outer; }
       if (SCRIPT && SCRIPT.n >= 1 && (replies - startReplies >= MOVEMAX || (!blocks.length && !armed && !/roll (the|a|your) d20|roll the dice|tell me your number/i.test(spoken(reply))))) { done = 'finished: the move was settled'; break outer; }
-      let said = players(heard, firstExtra + (SCRIPT && SCRIPT.n === 0 && SCRIPT.m.kind === 'free' ? `\n\nTHIS TEST IS ONE TURN. For this test it is ${SCRIPT.m.hero}'s turn now, before anyone else has acted. Say what ${SCRIPT.m.hero} does this turn, as you would at the table: whatever you think is the best thing ${SCRIPT.m.hero} can do. You do not have to take a lettered choice.${SCRIPT.m.has ? ' ' + SCRIPT.m.hero + ' also has this on the character card: ' + SCRIPT.m.has : ''}` : '')); firstExtra = '';
+      let said = players(heard, firstExtra + (SCEN && firstExtra ? `\n\nYOUR PLAN FOR THIS TEST. Follow it closely, in your own words, one hero's turn at a time. It matters more than winning:\n${SCEN.players}` : '') + (SCRIPT && SCRIPT.n === 0 && SCRIPT.m.kind === 'free' ? `\n\nTHIS TEST IS ONE TURN. For this test it is ${SCRIPT.m.hero}'s turn now, before anyone else has acted. Say what ${SCRIPT.m.hero} does this turn, as you would at the table: whatever you think is the best thing ${SCRIPT.m.hero} can do. You do not have to take a lettered choice.${SCRIPT.m.has ? ' ' + SCRIPT.m.hero + ' also has this on the character card: ' + SCRIPT.m.has : ''}` : '')); firstExtra = '';
       if (!WAKE.test(said)) { handled.silent++; fs.appendFileSync(T, `\n[handler] no wake word: silent, Lantern not called\n`); heard = ''; continue; }
       if (/^\s*lantern[,.!]?\s*$/i.test(said)) { handled.wake++; heard = 'Lantern heard. ' + lastHeard; fs.appendFileSync(T, `\n[handler] wake word only: answered, Lantern not called\n`); continue; }
       if (/^\s*lantern[,.]?\s*repeat[.!]?\s*$/i.test(said)) { handled.repeat++; heard = lastHeard; fs.appendFileSync(T, `\n[handler] repeat: answered, Lantern not called\n`); continue; }
