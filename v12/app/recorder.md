@@ -26,7 +26,7 @@ Take the heroes' starting squares, hit points, slots and unused abilities as the
 
 One object for the whole adventure:
 
-- type ("adventure"), adventure (its name), map (the map page's file name if the transcript shows it), step, mode and difficulty, result ("win", "partial" or "lose"), rating_in, rating_out, strain (the scorecard line, as text).
+- type ("adventure"), adventure (its name), map (the map page's file name if the transcript shows it), step, mode and difficulty, result ("win", "partial" or "lose"), rating_in (the Party rating in the save pasted at the start, or the starting rating in a new game), rating_out (the Party rating in the save at the end), strain (the scorecard line, as text).
 - clock: start, deadline, finished_at (as said), hours_left (a number or null).
 - base: what happened before the adventure, in order, as a list of objects: kind (one of "rest", "heal", "levelup", "buy", "sell", "trade", "buy_back", "service", "information"), who, what, gold (a number, spent or gained), note. For a level-up: who, hp_before, hp_after, what was gained, the pick chosen.
 - gold: for each hero, start (when the chat began), after_base (when the adventure began) and end.

@@ -212,12 +212,15 @@ function askRecorder(what, text) {
 }
 function recordAdventure(text, missionNo, intoDir) {
   const out = path.join(intoDir, 'data.jsonl'), ch = chunksOf(text), spans = []; let cur = null, gap = 0;
-  ch.forEach((c, i) => { if (c.fight) { if (!cur) { cur = { a: i, b: i }; spans.push(cur); } cur.b = i; gap = 0; } else if (cur && ++gap > 2) cur = null; });
+  let lastRound = 0;
+  // a fight is a run of replies with a STATE line; a new one also starts when the round count goes back down (the Siege's waves)
+  ch.forEach((c, i) => { if (c.fight) { const rm = /^\s*STATE:\s*round (\d+)/mi.exec(c.text), rd = rm ? +rm[1] : lastRound; if (cur && rd < lastRound) cur = null; if (!cur) { cur = { a: i, b: i }; spans.push(cur); } cur.b = i; gap = 0; lastRound = rd; } else if (cur && ++gap > 2) { cur = null; lastRound = 0; } });
+  for (let k = spans.length - 1; k >= 0; k--) if (spans[k].b === spans[k].a) spans.splice(k, 1);   // one stray STATE line is not a fight
   console.log(`Records for adventure ${missionNo}: ${spans.length} fight(s) and the adventure...`);
   const brief = [];
   spans.forEach((sp, k) => {
     const slice = ch.slice(Math.max(0, sp.a - 2), sp.b + 2).map(c => c.text).join('\n'), luck = d20sOf(ch.slice(sp.a, sp.b + 1).map(c => c.text).join('\n'));
-    const rec = askRecorder(`Write the FIGHT record for the fight in this part of the transcript (fight number ${k + 1} of this adventure; Lantern replies ${ch[sp.a].n} to ${ch[sp.b].n}). If the transcript holds parts of other fights, ignore them.`, slice);
+    const rec = askRecorder(`Write the FIGHT record for the fight in this part of the transcript (fight number ${k + 1} of this adventure in the order played; Lantern replies ${ch[sp.a].n} to ${ch[sp.b].n}). For \"fight\" give the map's own label for it if the transcript shows one (F1, F2, F3, F4), otherwise F${k + 1}. If the transcript holds parts of other fights, ignore them.`, slice);
     if (rec) { Object.assign(rec, { chain: `${label}-${missionNo}`, adventure_no: missionNo, replies: [ch[sp.a].n, ch[sp.b].n], luck }); fs.appendFileSync(out, JSON.stringify(rec) + '\n'); brief.push(`${rec.fight || 'F?'} ${rec.name || ''}: ${rec.end ? rec.end.drops : '?'} down, ${rec.end ? rec.end.rounds : '?'} rounds, hit points lost ${rec.hp_lost} (${rec.hp_share}), hero d20s ${luck.hero_d20_avg}, Lantern's d20s ${luck.lantern_d20_avg}`); }
     else brief.push(`fight ${k + 1}: the recorder gave no usable record (see records-failed.txt)`);
   });
