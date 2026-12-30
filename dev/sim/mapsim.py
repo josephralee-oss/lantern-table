@@ -290,8 +290,10 @@ class Mission:
         crit = r == 20
         hb = s.up(f.pos, h.pos) if f.range > 1 else 0
         if not crit and r + f.hit + hb < ac: return
-        if not crit and h.name == 'Sereth' and not OPT.get('noshield') and not s.shield and s.slots['Sereth'] > 0 and r + f.hit + hb < ac + 5:
-            s.slots['Sereth'] -= 1; s.shield = True; return
+        if not crit and h.name == 'Sereth' and not OPT.get('noshield') and not s.shield and (s.slots['Sereth'] > 0 or (OPT.get('warding') and 'warding' not in s.used)) and r + f.hit + hb < ac + 5:
+            if OPT.get('warding') and 'warding' not in s.used: s.used.add('warding')     # warding (30 Dec): the Warding pick, one Shield a mission with no slot
+            else: s.slots['Sereth'] -= 1
+            s.shield = True; return
         n, sides, flat = f.dmg
         s.hurt_hero(h, d(n * (2 if crit else 1), sides) + flat)
     def free_swings(s, mover, frm, to, enemies):

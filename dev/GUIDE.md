@@ -385,6 +385,17 @@ Write a **fight test** (like L1): one fight, from a fixed start, played several 
 
 **L1 (Mine F2) as the example:** real damage taken 40, 11 and 13 against the simulator's 20, 29 and 67. The simulator reaches all three outcomes (1 in 47, 1 in 6 and 1 in 238). No map bug; Sereth's Sleep concentration breaks in round 1 in 79% of simulated runs. Decision: leave the Mine.
 
+### 7.6b Round by round, from repeats of one fight (30 December 2026)
+
+The quickest way to see where the simulator and real tables part. Do this first, before guessing a cause.
+
+1. Play one fight several times from a fixed start: `cchost.mjs fight=<card> repeats=5` (`v12/author/run-a-test.md`). The records land in the run's `data.jsonl`.
+2. Real figures by round, averaged over the runs: `python3 dev/sim/real_rounds.py <data.jsonl>`.
+3. The simulator's figures by round from the same start: put one record in `<RESULTS>/<ID>/chain-<ID>-data.jsonl` and run `RESULTS=... PYTHONPATH=. CAL=cal2.json CUR=curves2.json python3 dev/sim/rounds_compare.py <ID> <step> <module> F1 1500 '<any real-figures json>'`. `OPTS='{"hold":1}'` tries a switch.
+4. Read down the rounds: heroes' hit points lost, foe attacks, attacks at Hilda, foes standing, falls. The first round where a column parts is where to look. Then read that round's real turns in the records.
+
+**The Mine's first fight as the example.** Round 1: the simulator's foes made 5.3 attacks, 4.2 of them at Hilda; real foes made 4.0, 1.2 at Hilda, because the simulator's Hilda walks out to the foes and the real one stays by the wall (or is stopped at the rotten plank). From round 3 the damage, attacks and foes standing are the same, but the simulator still has 0.75 falls and real tables none: its Sereth takes a fifth of the damage, the real one almost none.
+
 ### 7.7 What the answer usually is
 
 | Finding | Example | What to do |

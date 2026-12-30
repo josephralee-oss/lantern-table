@@ -347,3 +347,21 @@ What the turn-by-turn walk found instead (`lockstep.py`, six fights at hero leve
 - The simulator is right about how often anyone falls, and close on damage. Its excess is second and later falls: when one happens it averages 2.4 falls, and in two thirds of those the same hero falls twice. A real table has never had a second fall in this fight.
 - The simulator's Hilda draws twice the attacks the real one does. Making her hold (`hold`) spreads them, but the simulator's Sereth then falls (0.66 a fight); the real Sereth was hit once in 15 attacks.
 - Tried and not enough on their own: `pothalf`, `potmany`, `rescue`, `pipearly`, `hold` (two or more falls stays at 36% to 42%).
+
+## 30 Dec, about 16:00 UTC: the Mine's first fight, round by round
+
+Tools: `dev/sim/real_rounds.py`, `dev/sim/rounds_compare.py`; the method is now `dev/GUIDE.md` 7.6b. Real is the average of five runs; the simulator is 1,200 to 1,500 runs from the same start.
+
+| Round | Heroes lost: real / sim / sim with `hold`+`warding` | Foe attacks | At Hilda | Falls |
+|---|---|---|---|---|
+| 1 | 6.4 / 13.8 / 9.4 | 4.0 / 5.3 / 3.4 | 1.2 / 4.2 / 0.8 | 0.2 / 0.33 / 0.1 |
+| 2 | 18.6 / 15.1 / 10.7 | 4.6 / 6.0 / 4.1 | 1.6 / 3.1 / 0.6 | 0.4 / 0.45 / 0.22 |
+| 3 | 10.6 / 10.1 / 10.3 | 3.4 / 3.6 / 3.8 | 1.0 / 1.8 / 1.0 | 0 / 0.34 / 0.29 |
+| 4 | 5.6 / 6.3 / 7.4 | 2.8 / 2.3 / 2.7 | 1.4 / 1.2 / 0.8 | 0 / 0.23 / 0.23 |
+| 5 | 3.2 / 3.7 / 4.2 | 1.4 / 1.4 / 1.5 | 0.8 / 0.7 / 0.5 | 0 / 0.16 / 0.16 |
+| 6 | 1.4 / 1.8 / 1.7 | 0.6 / 0.7 / 0.7 | 0.4 / 0.3 / 0.3 | 0 / 0.08 / 0.07 |
+
+- Round 1 is where they part: the simulator's Hilda walks out and draws 4.2 attacks; the real one stays by the wall. In four of the five runs she charged and was stopped at the rotten plank on Newt B2, a trap the simulator takes off as damage before the fight and does not put on the board.
+- With Hilda holding in round 1 (`hold`) and Sereth's free Shield from the Warding pick (new switch `warding`): heroes down 1.19 a fight (was 1.63; real 0.6), fights with nobody down 44% (real 2 of 5), hit points lost 44.8 (real 46.6), two or more falls 29% (was 42%; real 0 of 6, which has a 13% chance at 29%).
+- What is left is from round 3 on, and it is the simulator's Sereth: 0.48 falls a fight and a fifth of the damage, against no falls and 3% for the real one (hit once in 15 attacks).
+- Both switches are off in `mapsim.py`. Nothing has been re-sized.
