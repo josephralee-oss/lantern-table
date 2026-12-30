@@ -514,3 +514,20 @@ Same damage, twice the falls. Real falls: 3 of 9 from near full hit points (one 
 One real game each gave: Circus finale 1 down, 102 lost, 25 attacks, 6 rounds; Pantry 1 down, 97 lost, 25 attacks, 8 rounds.
 
 Jobs: `3-circus-f2.fjob`, `4-pantry-f1.fjob`, 3 repeats each (2 adventures of the session's 12; 4 used). Commit noted below.
+
+## 30 Dec, evening: the repeat-falls question, measured (18 recorded fights against the simulator from the same starts)
+
+| | Real | Simulator |
+|---|---|---|
+| Foe attacks a fight | 19.3 | 19.6 |
+| Aimed at a hero above two thirds / one to two thirds / under a third | 65% / 27% / 6% | 55% / 33% / 10% |
+| Attacks at a hero under a third, a fight | 1.22 | 1.98 |
+| Foe attacks made while some standing hero was under a third | 10% | 17% |
+| When one was, the attack went at a low hero | 57% (22 of 38) | 55% |
+| After a hero gets up, attacked before their own turn | 3 of 9, one attack each | 26%; two or more attacks in most of those |
+
+- The foes are not the difference: given a low hero in reach, real and simulated foes go for one equally often.
+- The difference is that the simulator's heroes are standing under a third of their hit points about 60% more of the time. That is where the extra falls come from: about 0.75 more attacks a fight at a low hero.
+- Not healing policy: `potmany`, `pothalf` and `pipearly` leave that exposure unchanged (0.18 low heroes standing per foe attack in every case) and move falls from 3.75 to 3.43 over four fights.
+- On their own turn a real hero under a third heals themselves in 11 of 20 recorded turns and never moves away (0 of 20).
+- Still open: what puts the simulator's heroes low more often for the same total damage. Leading idea, not proven: the damage is shared less evenly (the simulator sends 51% of foe attacks at Hilda over the eight campaign fights, real tables 45%; `hold` helped in the Mine).
