@@ -192,6 +192,8 @@ Grumbold gets up with the cock-crow, and a giant who is up and about will tread 
 | Normal | The cock crows at ten to five: three hours and fifty minutes |
 | Hard | The cock crows at four: three hours |
 
+**The goal is met** the moment F2 is over and a hero holds the shard. From then on option A is always "Slip out of the house with the shard, and finish the adventure". The way out is the closing scene: play it in the closing, with the clock (twenty minutes from the bedside), never as more choices.
+
 **To win,** the heroes must be out of the house with the shard before the cock crows.
 
 | Takes time on this map | How long |

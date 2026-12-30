@@ -12,7 +12,7 @@
 | The end of a mission | Next adventures (for the save); Handback (games through the app) |
 | The end of the campaign | The final victory |
 
-Every page is named by its file name. In a game through the app the pages are given to you; otherwise `stage-setup.md` says how to fetch one by name. Map files are named in the Mission pool. A mission with no map file is built with `author/map-guide.md`.
+Every page is named by its file name. In a game through the app the pages are given to you; otherwise `stage-setup.md` says how to fetch one by name. Map files are named in the Mission pool. A mission with no map file is built with `stage-build.md`.
 
 ## The story
 
@@ -29,7 +29,7 @@ Long ago the god of light kept a great lantern that held back the dark. It broke
 | Missions come from the pool | Any locate or get mission works for any shard, for the lantern in 2.4b, or for the mender in 2.7: just slot in what is being hunted. Never offer a mission the save lists as played. If every mission of the type needed has been played, offer the ones played longest ago again |
 | Who's playing | The save records the group. **Adults and older children:** Grown-up and All ages missions. **Groups including younger children:** Young family and All ages missions. Every choice or pick uses only unplayed missions that suit the group. If that leaves fewer than a step offers, offer the ones there are; if none, any unplayed mission of the right type. Never say a mission was left out |
 | The journeys (1.3 and 3.1) | Not drawn from a pool: the party chooses between the short hard road and the long easy road, both in the Mission pool. The long road has two night camps, and at each you note that the days are growing unnaturally short |
-| Only missions marked Ready have a map file | Fetch the map file before the table is set. If a step needs a mission that has no Ready map yet, build that mission from its synopsis, following `author/map-guide.md`, and tell nobody it was improvised |
+| Only missions marked Ready have a map file | Fetch the map file before the table is set. If a step needs a mission that has no Ready map yet, build that mission from its synopsis, following `stage-build.md`, and tell nobody it was improvised |
 | Before the party chooses | Tell them each option's synopsis in one sentence: the hook and the likely reward |
 
 ## The darkness

@@ -1,272 +1,232 @@
-# Lantern Table: making a map
+# What a good map is
 
-For anyone writing a map file. It says what a good map is: its opponents, fights, traps, clock and loot. The steps for making one, with the simulator commands, are in `make-a-map.md`. Lantern never reads this page: a mission with no map file is built from `stage-build.md`. A finished map looks like the ready ones: read `maps/giants-pantry.md` as a complete example.
+For anyone writing a map file. This page gives the rules a map must keep: its size, opponents, traps, fights, clock and loot. The steps for making one, with every command, are in `make-a-map.md`. The model to copy is `maps/stargazers-tower.md`.
 
-## 1. Missions built in the middle of a game
+Lantern never reads this page. A mission with no map file is built from `stage-build.md`, which keeps the same rules in short.
 
-Not covered here. Lantern builds one from `stage-build.md`, which borrows the fight sizes of a ready map of the same hero level. So every ready map is also a template: keep its F1 the main fight and its F2 the climax.
+Words: **campaign step** (1.1 to 3.3) or **hero level** (1 to 6), never a bare "level". **Setting** for Easy, Normal and Hard. "Hand to hand", never "melee". No em dashes.
 
-## 2. What a map file holds
-
-A map file has a title, one line of facts about it, and four parts. The app, and Lantern, use one part at a time, so a section must sit in the right part.
-
-| Part | Sections, in this order | Used |
-|---|---|---|
-| `# PART 1: BEFORE PLAY` | Synopsis. Hook. Start (for the setup sheet). Mission information (for sale before the mission). App | Until the mission's opening has been told |
-| `# PART 2: IN PLAY` | Opponent. Opponent numbers. Fights. Party rating. Clock. Areas. Links between levels. Any section special to this map. The shard, or The location. Twist. The map's own kit find. The longer nights | On every reply of the mission |
-| `# PART 3: THE ENDING` | Exits and rewards | At the ending |
-| `# PART 4: AUTHOR NOTES` | Combat difficulty. Kit check. Notes moved out of play. Loot table | Never in play |
-
-**Rules for writing one**
+## 1. Writing rules
 
 | Rule | Detail |
 |---|---|
-| Part 2 is read on every reply | Every line in it must earn its place. No history of how the map was built, no notes to other authors: those go in Part 4 |
-| Say each thing once | A rule that is in `lantern.md` is not repeated in a map, not even as a reminder. A map gives only what is special here: a number, a square, a script, a change to a rule. A map marks a foe **Ranged** or **Pack hunter** and stops there |
-| Point by name, never by number | "`lantern.md`, Going down", not a section number |
-| A table for anything Lantern looks up | Lantern goes to one entry at a time (`lantern.md`, Which part of the map file to use, and when). Label rows by what they are and when they apply |
-| Every square named must exist on the tile named | Check each against the printed grid on the kit page |
-| Words | "Hero level" or "campaign step", never a bare "level". "Setting" for Easy, Normal and Hard. "Hand to hand", not "melee". No em dashes |
+| Four parts, one layout | Part 1 before play, Part 2 in play, Part 3 the ending, Part 4 author notes. Same headings, same order, same table shapes as the model. The checker (`make-a-map.md`, The checker) holds every map to it |
+| Part 2 is carried on every reply | Put nothing in it that Lantern does not act on. History, reasons and the loot table go in Part 4 |
+| Say each thing once | A rule in `lantern.md` is never repeated in a map, not even as a reminder. A map gives only what is special here: a number, a square, a script, a change to a rule |
+| Point by name | "`lantern.md`, Going down", never a section number |
+| A table for anything Lantern looks up | Label rows by what they are and when they apply |
+| Every number a player could question is written down | Save difficulties, hazard damage, what an ability does |
+| A departure is recorded | If a map breaks a rule here on purpose, say so in Part 4 under "Kept as it is", with the reason. The checker then passes it |
 
-**The layout of Part 2.** Every map uses these shapes. Copy them from a ready map.
+## 2. Size and shape
 
-| Section | Shape |
+| What | Rule |
 |---|---|
-| Opponent | One paragraph: who, and what they want. A **Tone** line. Any "never name" rule |
-| Opponent numbers | One table: Opponent, Token, Attack, Move, Armour class, Hit points, To hit, Damage, Attacks a turn, Saves. For a map with several hero levels, two tables: one of Token, Attack and Attacks a turn; one of Opponent by Hero level. Then "Anyone else who fights uses...". Then a **Nature lines** table (Who, Nature). Then **Not an opponent** for anyone who is never fought |
-| Fights | For each: a **Where and when** paragraph; a Token and Square table, in placing order, heroes last; a **Starting distance** line; a Special rule and Detail table, with rows named by when they apply ("At the end of round 4", "When the leader falls", "After the fight"); for an optional fight, a "Two ways past without a fight" table |
-| Party rating | A table of rating pages; the two-sentence row rule; the expected loot as final figures only |
-| Clock | A Setting and Deadline table; **To win**; a table of what takes time on this map |
-| Areas | For each: a **Lay** line; one scene paragraph, saying in bold which fight happens here; one two-column table with rows labelled People, Furnishings, Trap (n), Way on, To find, Nothing. A choice with several ways (a toll, a bargain, a locked chest) gets its own Way, Check, Result table |
-| Links between levels | A Link, Down, Up table |
-| The shard | An Order, Where, How table of the places it can be, then the four standing bullets |
-| The map's own kit find | Where it is, what to write on the blank card while unknown, and the item in full with its value |
+| Areas | 4 to 6 |
+| Faces in an area | Normally two. One or three where the story needs it |
+| Faces in a map | Each face once. Never both faces of one tile |
+| Links | The areas link in more than one way, so the party has a choice of route |
+| Levels | At least one change of level (stairs, a ladder, a trapdoor, a shaft) |
+| Finds | Two or three things to find in each area, and one or two places with nothing |
+| Ways on | Every way out of an area is written. Two where the story allows |
 
-**Part 4** keeps everything an author needs and Lantern does not: how the fights were sized, the kit check, anything cut from Part 2 with the reason, and the full loot table with values.
+The ready maps made before 30 December 2026 keep the tiles they have. Their fights were sized on them.
 
 ## 3. Opponents
 
-**Numbers: the plain base.** Every foe starts from the plain base for the hero level, and the fight simulator then sizes each fight (section 6). Write the base into the map's Opponent numbers; the rating rows replace it in play.
+**The plain base.** Every foe starts from it, and the simulator then sizes each fight. Write the base in Opponent numbers; in play the rating rows replace it.
 
-| Hero level | Armour class | Hit points (follower) | To hit | Damage (average) |
+| Hero level | Armour class | Hit points (follower) | To hit | Damage |
 |---|---|---|---|---|
-| 1 | 12 | 8 | +4 | 1d6+1 (4.5) |
-| 2 | 13 | 13 | +4 | 1d6+2 (5.5) |
-| 3 | 14 | 18 | +5 | 1d6+3 (6.5) |
-| 4 | 14 | 22 | +5 | 1d6+4 (7.5) |
+| 1 | 12 | 8 | +4 | 1d6+1 |
+| 2 | 13 | 13 | +4 | 1d6+2 |
+| 3 | 14 | 18 | +5 | 1d6+3 |
+| 4 | 14 | 22 | +5 | 1d6+4 |
 
-Hero levels run from 1 to 4. Saves: followers +0, leaders +1 or +2.
+Hero levels 5 and 6 have no base yet. Saves: followers +0 or +1, leaders +1 or +2.
 
-**Sizes.** A **follower** is the base, one attack a turn. A **leader** has twice a follower's hit points and two attacks a turn. A **beast** (a lone optional foe) has three times a follower's hit points and two attacks a turn, and uses a boss token on four squares. Nothing else changes a foe's numbers: shape a fight with its types (below), its squares and its story, and let the simulator do the sizing.
-
-**Range, speed and abilities.** Say in the attack whether it is melee or has a range ("shortbow, range 16"), give its Move, and say if it flies, burrows or swims. Write any special ability plainly in its note, with a difficulty for any save. These all count towards how hard it is (section 6).
-
-**Foe types: Ranged and Pack hunter.** Most fights should mix hand-to-hand foes with one of these. Mark them in the foe's row ("**Ranged**", "**Pack hunter**"). The rule itself is in `lantern.md`, A foe's turn, and is never copied into a map. For the author, the rules are:
-- **Ranged:** shoots the nearest hero it can see; steps back out of reach first if a hero is next to it (giving a free swing), or shoots at disadvantage if it cannot. Give the range ("range 12"). **Start ranged foes on Raised squares** where the area has them (a gallery, a stage, a cart), written into the fight's start positions: they get +2 to hit from there (`lantern.md`, Moving), and the fight simulator sizes the fight with that in.
-- **Pack hunter:** attacks with advantage when another foe that is not incapacitated is next to the same hero. Best for animals and swarms, in groups of three or more.
-Both are sized in the fight simulator like everything else, so never add one to a fight without re-sizing it.
-
-**Traps.** Every area holds at least one trap, and at most as many as the hero level: a hero level 1 map has one an area, a hero level 3 map one to three. Choose the number area by area to fit the story, so some maps are heavily trapped and others light; say it in each area's entry ("Traps: 2, the doorway and the chest"), with a word on what each is (a falling flour bag, a snare, a loose stair, a dart in the lock). Never give a trap's numbers: `lantern.md`, Traps, sets them by hero level. Put traps where a trap makes sense: on a feature (a chest, crate, lever, door, trapdoor) or a way the heroes must pass (a doorway, stair, bridge, narrow path), never on open ground with nothing to hide it. Heroes find traps only by checking for them (`lantern.md`, Rolls); the simulator counts each trap as 25% of the most it can do, and give kids' maps funny traps (a flour bomb, a mousetrap, a bucket of custard). The fight simulator takes the expected trap damage off the heroes before each fight, so a map's traps must be written before its fights are sized.
-
-**Nature line.** Every opponent gets one line saying how it behaves when a fight turns, using the four responses in `lantern.md`, Morale: fight on, falter (one round of holding back with disadvantage), flee (on its own turn, free swings unless it backs off carefully), surrender (only if it can talk). Examples:
-
-- A fanatic leader: "Never surrenders, never falters and never flees. He fights until he is beaten."
-- A summoned or mindless swarm: "Never flees or surrenders. If its master falls, it falters for one round, then fights on."
-- A selfish minion: "Paid, not loyal. Badly hurt (a quarter of its hit points or less), it flees on its turn, within the limits on fleeing in `lantern.md`, Morale. Nothing else makes it run."
-- A hungry beast (an optional fight): "Fed, it wanders off. Once it fights, it fights until it is beaten." A lone beast never flees once the fight has begun.
-
-**Targeting.** Every foe attacks the nearest hero every turn: that is the rule in `lantern.md`, and fights are sized in the fight simulator with foes doing exactly that. So a Nature line never says it. Write only what differs ("In round 1 he stays under the hedge", "She only fights if a hero goes for the nest").
-
-Never write a Nature line that makes a foe leave or give up because of how the fight is going for its side ("fights while its side outnumbers the heroes", "gives up when the leader falls", "runs when half are down"). One kill then empties the board, and the fight is far easier than its rating. A foe leaves only when it is itself badly hurt, inside the limits on fleeing in `lantern.md`, Morale: nobody before the end of round 2, never the two strongest foes, never more than half the starting foes.
-
-## 4. Fights
-
-**Roles.**
-
-- **Main:** on every route, before the climax. It should matter but not decide the mission.
-- **Climax:** on every route, the hardest fight, with the opponent from the story.
-- **Optional:** only if the party chooses it (a side room, a sleeping beast). It must be clearly avoidable, and it always guards something worth having: a named item, or gold and cards. The map may give a clever way to reach the prize without fighting (a sneak, a lure, winning the beast over), or it may not. A fight with nothing behind it is not worth a table's time.
-
-**Shapes.** A swarm (many weak foes), a squad (a few regulars), a boss (one leader with helpers) or an elite (one or two strong foes). Mix shapes across the mission.
-
-**Most foes on the board at once:** 5 for 3 heroes, 6 for 4 heroes. More can come later only as reinforcements (section 7).
-
-**Placing tokens.** List more squares than the largest row needs, in the order to use them, with big ones on the last squares used. Never place a foe next to a hero at the start unless the story says it is an ambush. Place foes who shoot or cast further back than those who fight hand to hand, behind them where the ground allows. Start the two sides 2 to 3 squares apart, as the sized maps do, and note each fight's starting distance in the map.
-
-**These limits are for the map file and for Challenge mode.** They say what a map may write into a fight, so that its rating holds. In Adventure mode the fights are built the same way, but at the table Lantern may let a player's clever idea take foes out or end a fight (the Adventure play page, A clever idea in a fight). Never write that into the map.
-
-**Keeping a fight as hard as its rating.** The sums in section 6 assume that every foe in the row is on the board and attacks on every one of its turns until it is beaten. Each rule below comes from a play test where a map broke that assumption and the fight turned out far easier than its number.
-
-- **No hiding or waiting.** No foe spends a round only waiting, watching or hiding. If the story wants a leader behind cover (a hedge, a pillar, a balcony), the cover holds for round 1 at most: write that from round 2 he comes out and fights like any other foe, and that he does not go back.
-- **The story never removes or freezes foes.** Proof, persuasion, a bribe or a clever trick may take **one plain foe** off the board, once, never the leader and never a big one. It never makes foes hang back, lose a turn or change sides, and it never ends the fight. Anything stronger than that must be counted in the sums as a smaller fight.
-- **The fight ends when no foe is left.** Never write "the fight ends when the leader falls" or "his men give up when he drops". Followers fight on and leave only by their own Nature lines. Otherwise the party kills one foe and skips the rest, and the leader's hit points become the whole fight.
-- **Abilities in the sums are used.** If a foe's special attack, lamp, breath or spell is counted in its numbers, say when it uses it: "the first turn he has a clear throw at two or more heroes, or at one if that is the best he will get".
-- **Hazards say exactly what they do.** For fire, smoke, a pit or a flood give: the squares, the damage and when it is taken (once a turn, on entering or starting a turn there), whether it can be crossed, whether it blocks sight, and how long it lasts. A hazard never walls a foe off from the heroes.
-- **Terrain that blocks sight says who can target whom.** Name the squares a hero must stand on to attack the foe behind it. It must not shelter a foe for more than round 1.
-- **Every number a player could question is written down.** Save difficulties, hazard damage and anything a foe's ability does go in the map file. A number left to memory gets changed at the table.
-- **At hero levels 1 and 2 a fight is not all weak foes.** One hit kills a weak foe and one Sleep can drop several, so at least one foe in each must-do fight has enough hit points to take two hits (a big one, a beast or the leader).
-- **One table for the special rules.** Put everything unusual about a fight in its Special rule table. Before the map is finished, read each one and ask: does it take a foe's turn away, take a foe off the board, or end the fight early? If yes, cut it down to the limits above or count it in the sums.
-- **Say where story items end up.** For anything the party must come away with (a shard, a letter, a key), say where it is found, who holds it, where it goes when the mission ends and what the save should say.
-
-## 5. How hard: the targets and the rank
-
-Difficulty is set by **heroes going down over the whole mission** (every drop to 0 hit points counts, the same hero more than once), for 4 heroes with normal kit, and by how often the party loses:
-
-| Setting | Heroes down, 4 heroes | Party loses | Feels like |
+| Size | Hit points | Attacks a turn | Token |
 |---|---|---|---|
-| Easy | about 0 to 1 | almost never | a story with some scrapes |
-| Normal | 1 to 2 | almost never (under 1 in 20) | real danger, but the party wins |
-| Hard | 3 to 6 | about 1 game in 3 | heroes drop often; a real chance of losing |
+| Follower | The base | One | One each |
+| Leader | Twice a follower's | Two | One |
+| Beast (a lone optional foe) | Three times a follower's | Two | A boss token on four squares |
 
-Maps are balanced for **3 or 4 heroes**. For 3 heroes, set the fights so the **party loses about as often** as 4 heroes would on that setting. They then have fewer heroes going down, which is right: one hero down is a bigger share of a small party. Parties are always 3 or 4 heroes: write nothing for 1 or 2.
-
-**Kit.** Normal kit is what heroes have after the opening missions: their hero level's cards, a healing potion or two, a few picks. A party with less will see more heroes down; a party with more, fewer.
-
-**Rank.** Each map file gives a rank for each setting, from the party rating the fights are sized for:
-
-| Rank | Name | Party rating | Expected heroes down, 4 heroes |
-|---|---|---|---|
-| 1 | Gentle | up to 650 (Easy is 600) | half a hero or fewer |
-| 2 | Light | 650 to 850 | up to 1 |
-| 3 | Steady | 850 to 1150 (Normal is 1000) | 1 to 2 |
-| 4 | Tough | 1150 to 1350 | 2 to 3 |
-| 5 | Hard | 1350 to 1700 (Hard is 1450) | 3 to 6 |
-| 6 | Brutal | more than 1700 | more than 6 |
-
-The heroes-down column is what each rank should feel like; play tests check it.
-
-## 6. Setting the fights: the fight simulator
-
-Every fight is sized by the **fight simulator**, not by a table. The simulator plays each fight thousands of times by the SRD 5.2 rules and `lantern.md`, on the map's own boards and starting squares, with the standard party (Hilda, Pip, Tamsin and Sereth, at the map's hero level), foes going for the nearest hero, and each area's traps taken off the heroes before the fight that follows them. It then sets the foes' numbers so the mission costs the target number of heroes down.
-
-**The target.** Heroes down over the main and climax fights together, counting only each hero's first two drops, for 4 heroes:
-
-| Party rating | Heroes down (4 heroes) | With 3 heroes |
+| Type | Mark it | For the author |
 |---|---|---|
-| 600 (Easy) | about 0.5 | three quarters of that |
-| 1000 (Normal) | about 1.5 | three quarters of that |
-| 1450 (Hard) | about 3 | three quarters of that |
+| Ranged | "**Ranged**", with its range | Start it behind the hand to hand foes, on a Raised square where the area has one |
+| Pack hunter | "**Pack hunter**" | Animals and swarms, in groups of three or more |
 
-An optional fight (one lone beast) is sized to cost about as much as the main fight, whenever the party chooses it.
+- Nothing else changes a foe's numbers. Never invent an ability: the simulator cannot play it, so the fight cannot be sized.
+- The rule for each type is in `lantern.md`, A foe's turn. A map marks the foe and stops there.
+- Give each foe an attack (hand to hand, or its range), a Move, and whether it flies, swims or burrows.
 
-**Running the simulator:** the steps and commands are in `make-a-map.md` (Step 4. Write the simulator file, and Step 5. Size the fights and write the rating page). How the simulator works is in `dev/GUIDE.md`.
+**Nature lines.** One line for each opponent on how it behaves when a fight turns: fights on, falters, flees or surrenders (`lantern.md`, Morale).
 
-**What the simulator needs from a map.** For each fight: its board (tiles and faces), every foe's starting square in order, the four heroes' starting squares, the leader's name, the followers' kind and types (Ranged with its range, Pack hunter with its minimum of 3), and how many traps the party passes on the way in. Write all of these in the map file first (Placing tokens, Traps); the simulator reads them from the map's own module.
+| Do | Never |
+|---|---|
+| Write only what differs from the rule: "In round 1 he stays under the hedge" | Say a foe attacks the nearest hero. Every foe does |
+| Let a foe leave only when it is itself badly hurt, inside the limits in `lantern.md`, Morale | Make a foe leave or give up because of how its side is doing ("gives up when the leader falls") |
+| Say a lone beast fights until it is beaten once the fight has begun | Let a beast flee |
 
-**Sized for the expected party.** Real parties carry more kit as the campaign goes on. So each rating page is sized for the party expected at the campaign step the map is played at, with that map's own raise built into the page. Lantern reads the row at the party rating and adds nothing: there is no step raise in the rules. The page's header says which step and raise it was built for.
+## 4. Traps
 
-**What it gives back.** For each hero level and for 3 and 4 heroes:
+| What | Rule |
+|---|---|
+| How many | At least one in each area, and never more than the hero level |
+| Where | On a feature (a chest, a lever, a door) or a way the heroes must pass (a doorway, a stair, a bridge). Never on open ground, and never on a square where a hero starts the mission or a fight |
+| How it is written | A `Trap (n)` row for each, with one line on what it is and its square |
+| Numbers | None. `lantern.md`, Traps, sets them by hero level |
+| Tone | Young family maps get funny traps: a flour bomb, a bucket of custard |
+| Order of work | Write the traps before the fights are sized: the simulator takes their expected damage off the heroes before the next fight |
 
-- **The rating pages** (`maps/<map>-rating-<level>-<heroes>.md`): for each fight, rows that climb in small steps, each a complete fight (every foe's hit points, damage and attacks), with the rating it is sized for and the rating per extra hit point for fine tuning. Lantern takes the row at or below the party rating and adds the extra hit points (the map's Party rating section says how).
-- **A note for Part 4:** the map's Combat difficulty says what was sized and when. A map carries no fight tables of its own: in play every fight comes from the rating page.
-- **A check:** heroes down at 600, 1000 and 1450 against the target, and the hit points lost in each fight as a share of the party's. A map is ready when Normal lands within 0.2 of its 1.5. Easy and Hard use the Normal raise today, so they sit a little off: within 0.5 is accepted for now, and the real figures are always written on the page.
+A hazard that is not a trap (a fall, freezing water, smoke) is written the same way, with its save and damage, and is counted the same way.
 
-**Challenges inside a fight.** A fight may hold one challenge besides beating the foes, and the simulator plays it the way real players do, so the fight is sized with it in:
+## 5. Fights
 
-- **Reach and act:** a hero must stand on given squares and spend an action by the end of a given round (the Dragon's burning box). The best-placed hero goes for it, fighting through any foe in the way; if that hero drops, the next goes.
-- **Beat a named foe in time:** a named foe must be beaten by the end of a given round (the Library's page). The party turns on that foe first.
+| Role | Where | What it is |
+|---|---|---|
+| Main (F1) | On every route, before the climax | It should matter but not decide the mission |
+| Climax (F2) | On every route, last | The hardest fight, with the opponent from the story |
+| Optional (F3), one at most | Off the route, clearly avoidable | One lone beast. It always guards something worth having, and it may have a peaceful way past |
 
-Write the squares, the action and the deadline in the fight's special rules, and what failing it does to the exits. The deadline is the dial for how hard the challenge is, never the foes: aim for it failing about 1 game in 20 on Easy, 1 in 6 on Normal and 1 in 3 on Hard (the simulator reports it), and give Easy and Hard their own deadlines if one round does not suit all three. The squares must be reachable in time from where the heroes start.
+Every ready map is also a template for missions built on the spot (`stage-build.md`), so keep F1 the main fight and F2 the climax.
 
-**Hazards on the way.** Damage that is not a trap (a smoke-filled vent, a fall, freezing water) counts like a trap: give it in the area's text with its save and damage, and the simulator takes the expected damage off the heroes before the next fight, by how likely the party is to meet it (a side route half the time, the only way always) and the chance of failing the save. Traps and hazards land before the party patches up, so they can be healed like any other damage.
+| What | Rule |
+|---|---|
+| Most foes on the board | 6 for 4 heroes, 5 for 3 |
+| Token table | In placing order, nearest the heroes first, heroes last. List more squares than the largest row needs. The first three or four must make a sensible fight on their own |
+| Starting distance | 2 to 3 squares between the sides. Nobody starts next to a hero, except in an optional fight the party chose |
+| Every way in | Write a start for each way into the fight's area, and say which is the main one |
+| A second place | A fight that can happen in two places has both layouts in full |
+| Weak foes at hero levels 1 and 2 | At least one foe in each must-do fight can take two hits (the leader, or a beast) |
 
-**How the simulator plays.** As the AI-to-AI tests showed real tables play: the party goes for the leader first, Hilda steps into the front line next to as many foes as she can, heroes walk through each other's squares and foes through each other's (never the other side's), and initiative is one roll for the leader and one for all the followers, with no bonus, as Lantern rolls it. Tamsin has Steady aim only once she takes it at hero level 2. Replayed with the real dice from the tests, the simulator matched the real fights.
+**What keeps a fight as hard as its rating.** The simulator assumes every foe is on the board from the start and attacks on each of its turns until it is beaten. Each rule below comes from a play test where a map broke that.
 
-**How fights start, in the simulator and at the table.** Foes always start on their written squares. Heroes start by the kind of fight:
-- **Foes waiting, or a timed event** (the party walks in, reaches a square, or a time comes): on the written start. Write one start for every way in to the fight's area, with Player 1 to 4 squares, and say which is the main way; the simulator plays each way in about as often as parties use it (an equal share unless one is hidden or out of the way).
-- **Started by talk or a choice** (refusing a price, an accusation, the stone leaving the throne): the written start about two times in three, otherwise the heroes are wherever they were in the area, within about 3 squares of it.
-- **An optional beast, asleep or guarding**: the party picks its ground. A sleeping beast gives one free first strike before initiative (`lantern.md`, Fights); an awake one does not.
-A fight that can happen in a second place (Pell in the taproom or the vault, Crake at the gallows or Fenn Hall) writes both layouts in full, and the simulator sizes against both.
+| Rule | Detail |
+|---|---|
+| No hiding or waiting | Cover for a leader holds for round 1 at most. From round 2 he comes out, and he does not go back |
+| The fight ends when no foe is left | Never when the leader falls. Followers fight on |
+| The story removes one plain foe at most | Proof, talk or a trick may take one plain foe off the board, once. Never the leader. It never makes foes hang back, lose a turn or change sides |
+| Abilities are used | If a foe's special attack is counted, say when it uses it |
+| Hazards say exactly what they do | The squares, the damage, when it is taken, whether it can be crossed, whether it blocks sight. A hazard never walls a foe off from the heroes |
+| Cover says who can target whom | Name the squares a hero must stand on to attack the foe behind it |
+| A room is never cut in two | A pit, a chasm or a wall across a room says in plain words how to get round it, naming the open squares |
+| One table for the special rules | Read each row and ask: does it take a foe's turn, take a foe off the board, or end the fight early? If yes, cut it back or size the fight with it |
+| Story items | For anything the party must bring away, say where it is, who holds it, where it goes at the end and what the save records |
 
+These limits are for the map file. In Adventure mode Lantern may still let a clever idea end a fight at the table (the Adventure play page). Never write that into a map.
 
-**Re-size whenever anything a fight depends on changes:** a foe's type, a starting square, a board, a trap count, or a rule in `lantern.md` that changes how fights play (Sleep, high ground and foes passing each other all did, in December 2026). Never change a foe's numbers by hand afterwards.
+**One challenge inside a fight, at most.** The simulator plays it, so the fight is sized with it.
 
-The numbers are a guide, not a promise: the same fight played three times has cost a party anything from a tenth of its hit points to nearly everything, depending on dice and tactics. Aim for the band, then trust the play tests.
+| Kind | Example | Write |
+|---|---|---|
+| Reach and act | A hero must stand on given squares and spend an action by the end of a round | The squares, the action, the round, and what failing does to the exits |
+| Beat a named foe in time | A named foe must be beaten by the end of a round | The foe, the round, and what failing does |
 
-## 7. Reinforcements, summons and clocks
+The round is the dial, never the foes. Aim for it failing about 1 game in 20 on Easy, 1 in 6 on Normal and 1 in 3 on Hard.
 
-**Reinforcements** come on a timetable of rounds. Beating foes never brings a wave early, with one exception: a cleared board (below). For a wave that acts from round N: warn the table at the end of round N minus 2, in one sentence at the place they come from; they arrive at the end of round N minus 1 at that place, never next to a hero if another square is free; they act from round N. Waves are at least two rounds apart, only one at a time. The rating row gives the round for each wave ("waves of 2 ink imps from rounds 3 and 5"); the fight's entry gives the warning, the place and how to stop them, as a When and What happens table.
+**Waves and summons** change how a fight plays, so the simulator must know them before the fight is sized.
 
-**Only from a rating of 1400.** A fight row rated below 1400 never has reinforcements or summons: every foe is on the board when the fight starts. Below 1400, extra rating is spent on more foes (up to the most on the board at once), big ones, a foe a hero level up, and then hit points and damage. At hero levels 1 and 2, where a hero's hit kills most foes outright, prefer tougher foes to more foes. Rows rated 1400 or more may add waves and summons. So rows at Easy and Normal ratings never have them, and rows at Hard ratings may. At hero levels 1 and 2 the first wave acts from round 3, because fights there are short.
+| What | Rule |
+|---|---|
+| Only from a rating of 1400 | A row rated below 1400 has every foe on the board at the start |
+| A wave | Comes on a timetable of rounds: warned at the end of round N minus 2, arrives at the end of round N minus 1, acts from round N. At least two rounds apart. At hero levels 1 and 2 the first acts from round 3 |
+| A cleared board | The next wave arrives at once and acts from the next round. No wave is ever missed |
+| A way to stop them | Good to have: topple the shelves, bar the door. A wave already warned still comes |
+| A summons | The leader's bonus action on fixed rounds (2, 4, 6). The new foe appears next to the leader and acts from the next round. It stops when the leader falls |
+| The Lantern's blessing | The leader gains 20 to 40 temporary hit points that never heal back |
 
-**If the board is cleared early.** Waves keep their rounds. But if every foe on the board is beaten while a wave is still to come and has not been stopped, the next wave arrives at once and acts from the next round, so the fight carries on and no wave is ever missed. Any later wave keeps its own round, or comes the same way if the board is cleared again.
+## 6. How hard
 
-**A way to stop them** (optional but good): something on the map the heroes can do, such as topple the shelves they pour from (an action, strength check difficulty 12), bar the door, or fell the one who calls them. Once done, no later wave is warned; a wave already warned still comes. If the heroes never stop them, every wave comes, and a fight can be lost that way. That is fine.
+A fight is sized by the simulator, never by hand (`make-a-map.md`, Step 5). The target is **heroes down over the main fight and the climax together**, for 4 heroes, counting each hero's first two drops only.
 
-**Summons:** a leader can summon on its own turn as a bonus action, on a fixed timetable (for example rounds 2, 4, 6). The new foe appears next to the leader and acts from the next round. When the leader falls, the summoning stops.
+| Setting | Party rating | Heroes down, 4 heroes | With 3 heroes | Feels like |
+|---|---|---|---|---|
+| Easy | 600 | 0.5 | Three quarters of that | A story with some scrapes. The party almost never loses |
+| Normal | 1000 | 1.5 | Three quarters of that | Real danger, but the party wins: it loses under 1 game in 20 |
+| Hard | 1450 | 3.0 | Three quarters of that | Heroes drop often. The party loses about 1 game in 3 |
 
-**Clock:** give each setting a start time and a deadline in story terms. Normal has about 3 hours 50 minutes of game time and Hard about 3 hours. Easy has no time limit: give it a story reason. (Adventure mode never counts time, whatever the setting: `lantern.md`, Time.) A fight takes ten minutes; searching an area ten; a proper conversation fifteen.
+| Rank | Name | Party rating |
+|---|---|---|
+| 1 | Gentle | Up to 650 |
+| 2 | Light | 650 to 850 |
+| 3 | Steady | 850 to 1150 |
+| 4 | Tough | 1150 to 1350 |
+| 5 | Hard | 1350 to 1700 |
+| 6 | Brutal | More than 1700 |
 
-## 8. Tools for a tougher climax
+| What | Rule |
+|---|---|
+| A map is ready when | Normal checks within 0.2 of 1.5. Easy and Hard use the Normal raise today: within 0.5 is accepted, and the real figures are always written on the page |
+| An optional fight | Sized on its own, on top of the mission: about two and a half heroes down at rating 1000 |
+| Parties | 3 or 4 heroes. Write nothing for 1 or 2 |
+| Sized for the expected party | Each rating page is sized for the party expected at its campaign step, with that map's own raise built in. Lantern reads the row at the party rating and adds nothing |
+| Re-size | Whenever a fight's foes, types, squares, board or traps change, or a rule in `lantern.md` changes how fights play. Never change a foe's numbers by hand afterwards |
 
-Use these instead of piling on more foes. Each one changes how the fight plays, so the simulator has to know about it before the fight is sized (section 6):
+**What the simulator needs from the map:** each fight's faces, every foe's square in order, the heroes' squares, the leader's name, the followers' kind and type, and the traps the party passes on the way in. How it plays is in `dev/GUIDE.md`.
 
-- **The Lantern's blessing:** the leader gains 20 to 40 temporary hit points that never heal back.
-- **Summons** on a timetable (section 7).
-- **Terrain:** something heavy to topple (2d6 damage at hero level 3), a narrow door to hold, a ledge to fall from.
+The numbers are a guide, not a promise: the same fight has cost a party a tenth of its hit points one day and nearly everything the next.
 
-The party rating needs no special lineups: the rating pages climb in small steps for any rating (section 6).
+## 7. The clock
+
+The deadline is worked out from the time the map needs. It is the same rule Lantern uses for a mission built on the spot.
+
+| Step | Rule |
+|---|---|
+| 1. Count the time a party would need to do everything | A fight ten minutes, a search ten, a proper conversation fifteen (`lantern.md`, Time), plus the map's own times: a walk, a climb, a bargain |
+| 2. Normal | Three quarters of that, from the opening to the deadline |
+| 3. Hard | Three fifths of that |
+| 4. Easy | No time limit. Give it a story reason |
+| 5. Say it in story terms | "The cock crows at ten to five: three hours and fifty minutes" |
+
+| The Clock section holds | Rule |
+|---|---|
+| A Setting and Deadline table | Easy, Normal, Hard |
+| **The goal is met** | Exactly when option A becomes "finish the adventure" |
+| If the clock runs out | What happens, as a loss or as a worse start to the climax |
+| Takes time on this map | Only what is unusual. Never a time for an empty search |
+
+The ready maps keep the deadlines they have. This rule is under review against the play tests (30 December 2026).
+
+## 8. Loot
+
+Loot changes how hard the next mission is, so every map of a hero level gives about the same.
+
+| What | Hero level 1 budget |
+|---|---|
+| Win reward | 20 gold each. Partial 10 each. Lose nothing |
+| Coins placed | 10 gold for each hero, in three or four places. A purse on a beaten foe counts |
+| One-use cards placed | 4 or 5 printed cards, about 90 in shop price together, none over 30 |
+| A map's own kit find | Shop price 60 to 80, with no lasting bonus to armour class, to hit, damage or saves |
+
+Hero levels 2 to 4 have no budget yet: match a ready map of the same hero level, with a win reward of 25 gold each and 12 for a partial.
+
+| What | Rule |
+|---|---|
+| Expected loot | The win reward for the whole party, plus two thirds of the coins placed, plus one third of the shop price of the one-use cards placed. Kit finds are not counted. Give it for 4 heroes and for 3, in Party rating and in Part 3, the same figures in both |
+| Where loot comes from | Only the To find rows. Spread it so a party that skips one area still finds most of it |
+| Values | On the kit page. The full loot table, with values, goes in Part 4 |
+| Kit finds | Lantern picks and places them (`campaign.md`, Kit finds). Most maps say nothing about them |
+| A named spot | "A fine kit find in the chest behind the leader". It uses up one of the mission's finds |
+| A find of the map's own | A named item, in its own section, with its value. It uses up one too |
+| Limits | Never name more finds than the mission has, or a tier the hero level does not have (`campaign.md`, Kit finds) |
+| Behind the optional fight | Good. A party that skips it goes without |
+| Picks that pay off later | Give each map a moment or two for them: an old script, a climb or a swim, a locked door, a beast, a potion of unknown use |
 
 ## 9. Checking a map
 
-A map is checked in three ways:
+| Check | Where |
+|---|---|
+| The checker passes with no ERROR | `make-a-map.md`, The checker |
+| The simulator's three figures are on the rating page | `make-a-map.md`, Step 5 |
+| A route exists from every foe's start to every hero's start | Walk each one on the printed tile |
+| Every route reaches F1 and F2, and F3 is clearly optional | Read the Way on rows |
+| Part 2 has nothing Lantern does not act on | Read it once as Lantern |
+| A play test, mirrored | `run-a-test.md`. Compare the hit points lost in each fight with the simulator's figure: it is steadier than counting heroes down |
 
-1. **The simulator's check** (section 6): heroes down at 600, 1000 and 1450 against the target, and the expected hit points lost in each fight.
-2. **The map checker:** `v12/build/maplint.py` (`make-a-map.md`, The checker).
-3. **Play tests** (`run-a-test.md`): AI play tests, and Joe's tests at the table, show whether the setting feels right. Compare the **hit points lost in each fight**, as a share of the party's, with the simulator's figure: it is far steadier than counting heroes down, which one lucky round can swing. Mirror each fight from its real start before drawing any conclusion (`run-a-test.md`, Mirroring the fights): one lucky round swings a result. If several play tests disagree with the simulator in the same direction, the simulator is playing the heroes differently from real players: fix how it plays and re-size every map, never just one.
-
-**Reading a play test.** For each must-do fight, write down how many rounds it lasted, how much damage the heroes took, how many foes left without being beaten, and the round in which each group of foes first attacked. A must-do fight that is over in 2 rounds, or costs the heroes less than about a tenth of their hit points, was too easy whatever the sums say. Before touching any number, look for the rule that took turns away (the list in section 4): a leader who hid, foes who fled or stood aside, a wave that never came. Fix the rule first and test again. Change the anchors only when a fight that was played as written still misses.
-
-**One change at a time.** Between two play tests of the same map, change either the rating or the design, never both, or the result cannot be read. Test a map at the setting it will mostly be played at: a map tested only on Hard says nothing yet about Normal.
-
-## 10. Checklist
-
-- Every route reaches a main fight and the climax; the optional fight is clearly optional, and it guards something worth having.
-- Every fight is sized by the simulator for each playable hero level (get missions: hero levels 2, 3 and 4; locate missions: hero levels 3 and 4), for 4 heroes and for 3 where a page is wanted, Normal's check is within 0.2 of its target, and the rating pages come from that run.
-- Every area has its traps (section 3), with a square for each, none on a foe's or hero's starting square.
-- An optional beast is on four squares, offers its peaceful ways, and fights until beaten.
-- Every opponent has numbers at the hero level, a range, a Move, its abilities with any save difficulty, and a Nature line.
-- Every fight has where and when, a token table in placing order, a starting distance, and a rating page for each hero level and for 3 and 4 heroes.
-- Reinforcements give a round, a warning and an entry point; summons give a timetable. No row rated below 1400 has either.
-- Shooters and casters are placed behind the hand-to-hand foes; no foe hides or waits after round 1.
-- No Nature line makes a foe leave because of how its side is doing; the fight ends only when no foe is left.
-- The story can remove at most one plain foe, once. Nothing freezes foes or ends the fight early.
-- Every hazard and special ability gives its squares, damage, timing and when it is used; every fight's special rules are in one table and each has been checked against the three questions in section 4.
-- Each must-do fight at hero levels 1 and 2 has at least one foe that can take two hits.
-- Every story item says where it ends up and what the save records.
-- Every square named exists on its tile; the clock and exits are set.
-- A room with a pit, a chasm or a wall across it says in plain words how to get round it, naming the open squares, and says it never cuts the room in two (unless it is meant to, and then it names the way across).
-- A route exists from every foe's start square to every hero's start square: walk each one on the tile and confirm it.
-- The loot fits the budget for the map's hero level (section 11), the map states its expected loot, and it names no more kit finds than the mission has.
-- No em dashes in any player-facing text; plain words a child can follow.
-
-## 11. Loot
-
-Loot changes how hard the next mission is: gold buys potions, and the supplies part of the scorecard is measured against each map's expected loot. So every map of the same hero level gives about the same. Only hero level 1 has a budget so far. For hero levels 2 to 4, match a ready map of the same hero level (`make-a-map.md`, Step 2, Loot).
-
-**Hero level 1 budget (opening missions).** For scale: a hero level 1 hero starts with 8 to 15 gold, and a healing potion costs 20 to buy.
-
-| What | Budget | Notes |
-|---|---|---|
-| Win reward | 20 gold for each hero | Partial win 10 each. Lose nothing. |
-| Coins placed | 10 gold for each hero (30 for 3 heroes, 40 for 4) | In three or four places. A purse taken from a beaten foe counts. A typical party finds about two thirds. |
-| One-use cards placed | 4 or 5 printed cards, about 90 in shop price together | No single card with a shop price over 30. So no Greater healing, Potion of fire breath, Scroll of Revival or Mending salve at hero level 1. |
-| Kit finds | 2 a mission | Picked before the mission (campaign page, Kit finds) and placed by Lantern. Anything the map names counts as one of the 2. A map's own find at hero level 1 has a shop price of 60 to 80 and gives no lasting bonus to armour class, to hit, damage or saves. |
-
-**Expected loot** is what a typical party brings home, not everything on the map: nobody finds it all. State it in the map file: the win reward for the whole party, plus two thirds of the coins placed, plus one third of the shop price of the one-use cards placed (a found card counts at half its shop price in the scorecard). Kit finds are not counted. At hero level 1 that is about 110 for 3 heroes (60 + 20 + 30) and about 137 for 4 (80 + 27 + 30). Where the number of heroes changes the coins, give the expected loot for 3 and for 4.
-
-**Values.** A card's value is what the trader pays: a quarter of the shop price, rounded up. Buying costs the shop price. Values are on the kit page; a map's full loot table, with values, goes in Part 4.
-
-**Kit finds.** Lantern picks each mission's kit finds at the base before that mission and keeps them in the save: 2 a mission, and 3 at hero level 3 (the table on the campaign page). Lantern also chooses where they are, by the rules on the campaign page (`campaign.md`, Kit finds, Where they go): obvious loot, guarded by a must-do fight, on the tile, in a furnishing, or hidden behind a check, no two in the same kind of place. **Most maps need say nothing about them.**
-
-A map file may name a spot or an item where the story wants one:
-
-- **A named spot:** give the tier and the place, "a fine kit find in the chest behind the leader". Lantern puts the step's pick of that tier there.
-- **A find of its own:** a named item with its place and what it does, such as the Mirror of true faces behind the portrait. Give it its own section, The map's own kit find, with its value.
-
-Each one named uses up one of the mission's kit finds, so never name more than the mission has, and never name a tier the hero level does not have (the table on the campaign page). A named find may sit behind the optional fight: that is what the fight is for. A party that skips it goes without, and that is fine. Parties are allowed to do well or badly, and the party rating catches up over time.
-
-**Where it goes.** Spread the finds across the areas so that a party that skips one area still finds most of it. List every find in the Loot table with its area and value.
-
-
-**Moments for the "pays off later" picks.** Make sure each map has occasional moments where the picks from the heroes' Later pools can matter: a written clue in an old script, a climb or swim, a trap, a locked door, a beast, a potion of unknown use.
+| Reading a play test | Rule |
+|---|---|
+| Too easy, whatever the sums say | A must-do fight over in 2 rounds, or costing less than about a tenth of the party's hit points |
+| Look first for | The rule that took turns away: a leader who hid, foes who fled or stood aside |
+| One change at a time | Between two tests of a map, change the rating or the design, never both |
+| Several tests lean the same way | The simulator is playing the heroes differently from real players. Fix how it plays and re-size every map, never just one |

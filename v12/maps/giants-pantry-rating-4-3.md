@@ -100,7 +100,7 @@ For the map file `maps/giants-pantry.md`, section Party rating. Take the row wit
 | 1954 | Sister Gloam: 83 hit points, armour class 14, +6 to hit, 1d10+10; 4 big hooded followers: 51 hit points, armour class 13, +5 to hit, 1d8+8 | Sister Gloam | 15.5 |
 | 2000 | Sister Gloam: 85 hit points, armour class 14, +6 to hit, 1d10+10; 4 big hooded followers: 52 hit points, armour class 13, +5 to hit, 1d8+8 | Sister Gloam | 15.9 |
 
-## F3. Marmalade the cat (only if the party chooses it)
+## F3. Marmalade the cat
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|

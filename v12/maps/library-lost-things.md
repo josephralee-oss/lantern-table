@@ -1,6 +1,6 @@
 # The Library of Lost Things
 
-Map file: `library-lost-things` · Slot: Locate · Spooky puzzle, about 60 minutes · Map version 4 · Status: Ready · Traps added 23 December 2026 · Built on map guide v7 (fight numbers unchanged from version 3; rules brought up to date)
+Map file: `library-lost-things` · Slot: Locate · Hero levels 3 to 5 · Audience: All ages · Spooky puzzle, about 60 minutes · Map version 4 · Status: Ready · Traps added 23 December 2026 · Built on map guide v7 (fight numbers unchanged from version 3; rules brought up to date)
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -179,11 +179,13 @@ In each fight's table, take the row with the highest rating at or below the part
 
 At first light, seven in the morning, the lost books fly south for the winter, and Old Mappa with them.
 
-| Setting | The game opens |
+| Setting | Deadline |
 |---|---|
-| Easy | At three o'clock, with no clock at all: the books wait until the heroes are done |
-| Normal | At ten past three in the morning: three hours fifty minutes |
-| Hard | At four o'clock: three hours |
+| Easy | No time limit. The game opens at three o'clock, and the books wait until the heroes are done |
+| Normal | First light, at seven. The game opens at ten past three in the morning: three hours and fifty minutes |
+| Hard | First light, at seven. The game opens at four o'clock: three hours |
+
+**The goal is met** the moment F2 is over and Old Mappa has shown the heroes where the shard fell, on a whole page or a torn one. From then on option A is always "Leave the library with Mappa's clue, and finish the adventure".
 
 | Takes time on this map | How long |
 |---|---|
@@ -336,11 +338,23 @@ Mistress Inkwell says the reading lamps burn shorter every night, "as if the dar
 | Partial | Mappa is saved, but Brother Ashe was still standing at the end of round 6 and tore the page in half (F2): the heroes learn half the clue | 12 gold each |
 | Lose | First light comes first, or the party is beaten or gives up and Ashe burns the page: the books fly south, and the trail goes cold | Nothing |
 
+Example win speech: "Congratulations! You fought your way through the ink imps in the bindery, beat Brother Ashe on the roof before he could tear the page, and Old Mappa has shown you where the shard fell. That's a win."
+
 **Expected loot** for the scorecard: 120 for 4 heroes and 95 for 3.
 
 # PART 4: AUTHOR NOTES
 
 For map authors. Lantern never reads or uses this part: in play, every fight comes from the rating page.
+
+
+## Kept as it is
+
+Places where this map departs from the rules for new maps, on purpose. The layout checker passes them.
+
+| What the checker says | Why it stays |
+|---|---|
+| a trap is on Wolf C2 | Player 2 starts the mission on the loose stone. Raised with Joe on 30 December 2026: to be moved or kept |
+| a trap is on Seal A3 | The slate is in the roof door, which Player 1 has already stepped through when F2 is set up. The fights were sized with it |
 
 ## Combat difficulty
 

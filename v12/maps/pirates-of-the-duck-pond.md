@@ -1,6 +1,6 @@
 # Pirates of the Duck Pond
 
-Map file: `pirates-of-the-duck-pond` · Slot: Opening · Comedy, about 70 minutes · Map version 4 · Status: Ready · Built on the current map guide (December 2026), hero level 1, sized by the fight simulator with traps
+Map file: `pirates-of-the-duck-pond` · Slot: Opening (step 1.1 or 1.2) · Hero level 1 only · Audience: Young family · Comedy, about 70 minutes · Map version 4 · Status: Ready · Built on the current map guide (December 2026), hero level 1, sized by the fight simulator with traps
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -55,14 +55,23 @@ Captain Nibblesworth and his teacup pirates, on a toy galleon called the Saucy S
 
 Hero level 1 only. These are each opponent's plain numbers; in a fight the rating row's numbers replace them. Every foe moves 6 squares. The pirates swim as well as they walk.
 
-| Opponent | Token | Attack | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|---|---|
-| Pirate gang (F1) | One token for each gang of teacup pirates | A swarm of tiny cutlasses, hand to hand | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
-| Pea gunners (F1) | One token for each gang of gunners | Pea-shooters and a tiny swivel gun, **Ranged**, range 8 | As a pirate gang | | | | | |
-| Captain Nibblesworth (F1) | One token | A teaspoon sabre, hand to hand | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
-| Mill hand (F2) | One token each | A flour shovel, hand to hand | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
-| Miller Grout (F2) | One token | A cudgel, swung hard, hand to hand | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
-| Mangle, the mill dog (F3) | Boss token B1 | Bite and shake, hand to hand | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
+| Opponent | Token | Attack | Attacks a turn |
+|---|---|---|---|
+| Pirate gang (F1) | One token for each gang of teacup pirates | A swarm of tiny cutlasses, hand to hand | one attack |
+| Pea gunners (F1) | One token for each gang of gunners | Pea-shooters and a tiny swivel gun, **Ranged**, range 8 | one attack |
+| Captain Nibblesworth (F1) | One token | A teaspoon sabre, hand to hand | two attacks |
+| Mill hand (F2) | One token each | A flour shovel, hand to hand | one attack |
+| Miller Grout (F2) | One token | A cudgel, swung hard, hand to hand | two attacks |
+| Mangle, the mill dog (F3) | Boss token B1 | Bite and shake, hand to hand | two attacks |
+
+| Opponent | Hero level | Armour class | Hit points | To hit | Damage | Saves |
+|---|---|---|---|---|---|---|
+| Pirate gang | 1 | 12 | 8 | +4 | 1d6+1 | +0 |
+| Pea gunners | 1 | 12 | 8 | +4 | 1d6+1 | +0 |
+| Captain Nibblesworth | 1 | 12 | 16 | +4 | 1d6+1 | +1 |
+| Mill hand | 1 | 12 | 8 | +4 | 1d6+1 | +0 |
+| Miller Grout | 1 | 12 | 16 | +4 | 1d6+1 | +2 |
+| Mangle, the mill dog | 1 | 12 | 24 | +4 | 1d6+1 | +1 |
 
 - In a fight's row the gunners are counted among the pirate gangs. The fight's token table says which gangs are gunners.
 - Anyone else who fights (a fete-goer, a duck nobody mentioned) uses the pirate gang's numbers.
@@ -158,6 +167,8 @@ The duck race starts at four, down the millstream. The game opens at one o'clock
 | Easy | No time limit. The race waits for its prize duck and its stream |
 | Normal | The race starts at four: three hours |
 | Hard | The vicar has moved the race to three: two hours |
+
+**The goal is met** the moment Duchess is back with Mrs Waddle and the stream is running again. From then on option A is always "Go back to the green for the race, and finish the adventure".
 
 **To win,** Duchess must be back with Mrs Waddle and the stream running again before the race. If the pirates still have Duchess when the race should start, they sail her down the millstream to the sea.
 

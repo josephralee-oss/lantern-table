@@ -54,13 +54,21 @@ Crake, steward to the magistrate Sir Aldous Fenn. He set the fire on his master'
 
 Hero level 1 only. These are each opponent's plain numbers; in a fight the rating row's numbers replace them. Every attack is hand to hand.
 
-| Opponent | Token | Attack | Move | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|---|---|---|
-| Hired rough | One token each | Cudgel or ash rake | 6 squares | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
-| The big rough (F1) | One token | A long iron ash rake | 6 squares | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
-| Constable | One token each | Cudgel | 6 squares | 12 | 8 | +4 | 1d6+1 | one attack | +1 |
-| Crake | One token | Short sword | 6 squares (he limps, but he is quick with it) | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
-| Malice, the magistrate's hound (F3) | Boss token B1 | Bite and worry | 8 squares | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
+| Opponent | Token | Attack | Move | Attacks a turn |
+|---|---|---|---|---|
+| Hired rough | One token each | Cudgel or ash rake | 6 squares | one attack |
+| The big rough (F1) | One token | A long iron ash rake | 6 squares | two attacks |
+| Constable | One token each | Cudgel | 6 squares | one attack |
+| Crake | One token | Short sword | 6 squares (he limps, but he is quick with it) | two attacks |
+| Malice, the magistrate's hound (F3) | Boss token B1 | Bite and worry | 8 squares | two attacks |
+
+| Opponent | Hero level | Armour class | Hit points | To hit | Damage | Saves |
+|---|---|---|---|---|---|---|
+| Hired rough | 1 | 12 | 8 | +4 | 1d6+1 | +0 |
+| The big rough | 1 | 12 | 16 | +4 | 1d6+1 | +1 |
+| Constable | 1 | 12 | 8 | +4 | 1d6+1 | +1 |
+| Crake | 1 | 12 | 16 | +4 | 1d6+1 | +2 |
+| Malice, the magistrate's hound | 1 | 12 | 24 | +4 | 1d6+1 | +1 |
 
 Anyone else who fights (a bystander, a guard dog nobody mentioned) uses the hired rough's numbers.
 
@@ -84,7 +92,9 @@ Who fights, and with what numbers, comes from the Party rating section. Each ent
 
 **Where and when:** A2. Crake has paid a gang of roughs to rake the ashes for the miller's body and carry off the door bar before anyone looks closely. They arrive along the millrace bank as soon as the party finishes its first search at the mill, or the moment the trapdoor is opened, whichever comes first. They have been told to leave no witnesses, and they attack. Talking does not stop them.
 
-| At the mill | Square |
+**At the mill**
+
+| Token | Square |
 |---|---|
 | The big rough | Otter A2 |
 | His roughs, in this order: the near end of the bank, right beside the mill | Otter B2, Otter A1, Otter B1, Otter C2, Otter D2 |
@@ -92,22 +102,27 @@ Who fights, and with what numbers, comes from the Party rating section. Each ent
 
 If the trapdoor brought the fight on, the heroes climb up onto those squares first.
 
-| If the party never goes to the mill | Square |
+**If the party never goes to the mill,** the roughs find it on the road, the first time it leaves Fenn Hall. Lay Lynx on its own as the road.
+
+| Token | Square |
 |---|---|
-| When and where | The roughs find the party on the road, the first time it leaves Fenn Hall. Lay Lynx on its own as the road |
 | The big rough | Lynx C1 |
 | His roughs, in this order | Lynx B1, D1, B2, D2, C2 |
 | Heroes | Lynx B4, C4, D4, C5 |
 
-- **They attack in round 1.** The roughs come in at a run and are already close: on his first turn every rough moves up to the nearest hero and attacks. None of them waits, hangs back or spends round 1 only moving.
-- **If a rough cannot reach a hero in one move** (the heroes are on the far side of the mill, or down the trapdoor), place the roughs instead on the free squares 3 squares from the nearest hero.
-- **After the fight:** one rough carries a purse of 5 gold in new coins stamped with the Fenn crest. That purse, or a caught rough's word, is a piece of proof.
+| Special rule | Detail |
+|---|---|
+| They attack in round 1 | The roughs come in at a run and are already close: on his first turn every rough moves up to the nearest hero and attacks. None of them waits, hangs back or spends round 1 only moving |
+| If a rough cannot reach a hero in one move (the heroes are on the far side of the mill, or down the trapdoor) | Place the roughs instead on the free squares 3 squares from the nearest hero |
+| After the fight | One rough carries a purse of 5 gold in new coins stamped with the Fenn crest. That purse, or a caught rough's word, is a piece of proof |
 
 ### F2. Crake at the gallows (on every route)
 
 **Where and when:** A1, on Lynx, the moment the party accuses Crake, frees or shields the tinker, or tries to stop the hanging. If the party has done none of these by half past eleven, Crake starts the hanging early and the party must act or lose. If the party corners Crake at Fenn Hall instead, the fight is there (A4, on Swan).
 
-| At the gallows | Square |
+**At the gallows**
+
+| Token | Square |
 |---|---|
 | Crake, where he has stood all morning, tucked under the hedge beside the gallows | Lynx B1 |
 | His bodyguard, the first constable, beside him | Lynx B2 |
@@ -117,7 +132,9 @@ If the trapdoor brought the fight on, the heroes climb up onto those squares fir
 
 If the fight starts with a hero already on the road (freeing the tinker, say), that hero stays where they are and the rest take these squares.
 
-| At Fenn Hall | Square |
+**At Fenn Hall**
+
+| Token | Square |
 |---|---|
 | Crake, behind the pillar on Swan B3 | Swan B2 |
 | His bodyguard, beside him | Swan C2 |
@@ -178,11 +195,13 @@ In each fight's table, take the row with the highest rating at or below the part
 
 The tinker hangs at noon.
 
-| Setting | The game opens |
+| Setting | Deadline |
 |---|---|
-| Easy | At dawn, six hours before noon. There is time for everything |
-| Normal | At eight o'clock: four hours |
-| Hard | At nine o'clock: three hours |
+| Easy | Noon. The game opens at dawn: six hours. There is time for everything |
+| Normal | Noon. The game opens at eight o'clock: four hours |
+| Hard | Noon. The game opens at nine o'clock: three hours |
+
+**The goal is met** the moment F2 is over with Crake beaten and Ned Sallow free. From then on option A is always "Leave Crake to the village, and finish the adventure".
 
 | Takes time on this map | How long |
 |---|---|

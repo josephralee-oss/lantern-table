@@ -57,7 +57,6 @@ def section(text, head, level='## '):
 def lint(path):
     E, W = [], []
     t = open(path, encoding='utf8').read(); slug = os.path.basename(path)[:-3]
-    if slug == 'siege-lantern-tavern': return [], ['not checked: the Siege has its own layout (its "How this map differs from every other" table)']
     # 1. the four parts
     parts = [m.start() for m in re.finditer(r'^# PART [1-4]: ', t, re.M)]
     heads = re.findall(r'^# (PART [1-4]: [^\n]*)', t, re.M)
@@ -85,7 +84,7 @@ def lint(path):
     two = re.search(r'^\| Opponent \| Token \| Attack \|(?: Move \|)? Attacks a turn \|', on, re.M) and '| Opponent | Hero level | Armour class | Hit points | To hit | Damage | Saves |' in on
     one = re.search(r'^\| Opponent \| Token \| Attack \|[^\n]*Armour class \| Hit points \| To hit \| Damage \| Attacks a turn \| Saves \|', on, re.M)
     if not two and not one: E.append('Opponent numbers needs two tables: | Opponent | Token | Attack | Attacks a turn | and | Opponent | Hero level | Armour class | Hit points | To hit | Damage | Saves |')
-    elif one and not two: W.append('Opponent numbers is in the old one-table form: new maps use the two tables (who and how they attack; numbers by hero level)')
+    elif one and not two: E.append('Opponent numbers is in the old one-table form: use the two tables (who and how they attack; numbers by hero level)')
     if '**Nature lines**' not in on or '| Who | Nature |' not in on: E.append('Opponent numbers must end with **Nature lines** and a | Who | Nature | table')
     fights = re.findall(r'^### (F\d+)\. ([^\n(]+)', section(p2, 'Fights') or '', re.M)
     if not fights: E.append('Fights: no "### F1. Title" entries')
@@ -137,6 +136,7 @@ def lint(path):
         bad = [r[0] for r in rows if r[0] not in AREA_ROWS and r[0] not in ('Way', 'Sneak', 'Lure', 'Fight', 'Token', 'Special rule', 'When', 'Part', 'Case', 'Thing', 'Setting', 'Link', 'Result')]
         traps = [r for r in labels if r[0] == 'Trap']
         if not traps: E.append('%s: every area needs at least one Trap row' % aid)
+        elif traps[0][1] == '0' and len(traps) == 1: W.append('%s: no trap ("Trap (0) | None"): new maps have at least one in every area' % aid)
         else:
             n = traps[0][1]
             if not n: E.append('%s: the first Trap row must give the count, as "Trap (2)"' % aid)
@@ -198,6 +198,10 @@ def lint(path):
         if re.search(r'(?<![Hh]ero )(?<!\bthe )\blevel\b(?! card| \d (?:spell|slot)|s\b)', re.sub(r'(Ground|Cellar|Deep|Upper \d) level', '', l)) and not re.search(r'[Hh]ero level|level card|heroes\' level', l):
             W.append('bare "level": say hero level or campaign step: "%s"' % l.strip()[:90])
     if re.search(r'\bmelee\b', play): W.append('"melee": v12 says "hand to hand"')
+    # 9. departures an author has recorded on purpose: Part 4, "## Kept as it is", | What the checker says | Why it stays |
+    kept = [k.strip().lower() for k in re.findall(r'^\| ([^|\n]+) \|[^\n]*\|$', section(p4, 'Kept as it is') or '', re.M) if not k.startswith(('What', '---'))]
+    for e in list(E):
+        if any(e.lower().startswith(k) for k in kept): E.remove(e); W.append('kept on purpose (Part 4): ' + e)
     return E, W
 
 if __name__ == '__main__':

@@ -59,13 +59,21 @@ The hooded ones. Nobody on this road knows who they are yet. A grey pilgrim scou
 
 Hero level 2 only. These are each opponent's plain numbers; in a fight the rating row's numbers replace them. Every attack is hand to hand.
 
-| Opponent | Token | Attack | Move | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|---|---|---|
-| Dusk moth | One token each | A buffet of dusty wings | 6 squares. It flutters low, and moves like anyone else on foot | 13 | 13 | +4 | 1d6+2 | one attack | +1 |
-| Old Dusk, the great moth | One token | Wings like grey blankets | 6 squares | 13 | 26 | +4 | 1d6+2 | two attacks | +1 |
-| Shadow hound | One token each | A bite | 6 squares | 13 | 13 | +4 | 1d6+2 | one attack | +1 |
-| The hound-keeper | One token | A hooked staff | 6 squares | 13 | 26 | +4 | 1d6+2 | two attacks | +1 |
-| Mossback, the bridge troll | Boss token B1 | Two great mossy fists | 6 squares | 13 | 39 | +4 | 1d6+2 | two attacks | +1 |
+| Opponent | Token | Attack | Move | Attacks a turn |
+|---|---|---|---|---|
+| Dusk moth | One token each | A buffet of dusty wings | 6 squares. It flutters low, and moves like anyone else on foot | one attack |
+| Old Dusk, the great moth | One token | Wings like grey blankets | 6 squares | two attacks |
+| Shadow hound | One token each | A bite | 6 squares | one attack |
+| The hound-keeper | One token | A hooked staff | 6 squares | two attacks |
+| Mossback, the bridge troll | Boss token B1 | Two great mossy fists | 6 squares | two attacks |
+
+| Opponent | Hero level | Armour class | Hit points | To hit | Damage | Saves |
+|---|---|---|---|---|---|---|
+| Dusk moth | 2 | 13 | 13 | +4 | 1d6+2 | +1 |
+| Old Dusk, the great moth | 2 | 13 | 26 | +4 | 1d6+2 | +1 |
+| Shadow hound | 2 | 13 | 13 | +4 | 1d6+2 | +1 |
+| The hound-keeper | 2 | 13 | 26 | +4 | 1d6+2 | +1 |
+| Mossback, the bridge troll | 2 | 13 | 39 | +4 | 1d6+2 | +1 |
 
 Anyone else who fights (a stray dog nobody mentioned) uses the dusk moth's numbers.
 
@@ -161,6 +169,8 @@ The hunters are closing in, and every day the dark comes earlier. The walking it
 | Easy | No time limit |
 | Normal | If the extra time reaches four hours, the party reaches Lamp Lane after dusk on the third day |
 | Hard | The same, at three hours |
+
+**The goal is met** the moment F2 is over. From then on option A is always "Walk into the town, and finish the adventure". The edge of the town (A6) and the last scene are the closing: play them in the closing, never as more choices.
 
 Reaching Lamp Lane after dusk is not a loss: F2 is fought just the same, and the hounds are no stronger. But the party can do no better than a Partial (Part 3).
 
@@ -289,6 +299,7 @@ The end of the road. A cobbled street between the first houses, with iron lamp-p
 | | |
 |---|---|
 | Trap (1) | A loose cobble over an old cellar (Ram B2) |
+| Way on | Into the town. The mission ends here |
 | People | M3, Tallow the lamplighter, on Ram C3, with his long pole |
 | Last scene | After the rewards, read **The guide** and then **Arriving at the Lantern Tavern, part 1** from the campaign page, word for word (campaign page, Act 1 camp page). That is the end of Act 1 |
 

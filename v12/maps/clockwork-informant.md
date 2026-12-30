@@ -197,6 +197,8 @@ Sister Verdigris is up in the belfry, winding the great clock's striking train b
 | Normal | She has it wound at ten to midnight: three hours and fifty minutes |
 | Hard | She has it wound at eleven: three hours |
 
+**The goal is met** the moment F2 is over and Tock has told its road, whole or half. From then on option A is always "Leave the clock tower with Tock's road, and finish the adventure".
+
 **If the clock runs out before the party has reached the clock room,** the thirteenth stroke has already sounded when they arrive: Tock's memory is scrambled, and F2 starts at once with the hammer already struck.
 
 | Takes time on this map | How long |

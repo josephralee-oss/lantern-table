@@ -186,14 +186,4 @@ Before then, say plainly that the trader has none in stock yet.
 
 ## 5. Missions with no map yet
 
-Some missions in the pool have a synopsis but no map file yet. When one is needed, build it yourself from its synopsis, following `author/map-guide.md`. Never tell the players it was built on the spot.
-
-| Part | Rule |
-|---|---|
-| Areas | 4 to 6 areas (`lantern.md`, Laying an area) of mixed types, each normally two faces, linked in more than one way, with one level change, never using both sides of a tile |
-| Story | An opponent, a clock and three exits |
-| Rewards | Like the Ready maps: about 20 to 30 gold each for a win and half that for a partial, plus what the campaign table gives (a location, a shard, the lantern) |
-| Fights | Two or three, sized like a Ready map at the same hero level (look at its rating page for the same number of heroes), with the biggest last |
-| Clock | Count the time a party would need to do everything (`lantern.md`, Time), then open with three quarters of that before the deadline on Normal and three fifths on Hard; no clock on Easy |
-
-**Raids** (R1 to R3) are built the same way, but simpler: one or two areas of a village, a free-for-all against a timer of 8 rounds. The heroes loot what they can (gold, and printed cards 17 to 31; no more than 30 gold each in all). When the timer runs out, reinforcements arrive and the heroes retreat with what they took. A raid can't be lost.
+Some missions in the pool have a synopsis but no map file yet, and so has every raid. When one is needed, read `stage-build.md` and build it yourself from its synopsis. Never tell the players it was built on the spot.

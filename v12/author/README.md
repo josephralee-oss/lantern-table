@@ -24,16 +24,15 @@ Each of these has been done by hand at least once, so there is an example to wri
 | A card or a kit find | `kit-10.md`, `campaign.md` (Kit finds) | Value and price have one home each; a find must be usable by someone at the table |
 | A campaign mission with no map yet | `campaign.md`, Mission pool | The pool row, the audience and the "in a few words" line feed the app. A map offered at a step must have a rating page for that step's hero level: the Circus, sized for hero level 4 only, was offered at step 2.1 on 29 December |
 
-## Bringing the older maps into line
+## The older maps are in line
 
-`maplint.py` was written after the first 16 maps. Run on them on 29 December 2026, 6 passed and 10 were flagged. Nothing was lost in the rewrite and none stops a game: they are the same content in an older wording or form (a fight table headed differently, a header line that words the hero level another way), plus one false alarm. None has been changed. The list, so each can be brought to the one layout when it is next opened:
+`maplint.py` was written after the first 16 maps. On 30 December 2026 all 16 were brought to the one layout, the Siege included, and every one passes with no ERROR. Nothing in play changed: no square, number, foe, find or spoken line. A departure a map keeps on purpose is listed in its Part 4 under "Kept as it is", and the checker passes it:
 
-| Map | What the checker found |
+| Map | Kept as it is |
 |---|---|
-| Goblin Market, Library of Lost Things, Pirates of the Duck Pond, Runaway Wedding Cake, Wake at Crowfoot Inn | The header line does not say the hero level |
-| Thornwick Mill (both fights), the Ridge (F2), Wake at Crowfoot Inn (F2) | A fight with no Token and Square table |
-| The Ridge | Two areas with no trap count, an area of four faces, an area with four traps at hero level 2, an area with no way on |
-| Valley Road | An area with no way on |
-| Talking Map Shop | A false alarm: the Sea Chart on Owl D1 is a chart on the wall with no token. The checker should allow it |
+| The Ridge | The traverse of four faces, with four traps at hero level 2 |
+| Library of Lost Things | A trap on Player 2's starting square (open for Joe), and one in the roof door |
+| Talking Map Shop | The Sea Chart on a wall square, and two traps in doorways the heroes have already passed when the fight is set up |
+| Siege of the Lantern Tavern | One area of nine faces, and no rating page |
 
-The two journey maps (the Ridge and the Valley Road) are laid out as a road, not as rooms, so some of this may be right for them: decide when a third journey map is made.
+The two journey maps (the Ridge and the Valley Road) are laid out as a road, so most of their areas have one way on.

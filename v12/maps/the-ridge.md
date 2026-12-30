@@ -59,14 +59,23 @@ The hooded ones. A Hunt-Warden and her hooded shard-hunters have followed the gl
 
 Hero level 2 only. These are each opponent's plain numbers; in a fight the rating row's numbers replace them.
 
-| Opponent | Token | Attack | Move | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|---|---|---|
-| Rock-hurler. **Ranged** | One token each | A thrown rock, range 12 | 6 squares | 13 | 13 | +4 | 1d6+2 | one attack | +1 |
-| Old Flint, chief of the rock-hurlers | One token | Two stony fists, hand to hand | 6 squares | 13 | 26 | +4 | 1d6+2 | two attacks | +1 |
-| Old Shrike, the crag eagle | Boss token B1 | Talons and beak, hand to hand | 6 squares, flying | 13 | 39 | +4 | 1d6+2 | two attacks | +1 |
-| Hooded shard-hunter with a bow (the first hunter placed, the third, the fifth). **Ranged** | One token each | A shortbow, range 12 | 6 squares | 13 | 13 | +4 | 1d6+2 | one attack | +1 |
-| Hooded shard-hunter with a spear (the second, the fourth, the sixth) | One token each | A short spear, hand to hand | 6 squares | 13 | 13 | +4 | 1d6+2 | one attack | +1 |
-| The Hunt-Warden | One token | A long hooked knife, hand to hand | 6 squares | 13 | 26 | +4 | 1d6+2 | two attacks | +1 |
+| Opponent | Token | Attack | Move | Attacks a turn |
+|---|---|---|---|---|
+| Rock-hurler. **Ranged** | One token each | A thrown rock, range 12 | 6 squares | one attack |
+| Old Flint, chief of the rock-hurlers | One token | Two stony fists, hand to hand | 6 squares | two attacks |
+| Old Shrike, the crag eagle | Boss token B1 | Talons and beak, hand to hand | 6 squares, flying | two attacks |
+| Hooded shard-hunter with a bow (the first hunter placed, the third, the fifth). **Ranged** | One token each | A shortbow, range 12 | 6 squares | one attack |
+| Hooded shard-hunter with a spear (the second, the fourth, the sixth) | One token each | A short spear, hand to hand | 6 squares | one attack |
+| The Hunt-Warden | One token | A long hooked knife, hand to hand | 6 squares | two attacks |
+
+| Opponent | Hero level | Armour class | Hit points | To hit | Damage | Saves |
+|---|---|---|---|---|---|---|
+| Rock-hurler | 2 | 13 | 13 | +4 | 1d6+2 | +1 |
+| Old Flint, chief of the rock-hurlers | 2 | 13 | 26 | +4 | 1d6+2 | +1 |
+| Old Shrike, the crag eagle | 2 | 13 | 39 | +4 | 1d6+2 | +1 |
+| Hooded shard-hunter with a bow | 2 | 13 | 13 | +4 | 1d6+2 | +1 |
+| Hooded shard-hunter with a spear | 2 | 13 | 13 | +4 | 1d6+2 | +1 |
+| The Hunt-Warden | 2 | 13 | 26 | +4 | 1d6+2 | +1 |
 
 Anyone else who fights (a goat nobody mentioned) uses the rock-hurler's numbers, hand to hand.
 
@@ -111,19 +120,25 @@ Who fights, and with what numbers, comes from the Party rating section. Each ent
 
 **Where and when:** in the notch (A4, on Bat), or straight after F3 in the eyrie (A3, on Bear). In the notch, the Hunt-Warden steps out from behind the iron post with her hunters and asks for the bundle once. Whatever the answer, they attack. In the eyrie, see F3.
 
-| In the notch | Square |
+**In the notch**
+
+| Token | Square |
 |---|---|
 | The Hunt-Warden | Bat C4 |
 | Her hunters, in this order | Bat B5, D5, B4, C5, A3, E3 |
 | Heroes: Player 1, 2, 3, 4 | Bat D1, Bat C2, Bat E2, Bat D2 |
-| Starting distance | The nearest hunter starts 2 squares from the heroes |
 
-| In the eyrie, after F3 | Square |
+**Starting distance, in the notch:** the nearest hunter starts 2 squares from the heroes.
+
+**In the eyrie, after F3**
+
+| Token | Square |
 |---|---|
 | The Hunt-Warden | Bear C1 |
 | Her hunters, in this order. Skip any square a hero stands on, taking the next free square nearest it | Bear D1, A1, B1, D2, E2, A2 |
 | Heroes | Stay where they are |
-| Starting distance | The hunters arrive at the cave mouth, wherever the heroes are |
+
+**Starting distance, in the eyrie:** the hunters arrive at the cave mouth, wherever the heroes are.
 
 | Special rule | Detail |
 |---|---|
@@ -172,6 +187,8 @@ The hunters are a few hours behind, and the party must be over the notch before 
 | Normal | If the extra time reaches three hours and twenty minutes, the party reaches the notch after dusk |
 | Hard | The same, at two hours and forty minutes |
 
+**The goal is met** the moment F2 is over. From then on option A is always "Go over the notch and down to the town, and finish the adventure". The walk down, the edge of the town (A5) and the last scene are the closing: play them in the closing, never as more choices.
+
 Reaching the notch after dusk is not a loss: F2 is fought just the same. But the party can do no better than a Partial (Part 3).
 
 | Takes time on this map | How long |
@@ -212,7 +229,7 @@ Dawn, at the foot of the ridge. A little stream runs across the meadow, with ste
 
 | | |
 |---|---|
-| Trap | None |
+| Trap (0) | None |
 | Way on | Up, onto the traverse (A2) |
 | To find | The goat-herd's cairn by the stream (Fox E1): 6 gold, and card 25, Potion of climbing, "for anyone who needs it more than me" |
 | To find | The waystone itself, read closely after the riddle is solved: the goat-herd's name, Old Wenlock, and "mind the third stone" |
@@ -261,7 +278,7 @@ A shallow cave high on the cliff, its floor white with feathers and old bones. A
 
 | | |
 |---|---|
-| Trap | None |
+| Trap (0) | None |
 | Way on | Back down the goat path and up to the notch, once F2 is over. The hunters are beaten here, so the notch (A4) is empty: there is no fight there |
 | To find | **The nest** (only once F2 is over, or by coaxing): 9 gold in old shiny coins, and the mission's fine kit find. Put the step's fine find here |
 | Nothing | The feathers: one as long as a sword. It makes a fine quill, nothing more |
@@ -288,6 +305,7 @@ The end of the road. A cobbled street between the first houses, with iron lamp-p
 | | |
 |---|---|
 | Trap (1) | A loose cobble over an old cellar (Ram B2) |
+| Way on | Into the town. The mission ends here |
 | People | M1, Tallow the lamplighter, on Ram C3, with his long pole |
 | Last scene | After the rewards, read **The guide** and then **Arriving at the Lantern Tavern, part 1** from the campaign page, word for word (campaign page, Act 1 camp page). That is the end of Act 1 |
 
@@ -325,6 +343,16 @@ Example win speech: "Congratulations! You read the waystone, crossed the travers
 # PART 4: AUTHOR NOTES
 
 For map authors. Lantern never reads or uses this part: in play, every fight comes from the rating page.
+
+
+## Kept as it is
+
+Places where this map departs from the rules for new maps, on purpose. The layout checker passes them.
+
+| What the checker says | Why it stays |
+|---|---|
+| A2: at most three faces an area | The traverse is one long path of four tiles: the fight was sized on it |
+| A2: 4 traps is more than the hero level | The trapped path is this map's challenge, and the riddle gives advantage on finding them. The fights were sized with all four |
 
 ## Combat difficulty
 

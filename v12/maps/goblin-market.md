@@ -1,6 +1,6 @@
 # Goblin Market
 
-Map file: `goblin-market` · Slot: Opening · Trickster, about 70 minutes · Map version 4 · Status: Ready · Built on the current map guide (December 2026), hero level 1, sized by the fight simulator with traps
+Map file: `goblin-market` · Slot: Opening (step 1.1 or 1.2) · Hero level 1 only · Audience: All ages · Trickster, about 70 minutes · Map version 4 · Status: Ready · Built on the current map guide (December 2026), hero level 1, sized by the fight simulator with traps
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -56,13 +56,21 @@ Queen Nettlequick and her goblins, who cheat at every bargain. Her gang boss Gra
 
 Hero level 1 only. These are each opponent's plain numbers; in a fight the rating row's numbers replace them.
 
-| Opponent | Token | Attack | Move | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|---|---|---|
-| Goblin | One token each | Stabby knife, hand to hand | 6 squares | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
-| Goblin slinger (F1) | One token each | Sling, **Ranged**, range 12 | 6 squares | As a goblin | | | | | |
-| Grabbit, the gang boss (F1) | One token | A sack on a stick, swung hard, hand to hand | 6 squares | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
-| Queen Nettlequick (F2) | One token | Jewelled sceptre, hand to hand | 6 squares | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
-| Old Gobblechops, the pit toad (F3) | Boss token B1 | Tongue lash and bite, hand to hand | 4 squares | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
+| Opponent | Token | Attack | Move | Attacks a turn |
+|---|---|---|---|---|
+| Goblin | One token each | Stabby knife, hand to hand | 6 squares | one attack |
+| Goblin slinger (F1) | One token each | Sling, **Ranged**, range 12 | 6 squares | one attack |
+| Grabbit, the gang boss (F1) | One token | A sack on a stick, swung hard, hand to hand | 6 squares | two attacks |
+| Queen Nettlequick (F2) | One token | Jewelled sceptre, hand to hand | 6 squares | two attacks |
+| Old Gobblechops, the pit toad (F3) | Boss token B1 | Tongue lash and bite, hand to hand | 4 squares | two attacks |
+
+| Opponent | Hero level | Armour class | Hit points | To hit | Damage | Saves |
+|---|---|---|---|---|---|---|
+| Goblin | 1 | 12 | 8 | +4 | 1d6+1 | +0 |
+| Goblin slinger | 1 | 12 | 8 | +4 | 1d6+1 | +0 |
+| Grabbit, the gang boss | 1 | 12 | 16 | +4 | 1d6+1 | +1 |
+| Queen Nettlequick | 1 | 12 | 16 | +4 | 1d6+1 | +2 |
+| Old Gobblechops, the pit toad | 1 | 12 | 24 | +4 | 1d6+1 | +1 |
 
 - In a fight's row the slingers are counted among the goblins. The fight's token table says which goblins are slingers.
 - Anyone else who fights (a stallholder, a market dog nobody mentioned) uses the goblin's numbers.
@@ -131,12 +139,14 @@ Who fights, and with what numbers, comes from the Party rating section. Each ent
 
 | Token | Square |
 |---|---|
-| The chest | Hawk C5 |
-| Old Gobblechops (boss token B1), asleep on top of it | Hawk C4, D4, C5 and D5 |
+| Old Gobblechops (boss token B1), asleep on top of the chest | Hawk C4, D4, C5 and D5 |
 | Heroes: Player 1, 2, 3, 4 | Hawk B1, Hawk C1, Hawk D1, Hawk C2 |
 
-- **The rug** (Hawk C3) is ordinary floor.
-- **He never flees** once the fight has begun.
+| Special rule | Detail |
+|---|---|
+| The chest | Under him, on Hawk C5 |
+| The rug (Hawk C3) | Ordinary floor |
+| He never flees | Once the fight has begun |
 
 ## Party rating
 
@@ -158,6 +168,8 @@ The market opens at midnight and vanishes at first light. The game opens at midn
 | Easy | No time limit. The goblins are too busy haggling to pack up until the heroes have gone | |
 | Normal | The market vanishes at six in the morning: six hours | At two, at four and a last time at half past five |
 | Hard | The market vanishes at four in the morning: four hours | At one, at three and a last time at half past three |
+
+**The goal is met** the moment every stolen card is back in its hero's hands. From then on option A is always "Slip out of the market with your things, and finish the adventure".
 
 Announce each bell with the time left.
 

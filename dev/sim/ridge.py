@@ -14,7 +14,7 @@ MAP = {'F1': dict(title='The rock-hurlers on the traverse', role='main', leader=
                   heroes=[n1(q) for q in ('Otter A2', 'Otter A1', 'Otter B2', 'Otter B1')],
                   # riddle not solved: a surprise volley as the hurlers stand up, one rock each (about 4) at random heroes, DEX save 12 or 2d6
                   hazards=[dict(p=0.6, save=12, ability='dex', dmg=(2, 6, 0), each=False) for _ in range(4)]),
-       'F2': dict(title='The shard-hunters in the notch', role='climax', leader='the Hunt-Warden', minion=('hooded hunter', 'hooded hunters'), board=b2,
+       'F2': dict(title='The shard-hunters', role='climax', leader='the Hunt-Warden', minion=('hooded hunter', 'hooded hunters'), board=b2,
                   minion_kind=[dict(range=12), None], traps=1,
                   foes=[n2(q) for q in ('Bat C4', 'Bat B5', 'Bat D5', 'Bat B4', 'Bat C5', 'Bat A3', 'Bat E3')],
                   heroes=[n2(q) for q in ('Bat D1', 'Bat C2', 'Bat E2', 'Bat D2')]),

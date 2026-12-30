@@ -1,6 +1,6 @@
 # The Wake at Crowfoot Inn
 
-Map file: `wake-at-crowfoot` · Slot: Opening · Murder mystery, about 75 minutes · Map version 4 · Status: Ready · Built on the current map guide (December 2026), hero level 1, sized by the fight simulator with traps
+Map file: `wake-at-crowfoot` · Slot: Opening (step 1.1 or 1.2) · Hero level 1 only · Audience: Grown-up · Murder mystery, about 75 minutes · Map version 4 · Status: Ready · Built on the current map guide (December 2026), hero level 1, sized by the fight simulator with traps
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -55,13 +55,21 @@ Ambrose Pell, the Crowfoot family's solicitor, who has been quietly stealing the
 
 Hero level 1 only. These are each opponent's plain numbers; in a fight the rating row's numbers replace them. Every attack is hand to hand.
 
-| Opponent | Token | Attack | Move | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|---|---|---|
-| Yard dog (F1). **Pack hunter** | One token each | Bite | 8 squares | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
-| Shanks, the coachman (F1) | One token | A coach whip and a cudgel | 6 squares | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
-| Coach guard (F2) | One token each | A short club | 6 squares | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
-| Ambrose Pell (F2) | One token, M1 | Swordstick | 6 squares | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
-| The ossuary swarm (F3) | Boss token B1, one token for the whole swarm | A heaving mass of rats, bites | 6 squares | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
+| Opponent | Token | Attack | Move | Attacks a turn |
+|---|---|---|---|---|
+| Yard dog (F1). **Pack hunter** | One token each | Bite | 8 squares | one attack |
+| Shanks, the coachman (F1) | One token | A coach whip and a cudgel | 6 squares | two attacks |
+| Coach guard (F2) | One token each | A short club | 6 squares | one attack |
+| Ambrose Pell (F2) | One token, M1 | Swordstick | 6 squares | two attacks |
+| The ossuary swarm (F3) | Boss token B1, one token for the whole swarm | A heaving mass of rats, bites | 6 squares | two attacks |
+
+| Opponent | Hero level | Armour class | Hit points | To hit | Damage | Saves |
+|---|---|---|---|---|---|---|
+| Yard dog | 1 | 12 | 8 | +4 | 1d6+1 | +0 |
+| Shanks, the coachman | 1 | 12 | 16 | +4 | 1d6+1 | +1 |
+| Coach guard | 1 | 12 | 8 | +4 | 1d6+1 | +0 |
+| Ambrose Pell | 1 | 12 | 16 | +4 | 1d6+1 | +2 |
+| The ossuary swarm | 1 | 12 | 24 | +4 | 1d6+1 | +1 |
 
 Anyone else who fights (a mourner, the sexton, a dog nobody mentioned) uses the coach guard's numbers.
 
@@ -98,7 +106,9 @@ Who fights, and with what numbers, comes from the Party rating section. Each ent
 
 **Where and when:** wherever Pell is when the party names him with proof (the vault copy of the will, or the ledger with the wax and the poison), or when the party catches him in the vault at the hour set by the clock. Once his name is out, he draws his swordstick and calls his coach guards, and the fight begins. This is the climax: the win needs Pell beaten or taken.
 
-| In the taproom (Raven) | Square |
+**In the taproom (Raven)**
+
+| Token | Square |
 |---|---|
 | The coffin stays on its table | Raven A3 |
 | Pell | Raven C2 |
@@ -106,16 +116,20 @@ Who fights, and with what numbers, comes from the Party rating section. Each ent
 | Heroes: Player 1, 2, 3, 4 | Raven B5, Raven C5, Raven D4, Raven E4 |
 | The mourners | Crowd back against the walls and take no part |
 
-| In the vault (Adder) | Square |
+**In the vault (Adder)**
+
+| Token | Square |
 |---|---|
 | Pell | Adder C4, by Martha's tomb |
 | His coach guards, in this order | Adder B4, Adder D4, Adder A4, Adder E4, Adder B5, Adder D5 |
 | Heroes, coming down the steps: Player 1, 2, 3, 4 | Adder A2, Adder B2, Adder C2, Adder D2 |
 
-- **In the taproom:** the settles (Raven B2, D2) are difficult to cross. The bar (Raven A4, B4, C4) can be climbed to stand Raised. The hearth (Raven E1) blocks the way.
-- **In the vault:** the stone coffins (Adder C1, B3, D3, C5) can be climbed to stand Raised. The statues in the corners block the way and the view.
-- **Pell's lantern** is story only: he swings it about, but it changes nothing in the fight.
-- **When Pell falls** the fight goes on: his guards keep fighting until they are beaten.
+| Special rule | Detail |
+|---|---|
+| In the taproom | The settles (Raven B2, D2) are difficult to cross. The bar (Raven A4, B4, C4) can be climbed to stand Raised. The hearth (Raven E1) blocks the way |
+| In the vault | The stone coffins (Adder C1, B3, D3, C5) can be climbed to stand Raised. The statues in the corners block the way and the view |
+| Pell's lantern | Story only: he swings it about, but it changes nothing in the fight |
+| When Pell falls | The fight goes on: his guards keep fighting until they are beaten |
 
 ### F3. The ossuary swarm (optional)
 
@@ -156,6 +170,8 @@ The mourners' coach leaves at dawn, and Pell leaves with it, never to be seen ag
 | Easy | No time limit. The coach cannot leave: the horses have gone lame, and Pell is stuck until morning is long over | At three |
 | Normal | The coach leaves at six: eight hours | At three in the morning, to burn the copy of the will Edwin hid there |
 | Hard | The coach leaves at four: six hours | At one |
+
+**The goal is met** the moment F2 is over with Pell named with proof and beaten or taken. From then on option A is always "Hand Pell to the magistrate's men, and finish the adventure".
 
 **To win,** Pell must be named with proof and beaten or taken before the coach leaves.
 

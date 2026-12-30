@@ -123,7 +123,7 @@ For the map file `maps/library-lost-things.md`, section Party rating. Take the r
 | 3310 | Brother Ashe: 108 hit points, 40 temporary (blessing), armour class 14, +6 to hit, 1d8+9, two attacks, saves three levels up; 1 paper moth swarm: 27 hit points, armour class 13, +5 to hit, 1d4+4; 3 big paper moth swarms: 41 hit points, armour class 13, +5 to hit, 1d4+6; summons a swarm (numbers as the swarm that is not big) in rounds 2, 4, 6 and so on | Brother Ashe | 45 |
 | 3427 | Brother Ashe: 110 hit points, 40 temporary (blessing), armour class 14, +6 to hit, 1d8+9, two attacks, saves three levels up; 1 paper moth swarm: 27 hit points, armour class 13, +5 to hit, 1d4+5; 3 big paper moth swarms: 41 hit points, armour class 13, +5 to hit, 1d4+6; summons a swarm (numbers as the swarm that is not big) in rounds 2, 4, 6 and so on | Brother Ashe | 46.6 |
 
-## F3. The Bookworm (optional)
+## F3. The Bookworm
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|

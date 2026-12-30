@@ -36,7 +36,7 @@ Do not tell Lantern how to weigh or compare choices. Tests in December 2026 show
 | `stage-build.md` | Building a mission or a raid that has no map file, from a ready map's fight sizes | Only when the table chooses one, until its opening is told |
 | `stage-ending.md` | The ending speech, the party rating scorecard, the save | From the close of the mission |
 | `campaign.md`, `campaign-easy.md`, `campaign-normal.md`, `campaign-hard.md` | The story, the acts and steps, scripts, kit finds, the mission pool, the handback | Setup, base, ending |
-| `maps/<map>.md` | One mission, in four parts (`author/map-guide.md`, section 2) | Part by part |
+| `maps/<map>.md` | One mission, in four parts (`author/map-guide.md`, Writing rules, and `author/make-a-map.md`, Step 2) | Part by part |
 | `maps/<map>-rating-<hero level>-<heroes>.md` | The fight rows for one hero level and party size. Written by the simulator | With the map |
 | `maps-route/<map>.md` | An earlier trial: each map with its order of use written in. The micro tests of 29 December found no difference, so the plain maps in `maps/` are the ones kept. A record only: not kept up to date | Never |
 | `app/` | What the app (or the test handler standing in for it) adds: `handler.md`, the notes given to Lantern (`note-dice.md`, `note-picks.md`, `note-pickrolls.md`), the AI players' briefs, `recorder.md`, the test script `cchost.mjs` and the chat version `chat-handler.md` | The notes: by Lantern when the app does that job. The rest never by Lantern |

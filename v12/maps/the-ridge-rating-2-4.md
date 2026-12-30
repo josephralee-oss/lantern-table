@@ -34,7 +34,7 @@ Sized by the fight simulator on this map's own boards and starting squares, 29 D
 | 1604 | Old Flint: 37 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn; 5 rock-hurlers: 18 hit points, armour class 13, +4 to hit, 2d6+1 | Old Flint | 12.5 |
 | 1860 | Old Flint: 39 hit points, armour class 13, +4 to hit, 2d6+1, two attacks a turn; 5 rock-hurlers: 20 hit points, armour class 13, +4 to hit, 2d6+1 | Old Flint | 8.6 |
 
-## F2. The shard-hunters in the notch
+## F2. The shard-hunters
 
 | Rating | The fight | Extra hit points go on | Rating per extra hit point |
 |---|---|---|---|

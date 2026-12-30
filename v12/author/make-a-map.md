@@ -42,13 +42,13 @@ Write these down before anything else. If a person asked for the map, agree them
 | Type and campaign step | Locate, step 2.5 |
 | Hero level and party size | Hero level 4, 4 heroes |
 | Audience | All ages |
-| Length | About 90 minutes: 5 areas |
+| Length and size | About 90 minutes: 5 areas (4 to 6, each normally two faces, linked in more than one way, with a change of level: `map-guide.md`, Size and shape) |
 | The goal, and what makes it half done | Look through the telescope and find the star. Half if the lens cracks or the eyepiece is never found |
 | The opponent, and why they are in the way | Brother Snuff, an acolyte, cracking the lens with a black candle |
 | Fight shape | A main fight, a climax, one optional beast that is asleep |
 | What the fights are, matching the story | Gargoyles (hand to hand, with two Ranged ones), smudges (Pack hunters) with their leader, a bear |
 | The timed event in the climax, if any | The candle cracks the lens at the end of round 2 unless a hero reaches the dais |
-| The clock | Opens at one in the morning. Normal: 3 hours 50 minutes. Hard: 3 hours. Easy: none |
+| The clock, worked out from the time the map needs (`map-guide.md`, The clock) | Opens at one in the morning. Normal: 3 hours 50 minutes. Hard: 3 hours. Easy: none |
 
 Rules for the brief:
 
@@ -71,7 +71,8 @@ Part 2 is carried on every reply of the mission, so every sentence in it costs m
 
 **Tiles.** Choose the faces from the kit page's printed grids.
 
-- Each area is one to three faces. A whole map uses each face once.
+- A map has 4 to 6 areas. Each is normally two faces; one or three where the story needs it. A whole map uses each face once.
+- The areas link in more than one way, and the map has at least one change of level.
 - Never use both faces of one tile: check the tile numbers (Swan and Badger are both tile 4).
 - Join faces edge to edge so that a doorway or an open edge really connects them. A doorway is only ever the middle square of an edge (C1 north, E3 east, C5 south, A3 west).
 - Describe each face as what it is in the story, and use its printed features: a hearth is a fire, a counter is a sideboard, a pillar is a post. Never describe a feature the tile does not print unless a token goes down for it.
@@ -98,7 +99,7 @@ Part 2 is carried on every reply of the mission, so every sentence in it costs m
 
 **A Get mission** brings home a shard, not a clue. In place of the model's "The location" section write a "The shard" section in the shape of `giants-pantry.md`'s: where the shard is, what picking it up does (the scripts are on the campaign page: The first shard, The later shards), and what the save records. Take the exits from the campaign tables for the step, for all three settings.
 
-**The clock.** A `| Setting | Deadline |` table with Easy, Normal and Hard rows, a `**The goal is met**` line saying exactly when option A becomes "finish the adventure", a line for what happens if the clock runs out, and a table of anything that takes an unusual time. Never give a time for an empty search: every search is ten minutes.
+**The clock.** Work the deadlines out from the time the map needs: three quarters of it on Normal, three fifths on Hard, no limit on Easy (`map-guide.md`, The clock). Then write a `| Setting | Deadline |` table with Easy, Normal and Hard rows, a `**The goal is met**` line saying exactly when option A becomes "finish the adventure", a line for what happens if the clock runs out, and a table of anything that takes an unusual time. Never give a time for an empty search: every search is ten minutes.
 
 **Loot.** Follow `map-guide.md`, Loot, and the campaign page's Kit finds for the step. There is no loot budget for hero level 4 yet: match the model's totals (about 24 gold placed and about 120 gold of one-use cards at shop price, plus one fine and one rare kit find). Then work out the expected loot and write it in the Party rating section and in Part 3, the same numbers in both: 25 gold for each hero (the win reward), plus two thirds of the gold placed, plus a third of the shop price of the one-use cards placed (prices are on the kit page). Kit finds are not counted.
 
@@ -158,7 +159,7 @@ Foes pass through each other's squares, as heroes pass through friends. That is 
    cd dev/sim
    NOWARM3=1 F3X=5 H=4 python3 fastsize.py <name>:<hero level> > /tmp/size.log 2>&1 &
    ```
-   `F3X=5` sizes an optional fight that guards a reward to cost about two and a half heroes at rating 1000. Use `F3X=2` for one that guards nothing. Leave both `NOWARM3` and `F3X` out if the map has no optional fight.
+   `F3X=5` sizes an optional fight to cost about two and a half heroes at rating 1000: it always guards a reward (`map-guide.md`, Fights). Leave both `NOWARM3` and `F3X` out if the map has no optional fight.
 3. **Measure the map's own raise for its campaign step.** A party at step 2.5 carries more kit than the simulator's plain party, so the page is shifted by the amount that brings the expected party back to the target:
    ```
    CN=1000 CS=50 python3 stepcurve.py <name> <step>
@@ -221,7 +222,7 @@ Commit the five things together. Say in the commit message what was sized and th
 | Mission information has the pointer to the Trade rules and exactly four numbered lines | ERROR |
 | The App block has its eight fields in order | ERROR |
 | Part 2 has Opponent, Opponent numbers, Fights, Party rating, Clock and Areas, in that order | ERROR |
-| Opponent numbers has its two tables and the Nature lines table | ERROR (the old one-table form is a warning) |
+| Opponent numbers has its two tables and the Nature lines table | ERROR |
 | Every fight has Where and when, and a Token and Square table | ERROR |
 | No token or hero in a fight, at the start, or as a person or furnishing is on a Blocked square | ERROR |
 | No trap is on a square where a hero starts the mission or a fight | ERROR |
@@ -229,7 +230,7 @@ Commit the five things together. Say in the commit message what was sized and th
 | The clock table has Easy, Normal and Hard, and gives no time for an empty search | ERROR |
 | The clock has a "The goal is met" line | warning |
 | Every area names its faces, has a Lay line, at most three faces, and a Way on | ERROR |
-| Every area has a trap, the count matches the rows, and there are no more traps than the hero level | ERROR |
+| Every area has a trap, the count matches the rows, and there are no more traps than the hero level | ERROR ("Trap (0)" with "None", on an older map, is a warning) |
 | An area has only one Way on, or no To find | warning |
 | No two faces of the same tile are used | ERROR |
 | Every square named exists | ERROR |
@@ -240,6 +241,7 @@ Commit the five things together. Say in the commit message what was sized and th
 | Expected loot is the same wherever it is given | ERROR |
 | No em dash | ERROR |
 | A bare "level", or "melee" | warning |
+| An ERROR that Part 4 lists under "Kept as it is" | Passed, and shown as a warning. For a departure made on purpose: write what the checker says, word for word from its start, and why it stays |
 
 It does not check the story, the simulator file, or whether a square makes sense. Those are steps 2, 4 and 7.
 

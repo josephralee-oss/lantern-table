@@ -55,12 +55,19 @@ Master Corvin Snitterby, a Crown treasurer grown rich on three hundred years of 
 
 Hero level 1 only. These are each opponent's plain numbers; in a fight the rating row's numbers replace them. Every foe moves 6 squares and attacks hand to hand.
 
-| Opponent | Token | Attack | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|---|---|
-| Hired thug | One token each | Cudgel | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
-| The big thug (F1) | One token | Two cudgels | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
-| Master Corvin Snitterby (F2) | One token | A silver-topped cane, swung hard | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
-| Grumblegut, the cave lizard (F3) | Boss token B2 | Bite and tail | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
+| Opponent | Token | Attack | Attacks a turn |
+|---|---|---|---|
+| Hired thug | One token each | Cudgel | one attack |
+| The big thug (F1) | One token | Two cudgels | two attacks |
+| Master Corvin Snitterby (F2) | One token | A silver-topped cane, swung hard | two attacks |
+| Grumblegut, the cave lizard (F3) | Boss token B2 | Bite and tail | two attacks |
+
+| Opponent | Hero level | Armour class | Hit points | To hit | Damage | Saves |
+|---|---|---|---|---|---|---|
+| Hired thug | 1 | 12 | 8 | +4 | 1d6+1 | +0 |
+| The big thug | 1 | 12 | 16 | +4 | 1d6+1 | +1 |
+| Master Corvin Snitterby | 1 | 12 | 16 | +4 | 1d6+1 | +2 |
+| Grumblegut, the cave lizard | 1 | 12 | 24 | +4 | 1d6+1 | +1 |
 
 Anyone else who fights (a bystander, a farm animal nobody mentioned) uses the hired thug's numbers.
 

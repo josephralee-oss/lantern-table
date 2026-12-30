@@ -153,7 +153,7 @@ def fights_tables(fid):
 def rating_page(level, heroes):
     p = [f"# The Giant's Pantry: party rating tables, level {level}, {heroes} heroes\n",
          "For the map file `maps/giants-pantry.md`, section Party rating. Take the row with the highest rating at or below the rating played, set the fight up exactly as it says, then add extra hit points = (rating played - row rating) / rating per extra hit point, rounded, to the foe named. Everything the row doesn't give comes from the map file.\n"]
-    names = {'F1': "F1. The rats in the scullery", 'F2': "F2. The hooded ones at the bedside", 'F3': "F3. Marmalade the cat (only if the party chooses it)"}
+    names = {'F1': "F1. The rats in the scullery", 'F2': "F2. The hooded ones at the bedside", 'F3': "F3. Marmalade the cat"}
     stats = {}
     for fid in ('F1', 'F2', 'F3'):
         rows = lad(fid, level, heroes); stats[fid] = rows

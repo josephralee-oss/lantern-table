@@ -172,6 +172,8 @@ Sister Smudge is up in the attic, working her way along the drying rack. The gam
 | Normal | She reaches the Forest Map at ten to midnight: three hours and fifty minutes |
 | Hard | She reaches it at eleven: three hours |
 
+**The goal is met** the moment F2 is over and the heroes have at least two of the three clues. From then on option A is always "Leave the shop with what the maps told you, and finish the adventure".
+
 **If the clock runs out before the party has reached the attic,** the Forest Map is ash when they arrive and F2 starts at once with the map already burned. The other two maps are safe downstairs.
 
 | Takes time on this map | How long |
@@ -338,6 +340,17 @@ Example win speech: "Congratulations! You cleaned the scribbles out of the workr
 # PART 4: AUTHOR NOTES
 
 For map authors. Lantern never reads or uses this part: in play, every fight comes from the rating page.
+
+
+## Kept as it is
+
+Places where this map departs from the rules for new maps, on purpose. The layout checker passes them.
+
+| What the checker says | Why it stays |
+|---|---|
+| A2: a person or furnishing on Owl D1 | The Sea Chart hangs on the wall and has no token |
+| a trap is on Hawk A3 | The tripwire is in the doorway, which Player 1 has already stepped through when F1 is set up. The fights were sized with it |
+| a trap is on Swan C4 | The loose board is at the top of the stairs, which the heroes have already climbed when F2 is set up. The fights were sized with it |
 
 ## Combat difficulty
 

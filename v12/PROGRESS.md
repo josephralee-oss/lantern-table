@@ -270,3 +270,16 @@ Records built by hand from the transcript (`dev/tests/campaign-29dec/`), replaye
 - `dev/GUIDE.md` version 3: what changed on 29 December at the top; no step raise rule; foes pass; `foeblock` switch; sections 6 and 8 marked as the older ways with pointers to the v12 guides; the v12 mirror tools in 7.4.
 - `cchost.mjs`: no cuts in a mission Lantern built itself.
 - Link check: no new failures in game pages. Author and app pages name repository paths (`dev/...`, `v12/...`), which the checker counts as missing: deliberate.
+
+## 30 Dec, about 11:00 UTC: everything into the one layout
+
+Joe's instruction: the dynamic clock, the larger tile layout, and every page in the new style. All in the workspace first; pushed once Joe said the computer was off (no game running).
+
+- **The older maps (job 3).** All 15 ordinary maps pass `maplint.py` with no ERROR, and `mapcheck.py` against the copies of 29 December shows nothing lost. Changes: the header line says the hero level and audience; Opponent numbers in two tables everywhere; a Token and Square table and a Special rule table in every fight (Thornwick Mill F1 and F2, the Ridge F2, Crowfoot F2, Goblin Market F3); one Clock table heading (Thornwick, the Library); a "The goal is met" line in the 13 maps that had none; a Way on row for the last area of the two journeys; an example win speech for the Library; rating page fight titles matched to the maps. Scripts: `build/tidy_opponents.py`, `tidy_opponents2.py`, `tidy_maps_30dec.py`.
+- **The Siege (job 4).** Rebuilt from its own pieces by `build/siege_30dec.py`: a Start section, two-table Opponent numbers, fights F1 to F4 in the standard shape with the build-ups between them, Party rating, Clock and one area. Nothing lost but the version number (now 6.4). The checker now checks it.
+- **Kept as it is.** A new Part 4 section the checker reads: a departure made on purpose is listed with its reason and passes. Used by the Ridge, the Library, the Map Shop and the Siege.
+- **`author/map-guide.md` (job 2)** rewritten from scratch in tables: 33,300 to 15,400 characters. New: Size and shape (4 to 6 areas, normally two faces, linked more than one way, a change of level), the clock worked out from the time the map needs.
+- **`stage-build.md` (job 1)** finished and released, with `campaign.md` and `stage-base.md` pointing to it. `make-a-map.md` carries the same tile and clock rules.
+- **Clashes 131 to 141** logged. Open for Joe: 133, 135 (to read), 139, 140, 141.
+- **Reviews, nothing changed:** the setup screen against the typed questions, and all 16 clocks against the time each map needs and the two stored missions with a clock.
+- Link check: no new failures in game pages.

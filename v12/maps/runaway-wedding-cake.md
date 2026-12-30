@@ -1,6 +1,6 @@
 # The Runaway Wedding Cake
 
-Map file: `runaway-wedding-cake` · Slot: Opening · Comedy chase, about 70 minutes · Map version 4 · Status: Ready · Built on the current map guide (December 2026), hero level 1, sized by the fight simulator with traps
+Map file: `runaway-wedding-cake` · Slot: Opening (step 1.1 or 1.2) · Hero level 1 only · Audience: Young family · Comedy chase, about 70 minutes · Map version 4 · Status: Ready · Built on the current map guide (December 2026), hero level 1, sized by the fight simulator with traps
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -55,13 +55,21 @@ Madam Crumbwell, the rival baker across the square, who hexed the cake so the we
 
 Hero level 1 only. These are each opponent's plain numbers; in a fight the rating row's numbers replace them. Every foe moves 6 squares.
 
-| Opponent | Token | Attack | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|---|---|
-| Apprentice | One token each | Rolling pin, hand to hand | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
-| Bun thrower (F1) | One token each | Stale rock buns, **Ranged**, range 8 | As an apprentice | | | | | |
-| Dollop, the big apprentice (F1) | One token | Two rolling pins, hand to hand | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
-| Madam Crumbwell (F2) | One token | A big copper ladle, hand to hand | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
-| Gertrude, the meadow goose (F3) | Boss token B1 | Beak and wings, hand to hand | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
+| Opponent | Token | Attack | Attacks a turn |
+|---|---|---|---|
+| Apprentice | One token each | Rolling pin, hand to hand | one attack |
+| Bun thrower (F1) | One token each | Stale rock buns, **Ranged**, range 8 | one attack |
+| Dollop, the big apprentice (F1) | One token | Two rolling pins, hand to hand | two attacks |
+| Madam Crumbwell (F2) | One token | A big copper ladle, hand to hand | two attacks |
+| Gertrude, the meadow goose (F3) | Boss token B1 | Beak and wings, hand to hand | two attacks |
+
+| Opponent | Hero level | Armour class | Hit points | To hit | Damage | Saves |
+|---|---|---|---|---|---|---|
+| Apprentice | 1 | 12 | 8 | +4 | 1d6+1 | +0 |
+| Bun thrower | 1 | 12 | 8 | +4 | 1d6+1 | +0 |
+| Dollop, the big apprentice | 1 | 12 | 16 | +4 | 1d6+1 | +1 |
+| Madam Crumbwell | 1 | 12 | 16 | +4 | 1d6+1 | +2 |
+| Gertrude, the meadow goose | 1 | 12 | 24 | +4 | 1d6+1 | +1 |
 
 - In a fight's row the bun throwers are counted among the apprentices. The fight's token table says which apprentices are bun throwers.
 - Anyone else who fights (a shopper, a market dog nobody mentioned) uses the apprentice's numbers.
@@ -152,6 +160,8 @@ The wedding is at noon in St Bride's chapel. The game opens as the clock strikes
 | Easy | No time limit. The bride is late too, and the vicar says they will wait for the cake |
 | Normal | The bells ring at noon: three hours |
 | Hard | The bride's mother has brought the wedding forward to eleven: two hours |
+
+**The goal is met** the moment F2 is over and the cake is on the cake table in the chapel. From then on option A is always "Stay for the wedding, and finish the adventure".
 
 **To win,** the cake must be on the cake table in the chapel, whole, before the bells.
 

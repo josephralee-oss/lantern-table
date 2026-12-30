@@ -178,6 +178,8 @@ The hooded ones are tunnelling up from below. The game opens at nine in the even
 | Normal | They break into the hall at ten to one: three hours and fifty minutes |
 | Hard | They break in at midnight: three hours |
 
+**The goal is met** the moment F2 is over and a hero holds the shard. From then on option A is always "Climb out of the mine with the shard, and finish the adventure".
+
 | If the clock runs out | What happens |
 |---|---|
 | Before the party has reached the hall | The hooded ones break in, take the stone and are gone down their tunnel before the party arrives: that is a loss |
