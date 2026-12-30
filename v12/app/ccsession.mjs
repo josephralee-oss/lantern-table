@@ -20,6 +20,7 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const Q = path.join(HERE, 'queue'), DONE = path.join(Q, 'done');
 fs.mkdirSync(DONE, { recursive: true });
 const MAX = Math.max(1, Math.min(12, parseInt(process.argv[2], 10) || 4));
+const RUNNER_URL = 'https://raw.githubusercontent.com/josephralee-oss/lantern-table/rewrite-full/v12/app/ccsession.mjs', SELF = fileURLToPath(import.meta.url);
 const SCRIPT_URL = 'https://raw.githubusercontent.com/josephralee-oss/lantern-table/rewrite-full/v12/app/cchost.mjs';
 const NAME = /^[a-z0-9][a-z0-9-]{0,39}$/;
 const RUN = /^(host|recorder)-[A-Za-z0-9-]{1,80}$/;
@@ -30,7 +31,7 @@ const ONE_OF = { dice: ['handler', 'lantern'], picks: ['off', 'on', 'roll'], cut
 const DEFAULTS = { dice: 'handler', picks: 'roll', cuts: 'on', players: 'claude-sonnet-5-6' };
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 const now = () => new Date().toISOString().slice(0, 19).replace('T', ' ');
-let used = 0, done = 0, failed = 0, last = '';
+let used = Math.max(0, parseInt(process.env.LANTERN_SESSION_USED, 10) || 0), done = 0, failed = 0, last = '';
 const status = (state, extra = {}) => { try { fs.writeFileSync(path.join(Q, 'session-status.json'), JSON.stringify({ time: now(), state, adventures_used: used, adventures_limit: MAX, jobs_done: done, jobs_failed: failed, last_job: last, ...extra }, null, 1)); } catch {} };
 const log = (s) => { console.log(`[${now()}] ${s}`); try { fs.appendFileSync(path.join(Q, 'session-log.txt'), `[${now()}] ${s}\n`); } catch {} };
 
@@ -65,6 +66,17 @@ function check(j) {
   return { args: [label, ...Object.entries(o).map(([k, v]) => `${k}=${v}`)], adventures: missions };
 }
 
+// Before each job: if a newer copy of this runner is on the branch, save it and carry on as that copy in this same window,
+// keeping the count of adventures used. So a change to the runner never needs the window restarting.
+async function selfUpdate() {
+  try {
+    const r = await fetch(RUNNER_URL, { cache: 'no-store' }); if (!r.ok) return;
+    const t = await r.text(); if (t.length < 3000 || !t.includes('Lantern session runner') || t === fs.readFileSync(SELF, 'utf8')) return;
+    fs.writeFileSync(SELF, t); log('A newer session runner was fetched. Carrying on as the new one, in this window.'); status('updating');
+    const c = spawnSync(process.execPath, [SELF, String(MAX)], { cwd: HERE, env: { ...process.env, LANTERN_SESSION_USED: String(used) }, stdio: 'inherit' });
+    process.exit(c.status === null ? 1 : c.status);
+  } catch {}
+}
 async function fetchScript() {
   const r = await fetch(SCRIPT_URL, { cache: 'no-store' });
   if (!r.ok) throw new Error('GitHub answered ' + r.status);
@@ -79,6 +91,7 @@ for (;;) {
   if (fs.existsSync(path.join(Q, 'STOP'))) { log('STOP file found. Stopping.'); status('stopped'); break; }
   const jobs = fs.readdirSync(Q).filter(f => f.endsWith('.sjob') || f.endsWith('.fjob')).sort();
   if (!jobs.length) { await sleep(5000); continue; }
+  await selfUpdate();
   const f = jobs[0]; last = f; let j = null, c;
   try { j = JSON.parse(fs.readFileSync(path.join(Q, f), 'utf8')); c = check(j); } catch { c = 'not valid JSON'; }
   const stamp = now().replace(/[: ]/g, '-');
