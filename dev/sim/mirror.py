@@ -65,6 +65,9 @@ def start(f, S, m):
         if 'surge' not in unl: m.used.add('surge')
         if 'healer' not in unl: m.healer.update(m.H)
     m.warding = bool(re.search(r'warding(?! flare)', unl))      # 30 Dec: the Warding pick, when the real Sereth has it unused: one Shield with no slot
+    # 30 Dec: Burning Hands is a pick (upgrade pool 4 or level-up 5), not a spell every Sereth has. In a replay he casts it only if his sheet shows it: the spell card (S7), or a scroll (once, no slot).
+    _ser = ' '.join(json.dumps(h) for h in r['heroes'] if isinstance(h, dict) and h.get('name') == 'Sereth').lower()
+    m.burn = 'known' if re.search(r'\bs7\b|annotated spellbook|burning hands(?! scroll)(?<!scroll of burning hands)', _ser) and not re.search(r'scroll of burning hands', _ser) else ('scroll' if 'scroll of burning hands' in _ser else None)
     m.hm_keep = any(isinstance(h, dict) and h.get('name') == 'Tamsin' and 'mark' in json.dumps(h.get('effects') or '').lower() for h in r['heroes'])
     m.marks = max(0, m.marks - (f['nth'] - 1)); m.fightno = f['nth'] - 1
     m.prestrike = bool(r.get('first_strike')) and str(r.get('first_strike')) in HE

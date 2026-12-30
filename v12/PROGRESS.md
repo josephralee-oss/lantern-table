@@ -596,3 +596,19 @@ Fight length comes right on all four and Sereth's damage on three. It meets the 
 
 Standing after today: Pantry matched; Circus matched on damage and, with the runner switch, near on falls; Map Shop damage low by a quarter (58 against 70 with `noburn`); Mine falls still 1.56 against 0.6, the one large gap left.
 - Check on Circus repeat 2 (112 in the record, 139 by adding the turns): start hit points 156, end 101, healing 57, so 112 lost is right. The turns over-count where a blow was cut short (Tamsin's Unbreakable left her on 1 from a 12-point hit, and falls waste the excess). The Circus average is 78 hit points lost (44, 112, 77), not a range.
+
+## 30 Dec, 20:20 UTC: Burning Hands was a party error, not a play habit (Joe: "turning it off is too harsh... the simulator needs to act like the players act")
+
+- Both spells cost a level 1 slot. In the simulator Burning Hands is the stronger choice, not Sleep: taking Burning Hands away costs the party 2 to 7 hit points a fight; taking Sleep away saves the party 6 to 9 in three of four fights (Mine 53 to 46, Pantry 56 to 50, Circus 70 to 61; Map Shop 52 to 55).
+- Why the real Sereths hardly cast it: **they do not have it.** Burning Hands is a pick (upgrade pool entry 4, the Annotated spellbook, or level-up entry 5). The test party took Fine robes and the Focusing wand. Sheets at the start of each fight: no Burning Hands in the Map Shop, Pantry or Circus; one Scroll of Burning Hands (card 42) in the Mine. The simulator gave it to every Sereth from hero level 2.
+- Real casts: the scroll once in the Mine (repeat 4, round 4); and three slot casts in Map Shop repeat 3 with no card on the recorded sheet (a slip by Lantern or the players, or a gap in the record: to check in the transcript).
+- Fixed (`mirror.py`, `mapsim.py`): in a replay Sereth casts it only if his sheet shows the spell card, or once from a scroll with no slot. `noburn` stays as a switch but is no longer the proposal. The simulator's own sizing party still has it at every hero level: same gap as Warding (the sizing party's picks must be set to match a real party).
+
+| Fight | Real: rounds / down / lost / Sereth's damage | Simulator now |
+|---|---|---|
+| Mine F1 | 6.8 / 0.6 / 47 / 26 | 5.8 / 1.48 / 49 / 40 (it burns the scroll at once; real players kept it in four of five) |
+| Map Shop F1 | 7.8 / 0.4 / 70 / 28 | 6.7 / 0.80 / 56 / 28 |
+| Pantry F1 | 6.7 / 0 / 51 / 42 | 6.4 / 0.26 / 62 / 30 |
+| Circus finale | 6.7 / 1.0 / 78 / 32 | 6.7 / 0.25 / 79 / 36 |
+
+- On "optimised": neither side is. The AI players are briefed as a family who "play sensibly to win" and choose among the three or four lettered options Lantern offers each turn. The simulator follows fixed rules of thumb written from earlier tests; it does not search for the best move. The aim is that it plays as the players do, with what they actually hold.

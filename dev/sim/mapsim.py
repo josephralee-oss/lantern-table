@@ -678,14 +678,16 @@ class Mission:
                     if R.randint(1, 20) + f.save < s.dc: f.incap = True; f.fresh = True; STATS['caught'] = STATS.get('caught', 0) + 1
                 STATS['fight%d' % s.fightno] = STATS.get('fight%d' % s.fightno, 0) + 1
                 return
-        if s.sp and s.level >= 2 and s.slots['Sereth'] > 0 and ('burn%d' % s.fightno) not in s.used and not OPT.get('noburn'):     # noburn (30 Dec, off): real Sereths rarely cast Burning Hands on a cluster (1 fight in 11 repeats); they Sleep or hit one foe
+        if s.sp and s.level >= 2 and s.slots['Sereth'] > 0 and ('burn%d' % s.fightno) not in s.used and not OPT.get('noburn') and getattr(s, 'burn', 'known') and not (getattr(s, 'burn', 'known') == 'scroll' and 'burnscroll' in s.used):     # noburn (30 Dec, off): real Sereths rarely cast Burning Hands on a cluster (1 fight in 11 repeats); they Sleep or hit one foe
             fo = [f for f in s.alive_foes() if cheb(f.pos, h.pos) <= 3 and not f.asleep]; best = []
             for t in fo:
                 vx, vy = t.pos[0] - h.pos[0], t.pos[1] - h.pos[1]
                 cone = [f for f in fo if (f.pos[0] - h.pos[0]) * vx + (f.pos[1] - h.pos[1]) * vy > 0 and ((f.pos[0] - h.pos[0]) * vx + (f.pos[1] - h.pos[1]) * vy) ** 2 >= 0.5 * ((f.pos[0] - h.pos[0]) ** 2 + (f.pos[1] - h.pos[1]) ** 2) * (vx * vx + vy * vy)]
                 if len(cone) > len(best): best = cone
             if len(best) >= 3 or (len(best) >= 2 and s.slots['Sereth'] > 2):
-                s.used.add('burn%d' % s.fightno); s.slots['Sereth'] -= 1
+                s.used.add('burn%d' % s.fightno)
+                if getattr(s, 'burn', 'known') == 'scroll': s.used.add('burnscroll')      # a scroll: once, and no slot
+                else: s.slots['Sereth'] -= 1
                 for f in best:
                     dm = d(3, 6)
                     if R.randint(1, 20) + f.save >= s.dc: dm //= 2
