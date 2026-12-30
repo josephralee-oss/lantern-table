@@ -1,13 +1,13 @@
 import json,sys
 H=['Hilda','Pip','Tamsin','Sereth']
 rs=[json.loads(l) for l in open(sys.argv[1]) if json.loads(l).get('type')=='fight' or json.loads(l).get('heroes')]
-agg={k:dict(n=0,lost=0,foes_lost=0,standing=0,attacks=0,at_hilda=0,healed=0,falls=0,hits=0) for k in range(1,9)}
+agg={k:dict(n=0,lost=0,foes_lost=0,standing=0,attacks=0,at_hilda=0,healed=0,falls=0,hits=0) for k in range(1,13)}
 per=[]
 for r in rs:
     hp={x['token']:x['hp'] for x in r['foes']}; R=r['end']['rounds']; lead=r['foes'][0]['token']
-    hh={h['name']:h['hp'] for h in r['heroes']}; row={k:dict(lost=0,foes_lost=0,attacks=0,at_hilda=0,healed=0,falls=0,hits=0,who=[]) for k in range(1,9)}
+    hh={h['name']:h['hp'] for h in r['heroes']}; row={k:dict(lost=0,foes_lost=0,attacks=0,at_hilda=0,healed=0,falls=0,hits=0,who=[]) for k in range(1,13)}
     for t in r.get('turns') or []:
-        k=min(max(int(t.get('round') or 1),1),8); w=t.get('who'); tg=t.get('target'); d=t.get('damage') or 0
+        k=min(max(int(t.get('round') or 1),1),12); w=t.get('who'); tg=t.get('target'); d=t.get('damage') or 0
         if w not in H and tg in H:
             n=2 if (w==lead and 'two' in str(t.get('action')).lower()) else 1
             if t.get('hit') is not None or d: row[k]['attacks']+=n; row[k]['at_hilda']+=n*(tg=='Hilda'); row[k]['hits']+= 1 if d else 0
@@ -17,8 +17,8 @@ for r in rs:
         elif tg in hp and d: hp[tg]-=d   # fire and the like
         if (t.get('healing') or 0)>0 and tg in hh: row[k]['healed']+=t['healing']; hh[tg]=hh[tg]+t['healing']
         row[k]['standing']=sum(1 for v in hp.values() if v>0)
-    last=6
-    for k in range(1,9):
+    last=len(r["foes"])
+    for k in range(1,13):
         if k>R: row[k]['standing']=0
         elif 'standing' not in row[k]: row[k]['standing']=last
         last=row[k]['standing']

@@ -367,3 +367,36 @@ Tools: `dev/sim/real_rounds.py`, `dev/sim/rounds_compare.py`; the method is now 
 - With Hilda holding in round 1 (`hold`) and Sereth's free Shield from the Warding pick (new switch `warding`): heroes down 1.19 a fight (was 1.63; real 0.6), fights with nobody down 44% (real 2 of 5), hit points lost 44.8 (real 46.6), two or more falls 29% (was 42%; real 0 of 6, which has a 13% chance at 29%).
 - What is left is from round 3 on, and it is the simulator's Sereth: 0.48 falls a fight and a fifth of the damage, against no falls and 3% for the real one (hit once in 15 attacks).
 - Both switches are off in `mapsim.py`. Nothing has been re-sized.
+
+## 30 Dec, about 16:50 UTC: Map Shop first fight, five runs (routine parts C to F), and the Mine's loose ends
+
+**Mine, per attack (routine D8).** Foes need 12 or more to hit Sereth (armour class 16, +4). Of 13 attack d20s at him that could be read, two made it (15, Shielded; 20). Against the other three heroes foes hit 43%. So the gap left after `hold` and `warding` (1.19 against 0.6 heroes down) is mostly his dice. Mine run 5 did not stop at the end of the fight: it played on through F2 to the ending (the stop rule in `cchost.mjs` fight mode needs fixing). F1 figures unaffected.
+
+**Map Shop F1** (`dev/tests/fight-tests/mapshop-f1/data.jsonl`; job finished 16:32, 264 Lantern calls). Finished, no errors file. Run 4 also carried on into F2 (record kept as `run4-carried-on-f2.jsonl`; the party lost that fight). Records agree with themselves (damage by hero sums to hit points lost; ends match). Starts differ only in Hilda's hit points (the pencil tray trap before the fight in runs 2, 4 and 5). Area spells are recorded with damage 0 on the cast line (recorder gap).
+
+Forecast was not written before the run (it started before the routine existed). The simulator from run 1's start, 1,200 runs:
+
+| | Real five | Simulator | Simulator with `hold`+`warding` |
+|---|---|---|---|
+| Heroes down | 0, 0, 0, 2, 0 (0.4) | 0.64 | 0.60 |
+| Hit points lost | 22, 72, 44, 149, 58 (70.4) | 41.9 | 38.7 |
+| Healing | 52.0 | 27.5 | 24.3 |
+| Foe attacks | 24.2 | 15.8 | 14.6 |
+| Rounds | 7, 8, 7, 10, 7 | about 5 | about 5 |
+
+| Round | Heroes lost (real / sim) | Foes lost | Foes standing | Foe attacks | Healed | Falls |
+|---|---|---|---|---|---|---|
+| 1 | 21.4 / 12.6 | 21.2 / 24.3 | 6.0 / 6.0 | 6.6 / 4.8 | 3.6 / 0 | 0 / 0.05 |
+| 2 | 15.6 / 13.2 | 24.6 / 48.5 | 5.0 / 5.4 | 5.2 / 5.1 | 15.8 / 3.6 | 0 / 0.25 |
+| 3 | 8.6 / 8.2 | 21.4 / 29.0 | 4.2 / 3.5 | 5.0 / 3.1 | 6.4 / 7.7 | 0.2 / 0.21 |
+| 4 | 10.8 / 4.6 | 16.6 / 22.7 | 3.2 / 1.9 | 2.8 / 1.7 | 11.8 / 7.4 | 0.2 / 0.09 |
+| 5 | 5.4 / 2.2 | 19.0 / 20.6 | 2.4 / 0.8 | 1.8 / 0.8 | 7.0 / 5.2 | 0 / 0.03 |
+| 6 | 2.6 / 0.8 | 22.4 / 10.6 | 1.6 / 0.2 | 1.4 / 0.2 | 5.0 / 2.6 | 0 / 0.01 |
+
+- The headline nearly agrees (0.4 against 0.64) but the fight underneath does not: real heroes lose 70 hit points and heal 52; the simulator's lose 42 and heal 28. Two differences cancelling.
+- First departure, round 1: real foes make 6.6 attacks and take 21 off the heroes; the simulator's make 4.8 and take 13.
+- Second, round 2: the simulator's heroes remove 48.5 foe hit points, real ones 24.6. Real heroes went for Big Scribble (50 hit points) first in four of five runs while the scribbles kept attacking; the fight then runs 7 to 10 rounds against about 5.
+- Real healing in round 2 is 15.8 against 3.6: real Pips heal early and often.
+- `hold` and `warding` do nothing here. Cause of the two departures: NOT yet proven (routine D6 and D7 still to do: split the simulator's damage by hero and round, lockstep rounds 1 and 2).
+- Foe turns with no attack: 3 in five runs (one sleeping leader, one move, one fumble). The pass-through wording works; the doorway fight lost 6 of 21 before it.
+- Foes' hit rate: Hilda 25 of 82 (armour class 20), Tamsin 12 of 25, Sereth 4 of 12 would have hit (3 stopped by Shield). Normal: Sereth's Mine dice were luck.
