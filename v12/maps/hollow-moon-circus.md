@@ -1,6 +1,6 @@
 # The Hollow Moon Circus
 
-Map file: `hollow-moon-circus` · Slot: Get · Campaign step 2.6 · Hero level 4, 4 heroes · Audience: All ages · Puzzle and adventure, about 90 minutes · Map version 1 · Status: Draft · Built 29 December 2026, not yet play-tested · Built on the v12 map guide, fights sized by the fight simulator
+Map file: `hollow-moon-circus` · Slot: Get · Campaign step 2.6 · Hero levels 2 to 4, 4 heroes · Audience: All ages · Puzzle and adventure, about 90 minutes · Map version 1 · Status: Draft · Built 29 December 2026, not yet play-tested · Built on the v12 map guide, fights sized by the fight simulator
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -68,10 +68,20 @@ Use the row for the heroes' level. These are each opponent's plain numbers; in a
 
 | Opponent | Hero level | Armour class | Hit points | To hit | Damage | Saves |
 |---|---|---|---|---|---|---|
+| Monkey | 2 | 13 | 13 | +4 | 1d6+2 | +0 |
+| Monkey | 3 | 14 | 18 | +5 | 1d6+3 | +0 |
 | Monkey | 4 | 14 | 22 | +5 | 1d6+4 | +0 |
+| Maestro | 2 | 13 | 26 | +4 | 1d6+2 | +2 |
+| Maestro | 3 | 14 | 36 | +5 | 1d6+3 | +2 |
 | Maestro | 4 | 14 | 44 | +5 | 1d6+4 | +2 |
+| Tumbler | 2 | 13 | 13 | +4 | 1d6+2 | +0 |
+| Tumbler | 3 | 14 | 18 | +5 | 1d6+3 | +0 |
 | Tumbler | 4 | 14 | 22 | +5 | 1d6+4 | +0 |
+| Ringmaster Lark | 2 | 13 | 26 | +4 | 1d6+2 | +2 |
+| Ringmaster Lark | 3 | 14 | 36 | +5 | 1d6+3 | +2 |
 | Ringmaster Lark | 4 | 14 | 44 | +5 | 1d6+4 | +2 |
+| Bruno | 2 | 13 | 39 | +4 | 1d6+2 | +2 |
+| Bruno | 3 | 14 | 54 | +5 | 1d6+3 | +2 |
 | Bruno | 4 | 14 | 66 | +5 | 1d6+4 | +2 |
 
 Anyone else who fights uses the tumbler's numbers.
@@ -168,6 +178,8 @@ Who fights, and with what numbers, comes from the Party rating section. Each ent
 
 | Party | Rating page |
 |---|---|
+| Hero level 2, 4 heroes | `maps/hollow-moon-circus-rating-2-4.md` |
+| Hero level 3, 4 heroes | `maps/hollow-moon-circus-rating-3-4.md` |
 | Hero level 4, 4 heroes | `maps/hollow-moon-circus-rating-4-4.md` |
 
 **For 3 heroes, and at other hero levels, this map is not sized yet.**
@@ -366,6 +378,8 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 **Plain foes, sized by the fight simulator (29 December 2026, hero level 4, 4 heroes).** Every foe has the same plain base (armour 14 and +5 to hit at hero level 4). A monkey, tumbler or juggler is the base; a leader (Maestro, Ringmaster Lark) has twice its hit points and two attacks; Bruno is a beast, with three times a follower's hit points and two attacks. F1 and F2 are on every route. The Grand Finale in F2 is counted in the sums as a reach challenge with a deadline at the end of round 2, done only from the bandstand. Maestro always has at least three monkeys. F3 is optional, awake, and guards a reward: sized on its own. Every foe is on the board at the start of every fight: this map has no reinforcements. Foes pass through each other's squares, as heroes pass through friends: the simulator was run at its default, with the `foeblock` switch off (re-sized 29 December 2026 after the rule changed).
 
 **Sized for step 2.6.** The page has the expected party at step 2.6 built in: +260 rating, this map's own measured raise (the average of the Normal rows from 900 to 1100, 258, rounded to 5; the Normal 1000 figure, 199, rounded to 200, checked at 0.61, 1.51 and 2.60). With that party the page checks at 0.75 heroes down at 600, 1.50 at 1000 and 2.65 at 1450, against targets of 0.5, 1.5 and 3. The plain page (the simulator's own party, no raise) checks at 0.64, 1.52 and 2.98. Sizing factors: 2.985 (main), 2.597 (climax), 3.154 (optional).
+
+**Pages added on 30 December 2026, for 4 heroes:** hero level 2 for campaign step 2.1 (`hollow-moon-circus-rating-2-4.md`) and hero level 3 for campaign step 2.3 (`hollow-moon-circus-rating-3-4.md`).
 
 This build has not been play-tested. Only hero level 4 with 4 heroes is sized.
 
