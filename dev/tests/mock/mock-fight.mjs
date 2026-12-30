@@ -1,6 +1,6 @@
 import fs from 'fs';
 const a = process.argv.slice(2); const sp = a[a.indexOf('--system-prompt-file') + 1] || ''; const who = /lantern/i.test(sp) ? 'lantern' : /player/i.test(sp) ? 'players' : /handler/i.test(sp) ? 'handler' : 'recorder';
-const f = (process.env.MOCK_COUNT || '/tmp/mock-count.json') ; let c = {}; try { c = JSON.parse(fs.readFileSync(f, 'utf8')); } catch {}
+const f = process.env.MOCK_COUNT || '/tmp/mock-count.json'; let c = {}; try { c = JSON.parse(fs.readFileSync(f, 'utf8')); } catch {}
 let text = '';
 if (who === 'lantern') {
   if (a.includes('--fork-session')) c.l = 1;
