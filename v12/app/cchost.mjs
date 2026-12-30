@@ -19,7 +19,7 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
 const label = args[0];
-const opt = { dice: 'handler', max: '160', model: 'claude-sonnet-5-6', effort: 'low', handler: 'claude-haiku-5-5', players: 'claude-haiku-5-5', branch: 'rewrite-full', seed: '1', picks: 'off', missions: '0', save: '', cuts: 'off', records: '', recorder: 'claude-sonnet-5-6', record: '', route: '', fight: '', repeats: '1' };
+const opt = { dice: 'handler', max: '160', model: 'claude-sonnet-5-6', effort: 'low', handler: 'claude-haiku-5-5', players: 'claude-haiku-5-5', branch: 'rewrite-full', seed: '1', picks: 'off', missions: '0', save: '', cuts: 'off', records: '', recorder: 'claude-sonnet-5-6', record: '', route: '', fight: '', repeats: '1', brief: '' };
 for (const a of args.slice(1)) { const i = a.indexOf('='); if (i > 0) opt[a.slice(0, i)] = a.slice(i + 1); }
 let outDir = '';
 const fail = (m) => { console.error('STOPPED: ' + m); try { if (outDir) fs.appendFileSync(path.join(outDir, 'errors.txt'), '\n--- STOPPED: ' + m + '\n'); } catch {} process.exit(2); };
@@ -55,7 +55,8 @@ const lanternRules = await need('lantern.md');
 const handlerRules = await need('app/handler.md');
 const CAMPAIGN = Math.max(0, Math.min(12, parseInt(opt.missions, 10) || 0));
 const PICKROLL = opt.picks === 'roll', PICKS = opt.picks === 'on' || PICKROLL, CUTS = opt.cuts === 'on';
-let playersBrief = await need((CAMPAIGN || opt.fight) ? 'app/players-campaign.md' : 'app/players-brief.md');
+if (opt.brief && !/^[a-z0-9][a-z0-9-]{0,29}$/.test(opt.brief)) fail('bad brief name');
+let playersBrief = await need(opt.brief ? `app/players-${opt.brief}.md` : (CAMPAIGN || opt.fight) ? 'app/players-campaign.md' : 'app/players-brief.md');     // brief=<name>: another set of players (app/players-<name>.md), for example new heroes
 const FIGHT = opt.fight ? JSON.parse(await need(`app/fights/${opt.fight}.json`)) : null, REPEATS = FIGHT ? Math.max(1, Math.min(8, parseInt(opt.repeats, 10) || 1)) : 0;
 if (CAMPAIGN) {     // what the players have on paper at a real table: the trader card's prices and their deck
   const cutFrom = (t, head, stop) => { const i = t.indexOf(head); if (i < 0) return ''; const rest = t.slice(i + head.length), m = stop.exec(rest); return (head + (m ? rest.slice(0, m.index) : rest)).trim(); };

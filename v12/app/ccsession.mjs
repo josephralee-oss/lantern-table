@@ -7,6 +7,7 @@
 // it never runs any other command, whatever a job file says. A job file is JSON, named anything ending .sjob, for example:
 //   { "label": "campaign", "missions": 1, "save": "latest" }            play one adventure from the newest save
 //   { "record": "host-campaign-handler-2026-12-29T17-42-41" }           write the records for a finished run
+//   { "label": "newheroes", "brief": "newheroes" }                      a new game with the players in v12/app/players-newheroes.md
 //   { "fight": "mine-f1", "repeats": 5 }                               one fight from a fixed start, five times (a card in v12/app/fights)
 // A job file may also end .fjob (an older copy of this runner ignores those).
 // Limits: at most MAX adventures since it was started (default 4; change with  node ccsession.mjs 8), at most 3 a job.
@@ -28,6 +29,7 @@ const SAVE = /^(latest|save-\d{1,2}(-route)?\.txt)$/;
 const ONE_OF = { dice: ['handler', 'lantern'], picks: ['off', 'on', 'roll'], cuts: ['off', 'on'], route: ['on', 'off'], records: ['on', 'off'],
   model: ['claude-sonnet-5-6', 'claude-sonnet-5-5'], effort: ['low', 'medium', 'high'], players: ['claude-sonnet-5-6', 'claude-haiku-5-5'],
   handler: ['claude-haiku-5-5', 'claude-sonnet-5-6'], recorder: ['claude-sonnet-5-6'] };
+const BRIEFS = ['newheroes'];
 const DEFAULTS = { dice: 'handler', picks: 'roll', cuts: 'on', players: 'claude-sonnet-5-6' };
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 const now = () => new Date().toISOString().slice(0, 19).replace('T', ' ');
@@ -38,7 +40,7 @@ const log = (s) => { console.log(`[${now()}] ${s}`); try { fs.appendFileSync(pat
 // returns { args, adventures } or a string saying what is wrong
 function check(j) {
   if (!j || typeof j !== 'object' || Array.isArray(j)) return 'not a job';
-  for (const k of Object.keys(j)) if (!['label', 'missions', 'save', 'max', 'seed', 'record', 'fight', 'repeats', ...Object.keys(ONE_OF)].includes(k)) return 'unknown option: ' + k;
+  for (const k of Object.keys(j)) if (!['label', 'missions', 'save', 'max', 'seed', 'record', 'fight', 'repeats', 'brief', ...Object.keys(ONE_OF)].includes(k)) return 'unknown option: ' + k;
   for (const k of Object.keys(ONE_OF)) if (j[k] !== undefined && !ONE_OF[k].includes(j[k])) return `bad ${k}`;
   if (j.record !== undefined) {
     if (typeof j.record !== 'string' || !RUN.test(j.record)) return 'bad record';
@@ -55,6 +57,13 @@ function check(j) {
   }
   const label = j.label === undefined ? 'campaign' : j.label;
   if (typeof label !== 'string' || !NAME.test(label)) return 'bad label';
+  if (j.brief !== undefined) {     // a new game with another set of players (v12/app/players-<brief>.md): one adventure, from setup and hero creation to the save
+    if (typeof j.brief !== 'string' || !BRIEFS.includes(j.brief)) return 'bad brief';
+    const max = j.max === undefined ? 260 : j.max;
+    if (!Number.isInteger(max) || max < 10 || max > 300) return 'max must be 10 to 300';
+    const o = { ...DEFAULTS, ...j, max, records: 'on' }; delete o.label; delete o.missions; delete o.save; delete o.record;
+    return { args: [label, ...Object.entries(o).map(([k, v]) => `${k}=${v}`)], adventures: 1 };
+  }
   const missions = j.missions === undefined ? 1 : j.missions;
   if (!Number.isInteger(missions) || missions < 1 || missions > 3) return 'missions must be 1 to 3';
   const max = j.max === undefined ? 260 : j.max;
