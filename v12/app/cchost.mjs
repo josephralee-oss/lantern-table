@@ -96,10 +96,11 @@ const MOCK = process.env.LANTERN_CC_MOCK || '';   // a stand-in script, for test
 const cwd = fs.existsSync(path.join(home, 'lantern-cc')) ? path.join(home, 'lantern-cc') : os.tmpdir();
 const env = { ...process.env }; for (const k of ['ANTHROPIC_API_KEY', 'ANTHROPIC_AUTH_TOKEN', 'CLAUDE_CODE_EFFORT_LEVEL']) delete env[k];
 env.DISABLE_AUTO_COMPACT = '1';
-const sessions = {};
+const sessions = {}, forkFrom = {};     // forkFrom[who]: the next call branches off that saved conversation (--resume <id> --fork-session) and carries on as a new one
 function call(who, model, effort, message, keep = true) {
   const argv = ['-p', 'Reply to the message above, following your instructions.', '--model', model, '--effort', effort, '--tools', '', '--strict-mcp-config', '--disable-slash-commands', '--system-prompt-file', sys[who], '--output-format', 'stream-json', '--verbose', '--thinking-display', 'summarized'];
-  if (keep && sessions[who]) argv.push('--resume', sessions[who]);
+  if (keep && forkFrom[who]) argv.push('--resume', forkFrom[who], '--fork-session');
+  else if (keep && sessions[who]) argv.push('--resume', sessions[who]);
   let r, j;
   for (let attempt = 1; attempt <= 8; attempt++) {
     r = spawnSync(MOCK ? process.execPath : exe, MOCK ? [MOCK, ...argv] : argv, { cwd, env, input: message, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, timeout: 15 * 60 * 1000, windowsHide: true });
@@ -116,7 +117,7 @@ function call(who, model, effort, message, keep = true) {
     if (attempt === 8) fail(`${who} gave no reply eight times. See errors.txt in ${outDir}. If the plan's limit was reached, wait and start again.`);
     spawnSync(process.execPath, ['-e', 'setTimeout(()=>{}, 30000)']);
   }
-  if (keep) sessions[who] = j.session_id;
+  if (keep) { sessions[who] = j.session_id; delete forkFrom[who]; }
   const u = j.usage || {};
   return { text: (j.result || '').trim(), written: u.output_tokens || 0, thinking: (u.output_tokens_details && u.output_tokens_details.thinking_tokens) || 0, fresh: u.input_tokens || 0, saved: u.cache_creation_input_tokens || 0, reread: u.cache_read_input_tokens || 0, ms: j.duration_ms || 0, first_ms: j.ttft_ms || null, compacted: j._compacted, thought: j._thought, turn_cost: j.total_cost_usd || 0 };
 }
@@ -294,6 +295,7 @@ const pickLetter = (said) => { const t = said.trim(); if (t.split(/\s+/).length 
 // ---- fight mode (fight=<card>): a fresh Lantern is put at the moment before one fight of a played run ----
 // It is given what a cut gives it (the pages still needed, the save, its own handover note from the start of play) plus everything said since that note, word for word.
 const spokenOnly = (text) => text.split(/\n(?=\*\*(?:Players|Lantern \d+):\*\*)/).map(p => /^\*\*Lantern/.test(p) ? p.split('\n')[0] + '\n\n' + spoken(p.split('\n').slice(1).join('\n')) : p.replace(/\n\[(?:handler|app)\][^\n]*/g, '')).join('\n\n');
+const fightBase = { id: '', reply: '' };
 function fightOpening() {
   const { kept } = keptPages();
   return ['[The app: the earlier part of this game has been put away to save space. You are Lantern, and the game is in progress: carry straight on, exactly as if nothing had happened. Never mention this message or the note. The pages below are word for word: do not fetch them again.]',
@@ -301,7 +303,7 @@ function fightOpening() {
     '=== EVERYTHING SAID SINCE THAT NOTE, WORD FOR WORD (the players\' messages and your own replies, hidden lines included) ===\n' + FIGHT.since, '=== THE PLAYERS NOW SAY ===\n' + FIGHT.say].join('\n\n');
 }
 async function playChat(saveText) {
-  let done = '', reply = await lantern(FIGHT ? fightOpening() : 'Hello Lantern', 'play'), queue = [], lastHeard = '', pending = '', lastOffer = '', firstExtra = FIGHT ? 'THIS IS A TEST OF ONE FIGHT. The game is already in play and a fight is about to start: do not start a game, choose an adventure or paste a save. Play your four heroes from here, as well as you can, until the fight is over.\n\nYOUR SAVE from the start of this adventure (your record of your heroes; what has changed since is in the notes below):\n' + FIGHT.save + '\n\nWHAT HAS HAPPENED IN THIS ADVENTURE SO FAR, as your table heard it:\n' + spokenOnly(FIGHT.since) : saveText ? 'YOUR SAVE from last time (for you to read; the app pastes it when you say "Lantern, PASTE SAVE"):\n' + saveText : '';
+  let done = '', reply = FIGHT ? fightBase.reply : await lantern('Hello Lantern', 'play'), queue = [], lastHeard = '', pending = '', lastOffer = '', firstExtra = FIGHT ? 'THIS IS A TEST OF ONE FIGHT. The game is already in play and a fight is about to start: do not start a game, choose an adventure or paste a save. Play your four heroes from here, as well as you can, until the fight is over.\n\nYOUR SAVE from the start of this adventure (your record of your heroes; what has changed since is in the notes below):\n' + FIGHT.save + '\n\nWHAT HAS HAPPENED IN THIS ADVENTURE SO FAR, as your table heard it:\n' + spokenOnly(FIGHT.since) : saveText ? 'YOUR SAVE from last time (for you to read; the app pastes it when you say "Lantern, PASTE SAVE"):\n' + saveText : '';
   outer: while (!done) {
     if (!queue.length) queue = reply.split(/^\s*\[PAUSE\]\s*$/m).map(p => p.trim()).filter(Boolean);
     const picks = PICKS ? picksOf(reply) : { _blocks: {} };
@@ -409,10 +411,15 @@ if (CAMPAIGN && opt.save) {
 if (FIGHT) {
   const fightPages = {}; for (const n of [...FIGHT.pages, FIGHT.map, FIGHT.rating_page]) fightPages[n] = await need(n);
   fs.appendFileSync(T, `\nFight test: card ${FIGHT.name} (from ${FIGHT.made_from}, Lantern reply ${FIGHT.fight_reply}; campaign step ${FIGHT.step}, party rating ${FIGHT.rating}), ${REPEATS} time(s).\n`);
+  // The opening is played once. Every run then branches off that one saved conversation, so the rules, pages and story so far
+  // are read from the cache, and every run starts from the identical first reply (the same set-up and foe initiative).
+  for (const [n, x] of Object.entries(fightPages)) pagesGiven.set(n, x);
+  mission = 0; fs.appendFileSync(T, `\n\n# The shared opening\n`); console.log('--- The shared opening ---');
+  fightBase.reply = await lantern(fightOpening(), 'play'); fightBase.id = sessions.lantern; const openingFight = wasFight;
   for (let k = 0; k < REPEATS; k++) {
-    mission = k + 1; startReplies = replies; delete sessions.lantern; delete sessions.players; costBase += sessCost; sessCost = 0; pagesGiven.clear(); playCut = true; wasFight = false; fightJustEnded = false; fightsEnded = 0; fightsDone.clear();
-    for (const [n, x] of Object.entries(fightPages)) pagesGiven.set(n, x);
+    mission = k + 1; startReplies = replies; delete sessions.lantern; forkFrom.lantern = fightBase.id; delete sessions.players; costBase += sessCost; sessCost = 0; playCut = true; wasFight = openingFight; fightJustEnded = false; fightsEnded = 0; fightsDone.clear();
     fs.appendFileSync(T, `\n\n# Adventure ${mission}\n`); console.log(`--- Fight ${FIGHT.name}, run ${mission} of ${REPEATS} ---`);
+    fs.appendFileSync(T, `\n**Lantern 0:**\n\n${fightBase.reply}\n`);     // the shared opening reply, so each run's record starts with it
     const tStart = fs.statSync(T).size, r = await playChat(''); done = r.done; console.log(`  ${done}`);
     if (RECORDS) { try { recordAdventure(`=== THE SAVE ===\n${FIGHT.save}\n\n=== LANTERN'S NOTE WHEN PLAY BEGAN ===\n${FIGHT.note}\n\n=== SAID SINCE ===\n${FIGHT.since}\n\n` + fs.readFileSync(T, 'utf8').slice(tStart), mission, outDir, true); } catch (e) { console.log('The records could not be written: ' + (e && e.message)); fs.appendFileSync(path.join(outDir, 'errors.txt'), `\n--- records\n${e && e.stack}\n`); } }
     if (!/^finished/.test(done)) { console.log('Stopping: the fight did not finish.'); break; }
