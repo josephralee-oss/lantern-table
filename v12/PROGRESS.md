@@ -468,3 +468,26 @@ Still open there: the simulator's fight is two rounds shorter. Its Sereth deals 
 | 9 | Sereth unhit in the Mine | luck | nothing |
 
 Not done: the map-against-board trap check for every map (a first script found traps on fight tiles only in the Circus and the Stargazer's Tower, but it misses maps with other heading styles, the Mine included, so it is not yet reliable). Fight test stop rule and fork version: merged, not yet run.
+
+## 30 Dec, about 18:30 UTC: healing measured across all 18 recorded fights (correction to the entry above)
+
+The entry above called healing "the largest thing left". Measured, it is not the cause.
+
+| | Real, 18 fights | Simulator (Mine, Map Shop, Circus F2, Pantry F1 starts) |
+|---|---|---|
+| Heals a fight | 4.1 | 3.2 to 4.3 |
+| Healed hero was down | Healing Word 16%, Cure Wounds 42% | 6 to 24% |
+| Healed hero below a third / a third to half | 37% / 35% (Healing Word) | 43 to 50% / 31 to 44% |
+| Potions | 0.72 a fight, all on the drinker, half of them below a third | same rule, but none once that hero has been healed in the fight (`potmany` lifts it; no effect on falls) |
+| Second Wind | 0.67 a fight, median at half hit points | |
+
+So when, how often and on whom the simulator heals is already close to real tables. Real healing totals were higher in the Map Shop because the real fight ran two rounds longer.
+
+What the 18 fights do show:
+
+| | Real | Simulator, same 18 starts |
+|---|---|---|
+| Hit points lost a fight | 57.2 | 55.9 |
+| Heroes down a fight | 0.50 (9 falls) | about 1.0 |
+
+Same damage, twice the falls. Real falls: 3 of 9 from near full hit points (one big round), 6 from below a third; no real fight had the same hero fall twice except Map Shop run 4. The simulator's Mine fights have two or more falls in about 40% of runs. The open question is now narrow: **why the simulator's damage lands on heroes who are already low** (repeat falls after getting up, and Hilda taking a larger share). Not yet answered. Map Shop F1 at 1,500 runs with today's fixes: 0.75 heroes down, 51.4 hit points lost (real 0.4 and 70.4).
