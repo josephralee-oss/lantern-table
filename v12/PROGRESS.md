@@ -321,3 +321,10 @@ What the turn-by-turn walk found instead (`lockstep.py`, six fights at hero leve
 - Foes attacked on 93 of 110 turns; the simulator's foes would have attacked on 103 from the same boards. The lost turns are in tight places: 6 of 21 in the Map Shop's doorway fight, 2 in the Mine by the pit ("could not squeeze in", "could not squeeze through"). The rules let foes pass through each other.
 - The recorder left potions and some spell slots empty in its fight records, which made the first mirror read about half a hero too high.
 - Five of the eight fights are close to the simulator (3.2 expected, 2 real). The gap is the Mine's two fights and the Map Shop's first.
+
+## 30 Dec, about 13:10 UTC: fight tests and new pages under way
+
+- `cchost.mjs fight=<card> repeats=N`: one fight from a fixed start, several times. A card (`v12/app/fights/<name>.json`, made by `make_card.py` from a played run) holds the save, Lantern's own handover note from the start of play, everything said since, and the message that began the fight. Cards: `mine-f1`, `mapshop-f1` (campaign run of 29 December). Plumbing tested with stand-ins only.
+- `ccsession.mjs` takes fight jobs (three runs count as one adventure towards its limit) and job files ending `.fjob`.
+- Queued on Joe's computer for when he restarts the session window: each card five times.
+- Sizing batches D and E started as cloud tasks (`build/resize30-instructions.md`): the Circus at hero levels 2 and 3, the Stargazer and the Clockwork at hero level 3, 4 heroes. 3-hero pages are not started: `stepcheck.py` reads the 4-hero entry only.
