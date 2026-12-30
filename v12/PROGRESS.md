@@ -328,3 +328,22 @@ What the turn-by-turn walk found instead (`lockstep.py`, six fights at hero leve
 - `ccsession.mjs` takes fight jobs (three runs count as one adventure towards its limit) and job files ending `.fjob`.
 - Queued on Joe's computer for when he restarts the session window: each card five times.
 - Sizing batches D and E started as cloud tasks (`build/resize30-instructions.md`): the Circus at hero levels 2 and 3, the Stargazer and the Clockwork at hero level 3, 4 heroes. 3-hero pages are not started: `stepcheck.py` reads the 4-hero entry only.
+
+## 30 Dec, about 15:20 UTC: the Mine's first fight, five times from one start
+
+`dev/tests/fight-tests/mine-f1/data.jsonl` (run `host-mine-f1-handler-2026-12-30T13-42-26`, $9.04 at list prices, 243 Lantern calls). Recorder records were complete this time (potions, slots, armour, rating). Simulator from the same start: `dev/sim/rounds_falls.py`, 1,500 runs.
+
+| | Real, five runs | Simulator |
+|---|---|---|
+| Heroes down a fight | 1, 0, 0, 1, 1 (0.6) | 1.63 |
+| Fights with no hero down | 2 of 5 | 29% |
+| Fights with two or more falls | 0 of 5 (0 of 6 with the campaign game) | 42% |
+| Hit points lost | 47, 27, 51, 51, 57 (46.6) | 51.5 |
+| Foe attacks that hit | 27 of 77 (35%) | 37% |
+| Attacks aimed at Hilda, a fight | 5.8 | 11.6 |
+| Damage taken: Hilda, Pip, Tamsin, Sereth | 20, 15, 10, 1 | 29, 7, 9, 6 |
+| Healing in the fight | 32 | 31 |
+
+- The simulator is right about how often anyone falls, and close on damage. Its excess is second and later falls: when one happens it averages 2.4 falls, and in two thirds of those the same hero falls twice. A real table has never had a second fall in this fight.
+- The simulator's Hilda draws twice the attacks the real one does. Making her hold (`hold`) spreads them, but the simulator's Sereth then falls (0.66 a fight); the real Sereth was hit once in 15 attacks.
+- Tried and not enough on their own: `pothalf`, `potmany`, `rescue`, `pipearly`, `hold` (two or more falls stays at 36% to 42%).
