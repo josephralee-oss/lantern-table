@@ -7,6 +7,8 @@
 // it never runs any other command, whatever a job file says. A job file is JSON, named anything ending .sjob, for example:
 //   { "label": "campaign", "missions": 1, "save": "latest" }            play one adventure from the newest save
 //   { "record": "host-campaign-handler-2026-12-29T17-42-41" }           write the records for a finished run
+//   { "fight": "mine-f1", "repeats": 5 }                               one fight from a fixed start, five times (a card in v12/app/fights)
+// A job file may also end .fjob (an older copy of this runner ignores those).
 // Limits: at most MAX adventures since it was started (default 4; change with  node ccsession.mjs 8), at most 3 a job.
 // To stop it: close the window, or put a file called STOP in the queue folder.
 import fs from 'node:fs';
@@ -35,12 +37,20 @@ const log = (s) => { console.log(`[${now()}] ${s}`); try { fs.appendFileSync(pat
 // returns { args, adventures } or a string saying what is wrong
 function check(j) {
   if (!j || typeof j !== 'object' || Array.isArray(j)) return 'not a job';
-  for (const k of Object.keys(j)) if (!['label', 'missions', 'save', 'max', 'seed', 'record', ...Object.keys(ONE_OF)].includes(k)) return 'unknown option: ' + k;
+  for (const k of Object.keys(j)) if (!['label', 'missions', 'save', 'max', 'seed', 'record', 'fight', 'repeats', ...Object.keys(ONE_OF)].includes(k)) return 'unknown option: ' + k;
   for (const k of Object.keys(ONE_OF)) if (j[k] !== undefined && !ONE_OF[k].includes(j[k])) return `bad ${k}`;
   if (j.record !== undefined) {
     if (typeof j.record !== 'string' || !RUN.test(j.record)) return 'bad record';
     if (!fs.existsSync(path.join(HERE, 'runs', j.record, 'transcript.md'))) return 'no such run';
     return { args: ['recorder', 'record=' + j.record], adventures: 0 };
+  }
+  if (j.fight !== undefined) {     // one fight from a fixed start: three runs count as one adventure towards the limit
+    if (typeof j.fight !== 'string' || !NAME.test(j.fight)) return 'bad fight';
+    const repeats = j.repeats === undefined ? 3 : j.repeats;
+    if (!Number.isInteger(repeats) || repeats < 1 || repeats > 6) return 'repeats must be 1 to 6';
+    if (j.seed !== undefined && (!Number.isInteger(j.seed) || j.seed < 0 || j.seed > 999999)) return 'bad seed';
+    const o = { ...DEFAULTS, ...j, repeats, max: 300 }; delete o.label; delete o.missions; delete o.save; delete o.record;
+    return { args: [j.fight, ...Object.entries(o).map(([k, v]) => `${k}=${v}`)], adventures: Math.ceil(repeats / 3) };
   }
   const label = j.label === undefined ? 'campaign' : j.label;
   if (typeof label !== 'string' || !NAME.test(label)) return 'bad label';
@@ -67,7 +77,7 @@ console.log(`Lantern session runner. Watching ${Q} for .sjob files. Limit: ${MAX
 status('waiting');
 for (;;) {
   if (fs.existsSync(path.join(Q, 'STOP'))) { log('STOP file found. Stopping.'); status('stopped'); break; }
-  const jobs = fs.readdirSync(Q).filter(f => f.endsWith('.sjob')).sort();
+  const jobs = fs.readdirSync(Q).filter(f => f.endsWith('.sjob') || f.endsWith('.fjob')).sort();
   if (!jobs.length) { await sleep(5000); continue; }
   const f = jobs[0]; last = f; let j = null, c;
   try { j = JSON.parse(fs.readFileSync(path.join(Q, f), 'utf8')); c = check(j); } catch { c = 'not valid JSON'; }
