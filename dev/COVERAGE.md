@@ -1,0 +1,215 @@
+# What has been tested, and what has not
+
+First version, 30 December 2026. Counted by name from the fight records in `dev/tests/` (984 hero and foe turns), the 27 single-move tests, and the six game transcripts held. A name match is rough: it says a thing came up, not that the ruling was checked. "In recorded fights" means three or more turns. To be replaced by a script that reads the hidden ROLL and DAMAGE lines.
+
+## Summary
+
+| Group | In recorded fights | Seen once or twice | Single-move test only | Mentioned only | Never seen | Total |
+|---|---|---|---|---|---|---|
+| Spell cards | 14 | 3 | 4 | 5 | 8 | 34 |
+| Hero traits and level-up picks | 9 | 1 | 2 | 35 | 36 | 83 |
+| Now and Later picks | 1 | 2 | 0 | 18 | 9 | 30 |
+| Deck cards (part list: 36 of about 60 read) | 8 | 2 | 6 | 16 | 4 | 36 |
+
+## Spell cards
+
+| Card | Spell | Who | Fight turns | Single tests | State |
+|---|---|---|---|---|---|
+| S1 | Fire Bolt | Sereth; Pip via Magic initiate | 41 | 3 | In recorded fights |
+| S2 | Guidance | Sereth or Tamsin via Magic initiate | 0 | 0 | Never seen |
+| S3 | Mage Hand | Brannoc or Sereth via Magic initiate | 0 | 0 | Mentioned, never used in a fight |
+| S4 | Minor Illusion | Corin; Brannoc via Magic initiate | 0 | 1 | Single-move test only |
+| S5 | Sacred Flame | Pip | 68 | 3 | In recorded fights |
+| S6 | Bless | Pip | 62 | 4 | In recorded fights |
+| S7 | Burning Hands | Sereth (Annotated spellbook or level-up) | 13 | 0 | In recorded fights |
+| S8 | Cure Wounds | Pip; Tamsin, hero level 3 | 7 | 1 | In recorded fights |
+| S9 | Healing Word | Pip, Corin | 34 | 2 | In recorded fights |
+| S10 | Mage Armor | Sereth | 1 | 1 | Seen once or twice |
+| S11 | Magic Missile | Sereth | 26 | 1 | In recorded fights |
+| S12 | Shield | Sereth | 26 | 0 | In recorded fights |
+| S13 | Sleep | Sereth | 67 | 2 | In recorded fights |
+| S14 | Aid | Pip, hero level 3 | 2 | 2 | Seen once or twice |
+| S15 | Misty Step | Sereth, hero level 3 | 3 | 0 | In recorded fights |
+| S16 | Scorching Ray | Sereth, hero level 3 | 15 | 0 | In recorded fights |
+| S17 | Spiritual Weapon | Pip, hero level 3 | 25 | 0 | In recorded fights |
+| S18 | Hunter's Mark | Tamsin | 75 | 2 | In recorded fights |
+| S19 | Vicious Mockery | Corin | 1 | 3 | Seen once or twice |
+| S40 | Prayer of Healing | Pip, hero level 4 | 0 | 0 | Mentioned, never used in a fight |
+| S41 | Spirit Guardians | Pip, hero level 5 | 0 | 0 | Never seen |
+| S42 | Mass Healing Word | Pip or Corin, hero level 5 | 0 | 0 | Never seen |
+| S43 | Invisibility | Sereth, hero level 4; Corin, hero level  | 0 | 0 | Mentioned, never used in a fight |
+| S44 | Fireball | Sereth, hero level 5 | 0 | 0 | Never seen |
+| S45 | Fly | Sereth, hero level 5 | 0 | 0 | Mentioned, never used in a fight |
+| S46 | Ensnaring Strike | Tamsin | 0 | 1 | Single-move test only |
+| S47 | Goodberry | Tamsin, hero level 2 | 12 | 0 | In recorded fights |
+| S48 | Dissonant Whispers | Corin | 0 | 2 | Single-move test only |
+| S49 | Charm Person | Corin | 0 | 1 | Single-move test only |
+| S50 | Faerie Fire | Corin, hero level 2 | 0 | 0 | Never seen |
+| S51 | Hold Person | Corin, hero level 3 | 0 | 0 | Mentioned, never used in a fight |
+| S52 | Hypnotic Pattern | Corin, hero level 5 | 0 | 0 | Never seen |
+| S53 | Pass without Trace | Tamsin, hero level 5 | 0 | 0 | Never seen |
+| S54 | Revivify | Pip, hero level 5 | 0 | 0 | Never seen |
+
+## Hero traits and level-up picks
+
+| Hero | Kind | Pick | Fight turns | Single tests | State |
+|---|---|---|---|---|---|
+| Hilda | starting | Second Wind | 11 | 0 | In recorded fights |
+| Hilda | starting | Dwarf | 0 | 0 | Mentioned, never used in a fight |
+| Hilda | level-up | Hardy | 0 | 0 | Mentioned, never used in a fight |
+| Hilda | level-up | Cleave | 6 | 0 | In recorded fights |
+| Hilda | level-up | Shield wall | 0 | 0 | Mentioned, never used in a fight |
+| Hilda | level-up | Battle cry | 0 | 0 | Mentioned, never used in a fight |
+| Hilda | level-up | Iron grip | 0 | 0 | Mentioned, never used in a fight |
+| Hilda | level-up | Hammer blow | 0 | 0 | Mentioned, never used in a fight |
+| Hilda | level-up | Second breath | 0 | 0 | Never seen |
+| Hilda | level-up | Watchful | 0 | 0 | Mentioned, never used in a fight |
+| Hilda | level-up | Taunt | 0 | 0 | Never seen |
+| Hilda | level-up | Thrower | 0 | 0 | Never seen |
+| Hilda | level-up | Indomitable | 0 | 0 | Never seen |
+| Hilda | level-up | Shield master | 0 | 0 | Mentioned, never used in a fight |
+| Hilda | level-up | Sentinel | 3 | 0 | In recorded fights |
+| Hilda | level-up | Unbreakable | 1 | 0 | Seen once or twice |
+| Hilda | level-up | Charger | 0 | 0 | Mentioned, never used in a fight |
+| Pip | starting | Halfling luck | 4 | 0 | In recorded fights |
+| Pip | level-up | Extra slot | 0 | 0 | Mentioned, never used in a fight |
+| Pip | level-up | Prayer of mending | 0 | 0 | Mentioned, never used in a fight |
+| Pip | level-up | Shield of faith | 0 | 0 | Mentioned, never used in a fight |
+| Pip | level-up | Hearty | 0 | 0 | Mentioned, never used in a fight |
+| Pip | level-up | Blessed strikes | 0 | 0 | Mentioned, never used in a fight |
+| Pip | level-up | Free blessing | 0 | 0 | Never seen |
+| Pip | level-up | Sanctuary | 0 | 0 | Never seen |
+| Pip | level-up | Truthsense | 0 | 0 | Never seen |
+| Pip | level-up | Fleet-footed | 0 | 0 | Mentioned, never used in a fight |
+| Pip | level-up | Radiant flame | 0 | 0 | Never seen |
+| Pip | level-up | Wide blessing | 0 | 0 | Never seen |
+| Pip | level-up | Warding flare | 0 | 0 | Never seen |
+| Pip | level-up | Healing hands | 0 | 0 | Never seen |
+| Pip | level-up | Stern turning | 0 | 0 | Mentioned, never used in a fight |
+| Pip | level-up | Steady faith | 0 | 0 | Mentioned, never used in a fight |
+| Tamsin | starting | Favoured enemy | 11 | 2 | In recorded fights |
+| Tamsin | starting | Natural explorer | 0 | 0 | Mentioned, never used in a fight |
+| Tamsin | level-up | Steady aim | 0 | 0 | Mentioned, never used in a fight |
+| Tamsin | level-up | Pinning shot | 0 | 0 | Mentioned, never used in a fight |
+| Tamsin | level-up | Ambusher | 0 | 0 | Mentioned, never used in a fight |
+| Tamsin | level-up | Lucky break | 10 | 0 | In recorded fights |
+| Tamsin | level-up | Mark master | 0 | 0 | Mentioned, never used in a fight |
+| Tamsin | level-up | Trap setter | 0 | 0 | Mentioned, never used in a fight |
+| Tamsin | level-up | Keen senses | 0 | 0 | Mentioned, never used in a fight |
+| Tamsin | level-up | Volley | 0 | 0 | Never seen |
+| Tamsin | level-up | Sharpshooter | 0 | 0 | Never seen |
+| Tamsin | level-up | Evasion | 0 | 0 | Never seen |
+| Tamsin | level-up | Swift quiver | 0 | 0 | Never seen |
+| Sereth | starting | Elf | 3 | 3 | In recorded fights |
+| Sereth | level-up | Empowered fire | 0 | 0 | Mentioned, never used in a fight |
+| Sereth | level-up | Potent cantrip | 0 | 0 | Mentioned, never used in a fight |
+| Sereth | level-up | Arcane recovery | 0 | 0 | Never seen |
+| Sereth | level-up | Burning Hands | 13 | 0 | In recorded fights |
+| Sereth | level-up | Blink step | 0 | 0 | Mentioned, never used in a fight |
+| Sereth | level-up | Hardened | 0 | 0 | Mentioned, never used in a fight |
+| Sereth | level-up | Arcane hand | 0 | 0 | Never seen |
+| Sereth | level-up | Warding | 5 | 0 | In recorded fights |
+| Sereth | level-up | Lore master | 0 | 0 | Mentioned, never used in a fight |
+| Sereth | level-up | Counter-charm | 0 | 0 | Mentioned, never used in a fight |
+| Sereth | level-up | Fire adept | 0 | 0 | Mentioned, never used in a fight |
+| Sereth | level-up | Steady mind | 0 | 0 | Never seen |
+| Sereth | level-up | Twin missiles | 0 | 0 | Never seen |
+| Sereth | level-up | Spell recall | 0 | 0 | Never seen |
+| Brannoc | starting | Sneak Attack | 0 | 1 | Single-move test only |
+| Brannoc | starting | Expert hands | 0 | 0 | Mentioned, never used in a fight |
+| Brannoc | level-up | Dirty trick | 0 | 0 | Never seen |
+| Brannoc | level-up | Vanish | 0 | 0 | Mentioned, never used in a fight |
+| Brannoc | level-up | Expertise | 0 | 0 | Never seen |
+| Brannoc | level-up | Knife thrower | 0 | 0 | Never seen |
+| Brannoc | level-up | Slippery | 0 | 0 | Never seen |
+| Brannoc | level-up | Poisoner | 0 | 0 | Mentioned, never used in a fight |
+| Brannoc | level-up | Fast talk | 0 | 0 | Never seen |
+| Brannoc | level-up | Assassin | 0 | 0 | Never seen |
+| Brannoc | level-up | Deadly aim | 0 | 0 | Never seen |
+| Brannoc | level-up | Quick fingers | 0 | 0 | Never seen |
+| Brannoc | level-up | Hard to hold | 0 | 0 | Never seen |
+| Corin | starting | Bardic Inspiration | 0 | 3 | Single-move test only |
+| Corin | starting | Gnome | 0 | 0 | Mentioned, never used in a fight |
+| Corin | level-up | Inspiring song | 0 | 0 | Never seen |
+| Corin | level-up | Mocking wit | 0 | 0 | Never seen |
+| Corin | level-up | Song of rest | 0 | 0 | Never seen |
+| Corin | level-up | Disguise artist | 0 | 0 | Never seen |
+| Corin | level-up | Countersong | 0 | 0 | Never seen |
+| Corin | level-up | Battle verse | 0 | 0 | Never seen |
+| Corin | level-up | Encore | 0 | 0 | Never seen |
+
+## Now and Later picks
+
+| Pick | Fight turns | Single tests | State |
+|---|---|---|---|
+| Alchemist's nose | 0 | 0 | Mentioned, never used in a fight |
+| Alert | 0 | 0 | Mentioned, never used in a fight |
+| Archery training | 0 | 0 | Mentioned, never used in a fight |
+| Beast friend | 0 | 0 | Mentioned, never used in a fight |
+| Great weapon training | 0 | 0 | Never seen |
+| Healer | 0 | 0 | Mentioned, never used in a fight |
+| Heavy armour training | 0 | 0 | Mentioned, never used in a fight |
+| Item lore | 0 | 0 | Mentioned, never used in a fight |
+| Keen senses | 0 | 0 | Mentioned, never used in a fight |
+| Light armour training | 0 | 0 | Never seen |
+| Linguist | 0 | 0 | Mentioned, never used in a fight |
+| Lock and trap lore | 0 | 0 | Never seen |
+| Lucky | 10 | 1 | In recorded fights |
+| Magic initiate (cantrip) | 0 | 0 | Mentioned, never used in a fight |
+| Martial weapons | 0 | 0 | Mentioned, never used in a fight |
+| Night eyes | 0 | 0 | Never seen |
+| Pack mule | 0 | 0 | Mentioned, never used in a fight |
+| Rally | 1 | 3 | Seen once or twice |
+| Savage attacker | 0 | 0 | Never seen |
+| Scroll reader | 0 | 0 | Mentioned, never used in a fight |
+| Shield bash | 1 | 0 | Seen once or twice |
+| Skilled (two skills) | 0 | 0 | Mentioned, never used in a fight |
+| Spell scribe | 0 | 0 | Never seen |
+| Spell sense | 0 | 0 | Never seen |
+| Swimmer and climber | 0 | 0 | Mentioned, never used in a fight |
+| Tavern brawler | 0 | 0 | Never seen |
+| Tinker | 0 | 0 | Mentioned, never used in a fight |
+| Tough | 0 | 0 | Mentioned, never used in a fight |
+| Treasure sense | 0 | 0 | Mentioned, never used in a fight |
+| Undead bane | 0 | 0 | Never seen |
+
+## Deck cards
+
+| Card | Name | Fight turns | Single tests | State |
+|---|---|---|---|---|
+| 1 | Shortsword | 0 | 1 | Single-move test only |
+| 2 | Dagger | 0 | 4 | Single-move test only |
+| 3 | Leather armour | 0 | 0 | Mentioned, never used in a fight |
+| 4 | Shortbow | 0 | 1 | Single-move test only |
+| 6 | Warhammer | 103 | 4 | In recorded fights |
+| 7 | Shield | 26 | 0 | In recorded fights |
+| 8 | Chain mail | 0 | 0 | Mentioned, never used in a fight |
+| 9 | Handaxe | 0 | 27 | Single-move test only |
+| 10 | Mace | 26 | 3 | In recorded fights |
+| 11 | Scale mail | 0 | 0 | Mentioned, never used in a fight |
+| 16 | Robes | 0 | 1 | Single-move test only |
+| 32 | Longbow | 102 | 4 | In recorded fights |
+| 34 | Rapier | 6 | 6 | In recorded fights |
+| 5 | Thieves' tools | 0 | 0 | Mentioned, never used in a fight |
+| 12 | Holy symbol | 0 | 3 | Single-move test only |
+| 13 | Healer's kit | 0 | 0 | Mentioned, never used in a fight |
+| 15 | Wand | 7 | 1 | In recorded fights |
+| 33 | Lute | 0 | 0 | Mentioned, never used in a fight |
+| 14 | Healing potion | 10 | 0 | In recorded fights |
+| 17 | Greater healing | 2 | 0 | Seen once or twice |
+| 18 | Antitoxin | 0 | 0 | Mentioned, never used in a fight |
+| 19 | Alchemist's fire | 1 | 13 | Seen once or twice |
+| 20 | Holy water | 0 | 0 | Mentioned, never used in a fight |
+| 21 | Caltrops | 0 | 0 | Mentioned, never used in a fight |
+| 22 | Flask of oil | 0 | 0 | Mentioned, never used in a fight |
+| 23 | Flash powder | 4 | 15 | In recorded fights |
+| 24 | Smoke pellet | 0 | 0 | Mentioned, never used in a fight |
+| 25 | Potion of climbing | 0 | 0 | Mentioned, never used in a fight |
+| 26 | Potion of resistance | 0 | 0 | Mentioned, never used in a fight |
+| 27 | Potion of heroism | 0 | 0 | Mentioned, never used in a fight |
+| 28 | Potion of water breathing | 0 | 0 | Mentioned, never used in a fight |
+| 29 | Oil of slipperiness | 0 | 0 | Mentioned, never used in a fight |
+| 30 | Potion of fire breath | 0 | 0 | Never seen |
+| 31 | Scroll: Invisibility | 0 | 0 | Never seen |
+| 35 | Scroll of Revival | 0 | 0 | Never seen |
+| 36 | Mending salve | 0 | 0 | Never seen |
