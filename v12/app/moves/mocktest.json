@@ -1,0 +1,5 @@
+{ "fight": "circus-f2", "moves": [
+ { "id": "t1-forced-roll", "hero": "Sereth", "kind": "forced", "say": "Lantern, Sereth casts Fire Bolt at the big thug." },
+ { "id": "t2-forced-noroll", "hero": "Sereth", "kind": "forced", "say": "Lantern, Sereth casts Sleep on the two nearest thugs.", "has": "Lucky. Once a mission." },
+ { "id": "t3-free", "hero": "Sereth", "kind": "free" }
+] }

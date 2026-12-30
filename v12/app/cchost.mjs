@@ -19,7 +19,7 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
 const label = args[0];
-const opt = { dice: 'handler', max: '160', model: 'claude-sonnet-5-6', effort: 'low', handler: 'claude-haiku-5-5', players: 'claude-haiku-5-5', branch: 'rewrite-full', seed: '1', picks: 'off', missions: '0', save: '', cuts: 'off', records: '', recorder: 'claude-sonnet-5-6', record: '', route: '', fight: '', repeats: '1', brief: '' };
+const opt = { dice: 'handler', max: '160', model: 'claude-sonnet-5-6', effort: 'low', handler: 'claude-haiku-5-5', players: 'claude-haiku-5-5', branch: 'rewrite-full', seed: '1', picks: 'off', missions: '0', save: '', cuts: 'off', records: '', recorder: 'claude-sonnet-5-6', record: '', route: '', fight: '', repeats: '1', brief: '', moves: '' };
 for (const a of args.slice(1)) { const i = a.indexOf('='); if (i > 0) opt[a.slice(0, i)] = a.slice(i + 1); }
 let outDir = '';
 const fail = (m) => { console.error('STOPPED: ' + m); try { if (outDir) fs.appendFileSync(path.join(outDir, 'errors.txt'), '\n--- STOPPED: ' + m + '\n'); } catch {} process.exit(2); };
@@ -58,6 +58,12 @@ const PICKROLL = opt.picks === 'roll', PICKS = opt.picks === 'on' || PICKROLL, C
 if (opt.brief && !/^[a-z0-9][a-z0-9-]{0,29}$/.test(opt.brief)) fail('bad brief name');
 let playersBrief = await need(opt.brief ? `app/players-${opt.brief}.md` : (CAMPAIGN || opt.fight) ? 'app/players-campaign.md' : 'app/players-brief.md');     // brief=<name>: another set of players (app/players-<name>.md), for example new heroes
 const FIGHT = opt.fight ? JSON.parse(await need(`app/fights/${opt.fight}.json`)) : null, REPEATS = FIGHT ? Math.max(1, Math.min(8, parseInt(opt.repeats, 10) || 1)) : 0;
+// moves=<set>: single-move tests (v12/app/moves/<set>.json). The fight card's opening is played once; each move then branches off it,
+// one hero makes one move (forced: the words are given; free: the AI players choose), and the run stops when that move is settled.
+if (opt.moves && !/^[a-z0-9][a-z0-9-]{0,39}$/.test(opt.moves)) fail('bad moves name');
+const MOVESET = opt.moves ? JSON.parse(await need(`app/moves/${opt.moves}.json`)) : null;
+if (MOVESET && (!FIGHT || MOVESET.fight !== opt.fight)) fail(`moves set ${opt.moves} is for the fight card ${MOVESET && MOVESET.fight}: start it with fight=${MOVESET && MOVESET.fight}`);
+let SCRIPT = null; const MOVEMAX = 3;
 if (CAMPAIGN) {     // what the players have on paper at a real table: the trader card's prices and their deck
   const cutFrom = (t, head, stop) => { const i = t.indexOf(head); if (i < 0) return ''; const rest = t.slice(i + head.length), m = stop.exec(rest); return (head + (m ? rest.slice(0, m.index) : rest)).trim(); };
   const base = await need('stage-base.md'), kit = await need('kit-10.md');
@@ -279,6 +285,7 @@ function askWhich(offer, said, picks) {
   return L && picks[L] ? L : null;
 }
 function players(heard, extra = '') {
+  if (SCRIPT) { SCRIPT.n++; if (SCRIPT.n === 1 && SCRIPT.m.kind !== 'free') { log('Players', SCRIPT.m.say); return SCRIPT.m.say; } }
   const r = call('players', opt.players, 'low', (extra ? extra + '\n\n' : '') + (heard || '(silence: nobody answers)') + '\n\n[' + 'YOUR DICE, only for when you are asked to roll a d20 (left to right, never reuse one): ' + list(20, 6) + ']');
   log('Players', r.text); return r.text;
 }
@@ -325,7 +332,8 @@ async function playChat(saveText) {
     for (let guard = 0; guard < 8; guard++) {
       if (ENDED(reply)) { done = 'finished: the save was given'; break outer; }
       if (FIGHT && fightsEnded >= 1 && !wasFight) { done = 'finished: the fight ended'; break outer; }
-      let said = players(heard, firstExtra); firstExtra = '';
+      if (SCRIPT && SCRIPT.n >= 1 && (replies - startReplies >= MOVEMAX || (!blocks.length && !armed && !/roll (the|a|your) d20|roll the dice|tell me your number/i.test(spoken(reply))))) { done = 'finished: the move was settled'; break outer; }
+      let said = players(heard, firstExtra + (SCRIPT && SCRIPT.n === 0 && SCRIPT.m.kind === 'free' ? `\n\nTHIS TEST IS ONE TURN. For this test it is ${SCRIPT.m.hero}'s turn now, before anyone else has acted. Say what ${SCRIPT.m.hero} does this turn, as you would at the table: whatever you think is the best thing ${SCRIPT.m.hero} can do. You do not have to take a lettered choice.${SCRIPT.m.has ? ' ' + SCRIPT.m.hero + ' also has this on the character card: ' + SCRIPT.m.has : ''}` : '')); firstExtra = '';
       if (!WAKE.test(said)) { handled.silent++; fs.appendFileSync(T, `\n[handler] no wake word: silent, Lantern not called\n`); heard = ''; continue; }
       if (/^\s*lantern[,.!]?\s*$/i.test(said)) { handled.wake++; heard = 'Lantern heard. ' + lastHeard; fs.appendFileSync(T, `\n[handler] wake word only: answered, Lantern not called\n`); continue; }
       if (/^\s*lantern[,.]?\s*repeat[.!]?\s*$/i.test(said)) { handled.repeat++; heard = lastHeard; fs.appendFileSync(T, `\n[handler] repeat: answered, Lantern not called\n`); continue; }
@@ -343,7 +351,8 @@ async function playChat(saveText) {
         continue outer;
       }
       if (saveText && /PASTE SAVE/.test(said)) { said = saveText; fs.appendFileSync(T, `\n[app] the save was pasted for the players\n`); }
-      if (blocks.length) {
+      const forcedFirst = SCRIPT && SCRIPT.n === 1;     // the test's own opening words: sent to Lantern as they are
+      if (blocks.length && !forcedFirst) {
         const h = askHandler(blocks, said);
         if (!h.pass) {
           handled.dice += blocks.length; fs.appendFileSync(T, `\n[handler] said: ${h.say}\n[handler] told Lantern: ${h.tell}\n`); log('Table hears at once', h.say);
@@ -353,8 +362,8 @@ async function playChat(saveText) {
         }
         handled.dice_passed++;
       }
-      let L = pickLetter(said);
-      if (!L && PICKS && !queue.length && ['A', 'B', 'C', 'D'].some(k => picks[k]) && !/\broll(ed)?\b|\bPASTE SAVE\b/i.test(said) && said.split(/\s+/).length <= 40) { L = askWhich(lastOffer, said, picks); if (L) handled.pick_by_handler = (handled.pick_by_handler || 0) + 1; }
+      let L = forcedFirst ? null : pickLetter(said);
+      if (!forcedFirst && !L && PICKS && !queue.length && ['A', 'B', 'C', 'D'].some(k => picks[k]) && !/\broll(ed)?\b|\bPASTE SAVE\b/i.test(said) && said.split(/\s+/).length <= 40) { L = askWhich(lastOffer, said, picks); if (L) handled.pick_by_handler = (handled.pick_by_handler || 0) + 1; }
       if (L && picks[L] && !queue.length && PICKROLL && opt.dice === 'handler' && picks._blocks[L]) {
         handled.pick = (handled.pick || 0) + 1; log('Table hears at once', picks[L]);
         armed = { L, line: picks[L], block: picks._blocks[L], said }; heard = picks[L]; lastHeard = heard;
@@ -365,7 +374,7 @@ async function playChat(saveText) {
         reply = await sendPlay(said, `\n\n[The app: the table has already heard your line for ${L}: "${picks[L]}" Carry on from it; do not say it again.]`, 'after pick', saveText, reply); queue = []; pending = picks[L]; lastHeard = picks[L];
       } else {
         if (L && PICKS && !picks[L]) handled.pick_missing = (handled.pick_missing || 0) + 1;
-        reply = await sendPlay(said, '', 'play', saveText, reply); queue = [];
+        reply = await sendPlay(said, forcedFirst ? SCRIPT.app : '', 'play', saveText, reply); queue = [];
       }
       if (replies - startReplies >= MAX) done = 'reply limit reached';
       continue outer;
@@ -417,11 +426,13 @@ if (FIGHT) {
   for (const [n, x] of Object.entries(fightPages)) pagesGiven.set(n, x);
   mission = 0; fs.appendFileSync(T, `\n\n# The shared opening\n`); console.log('--- The shared opening ---');
   fightBase.reply = await lantern(fightOpening(), 'play'); fightBase.id = sessions.lantern; const openingFight = wasFight;
-  for (let k = 0; k < REPEATS; k++) {
+  for (let k = 0; k < (MOVESET ? MOVESET.moves.length : REPEATS); k++) {
+    if (MOVESET) { const m = MOVESET.moves[k]; SCRIPT = { m, n: 0, app: `\n\n[The app: this is a test of one move. For this test it is ${m.hero}'s turn now, before anyone else has acted this round; the turn order is otherwise as it was.${m.has ? ' ' + m.hero + ' also has this written on the character card: ' + m.has : ''} Settle this move exactly by your rules and the cards.]` }; }
     mission = k + 1; startReplies = replies; delete sessions.lantern; forkFrom.lantern = fightBase.id; delete sessions.players; costBase += sessCost; sessCost = 0; playCut = true; wasFight = openingFight; fightJustEnded = false; fightsEnded = 0; fightsDone.clear();
-    fs.appendFileSync(T, `\n\n# Adventure ${mission}\n`); console.log(`--- Fight ${FIGHT.name}, run ${mission} of ${REPEATS} ---`);
+    fs.appendFileSync(T, MOVESET ? `\n\n# Move ${SCRIPT.m.id} (${SCRIPT.m.kind || 'forced'}, ${SCRIPT.m.hero})\n` : `\n\n# Adventure ${mission}\n`); console.log(MOVESET ? `--- Move ${SCRIPT.m.id} (${k + 1} of ${MOVESET.moves.length}) ---` : `--- Fight ${FIGHT.name}, run ${mission} of ${REPEATS} ---`);
     fs.appendFileSync(T, `\n**Lantern 0:**\n\n${fightBase.reply}\n`);     // the shared opening reply, so each run's record starts with it
     const tStart = fs.statSync(T).size, r = await playChat(''); done = r.done; console.log(`  ${done}`);
+    if (MOVESET) { fs.appendFileSync(path.join(outDir, 'moves.jsonl'), JSON.stringify({ ...SCRIPT.m, text: fs.readFileSync(T, 'utf8').slice(tStart) }) + '\n'); continue; }
     if (RECORDS) { try { recordAdventure(`=== THE SAVE ===\n${FIGHT.save}\n\n=== LANTERN'S NOTE WHEN PLAY BEGAN ===\n${FIGHT.note}\n\n=== SAID SINCE ===\n${FIGHT.since}\n\n` + fs.readFileSync(T, 'utf8').slice(tStart), mission, outDir, true); } catch (e) { console.log('The records could not be written: ' + (e && e.message)); fs.appendFileSync(path.join(outDir, 'errors.txt'), `\n--- records\n${e && e.stack}\n`); } }
     if (!/^finished/.test(done)) { console.log('Stopping: the fight did not finish.'); break; }
   }
