@@ -10,6 +10,7 @@ Rules for every guide and every game file: `file-formats.md`.
 | A good map: what the opponents, fights, traps, clocks and loot should be | `map-guide.md` | | Design reference, for authors only since 29 December 2026 (Lantern builds a mission with no map from the game page `stage-build.md`). Read with `make-a-map.md` |
 | Any game page: the layout rules, one home for each rule, how pages point at each other | `file-formats.md` | `test/linkcheck.py` | Written 28 December 2026 |
 | A test: whole games AI against AI, a person playing through the chat handler, one moment replayed; what comes back, how to read it, mirroring the fights | `run-a-test.md` | `dev/sim/mirrortest.py` | Written 29 December 2026 after the first campaign run. The older test-file way is in `dev/GUIDE.md` section 6 |
+| **The routine for every AI-to-AI run**: what to do before, during and after, the simulator check round by round, when the simulator may be changed | `test-routine.md` | `dev/GUIDE.md` section 7 |
 
 ## Still to write
 

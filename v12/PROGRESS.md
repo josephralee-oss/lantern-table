@@ -2,6 +2,8 @@
 
 This folder is a new set of game files, written from scratch on branch `rewrite-full`. Nothing outside `v12/` is changed. Source: branch `level1` at commit 515cbb2 (28 December 2026).
 
+**Standing routine (30 Dec, Joe: "This needs to happen every time").** Before and after every AI-to-AI run, follow `v12/author/test-routine.md`: forecast first, log the start, review, simulator check round by round, proven cause only, calibration rules, report.
+
 ## The brief (Joe, 28 December 2026)
 
 - Goal: lower API cost per game. Thinking is about 40% of the bill; re-reading about 37%.

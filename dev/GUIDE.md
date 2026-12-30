@@ -23,6 +23,8 @@ Where the rest lives:
 
 ## 0. Starting fresh
 
+**Before and after any AI-to-AI run, follow `v12/author/test-routine.md`. Every run, every time.**
+
 ```
 git clone -b rewrite-full https://github.com/josephralee-oss/lantern-table.git      # level1 holds the old files; main is what Rob's family plays
 cd lantern-table/dev/sim && python3 -c "import mapsim, resize, pages2, mirror, loadout"   # checks the simulator runs
@@ -344,7 +346,7 @@ For each mission, set down: the result, drops against the target at the rating p
 
 ## 7. When a test doesn't match the simulator (debugging)
 
-Work down this list and stop at the step that explains it.
+The standing order for every run is `v12/author/test-routine.md` part D; this section is the detail of each step. Work down this list. Never name a cause before the round-by-round step (7.6b) is done and a switch reproduces it.
 
 ### 7.1 Check the maths
 

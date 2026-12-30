@@ -1,5 +1,7 @@
 # How to run a test
 
+**Every AI-to-AI run follows `test-routine.md`, before and after, every time: forecast first, then the review, then the simulator check round by round, and no cause offered until it is proven.**
+
 Three ways to test Lantern Table are in use. This page says what each is for, how to start it, what comes back and how to read it. The older way (one chat running a test file with two agents inside it) is retired; its guide is `dev/GUIDE.md` section 6, kept for the lessons in it.
 
 | Way | What plays | Where it runs | What it is for |
@@ -76,6 +78,8 @@ In `tools\players\runs\host-<label>-<dice>-<time>\`:
 
 ### 1.4 Reading a run
 
+The full order, with the simulator check, is `test-routine.md` parts C to F. In short:
+
 1. **Did it finish?** `summary.json` "ended". A finished adventure has its save.
 2. **Slips.** Read the transcript for Lantern's mistakes, by category (rules, numbers, squares, saves, map text, other), and count per 100 replies. Check each against the page before counting it: AI players report false ones.
 3. **The new behaviour.** Choice lines give nothing away and are not repeated afterwards. A carried roll has the right number and damage, and only appears when the roll really is immediate. After a cut, nothing is forgotten (compare the handover note with the play before it).
@@ -128,7 +132,7 @@ Every fight of a test can be replayed from its real start in the simulator (`dev
 3. It prints heroes down for real, the simulator's average, and two chances. Both above about 5% means the fight was in range: luck, not a fault.
 4. Compare the whole mission with the simulator's own party: `stepcheck.drops('<module>', '<step>', <rating>, <raise>, n=2000)`.
 
-Go in order when a test does not match (`dev/GUIDE.md` 7.1 to 7.7): the maths, what Lantern set up, the starting state (parties often go in hurt), the mirror, the numbers per attack.
+Do this after every run, not only when a test does not match: `test-routine.md` part D. Go in order (`dev/GUIDE.md` 7.1 to 7.7): the maths, what Lantern set up, the starting state (parties often go in hurt), the mirror, the numbers per attack.
 
 ## 5. Saves between tests
 
