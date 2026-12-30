@@ -431,7 +431,7 @@ Every spell a hero can cast is a numbered **spell card**. Every spell the six he
 | S1 | Fire Bolt (two copies) | Cantrip, action | Sereth; Pip via Magic initiate | Spell attack on a target within 24 squares: 1d10 fire on a hit. Loose things it hits catch light |
 | S2 | Guidance (two copies) | Cantrip, action, concentration | Sereth or Tamsin via Magic initiate | Touch a willing friend and pick a skill: they add 1d4 to checks with that skill for 1 minute |
 | S3 | Mage Hand (two copies) | Cantrip, action | Brannoc or Sereth via Magic initiate | A ghostly hand within 6 squares lifts, opens, pushes or carries small things for 1 minute. It cannot attack. Bonus action: move it up to 6 squares |
-| S4 | Minor Illusion (two copies) | Cantrip, action | Corin; Brannoc via Magic initiate | A sound, or a still image up to one square in size, within 6 squares for 1 minute. Anyone who studies it can try an Investigation check to see through it |
+| S4 | Minor Illusion (two copies) | Cantrip, action | Corin; Brannoc via Magic initiate | A sound, or a still image up to one square in size, within 6 squares for 1 minute. Anyone who studies it can try an Investigation check to see through it. Not a fight spell: once a fight has started, foes ignore it |
 | S5 | Sacred Flame | Cantrip, action | Pip | One creature he can see within 12 squares makes a dexterity save or takes 1d8 radiant. Cover does not help it |
 | S6 | Bless | Level 1, action, concentration | Pip | Up to 3 creatures within 6 squares add 1d4 to their attack rolls and saves for 1 minute |
 | S7 | Burning Hands | Level 1, action | Sereth (Annotated spellbook or level-up) | Everything in a 3-square cone makes a dexterity save: 3d6 fire, half on a pass |
@@ -456,7 +456,7 @@ Every spell a hero can cast is a numbered **spell card**. Every spell the six he
 | S46 | Ensnaring Strike | Level 1, bonus action, concentration | Tamsin | The next weapon hit makes the target pass a strength save or be held by vines, taking 1d6 at the start of each of its turns |
 | S47 | Goodberry | Level 1 | Tamsin, hero level 2 | Four magic berries that last a day; a bonus action to eat one heals 1d4 plus 1 |
 | S48 | Dissonant Whispers | Level 1 | Corin | A creature within 12 squares makes a wisdom save or takes 3d6 psychic and runs from him; half and no running on a pass |
-| S49 | Charm Person | Level 1 | Corin | A humanoid within 6 squares makes a wisdom save or treats him as a friend for an hour |
+| S49 | Charm Person | Level 1 | Corin | A humanoid within 6 squares makes a wisdom save or is charmed for an hour: it treats Corin as a friendly acquaintance and cannot attack him. It can still attack his friends. Cast on a foe the party is fighting, it saves with advantage. It ends the moment any hero harms it. When it ends, the target knows it was charmed |
 | S50 | Faerie Fire | Level 1, concentration | Corin, hero level 2 | Everything in a 4-square block makes a dexterity save or glows; attacks against it have advantage |
 | S51 | Hold Person | Level 2, concentration | Corin, hero level 3 | A humanoid within 12 squares makes a wisdom save or is paralysed (attacks on it have advantage); it saves again at the end of each of its turns |
 | S52 | Hypnotic Pattern | Level 3, concentration | Corin, hero level 5 | Everything in a 6-square block makes a wisdom save or stands dazed until hurt or shaken |
