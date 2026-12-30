@@ -1,0 +1,499 @@
+"""Hero level 1 fights with every move written as data, and two kinds of simulated player (31 Dec 2026).
+
+  table play: a fixed, sensible habit for each hero (the stand-in for how tables choose; NOT yet fitted to recorded choices).
+  best play:  on each hero's turn, try every move that hero holds, play the rest of the mission ahead K times for each
+              (table play from there on), and take the move with the best average result.
+
+Best play is for judging moves, picks and kit against each other. It must never be used to size foes: see dev/GUIDE.md 7.7.
+Own engine (not mapsim.Mission): six heroes with the real hero level 1 sheets, Board geometry from mapsim.
+Rules sources: v12/kit-10.md (cards), v12/heroes/*.md (sheets), v12/lantern.md (turns, free swings, conditions as SRD 5.2).
+Left out on purpose (say so in every report): death saves (a hero at 0 stays down until healed and counts one fall),
+cover, difficult ground, traps, fight objectives, Fate tokens, anything outside a fight.
+"""
+import random, sys, os, json, collections
+import mapsim as M
+R = random.Random(1)
+def d(n, s): return sum(R.randint(1, s) for _ in range(n))
+cheb = M.cheb
+
+# ---------------------------------------------------------------- the sheets (v12/heroes/*.md, hero level 1)
+SHEET = {
+ 'Hilda':   dict(hp=12, ac=18, move=5, init=1, sv=dict(str=5, dex=1, con=4, wis=1), slots=0),
+ 'Pip':     dict(hp=10, ac=17, move=5, init=1, sv=dict(str=1, dex=1, con=2, wis=5), slots=2),
+ 'Tamsin':  dict(hp=12, ac=14, move=6, init=3, sv=dict(str=3, dex=5, con=2, wis=2), slots=2),
+ 'Sereth':  dict(hp=7,  ac=12, move=6, init=2, sv=dict(str=-1, dex=2, con=1, wis=2), slots=2),
+ 'Brannoc': dict(hp=10, ac=13, move=6, init=2, sv=dict(str=-1, dex=4, con=2, wis=1), slots=0),
+ 'Corin':   dict(hp=9,  ac=13, move=6, init=2, sv=dict(str=-1, dex=4, con=1, wis=0), slots=2)}
+DC = dict(Pip=13, Sereth=13, Corin=13, Tamsin=12)
+# picks and kit a party may hold: name -> set of flags. Flags known to the engine:
+#  Hilda: axes (loadout B), savage, rally, tough, fleet, masterwork, shield1 (reinforced shield)
+#  Pip: symbol (blessed holy symbol), tough, fleet, masterwork, firebolt (Magic initiate)
+#  Tamsin: blades (loadout B), barbed, masterwork, studded, tough
+#  Sereth: magearmor (cast before the mission, one slot), burn (Burning Hands known), wand (focusing), robes (fine), tough, lucky
+#  Brannoc: bow (loadout B), crossbow, masterwork, studded, tough
+#  Corin: rally, lute (fine lute), masterwork, studded, tough
+class U:
+    def __init__(s, **k): s.__dict__.update(k)
+    def copy(s):
+        u = U.__new__(U); u.__dict__ = dict(s.__dict__); return u
+
+FIGHTS = []      # [(board, hero squares, [(spec, square)])], set by load()
+def load(step=1, heroes=4, rating=1000):
+    import dragon as D, plainmap as P
+    G = P.G_for(D.MAP, 1.0); fs, info = P.build(D.MAP, G, step, heroes, rating)
+    FIGHTS[:] = fs; return info
+
+class State:
+    def clone(s):
+        c = State.__new__(State); c.__dict__ = dict(s.__dict__)
+        c.H = [h.copy() for h in s.H]; c.F = [f.copy() for f in s.F]
+        c.slots = dict(s.slots); c.used = set(s.used); c.order = list(s.order); c.bless = set(s.bless); c.stats = dict(s.stats)
+        c.log = None; return c
+    def __init__(s, party, flags=None):
+        s.flags = {k: set(v) for k, v in (flags or {}).items()}; s.H = []
+        for nm in party:
+            S = SHEET[nm]; fl = s.flags.get(nm, set()); hp = S['hp'] + (3 if 'tough' in fl else 0); ac = S['ac']
+            if nm == 'Hilda': ac = 16 if 'axes' in fl else 18 + ('shield1' in fl)
+            if nm == 'Sereth': ac = (15 if 'magearmor' in fl else 12) + ('robes' in fl)
+            if 'studded' in fl: ac += 1
+            s.H.append(U(name=nm, side='h', hp=hp, max=hp, ac=ac, move=S['move'] + ('fleet' in fl), init=S['init'] + (2 if 'alert' in fl else 0), sv=S['sv'],
+                         down=False, pos=None, react=True, conc=None, temp=0, dodge=False, insp=False, shield=False))
+        s.slots = {h.name: SHEET[h.name]['slots'] - (1 if 'magearmor' in s.flags.get(h.name, ()) else 0) for h in s.H}
+        s.used = set(); s.potions = 1 if any(h.name == 'Pip' for h in s.H) else 0
+        s.fi = -1; s.F = []; s.order = []; s.ti = 0; s.round = 0; s.over = True; s.bless = set(); s.lost = False
+        s.stats = dict(drops=0, hp=0, rounds=0, wipes=0); s.log = collections.Counter(); s.avail = collections.Counter(); s.regret = collections.Counter()
+    def fl(s, h, f): return f in s.flags.get(h.name, ())
+    def hero(s, nm): return next((h for h in s.H if h.name == nm), None)
+    def B(s): return FIGHTS[s.fi][0]
+    def foes(s): return [f for f in s.F if f.alive]
+    def up(s): return [h for h in s.H if not h.down]
+    def occ(s): return {h.pos for h in s.H} | {f.pos for f in s.foes()}
+    def adj(s, a, b): return s.B().adjacent(a, b)
+    def awake(s, f): return f.alive and not f.asleep and not f.incap
+    # ------------------------------------------------------------ fights
+    def start_fight(s):
+        s.fi += 1; b, hsq, foes = FIGHTS[s.fi]; s.F = []
+        for i, (sp, sq) in enumerate(foes):
+            s.F.append(U(name=sp['name'], num=i, side='f', hp=sp['hp'], max=sp['hp'], ac=sp.get('ac', 12), hit=sp.get('hit', 4), dmg=sp['dmg'], att=sp.get('attacks', 1),
+                         move=sp.get('speed', 6), save=sp.get('save', 1), pos=sq, alive=True, react=True, asleep=False, incap=False, fresh=False,
+                         mock=False, held=False, oiled=False, burning=False, charmed=False, marked=False, ensn=False))
+        for h, sq in zip(s.H, hsq):
+            h.pos = sq; h.react = True; h.conc = None; h.temp = 0; h.dodge = False; h.shield = False
+            if h.down: h.down = False; h.hp = 1            # anyone down gets up on 1 after a fight
+        s.used = {u for u in s.used if not u.startswith('fight:')}; s.bless = set()
+        gl, gf = R.randint(1, 20), R.randint(1, 20)          # Lantern: one roll for the leader, one for the followers
+        o = [(R.randint(1, 20) + h.init, R.random(), ('h', i)) for i, h in enumerate(s.H)] + [((gl if f.num == 0 else gf), R.random(), ('f', f.num)) for f in s.F]
+        o.sort(key=lambda t: (-t[0], t[1])); s.order = [t[2] for t in o]; s.ti = 0; s.round = 1; s.over = False
+    def unit(s, ref): return s.H[ref[1]] if ref[0] == 'h' else s.F[ref[1]]
+    def check_over(s):
+        if not s.foes(): s.over = True
+        elif not s.up(): s.over = True; s.lost = True; s.stats['wipes'] += 1
+        return s.over
+    def advance(s):
+        s.ti += 1
+        if s.ti >= len(s.order):
+            s.ti = 0; s.round += 1; s.stats['rounds'] += 1
+            for u in s.H + s.F: u.react = True
+            if s.round > 30: s.over = True
+    def play(s, policy, mission=True):
+        """Run on from the current point: to the end of this fight, or of the mission."""
+        while True:
+            if s.over:
+                if s.lost or not mission or s.fi + 1 >= len(FIGHTS): return s
+                s.between(); s.start_fight()
+            u = s.unit(s.order[s.ti])
+            if u.side == 'f':
+                if u.alive: s.foe_turn(u)
+            elif not u.down:
+                u.dodge = False; u.shield = False
+                policy(s, u)
+            if not s.check_over(): s.advance()
+    def between(s):      # a short walk between fights: a potion for anyone under half, then Cure Wounds from Pip if still under a third
+        for h in sorted(s.H, key=lambda h: h.hp):
+            if s.potions and h.hp * 2 < h.max: s.potions -= 1; s.heal(h, d(2, 4) + 2)
+        p = s.hero('Pip')
+        for h in sorted(s.H, key=lambda h: h.hp):
+            if p and s.slots['Pip'] > 1 and h.hp * 3 < h.max: s.slots['Pip'] -= 1; s.heal(h, d(2, 8) + 3)
+    # ------------------------------------------------------------ dice and damage
+    def d20(s, adv=0, halfling=False):
+        a, b = R.randint(1, 20), R.randint(1, 20); r = max(a, b) if adv > 0 else min(a, b) if adv < 0 else a
+        if halfling and r == 1: r = R.randint(1, 20)
+        return r
+    def attack(s, h, f, bonus, ranged=False, adv=0):
+        """A hero's attack roll: 0 miss, 1 hit, 2 critical."""
+        if f.asleep or f.incap or f.held: adv += 1
+        if ranged and any(s.awake(g) and s.adj(h.pos, g.pos) for g in s.foes()): adv -= 1
+        r = s.d20(adv, h.name == 'Pip')
+        if r == 1: return 0
+        if r == 20: return 2
+        tot = r + bonus + (d(1, 4) if h.name in s.bless else 0)
+        if tot < f.ac and h.insp and tot + 6 >= f.ac: h.insp = False; tot += d(1, 6)      # Bardic Inspiration: spent on a near miss
+        if tot < f.ac and h.name == 'Sereth' and s.fl(h, 'lucky') and 'lucky' not in s.used:
+            s.used.add('lucky'); r2 = R.randint(1, 20)
+            if r2 == 20: return 2
+            tot = max(tot, r2 + bonus)
+        return 1 if tot >= f.ac else 0
+    def hurt_foe(s, f, n, fire=False, by=None):
+        if not f.alive or n <= 0: return
+        if fire and f.oiled: n += 5; f.oiled = False
+        f.hp -= n; f.asleep = False; f.incap = False; f.charmed = False
+        if f.hp <= 0:
+            f.alive = False
+            for h in s.H:
+                if h.conc in (('mark', f.num), ('ensn', f.num)): h.conc = ('mark', None) if h.conc[0] == 'mark' else None
+    def hurt_hero(s, h, n):
+        if h.down or n <= 0: return
+        t = min(h.temp, n); h.temp -= t; n -= t
+        took = min(n, h.hp); h.hp -= took; s.stats['hp'] += took
+        if h.hp <= 0:
+            h.down = True; s.stats['drops'] += 1; s.drop_conc(h)
+        elif h.conc and s.d20() + h.sv['con'] + (d(1, 4) if h.name in s.bless else 0) < max(10, n // 2): s.drop_conc(h)
+    def drop_conc(s, h):
+        c = h.conc; h.conc = None
+        if not c: return
+        if c[0] == 'bless': s.bless = set()
+        if c[0] == 'ensn':
+            for f in s.F: f.held = False; f.ensn = False
+        if c[0] == 'sleep':
+            for f in s.F: f.asleep = False; f.incap = False
+        if c[0] == 'mark':
+            for f in s.F: f.marked = False
+    def heal(s, h, n):
+        if h.down: h.down = False; h.hp = min(h.max, n)
+        else: h.hp = min(h.max, h.hp + n)
+    def fsave(s, f, dc, adv=0): return s.d20(adv) + f.save >= dc
+    # ------------------------------------------------------------ movement
+    def free_swings(s, mover, frm, to):
+        if mover.side == 'h':
+            for f in s.foes():
+                if f.react and s.awake(f) and not f.held and s.adj(f.pos, frm) and not s.adj(f.pos, to) and not (f.charmed and mover.name == 'Corin'):
+                    f.react = False; s.foe_hit(f, mover)
+        else:
+            for h in s.up():
+                if h.react and s.adj(h.pos, frm) and not s.adj(h.pos, to):
+                    h.react = False; s.melee(h, mover, bonus_action=False, reaction=True)
+    def walk(s, u, dest, prev):
+        path = []; c = dest
+        while c != u.pos: path.append(c); c = prev[c]
+        for nxt in reversed(path):
+            frm = u.pos; s.free_swings(u, frm, nxt); u.pos = nxt
+            if (u.side == 'f' and not u.alive) or (u.side == 'h' and u.down): return False
+        return True
+    def paths(s, u):
+        blocked = ({f.pos for f in s.foes()} if u.side == 'h' else {h.pos for h in s.up()}) - {u.pos}
+        return s.B().paths(u.pos, blocked)
+    def go_adjacent(s, u, t, move=None):
+        """Walk to a free square next to t (or as near as the move allows). True if next to it at the end."""
+        if s.adj(u.pos, t.pos): return True
+        move = u.move if move is None else move; dist, prev = s.paths(u); occ = s.occ() - {u.pos}
+        spots = [(dist[p], p) for p in dist if dist[p] <= move and p not in occ and s.adj(p, t.pos)]
+        if spots: return s.walk(u, min(spots)[1], prev) and s.adj(u.pos, t.pos)
+        near = [(cheb(p, t.pos), dist[p], p) for p in dist if dist[p] <= move and p not in occ]
+        if near and min(near)[0] < cheb(u.pos, t.pos): s.walk(u, min(near)[2], prev)
+        return False
+    def get_sight(s, h, f, rng):
+        """Step, if needed, to a square that sees f within range, away from foes if possible. True if he can target it."""
+        ok = lambda p: cheb(p, f.pos) <= rng and s.B().sees(p, f.pos)
+        if ok(h.pos): return True
+        dist, prev = s.paths(h); occ = s.occ() - {h.pos}
+        spots = [(any(s.adj(p, g.pos) for g in s.foes()), dist[p], p) for p in dist if dist[p] <= h.move and p not in occ and ok(p)]
+        if not spots:
+            near = [(cheb(p, f.pos), dist[p], p) for p in dist if dist[p] <= h.move and p not in occ]
+            if near: s.walk(h, min(near)[2], prev)
+            return False
+        return s.walk(h, min(spots)[2], prev)
+    # ------------------------------------------------------------ foes (lantern.md: nearest hero it can reach, all its attacks)
+    def foe_hit(s, f, h):
+        adv = 0
+        if h.dodge: adv -= 1
+        if f.held: adv -= 1
+        if f.mock: adv -= 1; f.mock = False
+        r = s.d20(adv)
+        if r == 1: return
+        crit = r == 20; ac = h.ac + (5 if h.shield else 0)
+        if not crit and r + f.hit < ac: return
+        if not crit and h.name == 'Sereth' and not h.shield and h.react and s.slots['Sereth'] > 0 and r + f.hit < ac + 5:
+            s.slots['Sereth'] -= 1; h.shield = True; h.react = False; s.count('Sereth: Shield'); return
+        n, sd, fl = f.dmg; s.hurt_hero(h, d(n * (2 if crit else 1), sd) + fl)
+    def foe_turn(s, f):
+        if f.burning: s.hurt_foe(f, d(1, 4), fire=True)
+        if f.ensn and f.alive: s.hurt_foe(f, d(1, 6))
+        if not f.alive: return
+        if f.incap or f.asleep:
+            if f.fresh: f.fresh = False; return
+            if f.incap:                                         # Sleep: the second save at the end of its next turn
+                f.incap = False
+                if not s.fsave(f, DC['Sereth']): f.asleep = True
+            return
+        ts = [h for h in s.up() if not (f.charmed and h.name == 'Corin')]
+        if not ts: return
+        if f.held:
+            near = [h for h in ts if s.adj(f.pos, h.pos)]
+            if not near:                                        # nobody in reach: its action to tear free (strength check, SRD)
+                if s.d20() + f.save >= DC['Tamsin']:
+                    f.held = False; f.ensn = False
+                    for h in s.H:
+                        if h.conc == ('ensn', f.num): h.conc = None
+                return
+            ts = near
+        elif f.burning and not any(s.adj(f.pos, h.pos) for h in ts): f.burning = False; return     # puts the fire out when nobody is on it
+        dist, _ = s.paths(f)
+        def reach(h): return min([dist[p] for p in dist if s.adj(p, h.pos)] or [99])
+        t = min(ts, key=lambda h: (0 if s.adj(f.pos, h.pos) else 1, reach(h), h.hp, h.name))
+        if not s.adj(f.pos, t.pos) and not f.held: s.go_adjacent(f, t)
+        if not f.alive or not s.adj(f.pos, t.pos): return
+        for _ in range(f.att):
+            if t.down:
+                more = [h for h in ts if not h.down and s.adj(f.pos, h.pos)]
+                if not more: break
+                t = min(more, key=lambda h: h.hp)
+            s.foe_hit(f, t)
+    # ------------------------------------------------------------ hero moves
+    def count(s, label):
+        if s.log is not None: s.log[label] += 1
+    def wstats(s, h, kind):
+        fl = s.flags.get(h.name, set()); mw = 1 if 'masterwork' in fl else 0
+        T = {('Hilda', 'melee'): (5 + mw, 1, 6 if 'axes' in fl else 8, 3), ('Hilda', 'throw'): (5, 1, 6, 3), ('Pip', 'melee'): (3 + mw, 1, 6, 1),
+             ('Tamsin', 'bow'): (5 + mw, 1, 8, 3 + ('barbed' in fl)), ('Tamsin', 'melee'): (5 + mw, 1, 6, 3), ('Sereth', 'melee'): (4, 1, 4, 2),
+             ('Brannoc', 'melee'): (4 + mw, 1, 6, 2), ('Brannoc', 'bow'): (4, 1, 8 if 'crossbow' in fl else 6, 2), ('Brannoc', 'throw'): (4, 1, 4, 2),
+             ('Corin', 'melee'): (4 + mw, 1, 8, 2)}
+        return T[(h.name, kind)]
+    def sneak(s, h, f): return h.name == 'Brannoc' and ('sneak', s.round, s.ti) != getattr(h, 'sneaked', None) and (any(x is not h and s.adj(x.pos, f.pos) for x in s.up()) or f.asleep or f.incap or f.held)
+    def strike(s, h, f, stats, ranged=False, offhand=False, fire=False):
+        b, n, sd, fl = stats; r = s.attack(h, f, b, ranged)
+        if not r: return False
+        dm = d(n * r, sd) + (0 if offhand else fl)
+        if s.fl(h, 'savage') and 'fight:savage' not in s.used and not ranged: s.used.add('fight:savage'); dm = max(dm, d(n * r, sd) + (0 if offhand else fl))
+        if f.marked and h.name == 'Tamsin': dm += d(r, 6)
+        if s.sneak(h, f): h.sneaked = ('sneak', s.round, s.ti); dm += d(r, 6)
+        if h.conc == ('ensn', None):                           # Ensnaring Strike rides on her next hit
+            if s.d20() + f.save >= DC['Tamsin']: h.conc = None
+            else: h.conc = ('ensn', f.num); f.held = True; f.ensn = True
+        s.hurt_foe(f, dm, fire=fire); return True
+    def melee(s, h, f, bonus_action=False, reaction=False):
+        if not reaction and not s.go_adjacent(h, f): return False
+        if h.down or not f.alive: return False
+        return s.strike(h, f, s.wstats(h, 'melee'), offhand=bonus_action)
+    def shoot(s, h, f, kind='bow', rng=30):
+        if not s.get_sight(h, f, rng) or h.down: return False
+        return s.strike(h, f, s.wstats(h, kind), ranged=True)
+    def save_spell(s, h, f, n, sd, flat=0, rng=12, half=False, adv=0):
+        """A save-or-suffer spell on one foe. Returns (it failed, cast at all)."""
+        if not s.get_sight(h, f, rng) or h.down: return False, False
+        if s.fsave(f, DC[h.name], adv):
+            if half: s.hurt_foe(f, (d(n, sd) + flat) // 2)
+            return False, True
+        s.hurt_foe(f, d(n, sd) + flat); return True, True
+    def sleep_block(s, h):
+        """The best 2 by 2 block for Sleep: most awake foes, no heroes, a corner within 12 squares."""
+        best = None
+        for f in s.foes():
+            for dx in (-1, 0):
+                for dy in (-1, 0):
+                    blk = {(f.pos[0] + dx + i, f.pos[1] + dy + j) for i in (0, 1) for j in (0, 1)}
+                    if any(x.pos in blk for x in s.up()): continue
+                    if min(cheb(h.pos, q) for q in blk) > 12: continue
+                    got = [g for g in s.foes() if g.pos in blk and s.awake(g)]
+                    if best is None or len(got) > len(best): best = got
+        return best or []
+    def cone(s, h):
+        """Burning Hands: the foes in the best 3-square cone from his square (a quarter-plane, cheb 3), and the friends caught in it."""
+        best = ([], [])
+        for sx, sy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            def inc(p):
+                dx, dy = p[0] - h.pos[0], p[1] - h.pos[1]; a, b = (dx * sx + dy * sy), abs(dx * sy) + abs(dy * sx)
+                return 1 <= a <= 3 and b <= a - 1 + (a > 1) * 0 and b <= 1
+            fs = [f for f in s.foes() if inc(f.pos)]; hs = [x for x in s.up() if x is not h and inc(x.pos)]
+            if len(fs) - 2 * len(hs) > len(best[0]) - 2 * len(best[1]): best = (fs, hs)
+        return best
+
+# ---------------------------------------------------------------- every move a hero holds, as (label, function)
+def options(s, h):
+    """All full turns open to this hero now: an action, with or without each bonus action that goes with it."""
+    F = s.foes(); nm = h.name; fl = s.flags.get(nm, set()); A = []; Bn = [(None, None)]
+    hurt = [x for x in s.H if x.down or x.max - x.hp >= 5]
+    def tag(f): return 'leader' if f.num == 0 else 'follower'
+    def per_foe(label, fn):
+        for f in F:
+            A.append((f'{nm}: {label}', (lambda f=f: fn(f))))
+    if nm == 'Hilda':
+        per_foe('axe' if 'axes' in fl else 'hammer', lambda f: (s.melee(h, f), 'axes' in fl and f.alive and s.melee(h, f, True)))
+        for f in F:
+            if not s.adj(h.pos, f.pos) and cheb(h.pos, f.pos) <= 4 + h.move and ('fight:axe1' not in s.used or 'fight:axe2' not in s.used) and 'axes' not in fl:
+                A.append((f'{nm}: thrown handaxe', lambda f=f: (s.used.add('fight:axe2' if 'fight:axe1' in s.used else 'fight:axe1'), s.get_sight(h, f, 4) and s.strike(h, f, s.wstats(h, 'throw'), ranged=True))))
+        A.append((f'{nm}: Dodge', lambda: (F and s.go_adjacent(h, min(F, key=lambda f: cheb(h.pos, f.pos))), setattr(h, 'dodge', True))))
+        if 'secondwind' not in s.used and h.max - h.hp >= 4: Bn.append(('Second Wind', lambda: (s.used.add('secondwind'), s.heal(h, d(1, 10) + 1))))
+    if nm == 'Pip':
+        sym = 'symbol' in fl
+        per_foe('Sacred Flame', lambda f: s.save_spell(h, f, 1, 8, 1 if sym else 0, 18 if sym else 12))
+        per_foe('mace', lambda f: s.melee(h, f))
+        if 'firebolt' in fl: per_foe('Fire Bolt', lambda f: s.get_sight(h, f, 24) and (lambda r: r and s.hurt_foe(f, d(r, 10), fire=True))(s.attack(h, f, 5, True)))
+        if s.slots[nm] and not s.bless:
+            def bless():
+                s.slots[nm] -= 1; s.drop_conc(h); h.conc = ('bless',)
+                pick = sorted([x for x in s.up() if cheb(x.pos, h.pos) <= 6], key=lambda x: (x.name in ('Pip', 'Corin'), x.name == 'Pip'))[:3]; s.bless = {x.name for x in pick}
+            A.append((f'{nm}: Bless', bless))
+        for x in hurt:
+            if s.slots[nm]: A.append((f'{nm}: Cure Wounds', lambda x=x: s.go_adjacent(h, x) and (s.slots.__setitem__(nm, s.slots[nm] - 1), s.heal(x, d(2, 8) + 3))))
+            if s.slots[nm] and cheb(h.pos, x.pos) <= 12: Bn.append(('Healing Word', lambda x=x: (s.slots.__setitem__(nm, s.slots[nm] - 1), s.heal(x, d(2, 4) + 3))))
+        A.append((f'{nm}: Dodge', lambda: setattr(h, 'dodge', True)))
+    if nm == 'Tamsin':
+        if 'blades' in fl: per_foe('twin blades', lambda f: (s.melee(h, f), f.alive and not h.down and h.bonus_free and s.melee(h, f, True)))
+        else: per_foe('longbow', lambda f: s.shoot(h, f))
+        free = sum(1 for k in ('fe1', 'fe2') if k not in s.used)
+        for f in F:
+            if not f.marked and (free or s.slots[nm] or h.conc == ('mark', None)):
+                def mark(f=f):
+                    if h.conc == ('mark', None): pass
+                    elif any(k not in s.used for k in ('fe1', 'fe2')): s.used.add('fe1' if 'fe1' not in s.used else 'fe2')
+                    else: s.slots[nm] -= 1
+                    s.drop_conc(h); h.conc = ('mark', f.num); f.marked = True
+                Bn.append(("Hunter's Mark", mark))
+        if s.slots[nm] and (h.conc is None or h.conc[0] != 'ensn'):
+            Bn.append(('Ensnaring Strike', lambda: (s.slots.__setitem__(nm, s.slots[nm] - 1), s.drop_conc(h), setattr(h, 'conc', ('ensn', None)))))
+    if nm == 'Sereth':
+        w = 1 if 'wand' in fl else 0
+        per_foe('Fire Bolt', lambda f: s.get_sight(h, f, 24) and (lambda r: r and s.hurt_foe(f, d(r, 10) + w, fire=True))(s.attack(h, f, 5, True)))
+        if s.slots[nm]:
+            per_foe('Magic Missile', lambda f: s.get_sight(h, f, 24) and (s.slots.__setitem__(nm, s.slots[nm] - 1), [s.hurt_foe(g, d(1, 4) + 1) for g in ([f] * 3 if f.hp > 7 or len(s.foes()) == 1 else [f, f] + [x for x in s.foes() if x is not f][:1])]))
+            if s.sleep_block(h):
+                def sleep():
+                    got = s.sleep_block(h); s.slots[nm] -= 1; s.drop_conc(h); h.conc = ('sleep',)
+                    for g in got:
+                        if not s.fsave(g, DC[nm]): g.incap = True; g.fresh = True
+                A.append((f'{nm}: Sleep', sleep))
+            if 'burn' in fl and s.cone(h)[0]:
+                def burn():
+                    fs, hs = s.cone(h); s.slots[nm] -= 1
+                    for g in fs: dm = d(3, 6); s.hurt_foe(g, dm // 2 if s.fsave(g, DC[nm]) else dm, fire=True)
+                    for x in hs: dm = d(3, 6); s.hurt_hero(x, dm // 2 if s.d20() + x.sv['dex'] >= DC[nm] else dm)
+                A.append((f'{nm}: Burning Hands', burn))
+        A.append((f'{nm}: Dodge', lambda: setattr(h, 'dodge', True)))
+    if nm == 'Brannoc':
+        if 'bow' in fl or 'crossbow' in fl: per_foe('light crossbow' if 'crossbow' in fl else 'shortbow', lambda f: s.shoot(h, f, 'bow', 16))
+        else:
+            per_foe('shortsword and dagger', lambda f: (s.melee(h, f), f.alive and not h.down and s.melee(h, f, True)))
+            if 'fight:dagger' not in s.used:
+                for f in F:
+                    if not s.adj(h.pos, f.pos): A.append((f'{nm}: thrown dagger', lambda f=f: (s.used.add('fight:dagger'), s.get_sight(h, f, 4) and s.strike(h, f, s.wstats(h, 'throw'), ranged=True))))
+        A.append((f'{nm}: Dodge', lambda: setattr(h, 'dodge', True)))
+    if nm == 'Corin':
+        lute = 1 if 'lute' in fl else 0
+        per_foe('Vicious Mockery', lambda f: (lambda r: r[0] and setattr(f, 'mock', True))(s.save_spell(h, f, 1, 6, lute, 12)))
+        per_foe('rapier', lambda f: s.melee(h, f))
+        if s.slots[nm]:
+            def whisper(f):
+                failed, cast = s.save_spell(h, f, 3, 6, 0, 12, half=True)
+                if cast: s.slots[nm] -= 1
+                if failed and f.alive and f.react and not f.held:      # it runs at once, with its reaction; heroes it leaves get a free swing
+                    f.react = False; dist, prev = s.paths(f); occ = s.occ() - {f.pos}
+                    far = [(-cheb(p, h.pos), dist[p], p) for p in dist if dist[p] <= f.move and p not in occ]
+                    if far and -min(far)[0] > cheb(f.pos, h.pos): s.walk(f, min(far)[2], prev)
+            per_foe('Dissonant Whispers', whisper)
+            def charm(f):
+                if not s.get_sight(h, f, 6): return
+                s.slots[nm] -= 1
+                if not s.fsave(f, DC[nm], adv=1): f.charmed = True       # in a fight: saves with advantage; cannot attack Corin; ends when a hero harms it
+            per_foe('Charm Person', charm)
+        for x in hurt:
+            if s.slots[nm] and cheb(h.pos, x.pos) <= 12: Bn.append(('Healing Word', lambda x=x: (s.slots.__setitem__(nm, s.slots[nm] - 1), s.heal(x, d(2, 4) + 3))))
+        insp = [k for k in ('bi1', 'bi2', 'bi3') if k not in s.used]
+        if insp:
+            for x in s.up():
+                if x is not h and not x.insp and x.name in ('Hilda', 'Tamsin', 'Brannoc', 'Sereth') and cheb(h.pos, x.pos) <= 12:
+                    Bn.append(('Bardic Inspiration', lambda x=x, k=insp[0]: (s.used.add(k), setattr(x, 'insp', True))))
+        A.append((f'{nm}: Dodge', lambda: setattr(h, 'dodge', True)))
+    if 'rally' in fl and 'fight:rally' not in s.used:
+        for x in s.up():
+            if x.max - x.hp >= 1 and cheb(h.pos, x.pos) <= 6: Bn.append(('Rally', lambda x=x: (s.used.add('fight:rally'), setattr(x, 'temp', max(x.temp, d(1, 4) + 1)))))
+    if s.potions and h.max - h.hp >= 5: Bn.append(('healing potion', lambda: (setattr(s, 'potions', s.potions - 1), s.heal(h, d(2, 4) + 2))))
+    out = []
+    for al, af in A:
+        for bl, bf in Bn:
+            slot_action = any(k in al for k in ('Bless', 'Cure Wounds', 'Magic Missile', 'Sleep', 'Burning Hands', 'Dissonant', 'Charm'))
+            if bl in ('Healing Word', 'Ensnaring Strike') and slot_action: continue          # one slot spell a turn (SRD 5.2)
+            if bl == "Hunter's Mark" and slot_action: continue
+            if bl and ('twin blades' in al or 'shortsword and dagger' in al or ('axe' in al and 'axes' in fl)): continue   # the off-hand strike is the bonus action
+            out.append(((al,) + ((f'{nm}: {bl}',) if bl else ()), af, bf))
+    return out
+def do(s, h, opt):
+    labels, af, bf = opt; h.bonus_free = bf is None
+    if bf: bf()
+    if not h.down: af()
+    for l in labels: s.count(l)
+
+# ---------------------------------------------------------------- the two players
+def table(s, h):
+    """Table play: one sensible habit per hero. A stand-in until fitted to recorded turns (see lockstep.py)."""
+    O = options(s, h); F = s.foes()
+    if not O: return
+    def has(o, *ws): return all(any(w in l for l in o[0]) for w in ws)
+    def pick(*ws):
+        c = [o for o in O if has(o, *ws)]; return c[0] if c else None
+    tgt = min(F, key=lambda f: (f.asleep or f.incap, f.hp <= 0, 0 if f.marked else 1, f.hp, f.num))
+    ti = [i for i, f in enumerate(F) if f is tgt][0]
+    def at(word, bonus=None):      # the option with this action on the chosen target (per_foe adds options in foe order)
+        c = [o for o in O if word in o[0][0] and ((bonus is None and len(o[0]) == 1) or (bonus and len(o[0]) == 2 and bonus in o[0][1]))]
+        n = len(F); return c[ti] if len(c) >= n and len(c) % n == 0 else (c[0] if c else None)
+    nm = h.name; down = any(x.down for x in s.H); o = None
+    if nm == 'Hilda': o = (at('a', 'Second Wind') if h.hp * 2 <= h.max else None) or at('hammer') or at('axe')
+    elif nm == 'Pip':
+        if down: o = at('Sacred Flame', 'Healing Word')
+        if not o and s.round == 1 and s.slots['Pip'] >= 2 and len(F) >= 2 and not s.bless: o = pick('Bless')
+        o = o or at('Sacred Flame')
+    elif nm == 'Tamsin': o = at('longbow', "Hunter's Mark") or at('twin blades', "Hunter's Mark") or at('longbow') or at('twin blades')
+    elif nm == 'Sereth':
+        if s.slots['Sereth'] and len(s.sleep_block(h)) >= 2 and s.round <= 2: o = pick('Sleep')
+        o = o or at('Fire Bolt')
+    elif nm == 'Brannoc': o = at('shortsword') or at('shortbow') or at('light crossbow')
+    elif nm == 'Corin':
+        if down: o = at('Vicious Mockery', 'Healing Word')
+        o = o or (at('Vicious Mockery', 'Bardic Inspiration') if s.round == 1 else None) or at('Vicious Mockery')
+    do(s, h, o or O[0])
+def score(s):
+    hp = sum(h.max for h in s.H)
+    return -(s.stats['drops'] + 3 * s.stats['wipes'] + 0.5 * s.stats['hp'] / hp + 0.02 * s.stats['rounds'])
+def make_best(K=8, ban=()):
+    def best(s, h):
+        O = [o for o in options(s, h) if not any(b in l for l in o[0] for b in ban)]
+        if not O: return
+        if len(O) == 1: return do(s, h, O[0])
+        base = R.getrandbits(40); res = []; st = R.getstate(); hi = s.H.index(h)
+        for i, o in enumerate(O):
+            tot = 0.0
+            for k in range(K):
+                c = s.clone(); R.seed(base + k); ho = c.H[hi]
+                O2 = [x for x in options(c, ho) if not any(b in l for l in x[0] for b in ban)]     # same state, so the same list in the same order
+                do(c, ho, O2[i])
+                if not c.check_over(): c.advance()
+                c.play(table); tot += score(c)
+            res.append(tot / K)
+        R.setstate(st)
+        bi = max(range(len(O)), key=lambda i: res[i])
+        if s.log is not None:
+            labs = set(l for o in O for l in o[0])
+            for l in labs:
+                s.avail[l] += 1
+                without = max([res[i] for i, o in enumerate(O) if l not in o[0]] or [res[bi]])
+                if l in O[bi][0]: s.regret[l] += res[bi] - without       # how much worse the best turn without this move would have been
+        do(s, h, O[bi])
+    return best
+def mission(party, flags=None, policy=table, seed=None):
+    if seed is not None: R.seed(seed)
+    s = State(party, flags); s.start_fight(); s.play(policy); return s
+def run(party, flags, n, policy_name='table', K=8, seed=1, ban=()):
+    pol = table if policy_name == 'table' else make_best(K, ban)
+    tot = collections.Counter(); log = collections.Counter(); av = collections.Counter(); rg = collections.Counter()
+    for i in range(n):
+        s = mission(party, flags, pol, seed * 100003 + i)
+        tot['drops'] += s.stats['drops']; tot['hp'] += s.stats['hp']; tot['lost'] += s.lost; tot['rounds'] += s.stats['rounds']
+        log.update(s.log); av.update(s.avail); rg.update(s.regret)
+    return dict(n=n, drops=tot['drops'] / n, hp=tot['hp'] / n, lost=tot['lost'] / n, rounds=tot['rounds'] / n, log=dict(log), avail=dict(av), regret=dict(rg))
+def _job(a): load(); return run(*a)
+if __name__ == '__main__':
+    print(load())
+    P4 = ['Hilda', 'Pip', 'Tamsin', 'Sereth']
+    import time
+    for pn, n in (('table', 2000), ('best', int(os.environ.get('N', 20)))):
+        t = time.time(); r = run(P4, {}, n, pn); print(pn, {k: round(v, 2) for k, v in r.items() if k not in ('log', 'avail', 'regret')}, round(time.time() - t, 1), 's')
+        for l in sorted(r['log']): print(f"   {l:32s} used {r['log'][l] / n:5.2f} a mission" + (f", on offer {r['avail'].get(l, 0) / n:5.2f}, worth {r['regret'].get(l, 0) / n:+.3f}" if pn == 'best' else ''))
