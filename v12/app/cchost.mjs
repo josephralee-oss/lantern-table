@@ -137,7 +137,7 @@ async function lantern(message, kind) {
     if (r.compacted) fs.appendFileSync(T, `\n[app] WARNING: Claude Code tidied the chat on its own at Lantern call ${lanternCalls}. Results after this point are not like the API.\n`);
     if (!isFetch) {
       replies++; log(`Lantern ${replies}`, r.text);
-      const inFight = /^\s*STATE:/m.test(r.text); if (wasFight && !inFight) { fightJustEnded = true; fightsEnded++; } wasFight = inFight;
+      const inFight = FIGHT ? /^\s*STATE:.*\bround\s+\d/mi.test(r.text) : /^\s*STATE:/m.test(r.text);   // fight test (30 Dec): a STATE line with no round number is play after the fight, so the run stops there if (wasFight && !inFight) { fightJustEnded = true; fightsEnded++; } wasFight = inFight;
       return r.text;
     }
     const names = fetchLine[1].split(',').map(x => x.trim().replace(/^`|`$/g, '')).filter(Boolean);

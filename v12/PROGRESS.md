@@ -400,3 +400,4 @@ Forecast was not written before the run (it started before the routine existed).
 - `hold` and `warding` do nothing here. Cause of the two departures: NOT yet proven (routine D6 and D7 still to do: split the simulator's damage by hero and round, lockstep rounds 1 and 2).
 - Foe turns with no attack: 3 in five runs (one sleeping leader, one move, one fumble). The pass-through wording works; the doorway fight lost 6 of 21 before it.
 - Foes' hit rate: Hilda 25 of 82 (armour class 20), Tamsin 12 of 25, Sereth 4 of 12 would have hit (3 stopped by Shield). Normal: Sereth's Mine dice were luck.
+- 16:55 UTC. Queue empty, so `fork-fight` merged into `rewrite-full` (fight tests play the opening once and fork each repeat). Stop rule fixed in fight mode: a STATE line with no round number counts as play after the fight, so a run no longer carries on into the next fight (Mine run 5 and Map Shop run 4 did). Not yet run on Joe's PC.
