@@ -491,3 +491,26 @@ What the 18 fights do show:
 | Heroes down a fight | 0.50 (9 falls) | about 1.0 |
 
 Same damage, twice the falls. Real falls: 3 of 9 from near full hit points (one big round), 6 from below a third; no real fight had the same hero fall twice except Map Shop run 4. The simulator's Mine fights have two or more falls in about 40% of runs. The open question is now narrow: **why the simulator's damage lands on heroes who are already low** (repeat falls after getting up, and Hilda taking a larger share). Not yet answered. Map Shop F1 at 1,500 runs with today's fixes: 0.75 heroes down, 51.4 hit points lost (real 0.4 and 70.4).
+
+## 30 Dec, 17:55 UTC: two fight tests queued (Joe: "3 repeats on each fight... Go ahead"), by the routine
+
+**Question:** the Circus finale and the Pantry's first fight each cost the real party far more than the simulator says (102 against 73; 97 against 68 hit points), from one game each. Luck, or something the simulator lacks? Also the first real run of the fork version (opening played once, each repeat branched) and the stop-at-end-of-fight fix.
+
+**Cards** (`v12/app/fights/`): `circus-f2` (campaign run 30 Dec 11:17, Lantern reply 96, step 2.6, rating 1161, opening: Sereth steps out and Fire Bolts Lark) and `pantry-f1` (run 29 Dec 19:45, reply 290, step 2.3, rating 1143). `make_card.py` now takes Lantern's latest handover note (after a fight as well as at play start).
+
+**Page against simulator (A3):** Pantry: the flypaper (Hawk B3) is on the fight's own tile; moved onto the board (`pantrymap.py`), one fewer trap before the fight. Circus finale: Mole and Seal joined by one doorway, as the board has it; the red rope (Seal C1) only hurts if a hero pulls it, left as it is.
+
+**Forecast** (simulator with today's fixes, 1,000 runs from the real game's start):
+
+| | Circus finale | Pantry first fight |
+|---|---|---|
+| Heroes down | 0.31 | 0.30 |
+| Hit points lost | 73 | 68 |
+| Foe attacks | 22.8 | 23.5 |
+| Healing | 33 | 36 |
+| Rounds | 6.2 | 6.1 |
+| Foe attacks at Hilda / Pip / Tamsin / Sereth | 8.9 / 2.1 / 8.5 / 3.3 | 17.0 / 1.0 / 5.1 / 0.4 |
+
+One real game each gave: Circus finale 1 down, 102 lost, 25 attacks, 6 rounds; Pantry 1 down, 97 lost, 25 attacks, 8 rounds.
+
+Jobs: `3-circus-f2.fjob`, `4-pantry-f1.fjob`, 3 repeats each (2 adventures of the session's 12; 4 used). Commit noted below.
