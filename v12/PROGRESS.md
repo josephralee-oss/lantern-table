@@ -291,3 +291,14 @@ Joe's instruction: the dynamic clock, the larger tile layout, and every page in 
 - The clock for new and built maps: the must-do time plus half of the rest, on Normal and Hard alike (clash 142). No existing deadline changed.
 - `stage-setup.md`, The setup questions, rewritten as one table of nine questions; the setup screen carries the same words (clash 143). The screen's script was run under a fake page: it renders, lists only the openings that suit the group, and sends the setup line. Not yet seen by a real Lantern or on a real phone.
 - The test players' briefs answer "We roll".
+
+## 30 Dec, about 12:40 UTC: why the AI tables do better than the simulator expects
+
+Eight fights of campaign steps 2.1, 2.2, 2.3 and 2.6 (the route run of 29 December and the Circus of 30 December), replayed from their real starts on the pages played (`dev/sim/mirror_v12.py`, `rounds_from_start.py`, and two new helpers: `real_from_record.py` builds the real per-round figures from a recorder's fight record, `rounds_heal.py` adds the simulator's healing and which hero falls). Records: `dev/tests/campaign-29dec/step2/`.
+
+- Hit points the heroes lost, all eight fights: real 445, simulator 448. Foes hit with 49 of 128 attacks (38%). Hero d20s averaged 11.3, Lantern's 10.8. So the foes' numbers and the dice are not the cause.
+- Heroes down: real 3, simulator from the same starts 6.8.
+- Where the damage went: in the simulator Hilda takes 56% to 87% of it in six of the eight fights, falls, is healed for a few hit points and falls again (in the Mine's first fight she falls 1.2 times on average, and a hero falls twice or more in 36% of runs). At the real tables Hilda took 35% of the damage and 43% of the attacks; Tamsin, Sereth and Pip took the rest, and nobody ran out.
+- Healing in the fights: real 244 hit points, simulator 210. About the same amount, but the simulator's heroes drink a potion only under a third of their hit points.
+- Hero level 4 (the Circus): from the real starts the simulator expects 0.26 down, against 1.1 for its own party over the whole mission at that rating. Not yet split between the state the party starts the second fight in and its kit.
+- Not checked properly: whether every foe went for the nearest hero. A rough check from the recorded squares found no attack on a hero who was not among the nearest (92 attacks; 36 could not be checked).
