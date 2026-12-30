@@ -34,6 +34,8 @@ RL = [real_one(r) for r in recs]
 MI.PLAYED['Z'] = 'x'; r = recs[0]
 f = {'c': 'ZA', 'step': step, 'mod': mod, 'fid': fid, 'nth': 1, 'r': r, 'bought': '', 'raise': 0}
 S, why = R.setup(f); S = MI.fix_foes(f, S); hs = MI.hero_squares(f, S); fo = MI.real_order(f, S)
+import importlib
+CHAL = getattr(importlib.import_module(mod), 'MAP', {}).get(fid, {}).get('challenge')
 LOG = None; CUR = [None]
 _hh, _hf, _fa, _heal = M.Mission.hurt_hero, M.Mission.hurt_foe, M.Mission.foe_attack, M.Mission.heal
 def hh(s, h, n, crit=False):
@@ -57,6 +59,7 @@ for nm in H:
 random.seed(11); SL = []
 for _ in range(N):
     LOG = blank(); m = M.Mission(r.get('mode') or 'Normal', S['lvl'], 4); MI.start(f, S, m); m.force_order = fo
+    if CHAL and not M.OPT.get('nochal'): m.chal = dict(CHAL)       # the fight's own objective (a lever to reach, a foe to beat first): the mirror's start leaves it out
     st = m.fight(S['b'], hs, S['fs']); LOG['rounds'] = st['rounds']
     for k, v in enumerate(st.get('alive', []), 1): LOG['stand'][min(k, RMAX)] = v
     SL.append(LOG)

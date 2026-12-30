@@ -555,3 +555,43 @@ Records kept in `dev/tests/fight-tests/circus-f2/` and `pantry-f1/`. The stuck P
 - Circus: easier than forecast in this repeat (16 attacks against 21 to 23; Sleep held M6 for four rounds and the brake stopped the Finale).
 - In both, the real fight runs about two rounds longer than the simulator's, as in the Map Shop: the simulator's Sereth again does his damage in round 2 (31 and 16 against 0 and 10 real).
 - Nothing changed in the simulator from one repeat each.
+
+## 30 Dec, 20:00 UTC: Circus finale and Pantry F1, three repeats each, reviewed (routine C to F)
+
+Jobs 5 and 6 (fixed script) each ended "finished: the fight ended" for every repeat, one opening and a fork per repeat (Circus 78 replies in 26 minutes for two repeats; Pantry 82 in 26). Records in `dev/tests/fight-tests/circus-f2/` and `pantry-f1/`. Record check: Circus repeat 2 says 112 lost but its turns add to 139; repeat 3 says 77, turns 79; Pantry repeat 1 misses one 6-point heal on Hilda. End lines and falls agree with the turns otherwise. The recorder labelled the Circus finale "F1" in job 5 (fight mode has only one fight in view); relabelled F2 in the kept file.
+
+| | Forecast | Real, three repeats | Campaign game |
+|---|---|---|---|
+| Pantry F1: down / lost / attacks / rounds | 0.30 / 68 / 23.5 / 6.1 | 0 / 51 (71, 45, 37) / 18.3 / 6.7 | 1 / 97 / 25 / 8 |
+| Circus finale: down / lost / attacks / rounds | 0.31 / 73 / 22.8 / 6.2 | 1.0 / 78 to 87 (44, 112 to 139, 77) / 19.3 / 6.7 | 1 / 102 / 25 / 6 |
+
+**Pantry: the simulator is right** (four real games now average 0.25 down and 62 lost against 0.3 and 57 to 68). The campaign game was the unlucky one.
+
+**Circus finale: damage right, falls wrong, and the cause is found.** In repeats 1 and 2 Tamsin, first in the turn order, took the offered "throw the brake" at once: she ran onto the bandstand (Seal C1) between the two jugglers and under Lark's whip before any of them had acted, and took 28 and 58 hit points in round 1 (fell in repeat 2). In repeat 3 Sereth went by Misty Step in round 2 and Pip, left in front, fell. Two things were wrong in the replay:
+
+| # | What | Kind | Now |
+|---|---|---|---|
+| 1 | Replays from a real start left the fight's own objective out altogether (`mirror.start` sets it to none), so nobody ran for the brake | game | ON in `fight_audit.py` (the map module's `challenge` is put back; `nochal` turns it off). `mirror_v12.py`, `rounds_from_start.py` and `lockstep.py` still leave it out: to do |
+| 2 | The simulator sends the hero nearest the objective; real players send whoever acts first and can reach it | play | switch `firstrunner`, OFF (one fight, four games) |
+
+| Circus finale | Real | Sim before | With the objective | Plus `firstrunner` |
+|---|---|---|---|---|
+| Heroes down | 1.0 | 0.16 | 0.20 | 0.70 |
+| Hit points lost | 78 to 87 | 65 | 70 | 76 |
+| Healing | 47 | 30 | 32 | 39 |
+| Attacks at Hilda / Tamsin | 7.0 / 4.7 | 9.6 / 6.1 | 10.4 / 6.6 | 5.9 / 11.7 |
+
+The simulator's Tamsin stays on the bandstand and keeps being hit (11.7 attacks); real Tamsins step away after round 1 (Disengage in repeat 2). Not modelled.
+
+**Sereth's Burning Hands (recurring across four fights).** Real Sereths cast it in 2 of 16 repeats; the simulator casts it on any cluster of three, usually in round 2. Switch `noburn` (OFF):
+
+| Fight | Real rounds | Sim | Sim with `noburn` | Sereth's damage: real / sim / `noburn` |
+|---|---|---|---|---|
+| Mine F1 | 6.8 | 6.2 | 6.8 | 26 / 36 / 22 |
+| Map Shop F1 | 7.8 | 5.9 | 6.9 | 28 / 45 / 28 |
+| Pantry F1 | 6.7 | 5.7 | 6.3 | 42 / 46 / 30 |
+| Circus finale | 6.7 | 6.1 | 6.6 | 32 / 42 / 36 |
+
+Fight length comes right on all four and Sereth's damage on three. It meets the routine's test for a play-style change (more than two fights); waiting for Joe's go to turn it on. It does not change falls much (Mine 1.56 to 1.57; Map Shop 0.71 to 0.83).
+
+Standing after today: Pantry matched; Circus matched on damage and, with the runner switch, near on falls; Map Shop damage low by a quarter (58 against 70 with `noburn`); Mine falls still 1.56 against 0.6, the one large gap left.

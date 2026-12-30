@@ -168,6 +168,13 @@ class Mission:
                 dd = min([dist[q] for q in c['squares'] if q in dist] or [99])
                 if best is None or dd < best[0]: best = (dd, h.name)
             c['runner'] = best[1] if best else None
+            if OPT.get('firstrunner'):
+                # firstrunner (30 Dec, Circus finale, 3 repeats and the campaign game; off): real players take the offered objective at once,
+                # so the runner is the first hero in the turn order who can get there this turn (Tamsin, before Lark has acted), not the nearest.
+                for _, _, u in order:
+                    if getattr(u, 'side', None) != 'h' or u.down: continue
+                    dist, _ = s.B.paths(u.pos, s.hero_pass() - {u.pos})
+                    if min([dist[q] for q in c['squares'] if q in dist and q not in s.occupied()] or [99]) <= u.speed: c['runner'] = u.name; break
         while st['rounds'] < cap:
             st['rounds'] += 1
             for u in s.H.values(): u.react = True
@@ -671,7 +678,7 @@ class Mission:
                     if R.randint(1, 20) + f.save < s.dc: f.incap = True; f.fresh = True; STATS['caught'] = STATS.get('caught', 0) + 1
                 STATS['fight%d' % s.fightno] = STATS.get('fight%d' % s.fightno, 0) + 1
                 return
-        if s.sp and s.level >= 2 and s.slots['Sereth'] > 0 and ('burn%d' % s.fightno) not in s.used:
+        if s.sp and s.level >= 2 and s.slots['Sereth'] > 0 and ('burn%d' % s.fightno) not in s.used and not OPT.get('noburn'):     # noburn (30 Dec, off): real Sereths rarely cast Burning Hands on a cluster (1 fight in 11 repeats); they Sleep or hit one foe
             fo = [f for f in s.alive_foes() if cheb(f.pos, h.pos) <= 3 and not f.asleep]; best = []
             for t in fo:
                 vx, vy = t.pos[0] - h.pos[0], t.pos[1] - h.pos[1]
