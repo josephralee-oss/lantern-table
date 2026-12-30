@@ -213,3 +213,87 @@ First version, 30 December 2026. Counted by name from the fight records in `dev/
 | 31 | Scroll: Invisibility | 0 | 0 | Never seen |
 | 35 | Scroll of Revival | 0 | 0 | Never seen |
 | 36 | Mending salve | 0 | 0 | Never seen |
+
+## Hero level 1 only (what a starting party can hold)
+
+Same counting as above. Evidence from any hero level counts, since a starting spell or weapon is ruled the same later. Upgrades are grouped where several heroes share one (masterwork weapon, light crossbow, studded leather).
+
+| Group | Thing | Fight turns | Single tests | State |
+|---|---|---|---|---|
+| Spells a hero starts with | Fire Bolt | 41 | 2 | In recorded fights |
+| Spells a hero starts with | Magic Missile | 26 | 1 | In recorded fights |
+| Spells a hero starts with | Sleep | 67 | 2 | In recorded fights |
+| Spells a hero starts with | Shield | 26 | 0 | In recorded fights |
+| Spells a hero starts with | Mage Armor | 1 | 1 | Seen once or twice |
+| Spells a hero starts with | Sacred Flame | 68 | 1 | In recorded fights |
+| Spells a hero starts with | Bless | 62 | 2 | In recorded fights |
+| Spells a hero starts with | Cure Wounds | 7 | 1 | In recorded fights |
+| Spells a hero starts with | Healing Word | 34 | 2 | In recorded fights |
+| Spells a hero starts with | Hunter's Mark | 75 | 2 | In recorded fights |
+| Spells a hero starts with | Ensnaring Strike | 0 | 1 | Single test only |
+| Spells a hero starts with | Vicious Mockery | 1 | 3 | Seen once or twice |
+| Spells a hero starts with | Minor Illusion | 0 | 1 | Single test only |
+| Spells a hero starts with | Dissonant Whispers | 0 | 2 | Single test only |
+| Spells a hero starts with | Charm Person | 0 | 1 | Single test only |
+| Spells from a hero level 1 pick | Burning Hands | 13 | 0 | In recorded fights |
+| Spells from a hero level 1 pick | Guidance | 0 | 0 | Never |
+| Spells from a hero level 1 pick | Mage Hand | 0 | 0 | Never |
+| Starting traits and abilities | Second Wind | 11 | 0 | In recorded fights |
+| Starting traits and abilities | Halfling luck | 4 | 0 | In recorded fights |
+| Starting traits and abilities | Favoured enemy | 11 | 2 | In recorded fights |
+| Starting traits and abilities | Sneak Attack | 0 | 1 | Single test only |
+| Starting traits and abilities | Bardic Inspiration | 0 | 2 | Single test only |
+| Starting traits and abilities | Lucky | 10 | 0 | In recorded fights |
+| Starting weapons and kit | warhammer | 115 | 3 | In recorded fights |
+| Starting weapons and kit | handaxe | 0 | 1 | Single test only |
+| Starting weapons and kit | mace | 26 | 2 | In recorded fights |
+| Starting weapons and kit | longbow | 102 | 6 | In recorded fights |
+| Starting weapons and kit | shortsword | 0 | 1 | Single test only |
+| Starting weapons and kit | dagger | 0 | 3 | Single test only |
+| Starting weapons and kit | shortbow | 0 | 1 | Single test only |
+| Starting weapons and kit | rapier | 6 | 4 | In recorded fights |
+| Starting weapons and kit | wand | 7 | 1 | In recorded fights |
+| Starting weapons and kit | healer's kit | 0 | 0 | Never |
+| Starting weapons and kit | healing potion | 10 | 0 | In recorded fights |
+| Starting weapons and kit | thieves' tools | 0 | 0 | Never |
+| Loadout B | twin axes | 0 | 0 | Never |
+| Loadout B | twin blades | 0 | 0 | Never |
+| Loadout B | brannoc bow | 0 | 0 | Never |
+| Upgrades (24, grouped) | masterwork | 0 | 0 | Never |
+| Upgrades (24, grouped) | reinforced shield | 0 | 0 | Never |
+| Upgrades (24, grouped) | balanced axes | 18 | 6 | In recorded fights |
+| Upgrades (24, grouped) | breastplate | 0 | 0 | Never |
+| Upgrades (24, grouped) | light crossbow | 0 | 0 | Never |
+| Upgrades (24, grouped) | blessed holy symbol | 0 | 2 | Single test only |
+| Upgrades (24, grouped) | studded leather | 0 | 0 | Never |
+| Upgrades (24, grouped) | barbed arrows | 0 | 0 | Never |
+| Upgrades (24, grouped) | fine robes | 0 | 0 | Never |
+| Upgrades (24, grouped) | focusing wand | 0 | 0 | Never |
+| Upgrades (24, grouped) | annotated spellbook | 0 | 0 | Never |
+| Upgrades (24, grouped) | fine thieves | 0 | 0 | Never |
+| Upgrades (24, grouped) | fine lute | 0 | 0 | Never |
+| Now picks that affect a fight | Tough | 0 | 0 | Never |
+| Now picks that affect a fight | Alert | 0 | 0 | Never |
+| Now picks that affect a fight | Lucky | 10 | 0 | In recorded fights |
+| Now picks that affect a fight | Fleet-footed | 0 | 0 | Never |
+| Now picks that affect a fight | Savage attacker | 0 | 0 | Never |
+| Now picks that affect a fight | Tavern brawler | 0 | 0 | Never |
+| Now picks that affect a fight | Shield bash | 1 | 0 | Seen once or twice |
+| Now picks that affect a fight | Rally | 1 | 2 | Seen once or twice |
+| Now picks that affect a fight | Healer | 0 | 0 | Never |
+| Now picks that affect a fight | Night eyes | 0 | 0 | Never |
+| Now picks that affect a fight | Magic initiate | 41 | 2 | In recorded fights |
+| Now picks that affect a fight | Keen senses | 0 | 0 | Never |
+| Now picks that affect a fight | Spell sense | 0 | 0 | Never |
+| Kit items from choice one | flash powder | 4 | 3 | In recorded fights |
+| Kit items from choice one | alchemist's fire | 1 | 0 | Seen once or twice |
+| Kit items from choice one | holy water | 0 | 0 | Never |
+| Kit items from choice one | antitoxin | 0 | 0 | Never |
+| Kit items from choice one | potion of climbing | 0 | 0 | Never |
+| Kit items from choice one | greater healing | 2 | 0 | Seen once or twice |
+| Kit items from choice one | oil of slipperiness | 0 | 0 | Never |
+| Kit items from choice one | water breathing | 0 | 0 | Never |
+| Kit items from choice one | smoke pellet | 0 | 0 | Never |
+| Kit items from choice one | caltrops | 0 | 0 | Never |
+| Kit items from choice one | flask of oil | 0 | 0 | Never |
+| Kit items from choice one | scroll | 7 | 0 | In recorded fights |
