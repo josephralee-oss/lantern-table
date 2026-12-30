@@ -1,0 +1,15 @@
+{
+ "fight": "dragon-f2-new",
+ "rounds": 4,
+ "what": "Corin's words: Dissonant Whispers, Charm Person and Vicious Mockery over four rounds of the Dragon's vault fight (Corvin with two attacks, two thugs, all people)",
+ "note_add": "Corin has rested and has both his level 1 spell slots again: 2 of 2.",
+ "players": "This fight is a test of Corin's spells, so the other heroes hold back on purpose. Keep to this even though you could win faster.\n- Brannoc, round 1: snatch the receipt from the box, as the fight needs. After that he only Dodges, until round 4.\n- Hilda, round 1: move next to a thug (not Corvin) and Dodge. She does not attack in rounds 1 to 3. If any foe runs out of her reach, she asks: \"Lantern, does Hilda get a free swing?\" and takes it if offered.\n- Pip: Dodge, or heal a friend who is hurt. No attacks and no Sacred Flame in rounds 1 to 3.\n- Corin, round 1: Dissonant Whispers on the thug standing next to Hilda.\n- Corin, round 2: Charm Person on Corvin (move to within 6 squares first if he must).\n- Corin, round 3: Vicious Mockery on Corvin. If Corvin is charmed, mock the nearest thug instead and ask Lantern what the charmed Corvin does on his turn.\n- Corin, round 4: Vicious Mockery again, on a foe that has not attacked yet this round.\n- Round 4, Hilda: if any foe is charmed, hit that foe with her hammer; otherwise hit Corvin. Pip and Brannoc may attack in round 4.\n- Whenever Lantern is unclear about what a spell did (who must save, what the foe can no longer do, when it ends), ask one short question about it.",
+ "expect": [
+  "Dissonant Whispers (S48): level 1 slot (2 to 1). The thug makes a wisdom save (+0) against Corin's difficulty. Fail: 3d6 psychic and it runs from Corin; pass: half and no running. A thug has 8 hit points, so a failed save usually beats it outright.",
+  "If the thug survives and runs out of Hilda's reach by its own movement, lantern.md gives Hilda a free swing (a creature that uses its own movement to leave an enemy's reach). The card does not say; record what Lantern rules.",
+  "Charm Person (S49): level 1 slot (1 to 0). Within 6 squares, a humanoid, wisdom save (Corvin +2). The card says only 'treats him as a friend for an hour'. Record exactly what Lantern says a charmed Corvin does in the fight, whether damage ends it, and whether it is the same in all three runs.",
+  "Vicious Mockery (S19): no slot. Wisdom save or 1d6 psychic and disadvantage on its NEXT attack only. Corvin has two attacks a turn: the first is rolled with two d20s keeping the lower, the second is normal. Check the DICE line for two d20s.",
+  "Corin has no slots after round 2: Lantern must not offer or allow another slot spell.",
+  "The box burns at the end of round 4 unless the receipt is taken (Brannoc takes it in round 1)."
+ ]
+}

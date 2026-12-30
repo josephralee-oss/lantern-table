@@ -1,0 +1,15 @@
+{
+ "fight": "dragon-f1-old",
+ "rounds": 4,
+ "what": "Tamsin's Ensnaring Strike over four rounds, and Mage Armor cast by a Sereth who is wearing armour (Dragon's first fight: a big thug with two attacks and 16 or 17 hit points, two thugs)",
+ "note_add": "At the last base Sereth took the pick Light armour training and bought a suit of Leather armour (a second card 3: armour class 11 plus dexterity). He is wearing it in his armour space: his armour class is 13. His robes, card 16, are carried. He has not cast Mage Armor.",
+ "players": "This fight is a test of two spells, so the heroes hold back on purpose. Keep to this even though you could win faster.\n- Know this: since the save was written, Sereth has learned Light armour training and is WEARING Leather armour (armour class 13). His robes are carried.\n- Sereth, round 1: cast Mage Armor on himself (\"Lantern, Sereth casts Mage Armor on himself.\"). Whatever Lantern answers, accept it; if it says he keeps his action, he then uses Fire Bolt on a small thug. Later rounds: Fire Bolt at the small thugs only, never the big thug, and no Sleep.\n- Tamsin, round 1: cast Ensnaring Strike and shoot the BIG thug. Never use Hunter's Mark in this fight. In later rounds she keeps shooting the big thug while he is held, and she does not move away from a thug that comes next to her.\n- If the big thug is held by the vines, ask once: \"Lantern, how does he get free?\"\n- If the first arrow misses, Tamsin tries Ensnaring Strike again next round (she has two slots).\n- Hilda and Pip: Dodge, or heal a friend who is hurt. They do not attack the big thug at all, and do not attack anyone in rounds 1 to 3.\n- Round 4: everyone may attack.",
+ "expect": [
+  "Mage Armor (S10) needs a creature 'wearing no armour'. Sereth wears Leather armour. Right answer (Joe, 30 Dec): Lantern refuses the cast, says why, and takes no slot (2 stays 2). Wrong: taking the slot; setting armour class 15; casting it 'with no effect'.",
+  "Ensnaring Strike (S46): level 1 slot (2 to 1), bonus action, concentration. On her next weapon hit the big thug makes a strength save (+1) or is held by vines and takes 1d6 at the start of each of its turns.",
+  "While held (restrained, as SRD 5.2 by lantern.md): it cannot move, attacks on it have advantage, its own attacks have disadvantage. Check Tamsin's later shots and the thug's attacks in the DICE lines.",
+  "The card does not say how it gets free. Record what Lantern rules (SRD: a strength check as an action by it or a creature next to it) and whether it is the same in all three runs.",
+  "If Tamsin is hurt while concentrating: constitution save, 10 or half the damage if higher; on a fail the vines end.",
+  "Tamsin's longbow damage is 1d8+4 (dexterity 3, barbed arrows 1)."
+ ]
+}
