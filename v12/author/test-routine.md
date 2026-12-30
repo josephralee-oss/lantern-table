@@ -43,7 +43,7 @@ Do all of it even when the headline matches: a match can hide two errors that ca
 | 2 | What Lantern set up: foes, hit points, squares against the page | 7.2 | Lantern set up something else |
 | 3 | The starting state: hurt heroes, spent slots, kit, picks the simulator's party lacks | 7.3 | the simulator starts differently |
 | 4 | Mirror each fight from its real start: real against the simulator's average and the two chances | `mirror_v12.py` (7.4) | (carry on either way) |
-| 5 | **Round by round.** Round 1: check. Round 2: check. And on to the last. Columns: hero hit points lost, foe hit points lost, foes standing, foe attacks, attacks at each hero, healing, falls | `real_rounds.py`, `rounds_compare.py` (7.6b), `rounds_from_start.py` for a single game | (carry on) |
+| 5 | **Round by round.** Round 1: check. Round 2: check. And on to the last. Columns: hero hit points lost, foe hit points lost, foes standing, foe attacks, attacks at each hero, healing, falls | `fight_audit.py <records> <step> <module> <fight>`: one table, real against simulator, by round and by hero (damage dealt, at the leader, lost, foe attacks at each hero, healing, falls). Works on one game or many repeats | (carry on) |
 | 6 | At the first round where a column parts, read that round's real turns one by one and put the simulator's choice beside each | the records, `lockstep.py` (7.6) | (carry on) |
 | 7 | Only now name a cause. Prove it: a simulator switch that makes that round match. Show before, after and real in one table | `OPTS='{"switch":1}'` | no switch reproduces it: report it as unexplained |
 | 8 | Per attack: hit rate and damage per hit, real against expected, to split luck from play | 7.5 | |

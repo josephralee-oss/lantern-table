@@ -31,6 +31,18 @@ class Board:
     def name(s, face_at, ref):    # 'Hawk C3' -> square, face_at maps face -> (x0, y0)
         f, cell = ref.split(); x0, y0 = face_at[f]
         return (x0 + COLS.index(cell[0]), y0 + int(cell[1]) - 1)
+    def sees(s, a, b):
+        """Line of sight (30 Dec, Map Shop F1): a wall between two tiles blocks it; only a doorway or an open join lets it through.
+        Before this, heroes in the next room shot through the wall and never had to step into the fight."""
+        if s.open or s.owner.get(a) == s.owner.get(b): return True
+        n = 4 * max(abs(a[0] - b[0]), abs(a[1] - b[1])); last = a
+        for i in range(1, n + 1):
+            x = a[0] + (b[0] - a[0]) * i / n; y = a[1] + (b[1] - a[1]) * i / n; c = (int(round(x)), int(round(y)))
+            if c == last: continue
+            if c not in s.owner: return False
+            if s.owner[c] != s.owner[last] and frozenset((last, c)) not in s.doors: return False
+            last = c
+        return True
     def step_ok(s, a, b):
         if b not in s.sq or s.sq[b] in BLOCK or s.sq[b] in s.xblock: return False
         if s.owner[a] == s.owner[b]: return True
@@ -174,7 +186,7 @@ class Mission:
                         continue
                     if u.name == 'Sereth': s.shield = False
                     s.actor = u
-                    if not s.chal_turn(u): getattr(s, 'act_' + u.name)(u)
+                    if not s.chal_turn(u): s.into_sight(u); getattr(s, 'act_' + u.name)(u)
                     s.first[u.name] = False; s.healed.discard(u.name)
                 if s.mode != 'Easy' and not s.standing() and all(h.down or getattr(h, 'out', False) for h in s.H.values()):
                     s.failed = True; st['wipes'] += 1; break
@@ -336,7 +348,10 @@ class Mission:
                 if s.B.adjacent(f.pos, h.pos): return 0
                 c = [dist1[p] for p in dist1 if p not in occ1 and s.B.adjacent(p, h.pos)]
                 return min(c) if c else 90 + cheb(f.pos, h.pos)
-            heroes_by = sorted(st, key=lambda h: (walk1(h), R.random()))
+            sp = OPT.get('spread')     # spread (30 Dec, off): Lantern treats heroes within this many extra steps of the nearest as tied, and rolls between them
+            if sp:
+                near = min(walk1(h) for h in st); heroes_by = sorted(st, key=lambda h: (0 if walk1(h) <= near + sp and walk1(h) <= max(f.speed, near) else 1, R.random() if walk1(h) <= near + sp else walk1(h)))
+            else: heroes_by = sorted(st, key=lambda h: (walk1(h), R.random()))
         if f.range > 1:      # ranged: step out of reach if a hero is next to it, then shoot the nearest in range
             if any(s.B.adjacent(f.pos, h.pos) for h in st):
                 dist, prev = s.B.paths(f.pos, s.foe_pass() - {f.pos})
@@ -431,8 +446,24 @@ class Mission:
         if OPT.get('noheight'): return 0
         return 2 if s.B.sq.get(a) in RAISED and s.B.sq.get(b) not in RAISED else 0
     def awake_adj(s, pos, enemies): return any(s.B.adjacent(pos, e.pos) for e in enemies if not getattr(e, 'incap', False) and not getattr(e, 'asleep', False))
+    def into_sight(s, h):
+        # 30 Dec: a hero who can see no foe (a wall between) walks to the nearest square that sees one, as real players do, then acts.
+        if OPT.get('nosight') or s.B.open or h.down or h.name == 'Hilda': return
+        fo = s.alive_foes()
+        if not fo or any(s.B.sees(h.pos, f.pos) for f in fo): return
+        dist, prev = s.B.paths(h.pos, s.hero_pass() - {h.pos}); occ = s.occupied()
+        ok = [q for q in dist if 0 < dist[q] <= h.speed and q not in occ and any(s.B.sees(q, f.pos) for f in fo)]
+        if not ok: return
+        tiles = {s.B.owner[f.pos] for f in fo}; inroom = [q for q in ok if s.B.owner[q] in tiles]      # real players walk through the door into the room; they do not peer through it from the back of the next one
+        ok = inroom or ok
+        q = min(ok, key=lambda q: (dist[q], any(s.B.adjacent(q, f.pos) for f in fo), -min(cheb(q, f.pos) for f in fo)))
+        s.walk(h, q, prev, fo); h.moved = True
     def target(s, pool=None):
-        pool = s.alive_foes() if pool is None else pool
+        if pool is None:
+            pool = s.alive_foes(); a = getattr(s, 'actor', None)
+            if a is not None and getattr(a, 'side', None) == 'h' and a.name != 'Hilda' and not s.B.open and not OPT.get('nosight'):
+                seen = [f for f in pool if s.B.sees(a.pos, f.pos)]
+                if seen: pool = seen
         c = getattr(s, 'chal', None)
         if c is not None and c['kind'] == 'beat' and not c.get('done') and not c.get('over'):
             mark = [f for f in pool if f.num == c['foe']]

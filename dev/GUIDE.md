@@ -120,6 +120,8 @@ All off by default. They turn older rules back, or test ideas, for comparison on
 | (walking-distance targets) `chebtarget` turns it off | ON | A foe attacks the nearest hero by squares to walk, as `lantern.md` says, ties by a roll. It used to measure in a straight line |
 | (board traps) `noboardtraps` turns it off | ON | A trap on the fight's own squares (`board.traps = {square: (dice, sides, flat, save)}`): the hero who steps on it stops there, DEX save for half. The Mine's rotten plank is the first |
 | Warding from the record | ON in mirrors | When the real Sereth's record lists Warding unused, he has one Shield with no slot. `warding` forces it for any party |
+| (walls block sight) `nosight` turns it off | ON | A wall between two tiles blocks line of sight; only a doorway or open join lets it through. A hero who sees no foe walks through the door into the room, then acts. Before this the back line shot through the wall and was never attacked |
+| `spread` (1 or 2) | off | Lantern treats heroes within that many extra steps of the nearest as tied and rolls between them. Host style: not yet shown to help |
 | `hold` (1 or 2) | off | Hilda does not walk out to the foes in round 1 (2: all fight). Play style: needs a second fight before it is turned on |
 | `pothalf`, `potmany` | off | Potions drunk at half hit points; more than one a fight. Play style |
 

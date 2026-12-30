@@ -419,3 +419,52 @@ It had not been: the findings sat as switches, off. `test-routine.md` part E rew
 - Standing set, eight step-2 fights from real starts: 6.43 heroes down with the fixes off, 6.23 on (real 3). No fight that matched has moved (Pantry 0.31 and 0.34, Circus 0.12 and 0.25).
 - Map Shop F1: unchanged by them (0.73). Its two departures (foe attacks in round 1, hero damage in round 2) are still open.
 - Other maps with a trap on a fight's own squares are not yet moved onto their boards (only the Mine's plank). To do: go through every map module against its page (routine A3).
+
+## 30 Dec, about 18:00 UTC: routine part D on every recorded fight, and the batch of simulator updates
+
+New tool `dev/sim/fight_audit.py`: real against simulator by round and by hero. Records with turn detail: the two five-repeat sets and the eight step-2 campaign fights. Step 1 (Thornwick, Dragon, Ridge) records have no turn detail and the Siege has no record in this form: headline only, not audited.
+
+**Map Shop F1, the cause (proven with a switch): the simulator's heroes shot through the wall.** The fight is in the workroom (Hawk), entered by one doorway from the shop (Owl). The simulator had the wall for walking but not for line of sight, so Pip, Tamsin and Sereth stayed in the shop, shot through the wall and were never attacked (attacks at Tamsin 0.1 a fight, real 5.0). Real players walk through the door (Tamsin in all five runs). Fixed: walls between tiles block sight; a hero who sees no foe walks into the room. `nosight` turns it off.
+
+| Map Shop F1, five real runs | Real | Simulator before | After |
+|---|---|---|---|
+| Hit points lost | 70.4 | 43.5 | 48.8 |
+| Foe attacks | 24.2 | 16.0 | 17.7 |
+| At Tamsin / Sereth | 5.0 / 2.4 | 0.1 / 0.1 | 2.3 / 1.5 |
+| Heroes down | 0.4 | 0.74 | 0.57 |
+| Rounds | 7.8 | 5.8 | 5.9 |
+
+Still open there: the simulator's fight is two rounds shorter. Its Sereth deals 45 (real about 28 to 33; Burning Hands on three foes in round 2, where real Sereths mostly cast Sleep or single-target spells), and real healing is 52 against 30. Play style: `pipearly`, `pothalf`, `potmany` and `spread` tried, none closes it. Not changed.
+
+**The eight single-game fights, fixes off and on (300 runs each):**
+
+| Fight | Real lost / attacks | Simulator before | After |
+|---|---|---|---|
+| Mine F1 | 23 / 16 | 56.6 / 21.6 | 54.0 / 18.9 |
+| Mine F2 | 29 / 12 | 32.6 / 16.2 | 31.4 / 16.1 |
+| Map Shop F1 (the doorway game: foes lost 6 of 21 attacks to "could not squeeze") | 20 / 16 | 57.1 / 21.8 | 70.8 / 25.6 |
+| Map Shop F2 | 70 / 17 | 69.1 / 24.7 | 70.1 / 24.2 |
+| Pantry F1 | 97 / 25 | 63.2 / 23.7 | 71.8 / 26.9 |
+| Pantry F2 | 51 / 18 | 63.4 / 18.8 | 61.5 / 18.9 |
+| Circus F1 | 53 / 11 | 55.6 / 14.0 | 51.0 / 13.5 |
+| Circus F2 | 102 / 25 | 44.7 / 16.4 | 73.5 / 23.3 |
+
+- The sight fix is confirmed on a second and third fight: Circus F2 (44.7 to 73.5, real 102; attacks 16.4 to 23.3, real 25) and Pantry F1 (63 to 72, real 97). So it is ON by the routine's rule (a game error, and it holds on other fights).
+- Heroes down over the eight: 6.2 before, 6.4 after, real 3 to 4. Hit points lost: 442 before, 484 after, real 445. The simulator now takes about the right damage or a little more, yet still has too many falls: real tables heal before a hero drops (Map Shop F2 real healing 46 against 25; Pantry F1 59 against 38; Circus F2 54 against 33). That healing gap is the largest thing left, and it is play style.
+- Single games also show, as hints only: real Pips deal more (Map Shop F1 57 against 19, Pantry F2 40 against 13) and real Hildas more in the Circus (67 and 63 against 42 and 46).
+
+**Batch, by kind:**
+
+| # | Cause | Kind | In the simulator |
+|---|---|---|---|
+| 1 | Trap on the fight's own squares (Mine plank) | game | ON (Mine only so far) |
+| 2 | Sereth's Warding | party | ON from the record; the sizing party still lacks picks |
+| 3 | Nearest hero by squares to walk | rule | ON |
+| 4 | Walls block sight; heroes walk into the room | game | ON |
+| 5 | Hilda holds in round 1 | play | off (`hold`): Mine only |
+| 6 | Real tables heal earlier and more | play | off: existing switches do not reproduce it; needs its own work |
+| 7 | Sereth's spell choice (Sleep and single target over Burning Hands) | play | not built |
+| 8 | Lantern spreads attacks between near-tied heroes | host | off (`spread`): no clear gain |
+| 9 | Sereth unhit in the Mine | luck | nothing |
+
+Not done: the map-against-board trap check for every map (a first script found traps on fight tiles only in the Circus and the Stargazer's Tower, but it misses maps with other heading styles, the Mine included, so it is not yet reliable). Fight test stop rule and fork version: merged, not yet run.
