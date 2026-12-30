@@ -439,7 +439,7 @@ class Mission:
             dm = d(n * r, sd) + fl + (d(r, 6) if h.name == 'Tamsin' and s.mark is f else 0)
             s.hurt_foe(f, dm)
     def potion(s, h):
-        if s.pots[h.name] and h.hp * 3 < h.max and h.name not in s.healed:
+        if s.pots[h.name] and h.hp * (2 if OPT.get('pothalf') else 3) < h.max and (OPT.get('potmany') or h.name not in s.healed):   # potmany (30 Dec): real heroes drink a second potion in the same fight; pothalf (30 Dec): real tables drink at about half
             s.pots[h.name] -= 1; s.heal(h, d(2, 4) + 2); return True
         return False
     def heal(s, h, n):
@@ -485,7 +485,15 @@ class Mission:
             friends = [x for x in s.standing() if x is not h]
             near_friend = sorted([f for f in s.alive_foes() if any(s.B.adjacent(f.pos, x.pos) for x in friends)], key=lambda f: (f.hp, f.num))
             others = sorted(s.alive_foes(), key=lambda f: (cheb(f.pos, h.pos), f.hp))
-            if not OPT.get('notank') and s.tank_move(h): pass
+            if OPT.get('hold') and (s.st.get('rounds', 1) <= 1 or OPT.get('hold') == 2) and others and cheb(others[0].pos, h.pos) <= 6:
+                # hold (30 Dec): real tables keep their line in round 1 and let the foes come: Hilda throws a handaxe instead of stepping out
+                tt = s.target([f for f in others if cheb(f.pos, h.pos) <= 6])
+                if tt:
+                    hit, n_, die, mod = L_w = s.L['Hilda']['w']; r = d(1, 20)
+                    if r == 20 or (r != 1 and r + hit >= tt.ac): s.hurt_foe(tt, d(2 if r == 20 else 1, 6) + mod)
+                return
+            if OPT.get('hold'): s.move_to_engage(h, near_friend + others)
+            elif not OPT.get('notank') and s.tank_move(h): pass
             elif not OPT.get('nofocus'):
                 lead = [f for f in s.alive_foes() if f.num == 1 and not f.asleep and not f.incap]
                 s.move_to_engage(h, lead + near_friend + others)

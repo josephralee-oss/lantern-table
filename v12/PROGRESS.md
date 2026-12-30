@@ -302,3 +302,22 @@ Eight fights of campaign steps 2.1, 2.2, 2.3 and 2.6 (the route run of 29 Decemb
 - Healing in the fights: real 244 hit points, simulator 210. About the same amount, but the simulator's heroes drink a potion only under a third of their hit points.
 - Hero level 4 (the Circus): from the real starts the simulator expects 0.26 down, against 1.1 for its own party over the whole mission at that rating. Not yet split between the state the party starts the second fight in and its kit.
 - Not checked properly: whether every foe went for the nearest hero. A rough check from the recorded squares found no attack on a hero who was not among the nearest (92 attacks; 36 could not be checked).
+
+## 30 Dec, about 13:30 UTC: correction to the entry above
+
+The entry above blamed the simulator's Hilda soaking the damage, and late healing. Both were then tested on the eight fights and neither holds:
+
+| Simulator change | Heroes down, eight fights (real 3) |
+|---|---|
+| As it is (with the potions and slots in the records corrected) | 6.3 |
+| Hilda holds her ground in round 1, or all fight (`hold`, `hold: 2`) | 7.6 and 6.6 |
+| Potions at half hit points, and more than one a fight (`pothalf`, `potmany`), with and without `pipearly` | 6.0 |
+
+The three switches stay in `mapsim.py`, off.
+
+What the turn-by-turn walk found instead (`lockstep.py`, six fights at hero levels 2 and 3, 283 turns):
+
+- Foes hit as often as their numbers say: 35 of 93 attacks, against 35.8 expected from the armour of the heroes they attacked.
+- Foes attacked on 93 of 110 turns; the simulator's foes would have attacked on 103 from the same boards. The lost turns are in tight places: 6 of 21 in the Map Shop's doorway fight, 2 in the Mine by the pit ("could not squeeze in", "could not squeeze through"). The rules let foes pass through each other.
+- The recorder left potions and some spell slots empty in its fight records, which made the first mirror read about half a hero too high.
+- Five of the eight fights are close to the simulator (3.2 expected, 2 real). The gap is the Mine's two fights and the Map Shop's first.
