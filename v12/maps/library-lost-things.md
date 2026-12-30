@@ -206,7 +206,7 @@ A crooked old library at the end of Quill Street, every window lit. Loose pages 
 
 | | |
 |---|---|
-| Trap (1) | A loose stone on the great steps (Wolf C2), that tips whoever steps on it down the steps |
+| Trap (1) | A loose stone on the top step, at the great doors (Wolf C1), that tips whoever steps on it down the steps |
 | Way on | The great doors (Wolf C1) into the reading room |
 | Way on | Along Quill Street to the old drain grating (Ram's south doorway), ten minutes: it comes out in the lost-property cellar |
 | To find | Mister Hobb (a proper conversation): the books started wandering a week ago, the night something bright fell out of the sky over the hills. Old Mappa, the atlas, flew off its stand that same night, and nobody can catch it |
@@ -353,7 +353,6 @@ Places where this map departs from the rules for new maps, on purpose. The layou
 
 | What the checker says | Why it stays |
 |---|---|
-| a trap is on Wolf C2 | Player 2 starts the mission on the loose stone. Raised with Joe on 30 December 2026: to be moved or kept |
 | a trap is on Seal A3 | The slate is in the roof door, which Player 1 has already stepped through when F2 is set up. The fights were sized with it |
 
 ## Combat difficulty

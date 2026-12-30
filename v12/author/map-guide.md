@@ -173,9 +173,9 @@ The deadline is worked out from the time the map needs. It is the same rule Lant
 
 | Step | Rule |
 |---|---|
-| 1. Count the time a party would need to do everything | A fight ten minutes, a search ten, a proper conversation fifteen (`lantern.md`, Time), plus the map's own times: a walk, a climb, a bargain |
-| 2. Normal | Three quarters of that, from the opening to the deadline |
-| 3. Hard | Three fifths of that |
+| 1. Count the must-do time | The shortest route that wins: its travel, both must-do fights, and only the searches and talks the win needs. A new area ten minutes, a fight ten, a search ten, a proper conversation fifteen (`lantern.md`, Time), plus the map's own times: a walk, a climb, a bargain |
+| 2. Count the time to do everything | Every area, search, talk and fight, the optional fight too, by the longest sensible route |
+| 3. Normal and Hard | The must-do time plus half of the rest, from the opening to the deadline. Hard has no shorter clock of its own for now |
 | 4. Easy | No time limit. Give it a story reason |
 | 5. Say it in story terms | "The cock crows at ten to five: three hours and fifty minutes" |
 
@@ -186,7 +186,7 @@ The deadline is worked out from the time the map needs. It is the same rule Lant
 | If the clock runs out | What happens, as a loss or as a worse start to the climax |
 | Takes time on this map | Only what is unusual. Never a time for an empty search |
 
-The ready maps keep the deadlines they have. This rule is under review against the play tests (30 December 2026).
+The ready maps keep the deadlines they have, Hard ones included. This rule is Joe's starting point of 30 December 2026: check it against the clock figures in each play test's records.
 
 ## 8. Loot
 

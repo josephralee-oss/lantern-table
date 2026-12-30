@@ -55,6 +55,8 @@ The party rating is a hidden number in the save that sets how hard the fights ar
 
 Strain = the weighted sum divided by 100, to a whole number. Wherever a figure falls between two steps of a table, take the nearer step, and the higher one when it is exactly halfway. Work the rating itself in exact fractions and round once, at the end, halves up. Shop prices are the Price column of the kit page's One-use cards table.
 
+**A map with its own rule.** If the map's Part 3 gives its own change to the party rating, use that and skip the scorecard and the steps below.
+
 **The rating then moves,** in this order:
 
 1. Strain under the target: up 1% for every 4 points under. Over: down 1% for every 2 points over. If the party fought an optional fight, the target is 10 higher. A lost mission: down 20% instead.

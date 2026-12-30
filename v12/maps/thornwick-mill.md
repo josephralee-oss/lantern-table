@@ -197,7 +197,7 @@ The tinker hangs at noon.
 
 | Setting | Deadline |
 |---|---|
-| Easy | Noon. The game opens at dawn: six hours. There is time for everything |
+| Easy | No time limit. The hangman is late on the road, and Crake will not start without him |
 | Normal | Noon. The game opens at eight o'clock: four hours |
 | Hard | Noon. The game opens at nine o'clock: three hours |
 
