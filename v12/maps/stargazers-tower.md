@@ -1,6 +1,6 @@
 # The Stargazer's Tower
 
-Map file: `stargazers-tower` · Slot: Locate · Campaign step 2.5 · Hero level 4, 4 heroes · Audience: All ages · Puzzle and adventure, about 90 minutes · Map version 1 · Status: Draft · Built 29 December 2026, not yet play-tested · Built on the v12 map guide, fights sized by the fight simulator
+Map file: `stargazers-tower` · Slot: Locate · Campaign step 2.5 · Hero levels 3 and 4, 4 heroes · Audience: All ages · Puzzle and adventure, about 90 minutes · Map version 1 · Status: Draft · Built 29 December 2026, not yet play-tested · Built on the v12 map guide, fights sized by the fight simulator
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -68,10 +68,15 @@ Use the row for the heroes' level. These are each opponent's plain numbers; in a
 
 | Opponent | Hero level | Armour class | Hit points | To hit | Damage | Saves |
 |---|---|---|---|---|---|---|
+| Gargoyle | 3 | 14 | 18 | +5 | 1d6+3 | +0 |
 | Gargoyle | 4 | 14 | 22 | +5 | 1d6+4 | +0 |
+| Old Grimspout | 3 | 14 | 36 | +5 | 1d6+3 | +2 |
 | Old Grimspout | 4 | 14 | 44 | +5 | 1d6+4 | +2 |
+| Smudge | 3 | 14 | 18 | +5 | 1d6+3 | +0 |
 | Smudge | 4 | 14 | 22 | +5 | 1d6+4 | +0 |
+| Brother Snuff | 3 | 14 | 36 | +5 | 1d6+3 | +2 |
 | Brother Snuff | 4 | 14 | 44 | +5 | 1d6+4 | +2 |
+| Ursa | 3 | 14 | 54 | +5 | 1d6+3 | +2 |
 | Ursa | 4 | 14 | 66 | +5 | 1d6+4 | +2 |
 
 Anyone else who fights uses the gargoyle's numbers.
@@ -169,6 +174,7 @@ Who fights, and with what numbers, comes from the Party rating section. Each ent
 
 | Party | Rating page |
 |---|---|
+| Hero level 3, 4 heroes | `maps/stargazers-tower-rating-3-4.md` |
 | Hero level 4, 4 heroes | `maps/stargazers-tower-rating-4-4.md` |
 
 **For 3 heroes, and at other hero levels, this map is not sized yet.**
@@ -365,6 +371,8 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 **Plain foes, sized by the fight simulator (29 December 2026, hero level 4, 4 heroes).** Every foe has the same plain base (armour 14 and +5 to hit at hero level 4). A gargoyle, spitter or smudge is the base; a leader (Old Grimspout, Brother Snuff) has twice its hit points and two attacks; Ursa is a beast, with three times a follower's hit points and two attacks. F1 and F2 are on every route. The black candle in F2 is counted in the sums as a reach challenge with a deadline at the end of round 2, which can also be done from up to 6 squares. Brother Snuff always has at least three smudges. F3 is optional, asleep, and guards a reward: sized on its own. Every foe is on the board at the start of every fight: this map has no reinforcements. Foes pass through each other's squares, as heroes pass through friends: the simulator was run at its default, with the `foeblock` switch off (re-sized 29 December 2026 after the rule changed).
 
 **Sized for step 2.5.** The page has the expected party at step 2.5 built in: +355 rating, this map's own measured raise (the average of the Normal rows from 900 to 1100, rounded to 5; the Normal 1000 figure, 292, rounded to 290, checked at 0.80, 1.48 and 2.15). With that party the page checks at 0.99 heroes down at 600, 1.51 at 1000 and 2.89 at 1450, against targets of 0.5, 1.5 and 3. The 600 figure is high because Easy uses the Normal raise. The plain page (the simulator's own party, no raise) checks at 0.63, 1.47 and 3.01. Sizing factors: 4.138 (main), 1.810 (climax), 3.140 (optional).
+
+**Added on 30 December 2026:** the hero level 3 page for 4 heroes (`maps/stargazers-tower-rating-3-4.md`), sized for campaign step 2.2.
 
 This build has not been play-tested. Only hero level 4 with 4 heroes is sized.
 

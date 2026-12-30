@@ -1,6 +1,6 @@
 # The Clockwork Informant
 
-Map file: `clockwork-informant` · Slot: Locate · Hero level 4 (hero levels 3 and 5 to follow) · Audience: All ages · Puzzle and adventure, about 90 minutes · Map version 1 · Status: Draft · Built 27 December 2026, not yet play-tested · Built on map guide v8, fights sized by the fight simulator
+Map file: `clockwork-informant` · Slot: Locate · Hero levels 3 and 4 (hero level 3 for 4 heroes only; hero level 5 to follow) · Audience: All ages · Puzzle and adventure, about 90 minutes · Map version 1 · Status: Draft · Built 27 December 2026, not yet play-tested · Built on map guide v8, fights sized by the fight simulator
 
 **How this file is used.** Part 1 is needed until the mission's opening has been told. Part 2 is needed on every reply of the mission. Part 3 is needed at the ending. Part 4 is the author's notes: never used in play.
 
@@ -179,6 +179,7 @@ Who fights, and with what numbers, comes from the Party rating section. Each ent
 
 | Party | Rating page |
 |---|---|
+| Hero level 3, 4 heroes | `maps/clockwork-informant-rating-3-4.md` |
 | Hero level 4, 4 heroes | `maps/clockwork-informant-rating-4-4.md` |
 
 **For 3 heroes, and at hero levels 3 and 5, this map is not sized yet.**
@@ -382,6 +383,8 @@ For map authors. Lantern never reads or uses this part: in play, every fight com
 | Easy | 1 of 6, Gentle (rating 600) |
 | Normal | 3 of 6, Steady (rating 1000) |
 | Hard | 5 of 6, Hard (rating 1450) |
+
+**Added on 30 December 2026:** the hero level 3 page for 4 heroes (`maps/clockwork-informant-rating-3-4.md`), sized for campaign step 2.2.
 
 This build has not been play-tested. Only hero level 4 with 4 heroes is sized so far; 3 heroes and hero levels 3 and 5 will be added when their parties are agreed.
 
