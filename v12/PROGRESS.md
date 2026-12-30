@@ -541,3 +541,17 @@ When I fixed the stop rule at 16:55 I put a `//` comment in the middle of a one-
 Fixed: comment moved; and the rule now reads a fight as still on when the STATE line has a round number or a foe with hit points. Checked against five real STATE lines. Routine addition needed: a script change is run once on stand-ins before it is queued (added to test-routine.md A).
 
 Circus finale, the one repeat: 0 down, 44 hit points lost, 8 rounds (forecast 0.31, 73, 6.2; the campaign game 1, 102, 6). The fork worked (one opening, run branched).
+
+## 30 Dec, 18:55 UTC: first repeat of each fight (the two broken jobs), reviewed
+
+Records kept in `dev/tests/fight-tests/circus-f2/` and `pantry-f1/`. The stuck Pantry job ended at the 300-reply limit at 18:38; jobs 5 and 6 (two more repeats each, fixed script) started 18:38.
+
+| | Forecast | Simulator from this repeat's own start | Real, repeat 1 | The campaign game |
+|---|---|---|---|---|
+| Circus finale: down / lost / attacks / rounds | 0.31 / 73 / 22.8 / 6.2 | 0.14 / 65 / 20.7 / 5.7 | 0 / 44 / 16 / 8 | 1 / 102 / 25 / 6 |
+| Pantry F1: down / lost / attacks / rounds | 0.30 / 68 / 23.5 / 6.1 | 0.29 / 57 / 19.2 / 5.6 | 0 / 71 / 20 / 7 | 1 / 97 / 25 / 8 |
+
+- Pantry: on the forecast. Record check: one heal on Hilda (6, between rounds 1 and 2, probably Second Wind) is missing from the record, so a tally of the turns shows a fall that did not happen; the record's own end line (0 down, 71 lost) is right.
+- Circus: easier than forecast in this repeat (16 attacks against 21 to 23; Sleep held M6 for four rounds and the brake stopped the Finale).
+- In both, the real fight runs about two rounds longer than the simulator's, as in the Map Shop: the simulator's Sereth again does his damage in round 2 (31 and 16 against 0 and 10 real).
+- Nothing changed in the simulator from one repeat each.
