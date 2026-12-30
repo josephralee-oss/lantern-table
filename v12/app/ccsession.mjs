@@ -52,6 +52,7 @@ function check(j) {
     if (typeof j.fight !== 'string' || !NAME.test(j.fight)) return 'bad fight';
     if (j.moves !== undefined) {     // single-move tests on that fight card (v12/app/moves/<set>.json): about one or two Lantern replies a move
       if (typeof j.moves !== 'string' || !NAME.test(j.moves)) return 'bad moves';
+      if (j.brief !== undefined && (typeof j.brief !== 'string' || !BRIEFS.includes(j.brief))) return 'bad brief';     // the players who hold that card's heroes
       const o = { ...DEFAULTS, ...j, max: 300, records: 'off' }; delete o.label; delete o.missions; delete o.save; delete o.record; delete o.repeats;
       return { args: [j.moves, ...Object.entries(o).map(([k, v]) => `${k}=${v}`)], adventures: 1 };
     }

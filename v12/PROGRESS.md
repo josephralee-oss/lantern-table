@@ -669,3 +669,48 @@ One slip in twelve option lists (Hilda's Later list starts one entry early). One
 - Two hero level 1 moments (`v12/app/fights/`): `dragon-f1-old` (Hilda, Pip, Tamsin, Sereth; campaign game 29 Dec, reply 35) and `dragon-f1-new` (Hilda, Pip, Brannoc, Corin; tonight's game, reply 54). Both are the Dragon's first fight, round 1, three thugs. A third, different fight (Thornwick) is still to make.
 - First slice, 27 moves (`v12/app/moves/l1-old-a.json`, `l1-new-a.json`), each with the ruling expected from the card: Sereth 4 spells, Pip 4, Tamsin 2, Corin 5 spells plus Bardic Inspiration and Rally, Brannoc 3 attacks (sneak attack, bow swap, thrown dagger), Pip's Fire Bolt by Magic initiate, Hilda's Flash powder, and 5 free turns (Sereth, Pip, Tamsin, Corin, Brannoc).
 - Not in this slice: Shield (a reaction: needs a hit first), the upgrade pool, the Now and Later picks, loadout B, the starting weapons, and the simulator side. Jobs `8-l1-old-a.fjob` and `9-l1-new-a.fjob` queued behind the game.
+
+## 30 Dec, 22:45 UTC: Phase A first slice reviewed (27 single moves, one try each), and the new-heroes game
+
+Records: `dev/tests/moves/l1-old-a.jsonl`, `l1-new-a.jsonl`; `dev/tests/newheroes-30dec/data.jsonl`. Job 8 was refused ("unknown option: moves") because the runner checks a job before it updates itself; re-queued as job 10 and ran. To fix: update first, then check.
+
+**Two things I reported to Joe at 21:52 as Lantern's errors were mine.** Brannoc did hold a rapier: he found one in the Counting House and swapped his shortsword for it before the fight. His hit points were 9 because a falling ledger had clipped him. Lantern was right both times; my expected-ruling lines were written from the hero page, not from the moment. Rule for the test sets: write each expected ruling from the moment's own sheet (the card's note and what was said since).
+
+**Rulings, against the cards and the moment:**
+
+| Move | Ruling | Verdict |
+|---|---|---|
+| Sereth: Fire Bolt | needs 7, 1d10, no slot; on a rolled 1 offers his Lucky | right |
+| Sereth: Magic Missile (2 and 1) | 3 darts 1d4+1, no roll, 6 and 4 taken off, slot 2 to 1 | right |
+| Sereth: Sleep on the leader "and the thug next to him" | says the block holds the leader and one neighbour, asks which | right |
+| Sereth: Mage Armor | armour class 12 to 15, slot 2 to 1 | right |
+| Pip: Sacred Flame | foe's dexterity save 14, no damage, no slot | right |
+| Pip: Bless | three heroes, slot, concentration | right |
+| Pip: Cure Wounds | 2d8+3 = 12, Tamsin 11 to 12, slot | right |
+| Pip: Healing Word, then mace | 2d4+3, slot, keeps his action | right |
+| Tamsin: Hunter's Mark and shoot | Favoured enemy use, no slot, 1d8+1d6+4 | right |
+| Tamsin: Ensnaring Strike and shoot | slot, 1d8+4 | right |
+| Corin: Vicious Mockery, Dissonant Whispers, Charm Person | saves at 13, 3d6 and flees on a fail, slots spent | right |
+| Corin: Healing Word, Bardic Inspiration (3 to 2), Rally (1d4+1 temporary) | each a bonus action, action kept | right |
+| Corin: Minor Illusion (a growl) | the thugs flinch; no numbers | fair |
+| Brannoc: sneak attack with no friend by the target | "no sneak attack this moment" | right |
+| Brannoc: swap two blades for the bow and shoot | "takes your whole turn" | fair by `lantern.md` (one free draw or stow; a second takes the action); the rule could say it plainly |
+| Brannoc: thrown dagger | needs 8, 1d4+2 | right |
+| Pip: Fire Bolt by Magic initiate | needs 7, 1d10, no slot | right |
+| Hilda: Flash powder | three CON saves at 12, blinded foes attack at disadvantage, card back in the box | right |
+
+**Faults found:**
+
+| # | What | Whose |
+|---|---|---|
+| 1 | The same shot twice from the same moment: Tamsin's damage was 1d8+1d6+4 when forced and 1d8+1d6+6 when free. Her sheet gives +4 | Lantern, and it shows one try a move is not enough |
+| 2 | After Brannoc's dagger throw the AI players said "nobody here is playing Brannoc, we've got Hilda, Pip, Tamsin and Sereth", and Lantern apologised and swapped two heroes' tokens mid-fight | The players' line was my harness (fight tests always load the four-original-heroes brief); Lantern agreeing to swap heroes mid-fight against its own record is its fault |
+| 3 | Corin's free turn: he threw "the flash powder", and Lantern had him return "card 23", which is Hilda's; his is on a blank card | Lantern, minor, to confirm |
+
+**Free turns (what the AI chose):** Sereth: Sleep on as many thugs as it would hold. Pip: Bless on the three others. Tamsin: Hunter's Mark without a slot and shoot the leader. Corin: Flash powder on all three. Brannoc: move and stab. The first three are what the simulator's rules of thumb do on turn one at hero level 1 (read from its code, not run). The simulator has no Corin or Brannoc.
+
+**Is the method working?** (1) Finds real errors: yes, one clear numeric one in 27, and it shows most rulings sound. (2) Same answer twice: no, fault 1 is exactly that, so each move needs several tries. (3) Simulator comparison: only read, not run, and only for three heroes. Also learned: the expected rulings and the players' brief must come from the moment, and a forced move out of turn works (Lantern took the app's note every time).
+
+**New-heroes game (job 7):** finished, win, 103 replies in 25 minutes, save given. F1 three rounds, nobody down, 10 hit points lost; F2 three rounds, nobody down, 8 lost (hero d20s averaged 17). Rating 900 to 1041. Brannoc fought with the rapier (14, 9, 11 damage) and snatched the receipt; Corin used Healing Word twice, Rally, Vicious Mockery and his rapier. Sneak Attack and Bardic Inspiration were not seen in play. Recorder's flags, unchecked: a choice line that reads as Sacred Flame aimed at a friend; Hilda moved onto the square of a Special token, and onto Brannoc's square; a foe's die read out; a self-correction aloud; a garbled sentence; a clue in the save that the table was not told. No simulator forecast (no Brannoc or Corin in it).
+
+**Not done:** Shield; the upgrades; Now and Later picks; loadout B; a third moment; repeats; running the simulator on the free turns; the runner's update-then-check fix; a brief option for move sets is in the runner's check but `cchost.mjs` needs the players told the card's own party.
