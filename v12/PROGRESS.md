@@ -648,3 +648,24 @@ Heroes down a whole mission, the simulator's own party at the real rating (400 m
 - **Forecast:** none possible. The simulator has no Brannoc or Corin. What to read instead: each hero's creation against `stage-heroes.md` and the hero page (start entry from the roll, the four options offered, card and box instructions), then slips per 100 replies in play.
 - **Script changes, run on stand-ins first (routine A3b):** `cchost.mjs` option `brief=`; `ccsession.mjs` job `{ "label": "newheroes", "brief": "newheroes" }` (only briefs on its list). Stand-in run read the right brief; the runner's job check accepts the new job, rejects an unlisted brief, and still accepts fight and campaign jobs.
 - Runs in text only, as every Claude Code test does: this checks the spoken hero-creation flow, not the on-screen setup widget, which only draws in the Claude app.
+
+## 30 Dec, 21:45 UTC: Phase A built and its first slice queued; the new-heroes game's hero creation read
+
+**New-heroes game (job 7, running since 21:25): hero creation, read against `stage-heroes.md` and the hero pages.** Setup questions, hero choice one player at a time (the list shrinks as heroes are taken), adventure list, name, summary: all as written. Per hero:
+
+| Hero | Roll | Kit options (upgrade entry) | Now options | Later options | Instructions |
+|---|---|---|---|---|---|
+| Hilda | 17 | upgrade 1, Masterwork warhammer: right | 7 to 10: right | offered 6, 7, 8, 9 (Tinker first); should be 7, 8, 9, 10 (Scroll reader last) | right (gold 10 to 25, Move 5 to 6) |
+| Pip | 1 | upgrade 1, Breastplate: right | 1 to 4: right | 1 to 4: right | right (S1 taken for Magic initiate) |
+| Brannoc | 7 | upgrade 3, Light crossbow: right | 7 to 10: right | 7 to 10: right | right (armour class 13) |
+| Corin | 3 | upgrade 3, Studded leather: right | 3 to 6: right | 3 to 6: right | right (blank card 40, armour class 14) |
+
+One slip in twelve option lists (Hilda's Later list starts one entry early). One more seen at the first fight: Lantern reads Brannoc's hit points as 9 where his sheet and its own note say 10. The players made every choice and raised no complaint. Text only: the on-screen setup panel is not exercised by a Claude Code test.
+
+**Phase A (single-move tests), built.**
+- `cchost.mjs` option `moves=<set>` with `fight=<card>`: the card's opening is played once; each move branches off it (fork); one hero makes one move, forced (the words are given) or free (the AI players choose for that hero); the app tells Lantern whose turn it is and any pick the hero is to hold; the run stops when the move is settled (at most three replies). Output: `moves.jsonl`, one line a move with its expected ruling and everything said.
+- Reviewed first: the old `ccmicro.mjs` replays a moment of an old-format run; the fork mode built today is the better base, so the new mode sits on that.
+- Stand-in run (`dev/tests/mock/mock-moves.mjs`): one opening, three forks, the roll path and the no-roll path both settle, the app's note and the extra pick reach Lantern. Runner job `{ "fight": "<card>", "moves": "<set>" }` checked.
+- Two hero level 1 moments (`v12/app/fights/`): `dragon-f1-old` (Hilda, Pip, Tamsin, Sereth; campaign game 29 Dec, reply 35) and `dragon-f1-new` (Hilda, Pip, Brannoc, Corin; tonight's game, reply 54). Both are the Dragon's first fight, round 1, three thugs. A third, different fight (Thornwick) is still to make.
+- First slice, 27 moves (`v12/app/moves/l1-old-a.json`, `l1-new-a.json`), each with the ruling expected from the card: Sereth 4 spells, Pip 4, Tamsin 2, Corin 5 spells plus Bardic Inspiration and Rally, Brannoc 3 attacks (sneak attack, bow swap, thrown dagger), Pip's Fire Bolt by Magic initiate, Hilda's Flash powder, and 5 free turns (Sereth, Pip, Tamsin, Corin, Brannoc).
+- Not in this slice: Shield (a reaction: needs a hit first), the upgrade pool, the Now and Later picks, loadout B, the starting weapons, and the simulator side. Jobs `8-l1-old-a.fjob` and `9-l1-new-a.fjob` queued behind the game.
