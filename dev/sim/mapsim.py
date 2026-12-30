@@ -123,6 +123,10 @@ class Mission:
         if n < 4: s.slots['Sereth'] = 0
         s.pots = {k: s.L[k].get('pots', 1) for k in s.H}; s.dropcount = {k: 0 for k in s.H}; s.failed = False; s.used = set(); s.healer = set(); s.marks = 3 if (s.sp and level >= 3) else 2; s.arcane = False; s.fightno = 0; s.climax = True
         s.log = []
+        # 30 Dec: picks the simulator's own party holds, set to the one real party we have sheets for (the 29 to 30 Dec campaign):
+        # no Burning Hands (an upgrade or level-up pick it never took; `burnpick` gives it back), and Sereth's Warding from hero level 2 (`nowarding` takes it away).
+        s.burn = 'known' if OPT.get('burnpick') else None
+        s.warding = level >= 2 and not OPT.get('nowarding')
         # Shield wall is a level-up pick for Hilda (one of three), not a given: about half the tables take it from level 2.
         s.wallpick = (level >= 2 and R.random() < 0.5) if 'wall' not in OPT else bool(OPT['wall'])
     # ------------------------------------------------------------------ one fight
@@ -678,7 +682,7 @@ class Mission:
                     if R.randint(1, 20) + f.save < s.dc: f.incap = True; f.fresh = True; STATS['caught'] = STATS.get('caught', 0) + 1
                 STATS['fight%d' % s.fightno] = STATS.get('fight%d' % s.fightno, 0) + 1
                 return
-        if s.sp and s.level >= 2 and s.slots['Sereth'] > 0 and ('burn%d' % s.fightno) not in s.used and not OPT.get('noburn') and getattr(s, 'burn', 'known') and not (getattr(s, 'burn', 'known') == 'scroll' and 'burnscroll' in s.used):     # noburn (30 Dec, off): real Sereths rarely cast Burning Hands on a cluster (1 fight in 11 repeats); they Sleep or hit one foe
+        if s.sp and s.level >= 2 and s.slots['Sereth'] > 0 and ('burn%d' % s.fightno) not in s.used and not OPT.get('noburn') and getattr(s, 'burn', None) and not (getattr(s, 'burn', None) == 'scroll' and 'burnscroll' in s.used):     # noburn (30 Dec, off): real Sereths rarely cast Burning Hands on a cluster (1 fight in 11 repeats); they Sleep or hit one foe
             fo = [f for f in s.alive_foes() if cheb(f.pos, h.pos) <= 3 and not f.asleep]; best = []
             for t in fo:
                 vx, vy = t.pos[0] - h.pos[0], t.pos[1] - h.pos[1]
@@ -686,7 +690,7 @@ class Mission:
                 if len(cone) > len(best): best = cone
             if len(best) >= 3 or (len(best) >= 2 and s.slots['Sereth'] > 2):
                 s.used.add('burn%d' % s.fightno)
-                if getattr(s, 'burn', 'known') == 'scroll': s.used.add('burnscroll')      # a scroll: once, and no slot
+                if getattr(s, 'burn', None) == 'scroll': s.used.add('burnscroll')      # a scroll: once, and no slot
                 else: s.slots['Sereth'] -= 1
                 for f in best:
                     dm = d(3, 6)

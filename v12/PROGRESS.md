@@ -612,3 +612,22 @@ Standing after today: Pantry matched; Circus matched on damage and, with the run
 | Circus finale | 6.7 / 1.0 / 78 / 32 | 6.7 / 0.25 / 79 / 36 |
 
 - On "optimised": neither side is. The AI players are briefed as a family who "play sensibly to win" and choose among the three or four lettered options Lantern offers each turn. The simulator follows fixed rules of thumb written from earlier tests; it does not search for the best move. The aim is that it plays as the players do, with what they actually hold.
+
+## 30 Dec, 20:45 UTC: the simulator's own party given the real party's picks (Joe: "Do 1 in the background")
+
+The party used to size pages (`loadout.py`, `mapsim.Mission`) against the real campaign party's sheets at steps 2.1, 2.2, 2.3 and 2.6:
+
+- **Picks (changed):** no Burning Hands (`burnpick` gives it back); Sereth's Warding from hero level 2 (`nowarding` takes it away). Replays still read both from the record.
+- **Numbers (not changed, listed for Joe):** close on armour class and Pip. Different: Sereth 12 max hit points at hero level 2 (simulator 16) and 2 slots after Mage Armor (3); Tamsin 37 to 40 at hero levels 3 to 4 (28 to 36) and armour class 16 (15 to 17); Pip 40 at hero level 4 (31); potions often 1 a hero (2). The real party's other picks are not modelled at all: Archer's eye, Lucky and Lucky break, Champion, Unbreakable, Halfling luck, Evoker, Boots of striding, Prayer of mending.
+- These are one party's choices. The simulator already treats Shield wall as "half the tables take it"; with more campaigns each pick should become a share, not a yes or no.
+
+Heroes down a whole mission, the simulator's own party at the real rating (400 missions each):
+
+| Map (step) | This morning | With today's game fixes | Plus the real picks | The campaign game |
+|---|---|---|---|---|
+| Mine (2.1) | 1.91 | 1.91 | 1.73 | 1 |
+| Map Shop (2.2) | 1.71 | 3.23 | 3.27 | 1 |
+| Pantry (2.3) | 1.29 | 1.43 | 1.37 | 1 |
+| Circus (2.6) | 1.17 | 1.23 | 1.32 | 0 |
+
+**The Map Shop figure is wrong and must not be used.** The wall fix doubled it (1.71 to 3.23), yet replays of its first fight from real starts give 0.8 and real tables 0.4. Something in how the simulator's own party sets up or enters that fight now goes badly (probably the back line walking through the door one at a time). To find before any sizing.
