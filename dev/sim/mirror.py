@@ -64,6 +64,7 @@ def start(f, S, m):
         if 'second wind' not in unl: m.used.add('wind')
         if 'surge' not in unl: m.used.add('surge')
         if 'healer' not in unl: m.healer.update(m.H)
+    m.warding = bool(re.search(r'warding(?! flare)', unl))      # 30 Dec: the Warding pick, when the real Sereth has it unused: one Shield with no slot
     m.hm_keep = any(isinstance(h, dict) and h.get('name') == 'Tamsin' and 'mark' in json.dumps(h.get('effects') or '').lower() for h in r['heroes'])
     m.marks = max(0, m.marks - (f['nth'] - 1)); m.fightno = f['nth'] - 1
     m.prestrike = bool(r.get('first_strike')) and str(r.get('first_strike')) in HE

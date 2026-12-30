@@ -10,7 +10,7 @@ The rule this page exists for: **never offer a cause for a difference between th
 |---|---|---|
 | 1 | Say what question the run answers, in one line | `v12/PROGRESS.md` |
 | 2 | Write the simulator's forecast down first: per fight, heroes down, hit points lost, rounds; per mission, heroes down. Use the party as it will really start (rating, hero level, kit) | `stepcheck.drops(...)`, or `rounds_compare.py` from the fight card; into `PROGRESS.md` |
-| 3 | Check the simulator holds the page being played: same foes, numbers, squares, traps and special rules as the printed map and rating page | the map module in `dev/sim/` against `v12/maps/` |
+| 3 | Check the simulator holds the page being played: same foes, numbers, squares, traps (also any on the fight's own squares) and special rules as the printed map and rating page; and that its party holds the picks the real party will | the map module in `dev/sim/` against `v12/maps/` |
 | 4 | Check nothing else is running and nothing a test reads was pushed in the last five minutes. Note the `rewrite-full` commit | `queue\session-status.json`, `git log -1` |
 | 5 | Pick the options. Records on. For a fight question, a fight card and at least five repeats; one game proves little | `run-a-test.md` 1.2 |
 | 6 | Get Joe's go on the plan (a paid run also needs a cap) | chat |
@@ -50,16 +50,27 @@ Do all of it even when the headline matches: a match can hide two errors that ca
 
 A cause is reported to Joe only with its table from step 7. What a switch does not close is said plainly, with its size.
 
-## E. Changing the simulator (calibration)
+## E. Update the simulator: straight away, every time a cause is found
 
-| # | Rule |
+Finding a cause is not the end of the job. The simulator is changed in the same sitting, before the report goes to Joe. Which way depends on what kind of cause it is.
+
+| Kind of cause | Examples | What to do |
+|---|---|---|
+| **The simulator is wrong about the game**: it breaks a rule on the pages, or lacks something the map or the party really has | A trap on the fight's own squares; a pick the real hero holds (Warding); foes choosing a target in a straight line when the rule says squares to walk | Fix it now, switched ON, with a switch that turns the old way back on. No waiting for a second fight or for Joe: the page is the authority |
+| **The simulator's players play differently from real ones**: a judgement about tactics | Hilda holding the line in round 1; who is healed first; which foe the party goes for | Put it in now as a switch, OFF. Turn it on only when it closes the gap in at least two different fights (or five repeats of one and one other) and Joe says go |
+| **Luck** | Foes rolling low against one hero | Change nothing. Say so, with the dice |
+
+After any change, in this order:
+
+| # | Do |
 |---|---|
-| 1 | A change goes in as a switch, off, and is logged with the fight that prompted it |
-| 2 | It is turned on only when it closes the same gap in at least two different fights (or five repeats of one and one other), and the fights that already matched still match. Re-run the standing set: the eight step-2 fights in `dev/tests/campaign-29dec/` and every set in `dev/tests/fight-tests/` |
-| 3 | Joe's go before it is turned on |
-| 4 | Then, and not before: re-size the pages to the target (1.5 heroes down a mission on Normal), run `maplint.py`, update the pool column, log the old and new figures |
-| 5 | Never re-size from one game, and never move the target to fit a result |
+| 1 | Re-run the fight that prompted it: before, after and real in one table |
+| 2 | Re-run the standing set, with the change on and off, to see nothing that matched has moved: the eight step-2 fights in `dev/tests/campaign-29dec/` and every set in `dev/tests/fight-tests/` |
+| 3 | Log it in `PROGRESS.md` and in `dev/GUIDE.md` 2.4 (the switches): what, why, the fight, the figures |
+| 4 | Say in the report what was changed and what it moved. If the fix moved little, say that too |
+
+Re-sizing pages is separate and comes last: only on Joe's go, only once the simulator matches real tables across the standing set, to the target (1.5 heroes down a mission on Normal). Never re-size from one game, and never move the target to fit a result.
 
 ## F. The report to Joe
 
-Short, in this order: what ran and whether it finished; real against forecast (one table); the round-by-round table for any fight that parted, with the first round that departs; the proven cause, or "unexplained"; what was changed (nothing, unless E was followed); what is next. Then log the same in `PROGRESS.md`.
+Short, in this order: what ran and whether it finished; real against forecast (one table); the round-by-round table for any fight that parted, with the first round that departs; the proven cause, or "unexplained"; what was changed in the simulator under part E and what it moved; what is next. Then log the same in `PROGRESS.md`.

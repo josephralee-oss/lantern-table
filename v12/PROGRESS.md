@@ -401,3 +401,21 @@ Forecast was not written before the run (it started before the routine existed).
 - Foe turns with no attack: 3 in five runs (one sleeping leader, one move, one fumble). The pass-through wording works; the doorway fight lost 6 of 21 before it.
 - Foes' hit rate: Hilda 25 of 82 (armour class 20), Tamsin 12 of 25, Sereth 4 of 12 would have hit (3 stopped by Shield). Normal: Sereth's Mine dice were luck.
 - 16:55 UTC. Queue empty, so `fork-fight` merged into `rewrite-full` (fight tests play the opening once and fork each repeat). Stop rule fixed in fight mode: a STATE line with no round number counts as play after the fight, so a run no longer carries on into the next fight (Mine run 5 and Map Shop run 4 did). Not yet run on Joe's PC.
+
+## 30 Dec, about 17:25 UTC: the simulator updated with what the fight tests found (Joe: "Have you modified the simulator... If not, why not")
+
+It had not been: the findings sat as switches, off. `test-routine.md` part E rewritten: a cause is put into the simulator in the same sitting. Wrong-about-the-game errors go in ON at once; play-style differences go in as a switch, off, until a second fight agrees and Joe says go; luck changes nothing.
+
+| Fix (now ON) | Kind | Mine F1 heroes down (real 0.6) |
+|---|---|---|
+| Start: 1.63 | | |
+| The rotten plank on the fight's own squares (`mine.py`, `board.traps`); one fewer trap taken off before the fight | map | |
+| Sereth's Warding when the record lists it (`mirror.py`) | party | |
+| Foes pick the nearest hero by squares to walk, not a straight line (`lantern.md` "Whom does it attack?") | rule | |
+| All three on | | 1.56 |
+| Plus `hold` (play style, still OFF) | | 1.20 |
+
+- Honest size: the three fixes are right but move the Mine little (1.63 to 1.56). Round 1 attacks now match (4.2 against 4.0 real); attacks at Hilda in round 1 are 2.5 against 1.2. Real foes hit 3 of 20 in round 1 over the five runs where 7 would be expected, so part of round 1 is dice.
+- Standing set, eight step-2 fights from real starts: 6.43 heroes down with the fixes off, 6.23 on (real 3). No fight that matched has moved (Pantry 0.31 and 0.34, Circus 0.12 and 0.25).
+- Map Shop F1: unchanged by them (0.73). Its two departures (foe attacks in round 1, hero damage in round 2) are still open.
+- Other maps with a trap on a fight's own squares are not yet moved onto their boards (only the Mine's plank). To do: go through every map module against its page (routine A3).

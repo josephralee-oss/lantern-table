@@ -290,8 +290,8 @@ class Mission:
         crit = r == 20
         hb = s.up(f.pos, h.pos) if f.range > 1 else 0
         if not crit and r + f.hit + hb < ac: return
-        if not crit and h.name == 'Sereth' and not OPT.get('noshield') and not s.shield and (s.slots['Sereth'] > 0 or (OPT.get('warding') and 'warding' not in s.used)) and r + f.hit + hb < ac + 5:
-            if OPT.get('warding') and 'warding' not in s.used: s.used.add('warding')     # warding (30 Dec): the Warding pick, one Shield a mission with no slot
+        if not crit and h.name == 'Sereth' and not OPT.get('noshield') and not s.shield and (s.slots['Sereth'] > 0 or ((OPT.get('warding') or getattr(s, 'warding', False)) and 'warding' not in s.used)) and r + f.hit + hb < ac + 5:
+            if (OPT.get('warding') or getattr(s, 'warding', False)) and 'warding' not in s.used: s.used.add('warding')     # warding (30 Dec): the Warding pick, one Shield a mission with no slot
             else: s.slots['Sereth'] -= 1
             s.shield = True; return
         n, sides, flat = f.dmg
@@ -311,6 +311,12 @@ class Mission:
         for nxt in reversed(path):
             frm = u.pos; s.free_swings(u, frm, nxt, enemies); u.pos = nxt
             if (u.side == 'f' and not u.alive) or (u.side == 'h' and u.down): return
+            bt = getattr(s.B, 'traps', None)
+            if bt and u.side == 'h' and nxt in bt and ('bt', s.fightno, nxt) not in s.used and not OPT.get('notraps') and not OPT.get('noboardtraps'):
+                # 30 Dec (Mine F1, five runs): a trap on the fight's own squares. The hero who steps on it stops there; DEX save for half. It never drops a hero.
+                s.used.add(('bt', s.fightno, nxt)); n_, sd_, fl_, dc_ = bt[nxt]; dm = d(n_, sd_) + fl_
+                if d(1, 20) + s.DEXSAVE.get(u.name, 0) >= dc_: dm //= 2
+                s.hurt_hero(u, min(dm, max(u.hp - 1, 0))); return
     def foe_turn(s, f):
         if f.asleep: return
         if f.flee and f.hp * 4 <= f.max: f.alive = False; return       # badly hurt: flees, by its Nature line
@@ -321,7 +327,16 @@ class Mission:
             reach = lambda h: min([dist0.get(p, 99) for p in dist0 if s.B.adjacent(p, h.pos)] + [0 if s.B.adjacent(f.pos, h.pos) else 99])
             heroes_by = sorted(st, key=lambda h: (reach(h) > f.speed, h.ac, cheb(f.pos, h.pos)))
         elif OPT.get('tie_ac'): heroes_by = sorted(st, key=lambda h: (cheb(f.pos, h.pos), h.ac))
-        else: heroes_by = sorted(st, key=lambda h: (cheb(f.pos, h.pos), R.random()))
+        elif OPT.get('chebtarget'): heroes_by = sorted(st, key=lambda h: (cheb(f.pos, h.pos), R.random()))
+        else:
+            # 30 Dec: lantern.md, "Whom does it attack?": the nearest hero by squares to WALK (round pits, walls and heroes; foes pass each other), ties by a roll.
+            # Before this it measured in a straight line, which sent foes at Hilda across the Mine's pit.
+            dist1, _ = s.B.paths(f.pos, s.foe_pass() - {f.pos}); occ1 = s.occupied() - {f.pos}
+            def walk1(h):
+                if s.B.adjacent(f.pos, h.pos): return 0
+                c = [dist1[p] for p in dist1 if p not in occ1 and s.B.adjacent(p, h.pos)]
+                return min(c) if c else 90 + cheb(f.pos, h.pos)
+            heroes_by = sorted(st, key=lambda h: (walk1(h), R.random()))
         if f.range > 1:      # ranged: step out of reach if a hero is next to it, then shoot the nearest in range
             if any(s.B.adjacent(f.pos, h.pos) for h in st):
                 dist, prev = s.B.paths(f.pos, s.foe_pass() - {f.pos})

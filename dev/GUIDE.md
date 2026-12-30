@@ -113,6 +113,16 @@ All off by default. They turn older rules back, or test ideas, for comparison on
 | `incapsafe` | Foes ignore a downed hero (left off: the DM file already says a fallen hero never blocks) |
 | `foeblock` | Foes block each other's squares. Tried and reversed on 29 December (v12 clashes 121 and 122): the swings between maps were too large to allow for. Left off |
 
+**Added 30 December 2026** (from the Mine and Map Shop fight tests; rule for adding: `v12/author/test-routine.md` part E).
+
+| Switch | Default | What |
+|---|---|---|
+| (walking-distance targets) `chebtarget` turns it off | ON | A foe attacks the nearest hero by squares to walk, as `lantern.md` says, ties by a roll. It used to measure in a straight line |
+| (board traps) `noboardtraps` turns it off | ON | A trap on the fight's own squares (`board.traps = {square: (dice, sides, flat, save)}`): the hero who steps on it stops there, DEX save for half. The Mine's rotten plank is the first |
+| Warding from the record | ON in mirrors | When the real Sereth's record lists Warding unused, he has one Shield with no slot. `warding` forces it for any party |
+| `hold` (1 or 2) | off | Hilda does not walk out to the foes in round 1 (2: all fight). Play style: needs a second fight before it is turned on |
+| `pothalf`, `potmany` | off | Potions drunk at half hit points; more than one a fight. Play style |
+
 ### 2.5 The known gaps
 
 - **The Mole King's Mine** reads high in the simulator (round 1 of the Cinder fight). The L1 test (section 7.4) found no map bug. Left as it is.

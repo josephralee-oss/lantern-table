@@ -12,7 +12,8 @@ MAP = {'F1': dict(title='The rock beetles in the digging chamber', role='main', 
 b3 = M.Board([('Toad', 1, 1)], F); n3 = lambda q: b3.name({'Toad': (1, 1)}, q)
 MAP['F3'].update(board=b3, foes=[n3('Toad D3')], heroes=[n3(q) for q in ('Toad C2', 'Toad B2', 'Toad C1', 'Toad B1')])
 # traps (map file, 22 December 2026): A1 1 + A2 2 before the beetles; A3 1 before Old Slurp; A4 2 in the hall
-MAP['F1']['traps'] = 3; MAP['F2']['traps'] = 2; MAP['F3']['traps'] = 1
+b1.traps = {(2, 2): (2, 6, 0, 12)}      # 30 Dec: the rotten plank (Newt B2) is on the fight's own squares: 2d6, DEX 12 for half, the hero stops there
+MAP['F1']['traps'] = 2; MAP['F2']['traps'] = 2; MAP['F3']['traps'] = 1
 # 23 Dec: F2 starts when the stone leaves the throne or after thirty minutes: heroes may be anywhere in the hall. F3 Old Slurp asleep.
 MAP['F2']['kind'] = 'spread'
 MAP['F3']['asleep'] = True
