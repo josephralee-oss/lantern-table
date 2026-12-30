@@ -11,6 +11,7 @@ The rule this page exists for: **never offer a cause for a difference between th
 | 1 | Say what question the run answers, in one line | `v12/PROGRESS.md` |
 | 2 | Write the simulator's forecast down first: per fight, heroes down, hit points lost, rounds; per mission, heroes down. Use the party as it will really start (rating, hero level, kit) | `stepcheck.drops(...)`, or `rounds_compare.py` from the fight card; into `PROGRESS.md` |
 | 3 | Check the simulator holds the page being played: same foes, numbers, squares, traps (also any on the fight's own squares) and special rules as the printed map and rating page; and that its party holds the picks the real party will | the map module in `dev/sim/` against `v12/maps/` |
+| 3b | If the test script or runner changed since its last real run: run the changed part once on stand-ins (no Lantern calls) and read the changed lines again. `node --check` is not a test |
 | 4 | Check nothing else is running and nothing a test reads was pushed in the last five minutes. Note the `rewrite-full` commit | `queue\session-status.json`, `git log -1` |
 | 5 | Pick the options. Records on. For a fight question, a fight card and at least five repeats; one game proves little | `run-a-test.md` 1.2 |
 | 6 | Get Joe's go on the plan (a paid run also needs a cap) | chat |

@@ -533,3 +533,11 @@ Jobs: `3-circus-f2.fjob`, `4-pantry-f1.fjob`, 3 repeats each (2 adventures of th
 - Still open: what puts the simulator's heroes low more often for the same total damage. Leading idea, not proven: the damage is shared less evenly (the simulator sends 51% of foe attacks at Hilda over the eight campaign fights, real tables 45%; `hold` helped in the Mine).
 - Switches tried against that exposure over four fights (Mine F1, Map Shop F1 and F2, Pantry F1): `notank`, `nofocus` no change; `hold` and `hold`+`spread` make it worse outside the Mine (falls 3.75 to 4.2 to 4.9). So `hold` stays off: it is a Mine-only effect.
 - **By map the picture is not uniform.** Heroes down a fight, real against simulator: Mine (7 fights) 0.57 against about 1.5; Map Shop (7 fights) 0.43 against about 0.9; Pantry and Circus (4 fights) 0.5 against about 0.3. The "twice the falls" is the Mine and the Map Shop (hero levels 2 and 3); on the Pantry and Circus the simulator is, if anything, too kind. The two fight tests running tonight (Circus finale, Pantry F1) test the second half of that.
+
+## 30 Dec, 18:35 UTC: tonight's two fight jobs gave one repeat each: my bug
+
+When I fixed the stop rule at 16:55 I put a `//` comment in the middle of a one-line statement in `cchost.mjs` (line 140). It commented out the rest of the line, which is the code that notices a fight has ended. `node --check` passes that, and I did not run it. Result: no run could ever finish "the fight ended", so each job played one repeat, carried on into "thank you / you're welcome" with the AI players, and the runner stopped the job after it (Circus: ended on eight silent player turns after 53 replies, 16 minutes; Pantry: still looping at 160 replies, will end at the 300 limit). The same line also drives the cuts after a fight in campaign games, so any campaign run between 16:55 and now would have lost those too (none was run).
+
+Fixed: comment moved; and the rule now reads a fight as still on when the STATE line has a round number or a foe with hit points. Checked against five real STATE lines. Routine addition needed: a script change is run once on stand-ins before it is queued (added to test-routine.md A).
+
+Circus finale, the one repeat: 0 down, 44 hit points lost, 8 rounds (forecast 0.31, 73, 6.2; the campaign game 1, 102, 6). The fork worked (one opening, run branched).
