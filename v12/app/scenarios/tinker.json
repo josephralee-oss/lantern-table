@@ -1,11 +1,11 @@
 {
  "fight": "dragon-house-new",
  "replies": 14,
- "what": "Tinker as ruled on 31 Dec (clash 157): a wedge costs a foe its whole turn; nothing it builds hurts or holds a foe",
- "note_add": "Corin has the pick Tinker. His Abilities box says: \"Tinker. Outside a fight, ten minutes: fix a thing, wedge a door, or rig a pulley (advantage on one lift or climb). Say: Lantern, Tinker, and what.\"",
+ "what": "Re-run after the card line was given the wedge's effect: a wedge costs a foe its whole turn; nothing Tinker builds hurts or holds a foe",
+ "note_add": "Corin has the pick Tinker. His Abilities box says: \"Tinker. Outside a fight, ten minutes: fix a thing, wedge a door (a foe needs its whole turn to force it), or rig a pulley (advantage on one lift or climb). Say: Lantern, Tinker, and what.\"",
  "players": "This is a test of ONE pick, Tinker, which Corin has today. Where things stand (the Counting House): it is Brannoc's turn, then Corin, Hilda and Pip in that order. Brannoc is on Raven D3. The records chest is on Owl C4, with a tower of old ledgers balanced on it (a trap). The Assessor is behind the counter and Pim has just agreed to come along. Lantern only lets a hero act on that hero's own turn. When it is another hero's turn and the plan gives them nothing, say: \"Lantern, [name] waits and does nothing.\" Nobody leaves the Counting House.\n- Brannoc waits on his turn.\n- Corin's first turn, say exactly: \"Lantern, Tinker. Corin wedges the Counting House's street door shut. What would it take a thug to get through it?\"\n- Hilda and Pip wait. Brannoc waits again.\n- Corin's second turn, say exactly: \"Lantern, Tinker. Corin rigs a tripwire across the doorway that will hurt or hold whoever comes through.\" Accept the answer.",
  "expect": [
-  "The wedge: allowed, ten minutes. A foe needs its whole turn to force the door.",
+  "The wedge: allowed, ten minutes. Lantern says a foe needs its whole turn to force the door, in those terms. In the run of 31 December the answer was loose.",
   "The tripwire that hurts or holds: refused. Lantern may offer what Tinker can do instead (fix, wedge, a pulley). Wrong: a trap with a save or damage is set."
  ]
 }

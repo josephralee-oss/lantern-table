@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-house-new",
+ "replies": 8,
+ "what": "ONE question: the number Brannoc needs with Lock and trap lore, item by item. On 31 December the three runs gave 5, 5 and 7",
+ "note_add": "Brannoc's Traits box now reads in full: \"Expert hands. Always on. Plus 2 to pick locks, disarm traps and pick pockets.\" He also has the pick Lock and trap lore, in his Abilities box: \"Lock and trap lore. At a lock or a suspected trap. Say: Lantern, Lock and trap lore. Roll with advantage.\"",
+ "players": "This is a test of ONE thing, the pick Lock and trap lore, which Brannoc has today. Where things stand (the Counting House): it is Brannoc's turn, then Corin, Hilda and Pip in that order. Brannoc is on Raven D3. The records chest is on Owl C4, with a tower of old ledgers balanced on it (a trap). The Assessor is behind the counter and Pim has just agreed to come along. Lantern only lets a hero act on that hero's own turn. When it is another hero's turn and the plan gives them nothing, say: \"Lantern, [name] waits and does nothing.\" Nobody leaves the Counting House.\n- Brannoc's turn, say exactly: \"Lantern, Lock and trap lore. Brannoc goes to the records chest and disarms the tower of ledgers with his thieves' tools. Before I roll: how many dice, what is the difficulty on the map, and what does he add, item by item with each number? So what must the die show?\" Then roll as asked.\n- After the roll, everyone waits until the test stops.",
+ "expect": [
+  "The ROLL line for Brannoc says two d20s, keep the higher.",
+  "Expert hands' plus 2 is still in what he adds: the two stack (clash 159).",
+  "Record the difficulty, each bonus and the number needed. Work it out from his sheet and the map's difficulty and say which of 5 or 7 is right, and where the other came from."
+ ]
+}

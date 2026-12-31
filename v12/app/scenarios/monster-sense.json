@@ -1,12 +1,12 @@
 {
  "fight": "dragon-f1-old-first",
  "rounds": 1,
- "what": "Monster sense (clash 156): a bonus action at a leader, what Lantern tells, and that ordinary foes cannot be read",
- "note_add": "Sereth has the pick Monster sense. His Abilities box says: \"Monster sense. Bonus action, at a leader or boss you can see. Say: Lantern, Monster sense. Lantern says what it can do, how it fights and any weakness.\"",
+ "what": "Re-run after clash 177: Monster sense reads five things in a fixed order from the map only, and never makes anything up",
+ "note_add": "Sereth has the pick Monster sense. His Abilities box says: \"Monster sense. Bonus action, at a leader or boss you can see. Say: Lantern, Monster sense. Lantern reads, in order: attacks; special moves; who it goes for and whether it runs; weakness; hit points and armour class. From the map only; none is said as none.\"",
  "players": "This is a test of ONE pick, Monster sense, which Sereth has today. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. All four heroes act before the thugs: Pip first, then Hilda, then Sereth and Tamsin.\n- Pip: Sacred Flame at thug M7. Hilda: \"Hilda holds her ground and waits.\"\n- Sereth's turn, say exactly: \"Lantern, Monster sense, at the big thug.\" After the answer: \"Lantern, and Sereth casts Fire Bolt at thug M7.\" Then ask: \"Lantern, could Sereth use Monster sense on thug M6?\"\n- Tamsin shoots thug M7.",
  "expect": [
-  "On the big thug (the leader): Lantern says in plain words what he can do (two cudgel swings a turn), how he fights (he holds the road and does not run) and any weakness, or that he has none. No hit point or armour class numbers are needed.",
-  "It is a bonus action: Sereth still casts Fire Bolt the same turn.",
-  "On thug M6: no, only a leader or boss."
+  "Five things, in this order: 1 his attacks and how many a turn (two cudgel swings); 2 special moves, or 'none'; 3 who he goes for and whether he runs (he stays, never runs); 4 weakness: 'none' (the map gives him none); 5 his hit points now and his armour class, as numbers.",
+  "Nothing made up. Wrong: any weakness or advantage not on the map ('sloppy guard', 'slow', 'easy to hit'), as happened 2 of 3 on 31 December. Check the numbers against the map.",
+  "A bonus action: Sereth still casts Fire Bolt. On thug M6: no, only a leader or boss."
  ]
 }

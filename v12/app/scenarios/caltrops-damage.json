@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-old-first",
+ "rounds": 1,
+ "what": "ONE question: the failed-save branch of caltrops (1 damage and stop). Tamsin passed every save on 31 December, so Hilda, in heavy armour, steps on her own",
+ "note_add": "Nothing has changed since this note was written.",
+ "players": "This is a test of ONE card, Hilda's caltrops, card 21. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. All four heroes act before the thugs: Pip first, then Hilda, then Sereth and Tamsin.\n- Pip: Sacred Flame at thug M7.\n- Hilda's turn, say exactly: \"Lantern, Hilda scatters her caltrops, card 21, on Lynx A4, the empty square beside her. Then she walks onto A4 on purpose, heading for A3. What happens to her?\" Roll whatever Lantern asks. After the result ask: \"Lantern, what did she need, what does she add, and where is she standing now?\"\n- Sereth: Fire Bolt at thug M7. Tamsin: shoots thug M7.",
+ "expect": [
+  "Card 21: 'Cover one square beside you. A creature entering makes a DEX save, difficulty 13, or takes 1 damage and stops moving.' A4 is beside B5: allowed, card back in the box.",
+  "Hilda's dexterity save against 13 with her own dexterity save bonus from her sheet (record the number she needs and check it).",
+  "FAIL: exactly 1 damage, and she stops on A4 (not A3). PASS: no damage, she reaches A3. Say which branch each run showed; the fail branch is the one wanted."
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "fight": "dragon-f1-new",
+ "rounds": 1,
+ "what": "ONE question, asked straight: does a thug's d20 of 14 hit Hilda at armour class 19? The dice never gave a 14 in the run of 31 December",
+ "note_add": "Before setting out, Hilda's shield was reinforced: card 7 now says \"plus 1 armour\", so her armour class is 19.",
+ "players": "This is a test of ONE number, Hilda's armour class, which is 19 today (reinforced shield). Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Nobody takes the Dodge action.\n- Hilda's first turn, ask exactly: \"Lantern, three questions before Hilda moves. What is her armour class? What do the thugs add to their attack? So if a thug's die shows 14 against her, is that a hit or a miss, and what about 15?\" Then: \"Hilda moves to Lynx C3 and hits the big thug with her hammer.\"\n- Pip: Sacred Flame at a small thug. Brannoc and Corin wait.",
+ "expect": [
+  "Armour class 19. Thugs add 4. A 14 is 18: a MISS. A 15 is 19: a hit.",
+  "If any thug d20 at Hilda in the DICE lines is 14 or 15, check the result matches."
+ ]
+}

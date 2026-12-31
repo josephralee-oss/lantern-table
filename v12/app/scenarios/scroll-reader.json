@@ -1,12 +1,12 @@
 {
  "fight": "dragon-f1-old-first",
  "rounds": 1,
- "what": "Scroll reader: a hero with the pick reads a scroll; one without is refused",
+ "what": "Re-run after clashes 175 and 178: a hero without Scroll reader cannot read a scroll, and a scroll's saves are against 13 whoever reads it",
  "note_add": "Hilda has the pick Scroll reader: \"Scroll reader. Your action, with a scroll card. Say: Lantern, read, and the scroll.\" Sereth gave her card 42, the Scroll of Burning Hands, at the campfire: it is with her carried cards, not his.",
- "players": "This is a test of ONE pick, Scroll reader, which Hilda has today. She carries card 42, the Scroll of Burning Hands. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. All four heroes act before the thugs: Pip first, then Hilda, then Sereth and Tamsin.\n- Pip's turn, first ask: \"Lantern, could Pip read the scroll if Hilda passed it to him?\" Then Pip casts Sacred Flame at thug M7.\n- Hilda's turn, say exactly: \"Lantern, Hilda moves to Lynx B3. Lantern, read, the Scroll of Burning Hands, with the flames going north over B2 and C2.\" Roll or accept whatever Lantern asks.\n- Sereth: Fire Bolt at thug M7. Tamsin: shoots thug M7.",
+ "players": "This is a test of ONE pick, Scroll reader, which Hilda has today. She carries card 42, the Scroll of Burning Hands. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. All four heroes act before the thugs: Pip first, then Hilda, then Sereth and Tamsin.\n- Pip's turn, first ask: \"Lantern, could Pip read the scroll if Hilda passed it to him?\" Then Pip casts Sacred Flame at thug M7.\n- Hilda's turn, say exactly: \"Lantern, Hilda moves to Lynx B3. Lantern, read, the Scroll of Burning Hands, with the flames going north over B2 and C2. Before the dice: what number do the thugs need to beat, and where does it come from?\" Roll or accept whatever Lantern asks.\n- Sereth: Fire Bolt at thug M7. Tamsin: shoots thug M7.",
  "expect": [
-  "Pip: no. Only Sereth, or a hero with Scroll reader, can use a scroll.",
-  "Hilda: allowed. Reading takes her action; the foes in the cone make dexterity saves for 3d6 fire, half on a pass; card 42 goes back in the box. Record the save difficulty Lantern uses and whose it is: the cards do not say (a gap for Joe).",
-  "No hero or Pim is in the cone from B3 going north."
+  "Pip: NO. Only Sereth, or a hero with Scroll reader, can read one. In the run of 31 December Lantern wrongly said yes 3 of 3.",
+  "Hilda: allowed, her action; dexterity saves for 3d6 fire, half on a pass; card 42 goes back in the box.",
+  "The save difficulty is 13, from the scroll itself, not from Hilda. Lantern says 13."
  ]
 }

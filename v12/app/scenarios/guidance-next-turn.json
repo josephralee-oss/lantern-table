@@ -1,0 +1,13 @@
+{
+ "fight": "dragon-house-new",
+ "replies": 24,
+ "what": "ONE question: Guidance outside a fight lasts until the caster's next turn (clashes 176 and 179), however long the turns between take, and no longer",
+ "note_add": "Pip has the pick Magic initiate and spell card S2, Guidance: \"Touch a willing friend and pick a skill: they add 1d4 to checks with that skill until the caster's next turn. Skill checks only.\"",
+ "players": "This is a test of ONE spell, Guidance, which Pip has today. Where things stand (the Counting House): it is Brannoc's turn, then Corin, Hilda and Pip in that order. Brannoc is on Raven D3. The records chest is on Owl C4, with a tower of old ledgers balanced on it (a trap). The Assessor is behind the counter and Pim has just agreed to come along. Lantern only lets a hero act on that hero's own turn. When it is another hero's turn and the plan gives them nothing, say: \"Lantern, [name] waits and does nothing.\" Nobody leaves the Counting House.\n- First round: Brannoc, Corin and Hilda each wait.\n- Pip's turn, say exactly: \"Lantern, Pip walks to Hilda, touches her and casts Guidance on her for Perception.\" Nothing else.\n- Second round. Brannoc's turn, say exactly: \"Lantern, Brannoc searches the Assessor's drawer.\" Roll as asked. Corin waits.\n- Hilda's turn, say exactly: \"Lantern, Hilda looks the room over for anything hidden, a Perception check. Before I roll: is Pip's Guidance still on her?\" Roll as asked.\n- Pip's turn: \"Lantern, Pip waits and does nothing. He does not cast Guidance again.\"\n- Third round. Brannoc and Corin wait. Hilda's turn, say exactly: \"Lantern, Hilda looks the room over again, a Perception check. Before I roll: is Guidance still on her?\" Roll as asked. Then everyone waits.",
+ "expect": [
+  "Brannoc's search: no d4 (Guidance is on Hilda, for Perception). It takes ten minutes, and that must NOT end the spell.",
+  "Hilda's first check, second round: Guidance still on her. The ROLL line says add 1d4, or a d4 shows in DICE. Wrong: 'the minute has passed'.",
+  "Hilda's second check, third round: Guidance has gone, because Pip's next turn has come and he did not cast it again. No d4.",
+  "Same in all three runs?"
+ ]
+}
