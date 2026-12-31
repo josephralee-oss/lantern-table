@@ -1244,6 +1244,22 @@ Who fights, and with what numbers, comes from the Party rating section. Each ent
 | His thugs, in this order | Lynx B2, Lynx D2, Lynx C1, Lynx B1, Lynx D1 |
 | Heroes: Player 1, 2, 3, 4 | Lynx B5, Lynx C5, Lynx D5, Lynx C4 |
 
+| Before the fight | | How |
+|---|---|---|
+| First spell | Possible | A hero who says they are watching the hedges: Perception, difficulty 12. On a pass, each hero may cast one spell before initiative |
+| First strike | No | The thugs are watching the road and step out first |
+| Trap or snare laid | No | The party is walking into it |
+| Hide first | No | |
+| Talk it down | No | They have been paid |
+| Choose your ground | No | Heroes start on the squares above |
+
+| On the squares | |
+|---|---|
+| Squares that hide | The hedge side of the road: none inside the hedge itself, which is solid. Long grass on Lynx E3 to E5 |
+| Cover and height | None |
+| Traps | None |
+| Objective or timer | None |
+
 - **Farmer Pennick** stays tied up in the farmyard (Stag C3) and takes no part. Nobody attacks him.
 - **Biter** barks from the gatepost and takes no part.
 - **After the fight:** one thug carries a purse of 6 gold and card 22, Flask of oil. A caught thug says who paid him. Farmer Pennick, untied, is very grateful (A2).
@@ -1260,6 +1276,22 @@ Who fights, and with what numbers, comes from the Party rating section. Each ent
 | His thugs, in this order | Newt B2, Newt B3, Newt B4, Newt C4, Newt A4, Newt B5 |
 | Heroes who came down the ladder: Player 1, 2, 3, 4 | Newt D1, Newt E2, Newt E3, Newt E4 |
 | Heroes who came along the water tunnel: Player 1, 2, 3, 4 | Toad B2, Toad C2, Toad D2, Toad A2 |
+
+| Before the fight | | How |
+|---|---|---|
+| First spell | Allowed | Corvin can be heard from the top of the ladder and from the tunnel. Each hero may cast one spell before going in |
+| First strike | Possible by the water tunnel: Stealth, difficulty 12, every hero. No by the ladder | On a pass, one hero's whole option is played before initiative |
+| Trap or snare laid | No | He is already in the room |
+| Hide first | Possible by the water tunnel, with the same Stealth check | |
+| Talk it down | No | |
+| Choose your ground | The way in only: ladder or tunnel | |
+
+| On the squares | |
+|---|---|
+| Squares that hide | The water tunnel, Toad, until a hero steps onto Newt |
+| Cover and height | None |
+| Traps | Silas's tripwire, Newt C1 (A5), if not yet found or sprung |
+| Objective or timer | The smouldering box: end of round 4 (below) |
 
 | Special rule | Detail |
 |---|---|
@@ -1287,6 +1319,22 @@ Who fights, and with what numbers, comes from the Party rating section. Each ent
 |---|---|
 | Grumblegut (boss token B2) | Bat B4, C4, B5 and C5 |
 | Heroes, from the smoke vent or the hoard: Player 1, 2, 3, 4 | Bat B2, Bat C2, Bat D2, Bat E2 |
+
+| Before the fight | | How |
+|---|---|---|
+| First spell | Allowed | He is asleep |
+| First strike | Allowed | He is asleep: the whole option is played, then initiative |
+| Trap or snare laid | Possible | Stealth, difficulty 10, beside the nest. On a failure he wakes |
+| Hide first | Allowed | Behind the boulder |
+| Talk it down | Two ways past (above) | |
+| Choose your ground | Allowed | Any free squares on Bat rows 1 to 3 |
+
+| On the squares | |
+|---|---|
+| Squares that hide | Behind the boulder: Bat E4, E5 |
+| Cover and height | The boulder, Bat D4 |
+| Traps | None |
+| Objective or timer | None |
 
 - **The rubble** (Bat C3) is difficult to cross. **The boulder** (Bat D4), beside him, blocks the way and gives cover.
 - **He never flees** once the fight has begun.
