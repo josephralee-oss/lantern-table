@@ -870,3 +870,21 @@ Hero level 2, checked against nine recorded games at Joe's request: Action Surge
 Rulings, Joe, 20:26 to 21:40: clashes 176 to 180 (one-minute effects to the caster's next turn; Monster sense reads five things; scroll saves 13; cantrip cards reworded; hiding by square). Nine hero level 2 scenarios prepared (`l2-*`), undead by fixture; not queued. `dev/sim/ENGINE-INVENTORY.md`: the older engine in 45 pieces for Joe's decisions.
 
 - 31 Dec 22:25 UTC. Draft fight attributes tables on the Dragon map (clash 181). FROM THE MAP: F1 no first strike, no talking; F2 the box timer, the tripwire, the two ways in; F3 asleep, two ways past, the boulder gives cover, rubble. PROPOSED BY ME, for Joe to rule: F1 first spell Possible on Perception 12, long grass on Lynx E3 to E5; F2 first spell Allowed, first strike and hide Possible by the tunnel on Stealth 12; F3 trap laid Possible on Stealth 10, hide behind the boulder on Bat E4 and E5, ground on Bat rows 1 to 3. Lantern is not yet told how to read the tables.
+
+## 1 January 2027, 00:05 UTC: moves engine, increment 1 (held locally while jobs 65 to 75 run)
+
+Joe, 31 Dec 22:26 to 23:31: the simulator's baseline is the best a party can do, found by trying tactics; table play is reported beside it. Goal: the mission's result (win, partial, lose from the map's Exits), then survival, then kit. No spells or Fate in the goal. Normal only. Fate removed from the scorecard (clash 182). Group A hero level 2 picks signed off without tests (Lucky break, Hearty, Hardened, Extra slot, Fleet-footed, Keen senses); Group B in jobs 74 and 75.
+
+`dev/sim/best.py` now has: the new score; death saves and out cold as `lantern.md`; traps on the way and F2's hazard (from `dragon.MAP`, as `mapsim` did); the vault's box (squares and round 4 from `dragon.MAP`, option "go for the receipt"); four between-fight healing plans that best play chooses between; Charm Person out of fights; Sneak Attack never at disadvantage. Switches for comparison: `NOTRAPS`, `NOBOX`, `NODS`, `NORUN`.
+
+| Table play, Hilda Pip Tamsin Sereth, N=1500 | Falls | Lost | Partial |
+|---|---|---|---|
+| Before (31 Dec engine) | 1.26 | 2% | not modelled |
+| All new pieces off | 1.22 | 2% | |
+| Traps and hazard on | 1.42 | 3% | 14% if nobody runs for the box |
+| Everything on, nearest fit hero runs for the box | 1.96 | 16% | 1% |
+| Best play, N=24 K=6 (small) | 1.46 | 0% | 0% |
+
+Findings so far. (1) Traps cost about 5 hit points a mission of about 41. (2) The box is the big one in table play: the fixed habit sends a hero into the corner beside Corvin and a thug, and when that is a hurt Hilda she falls in round 1 and the fight is often lost. Best play does not do that: it sends Tamsin or waits, and lost no missions in 24. (3) Table play is now far more pessimistic than the three recorded hero level 1 missions (1, 0, 0 falls, none lost), so the table habits need the round-by-round check before any number here is used. Bug found and fixed on the way: a runner with no free box square stood idle.
+
+Next: cover, height, difficult ground, the pit; one-use cards; Healer, Tavern brawler; hiding; the map's draft tables as settings; habits as choices; then the round-by-round check, and stop.
