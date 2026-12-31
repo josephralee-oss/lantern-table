@@ -43,7 +43,7 @@
 | 7 | Pack mule | Swimmer and climber |
 | 8 | Magic initiate (Mage Hand) | Beast friend |
 | 9 | Keen senses | Lock and trap lore |
-| 10 | Spell sense | Tinker |
+| 10 | Monster sense | Tinker |
 
 What each Now and Later pick does is on `stage-heroes.md`, Pick entries.
 
