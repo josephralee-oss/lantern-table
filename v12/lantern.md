@@ -107,7 +107,7 @@ It holds the round, who acts next in order, and each foe's token, name, square a
 | One reaction a round | A free swing, a readied action, or a reaction spell or ability |
 | One free object interaction | Draw or stow one weapon, open a door, pick something up, drop, give or move one card. A second one that turn takes the action |
 
-Taking an option ends the hero's movement unless the option has movement built in. Drawing a weapon to throw it is part of the throw. Drinking a potion is a bonus action. Reading a scroll, throwing a flask and using a healer's kit are actions. Armour cannot be put on or taken off in a fight.
+Taking an option ends the hero's movement unless the option has movement built in. Drawing a weapon to throw it is part of the throw. Drinking a potion or an antitoxin is a bonus action. Reading a scroll, throwing a flask and using a healer's kit are actions. Armour cannot be put on or taken off in a fight.
 
 The party stays together: heroes move freely inside an area, but leaving it is always the whole party. A hero never moves another hero, except by dragging a downed friend. Heroes cannot swap squares.
 

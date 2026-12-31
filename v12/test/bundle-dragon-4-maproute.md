@@ -103,11 +103,11 @@ It holds the round, who acts next in order, and each foe's token, name, square a
 |---|---|
 | Move | Up to their speed in squares (Brannoc, Sereth, Tamsin, Corin 6; Hilda, Pip 5). One continuous move: it cannot be split around an action, and stopping short loses the rest. Either the Move command or an option with movement built in, never both |
 | One action | Attack, cast a spell, Dash, Disengage, Dodge, Help, Hide, Influence, Ready, Search, Study or Utilize |
-| A bonus action | Only if something grants one: a potion, an off-hand attack with a Light weapon (only after an Attack action with a Light weapon in the main hand; the off-hand hit adds no ability bonus to its damage), Healing Word, Second Wind, Cunning Action |
+| A bonus action | Only if something grants one: a potion, an off-hand attack (both weapons must say Light on their cards, so never after a rapier, hammer or mace; it adds no ability bonus to damage), Healing Word, Second Wind, Cunning Action |
 | One reaction a round | A free swing, a readied action, or a reaction spell or ability |
 | One free object interaction | Draw or stow one weapon, open a door, pick something up, drop, give or move one card. A second one that turn takes the action |
 
-Taking an option ends the hero's movement unless the option has movement built in. Drawing a weapon to throw it is part of the throw. Drinking a potion is a bonus action. Reading a scroll, throwing a flask and using a healer's kit are actions. Armour cannot be put on or taken off in a fight.
+Taking an option ends the hero's movement unless the option has movement built in. Drawing a weapon to throw it is part of the throw. Drinking a potion or an antitoxin is a bonus action. Reading a scroll, throwing a flask and using a healer's kit are actions. Armour cannot be put on or taken off in a fight.
 
 The party stays together: heroes move freely inside an area, but leaving it is always the whole party. A hero never moves another hero, except by dragging a downed friend. Heroes cannot swap squares.
 
