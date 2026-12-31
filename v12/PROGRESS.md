@@ -765,3 +765,12 @@ All six ran to their end, 3 repeats each. Records in `dev/tests/scenarios/`.
 Queued 02:57: `brannoc-alone` (Sneak Attack with no friend, weapon swap cost, Sacred Flame +1, armour class 19, Healer twice) and `fire-and-caltrops`. That is 11 of the window's 12 jobs.
 
 **Engine, 03:05.** Foes now roll between equally near heroes (as Lantern does) instead of taking the weakest: table play 1.0 to 1.8 falls a mission over the fifteen parties, best play 0.6 to 1.4. Real: 1, 0, 0 over three missions, which with so few games is not proof the engine is wrong (about a 1 in 9 chance at 1.25 falls a mission). The one fight recorded in full had foes hit on 3 of 12 rolls where about 5 are expected. More natural hero level 1 games are needed before fitting anything. Results in `dev/tests/best-l1/`; coverage table added to `dev/COVERAGE.md`.
+
+## 31 December 2026, 03:50 UTC: the two leftover scenarios
+
+| Job | Right | Not reached, or wrong |
+|---|---|---|
+| 20 brannoc-alone | Weapon swap: blades to bow takes the action, no shot (2 of 2). Healer 1d6+4, second try on Brannoc refused. Sacred Flame with the blessed symbol: d8 plus 1 | Sneak Attack with no friend never arose: Corin starts beside the thug on this card. **Card gap found:** Lantern allowed Sneak Attack on a shortbow shot at disadvantage (2 runs); SRD forbids it; `heroes/brannoc.md` now says "never on an attack made with disadvantage". Armour class 19 not confirmed (Lantern keeps what a foe needed secret) |
+| 21 fire-and-caltrops | Alchemist's fire hit once: 1d4 at the start of his turn, "he or someone beside him must spend an action", he ignored it and attacked | Caltrops laid in all three runs, never crossed: this card opens with the foes already next to the heroes |
+
+Session window: 11 of 12 jobs used. Lesson for scenario design: the three Dragon fight cards all open with the sides engaged, so anything that needs distance (caltrops, Sneak Attack alone, ranged without disadvantage) needs a card cut from before the foes close.

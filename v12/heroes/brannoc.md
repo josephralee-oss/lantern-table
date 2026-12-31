@@ -53,7 +53,7 @@ Already printed on the character card.
 
 | Trait | Box | Does | Card line |
 |---|---|---|---|
-| Sneak Attack | Traits | Extra damage when you have the edge. Once a turn, plus 1d6 when you have advantage or a friend is next to your target. |  |
+| Sneak Attack | Traits | Extra damage when you have the edge. Once a turn, plus 1d6 when you have advantage or a friend is next to your target. Never on an attack made with disadvantage. |  |
 | Expert hands | Traits | Locks, traps and pockets are your speciality. |  |
 
 # PART 2: LEVEL-UP PICKS
