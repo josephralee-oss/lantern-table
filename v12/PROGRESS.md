@@ -730,3 +730,21 @@ Records: `dev/tests/moves/l1-old-a.jsonl`, `l1-new-a.jsonl`; `dev/tests/newheroe
 
 - To keep foes alive long enough, the other heroes are told to Dodge or heal for three rounds. Gaps on the cards seen before running: Charm Person in a fight; Minor Illusion's effect; free swings on a foe running from Dissonant Whispers; how a foe gets free of Ensnaring Strike.
 - The session window has one adventure left of twelve: `tamsin-vines-armour` queued now (job 11); the other two need `start-session.bat` started again.
+
+## 31 December 2026, 00:00 to 00:45 UTC: hero level 1 scenarios, first three back; cards given their rules; the moves engine
+
+Joe, 23:40 to 23:45: Minor Illusion is not a fight spell; Charm Person takes the standard rule; "make your own decisions" overnight; have hero level 1 tested in AI to AI and in the simulator.
+
+**Scenario runs (3 repeats each, records in `dev/tests/scenarios/`)**
+
+| Job | Result |
+|---|---|
+| 11 tamsin-vines-armour | Mage Armor refused for the armoured Sereth, no slot taken: 3 of 3. Ensnaring Strike ruled the same each run and as SRD: save on the hit (one natural 20 saved), held, attacks on him at advantage, his at disadvantage, 1d6 at the start of his turn, his action to tear free |
+| 12 corin-words (first version) | Charm Person on Corvin in the fight: saved with advantage in 2 runs, a single die in 1 (the fault the new card wording closes). Charmed, he attacked Hilda and not Corin; a miss did not break it; damage did. Dissonant Whispers killed the 8 hit point thug each time, so running and the free swing were never seen. Vicious Mockery's "next attack only" could not be read: the plan had the heroes dodging, which gives disadvantage anyway. **The scenario was badly designed, not Lantern** |
+| 13 corin-tricks (first version) | Charm Person on the lizard refused, slot kept: 3 of 3. Charm on Pim advised against, slot kept: 3 of 3. The plan told the players to act as Corin on every turn; Lantern rightly held him to his own turn, so the loud crash was never cast. **Again the scenario's fault** |
+
+**Card wording, pushed 00:38 with the queue empty.** Minor Illusion: not a fight spell. Charm Person: the standard rule. Ensnaring Strike: held is restrained, an action and a strength check to tear free. Dissonant Whispers: runs at once with its reaction, free swings from heroes it leaves. Off-hand attack: after an Attack action with a Light weapon, no ability bonus to damage (`lantern.md`, Turns). Fine robes count on top of Mage Armor (16). Printed cards S46, S48, S49 and S4 now say less than the kit page: reprint when the wording is settled. `test-routine.md` A3a added: read the card and get a ruling before testing a move.
+
+**Queued 00:45:** corin-words and corin-tricks (second versions), brannoc-blades, hilda-axes, fine-kit, blades-and-wand.
+
+**The moves engine (`dev/sim/best.py`, GUIDE 2.4b).** Six heroes from their real hero level 1 sheets, every move as data, the Dragon's two fights. Table play 1.5 to 2.3 falls a mission over the fifteen four-hero parties; best play 0.6 to 1.4 (K=8, 28 missions a party: noisy). Three real hero level 1 missions had 1, 0 and 0 falls, so the engine is harsher than real play and the cause is not yet found (Fate tokens, kit items and flash powder are not in it). Results in `dev/tests/best-l1/`.
