@@ -311,9 +311,9 @@ Scenario runs are full fights of 3 or 4 rounds, 3 repeats each, read against an 
 | Charm Person in a fight | Advantage on the save 2 of 2 after the card change (2 of 3 before) | Yes |
 | Charm Person on a creature, on a friend | Tested, 3 of 3 refused or advised against | Not a fight move |
 | Vicious Mockery, next attack only | Tested, right | Yes |
-| Minor Illusion | Outside a fight tested; in a fight Lantern states the rule but no cast was seen | Not a fight move |
+| Minor Illusion | Outside a fight tested; cast in a fight 3 of 3: the foe ignores it | Not a fight move |
 | Sneak Attack with a friend beside the target | Tested | Yes |
-| Sneak Attack with no friend | Not tested: on the Dragon's fight cards a hero is always beside the foe. Needs a card that opens with the foes apart | Yes |
+| Sneak Attack with no friend | Tested 31 Dec, 3 of 3: refused, 1d8+2 | Yes |
 | Sneak Attack on an attack at disadvantage | Lantern allowed it (shortbow with a foe beside him, 2 runs). SRD says no; `heroes/brannoc.md` now says so, saved games do not | No |
 | Off-hand attack (Light only, no ability bonus) | Tested: refused after a rapier 2 of 2; 1d6 for Hilda's axe and Tamsin's blade | Yes |
 | Thrown dagger, thrown handaxe, Dropped marker | Tested | Yes (no marker) |
@@ -323,12 +323,16 @@ Scenario runs are full fights of 3 or 4 rounds, 3 repeats each, read against an 
 | Twin blades, Hunter's Mark against the off-hand | Tested | Yes |
 | Flask of oil then fire (+5) | Tested | Oil flag only, nobody throws it |
 | Alchemist's fire | Tested once: 1d4 at the start of his turn, an action to put out, he ignored it | No |
-| Caltrops | Laid in 3 runs, no foe crossed them: the card's fight opens with the foes already on the heroes | No |
+| Caltrops | Tested 3 of 3 with a hero stepping on them: dexterity save, 8 or more for Tamsin; she passed each time, so the 1 damage and stop was seen only in Lantern's prepared wording | No |
 | Healer, once per friend | Tested: 1d6+4, second try refused | No |
 | Masterwork, light crossbow, Tough, fine lute, focusing wand, Healer | Tested | Yes, except Healer |
 | Blessed holy symbol (+1) | Tested: "the d8 rolled a 3, and the symbol added 1" | Yes |
-| Reinforced shield (19) | Not confirmed: Lantern will not say what a foe needed | Yes |
-| Smoke pellet | Not tested: "heavily obscured" needs Joe's ruling first | No |
-| Holy water, antitoxin, potions of climbing and water breathing, oil of slipperiness | Not tested: the Dragon has nothing they act on | No |
+| Reinforced shield (19) | Read back as 19; rolls of 15 and over hit; no 14 came up at Hilda, so not proven by dice | Yes |
+| Smoke pellet | Tested 3 of 3 after Joe's ruling: two dice in and into the cloud, one die outside it (control), one die once it cleared | No |
+| Holy water | Tested with a fixture (one thug made a skeleton): no to a living man 3 of 3; 2d6 on the undead once, two throws missed | No |
+| Antitoxin, advantage on poison saves | Tested with a fixture (poisoned cudgel), 3 of 3: two dice, higher kept | No |
+| Antitoxin, ends poison | First version tested nothing (the fixture's poison had worn off on the road); second version queued | No |
+| Potion of climbing | Not tested: the Dragon has a vent climb and the potion as a find, scenario to write | No |
+| Potion of water breathing, oil of slipperiness | Not tested: needs a map with water or a grapple | No |
 | Guidance, Mage Hand, Night eyes, Keen senses, Spell sense, Alert, thieves' tools | Not tested: outside a fight | Alert only |
 | Fate tokens, flash powder | Used in play, never checked on purpose | No |

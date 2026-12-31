@@ -788,3 +788,24 @@ Session window: 11 of 12 jobs used. Lesson for scenario design: the three Dragon
 - Smoke pellet given a range (a point within 4 squares, as Flash powder).
 - **Why last night's scenarios missed things, and what changed.** (1) The fight opens with the sides 2 to 3 squares apart, but the small thugs act before Brannoc and Corin, so by their turn everyone was engaged: two new cards fix the turn order (`dragon-f1-new-fast`: Brannoc and Corin first; `dragon-f1-old-first`: all four heroes first). (2) Each scenario asked several things, and one fight ending early lost the rest: the new ones ask one question each, most in one round. (3) Expected rulings assumed positions and weapons: each new plan states the starting squares from the card and names squares in the players' words. (4) Caltrops depended on where a foe chose to walk: a hero now steps on them on purpose. (5) Nothing on the Dragon map is undead or poisonous: two fixtures in Lantern's note, marked as such (a thug that is a skeleton; a poisoned cudgel; Corin starting poisoned).
 - Scenarios: `sneak-alone`, `illusion-in-fight`, `caltrops-step`, `smoke-cloud`, `shield-19`, `holy-water`, `antitoxin-cure`, `antitoxin-saves`. Not written: potions of climbing and water breathing, oil of slipperiness (the Dragon has no climb, water or grapple; they need a map that does).
+
+## 31 December 2026, 11:20 UTC: the eight single-question scenarios
+
+Joe's go at 09:35. Pilot first (sneak-alone), then the rest. Records in `dev/tests/scenarios/`.
+
+| Job | Result |
+|---|---|
+| 22 sneak-alone | Right 3 of 3: "no friend is next to him", DAMAGE 1d8+2. The turn-order card worked: Brannoc, Corin, then the thugs. Side fault: in 2 of 3 Lantern added "your dagger can still follow the rapier" (clash 153) |
+| 23 illusion-in-fight | Right 3 of 3: the foe ignores it; once Lantern warned first and Corin kept his action |
+| 24 caltrops-step | Right 3 of 3: dexterity save, 8 or more. Tamsin passed all three, so the fail branch was only in the prepared wording. A thug would roll the same |
+| 25 smoke-cloud | Right 3 of 3 on every case: two dice in and into the cloud (heroes and foes), one die at the thug outside it, one die in round 2 after "the smoke has cleared" |
+| 26 shield-19 | Read back 19. Rolls of 15, 17, 18, 19, 20 hit; 13 and under missed; no 14 at Hilda. Consistent, not decisive |
+| 27 holy-water | "Only burns the undead and fiends" 3 of 3. One hit on the skeleton fixture: 2d6, 5 damage. Two misses, card used |
+| 28 antitoxin-cure | **Tested nothing.** The fixture said "poisoned for the next hour"; Lantern counted the two hours on the road and opened with "that nettle sting has worn off". My wording. Second version queued (job 31). Drinking was called an action once and a bonus action twice (clash 154) |
+| 29 antitoxin-saves | Right 3 of 3: "two d20s, keep the higher, 9 or more", with the reason given |
+
+- **Damage slip:** none in about 400 DAMAGE lines across the six runs after the fix. One more instance from before it (Pip's mace 1d6+3, 03:17).
+- **A rule of the routine broken, no effect:** at 11:15 I pushed `lantern.md` while job 29's third repeat was still running; the queue folder was empty and I took that for finished. The job's summary shows 0 page fetches and its system page has the old wording, so the run was not touched. From now on "nothing running" is read from `session-status.json` (state waiting), not from the queue folder.
+- Queued 11:19: `offhand-rapier` (job 30) and `antitoxin-cure` second version (job 31).
+
+Joe, 10:55 to 11:15, on the outside-a-fight picks: rulings 1, 2, 3 and 7 agreed (Expert hands plus 2; Beast friend not mid-fight or on a named foe; Mage Hand standard; Guidance skill checks only). Tinker: agreed as fixer and helper, never a trap (fix, wedge, rig). Night eyes and Spell sense: under discussion.
