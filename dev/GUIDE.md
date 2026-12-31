@@ -125,6 +125,25 @@ All off by default. They turn older rules back, or test ideas, for comparison on
 | `hold` (1 or 2) | off | Hilda does not walk out to the foes in round 1 (2: all fight). Play style: needs a second fight before it is turned on |
 | `pothalf`, `potmany` | off | Potions drunk at half hit points; more than one a fight. Play style |
 
+### 2.4b The moves engine: table play and best play (`best.py`, 31 December 2026)
+
+A second, separate engine, for judging moves, picks and kit against each other. It is **not** used to size foes.
+
+| | |
+|---|---|
+| What it holds | All six heroes at hero level 1 from their real sheets (`v12/heroes/*.md`); every move a hero holds as one entry in `options()`; the Dragon's two fights from `dragon.py` |
+| Table play | One fixed habit per hero (`table()`): the stand-in for how tables choose. Fitted by hand to one game so far, not yet to recorded turns |
+| Best play | On each hero's turn it tries every move open to that hero, plays the rest of the mission ahead K times for each on table play, and takes the best average (`make_best(K)`) |
+| What it reports | Falls and hit points lost a mission; how often each move is used; under best play, how often it was on offer and how much worse the best turn without it would have been ("worth") |
+| Run it | `cd dev/sim; PYTHONPATH=. CAL=cal2.json CUR=curves2.json MODE=table N=3000 python3 best.py` (all fifteen four-hero parties). `MODE=best N=30 K=8` for best play (about 1.5 seconds a mission). `PARTY=Hilda,Pip,Brannoc,Corin` for one party with the move table. `FLAGS='{"Sereth":["burn"]}'` gives picks and upgrades |
+| Left out | Death saves (a hero at 0 stays down until healed and counts one fall), cover, difficult ground, traps, fight objectives, Fate tokens, kit items other than the healing potion, anything outside a fight |
+
+**Two rules for using it.**
+1. **Best play judges moves; it never sizes foes.** A player choosing perfectly beats fights a family would lose. Foe sizing stays with `mapsim.py` and table play.
+2. **A move counts as in the engine only after one real turn of it has been checked against a recorded fight or a scenario run** (`v12/author/test-routine.md`, part D). Until then its numbers are the card's, not the game's.
+
+**"Worth" is noisy at small K.** With K=8 the pick of the best turn is partly luck, so small positive values are not evidence. Compare moves of the same cost (slot spells with slot spells), and raise K or N before acting on a number.
+
 ### 2.5 The known gaps
 
 - **The Mole King's Mine** reads high in the simulator (round 1 of the Cinder fight). The L1 test (section 7.4) found no map bug. Left as it is.

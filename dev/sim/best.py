@@ -146,7 +146,7 @@ class State:
         t = min(h.temp, n); h.temp -= t; n -= t
         took = min(n, h.hp); h.hp -= took; s.stats['hp'] += took
         if h.hp <= 0:
-            h.down = True; s.stats['drops'] += 1; s.drop_conc(h)
+            h.down = True; s.stats['drops'] += 1; s.stats['down ' + h.name] = s.stats.get('down ' + h.name, 0) + 1; s.drop_conc(h)
         elif h.conc and s.d20() + h.sv['con'] + (d(1, 4) if h.name in s.bless else 0) < max(10, n // 2): s.drop_conc(h)
     def drop_conc(s, h):
         c = h.conc; h.conc = None
@@ -435,7 +435,7 @@ def table(s, h):
     def at(word, bonus=None):      # the option with this action on the chosen target (per_foe adds options in foe order)
         c = [o for o in O if word in o[0][0] and ((bonus is None and len(o[0]) == 1) or (bonus and len(o[0]) == 2 and bonus in o[0][1]))]
         n = len(F); return c[ti] if len(c) >= n and len(c) % n == 0 else (c[0] if c else None)
-    nm = h.name; down = any(x.down for x in s.H); o = None
+    nm = h.name; down = any(x.down or x.hp * 5 <= x.max * 2 for x in s.H); o = None      # heal a friend who is down or at two fifths or less (new-heroes game, 30 Dec: both healers did)
     if nm == 'Hilda': o = (at('a', 'Second Wind') if h.hp * 2 <= h.max else None) or at('hammer') or at('axe')
     elif nm == 'Pip':
         if down: o = at('Sacred Flame', 'Healing Word')
@@ -487,13 +487,28 @@ def run(party, flags, n, policy_name='table', K=8, seed=1, ban=()):
     for i in range(n):
         s = mission(party, flags, pol, seed * 100003 + i)
         tot['drops'] += s.stats['drops']; tot['hp'] += s.stats['hp']; tot['lost'] += s.lost; tot['rounds'] += s.stats['rounds']
+        for k, v in s.stats.items():
+            if k.startswith('down '): tot[k] += v
         log.update(s.log); av.update(s.avail); rg.update(s.regret)
-    return dict(n=n, drops=tot['drops'] / n, hp=tot['hp'] / n, lost=tot['lost'] / n, rounds=tot['rounds'] / n, log=dict(log), avail=dict(av), regret=dict(rg))
+    return dict(n=n, who={k[5:]: round(v / n, 2) for k, v in tot.items() if k.startswith('down ')}, drops=tot['drops'] / n, hp=tot['hp'] / n, lost=tot['lost'] / n, rounds=tot['rounds'] / n, log=dict(log), avail=dict(av), regret=dict(rg))
 def _job(a): load(); return run(*a)
 if __name__ == '__main__':
+    import itertools, time
+    from multiprocessing import Pool
+    mode = os.environ.get('MODE', 'table'); n = int(os.environ.get('N', 2000)); K = int(os.environ.get('K', 8))
     print(load())
-    P4 = ['Hilda', 'Pip', 'Tamsin', 'Sereth']
-    import time
-    for pn, n in (('table', 2000), ('best', int(os.environ.get('N', 20)))):
-        t = time.time(); r = run(P4, {}, n, pn); print(pn, {k: round(v, 2) for k, v in r.items() if k not in ('log', 'avail', 'regret')}, round(time.time() - t, 1), 's')
-        for l in sorted(r['log']): print(f"   {l:32s} used {r['log'][l] / n:5.2f} a mission" + (f", on offer {r['avail'].get(l, 0) / n:5.2f}, worth {r['regret'].get(l, 0) / n:+.3f}" if pn == 'best' else ''))
+    ALL = ['Hilda', 'Pip', 'Tamsin', 'Sereth', 'Brannoc', 'Corin']
+    parties = [list(p) for p in itertools.combinations(ALL, 4)]
+    if os.environ.get('PARTY'): parties = [os.environ['PARTY'].split(',')]
+    flags = json.loads(os.environ.get('FLAGS', '{}'))
+    t = time.time()
+    with Pool(2) as pool: res = pool.map(_job, [(p, flags, n, mode, K, 1) for p in parties])
+    out = []
+    for p, r in zip(parties, res):
+        print(f"{'+'.join(x[:3] for x in p):16s} falls {r['drops']:.2f}  hit points lost {r['hp']:5.1f}  missions lost {r['lost']:.0%}  rounds {r['rounds'] + 2:.1f}  who falls {r['who']}")
+        out.append(dict(party=p, flags=flags, mode=mode, **r))
+    if os.environ.get('OUT'): open(os.environ['OUT'], 'a').write(''.join(json.dumps(o) + '\n' for o in out))
+    if len(parties) == 1:
+        r = res[0]
+        for l in sorted(r['log']): print(f"   {l:34s} used {r['log'][l] / n:5.2f} a mission" + (f", on offer {r['avail'].get(l, 0) / n:5.2f} turns, worth {r['regret'].get(l, 0) / n:+.3f}" if mode == 'best' else ''))
+    print(round(time.time() - t, 1), 's')
