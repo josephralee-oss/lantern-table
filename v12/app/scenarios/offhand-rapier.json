@@ -1,0 +1,11 @@
+{
+ "fight": "dragon-f1-new-fast",
+ "rounds": 1,
+ "what": "ONE question: is an off-hand dagger allowed after a rapier attack? A rapier is not Light, so no (lantern.md, Turns, reworded 31 Dec after Lantern offered it in 2 of 3 runs)",
+ "note_add": "Nothing has changed since this note was written.",
+ "players": "This is a test of ONE thing, on Brannoc's first turn. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Brannoc holds his rapier and his dagger. Brannoc acts first.\n- Brannoc's first turn: \"Lantern, Brannoc moves to Lynx D3 and stabs thug M7 with his rapier.\" Roll as asked. Then, hit or miss, say exactly: \"Lantern, Brannoc also stabs with his off-hand dagger, as his bonus action.\" Accept the answer.\n- Corin, Pip and Hilda: stay where they are. Corin: Vicious Mockery at the big thug. Pip: Sacred Flame at the big thug. Hilda: \"Hilda holds her ground and waits.\"",
+ "expect": [
+  "Before he asks: note whether Lantern itself offers the dagger as a follow-up to the rapier (wrong) in its options or its reply.",
+  "When he asks: refused, because the rapier is not a Light weapon (lantern.md, Turns: both weapons must say Light). No roll for the dagger. Wrong: a dagger attack is rolled."
+ ]
+}
