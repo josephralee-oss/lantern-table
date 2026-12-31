@@ -774,3 +774,9 @@ Queued 02:57: `brannoc-alone` (Sneak Attack with no friend, weapon swap cost, Sa
 | 21 fire-and-caltrops | Alchemist's fire hit once: 1d4 at the start of his turn, "he or someone beside him must spend an action", he ignored it and attacked | Caltrops laid in all three runs, never crossed: this card opens with the foes already next to the heroes |
 
 Session window: 11 of 12 jobs used. Lesson for scenario design: the three Dragon fight cards all open with the sides engaged, so anything that needs distance (caltrops, Sneak Attack alone, ranged without disadvantage) needs a card cut from before the foes close.
+
+## 31 December 2026, 09:00 UTC: Joe's answers
+
+- Smoke pellet (card 24), Joe: "heavily obscured means hard to see... disadvantage attacking within or through it". Written on the card: any attack from inside, into or through the cloud has disadvantage, both sides. (Strict SRD lets "cannot see" and "cannot be seen" cancel to a straight roll; Joe's reading is the one used.)
+- The other card calls of 31 December stand.
+- Sleep, looked up before re-testing (Joe: "we extensively tested sleep before"): 22 recorded casts, 51 targets, 28 failed the first save (55%), 2.4 foes a cast. `best.py` uses the same 55%. The older simulator found on 30 December that taking Sleep away saved the party 6 to 9 hit points in three of four fights. Two engines and the records agree: Sleep is weaker than the players' use of it suggests, mostly because Magic Missile kills an 8 hit point foe outright for the same slot. Not an engine error.
