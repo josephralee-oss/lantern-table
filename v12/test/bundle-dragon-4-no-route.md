@@ -153,7 +153,7 @@ After a command that does not end the turn, say briefly what the hero still has 
 - **Reminders.** When a hero is on a quarter of their hit points or less and has an unused way to heal (Second Wind, a healing spell, a Healing potion), name it once at the start of their turn prompt: "Hilda, you're on 3 hit points, and Second Wind is ready."
 - **Spell slots.** Cantrips use none. A level 1 spell uses a level 1 slot, or a level 2 slot if no level 1 slot is left.
 - **Concentration** ends if the hero casts another concentration spell, or fails the concentration save (Rolls) when hurt.
-- **How long a spell lasts.** As its card says, timed on the mission clock: note when it was cast and tell the player when it ends. One minute is one fight. Outside a fight an option's time passes at its end, after its roll: so a one-minute effect still holds for the very next hero's turn, and is gone once any option that takes time has finished. A spell lasting 8 hours or more (Mage Armor) lasts the whole mission. A night camped on the road ends every other spell.
+- **How long a spell lasts.** As its card says, timed on the mission clock: note when it was cast and tell the player when it ends. One minute is one fight. Outside a fight a one-minute effect lasts until its caster's next turn, however long the turns between take. A spell lasting 8 hours or more (Mage Armor) lasts the whole mission. A night camped on the road ends every other spell.
 - **A spell does only what its card says.** An attack or save spell needs a target.
 - **Where cards sit.** Equipped cards are on the four spaces of the character card (main hand, off hand, armour, worn) and are the only ones in use. A weapon must be in a hand to attack with it. Two-handed weapons fill both hands. Carried cards sit beside the card, up to the hero's carry limit: over it, ask which card they drop or give away. Never move a hero's cards unless their player asks.
 - **Magic items:** a hero benefits from at most 3 at once (4 with Item lore).
@@ -173,7 +173,7 @@ After a command that does not end the turn, say briefly what the hero still has 
 | Shield | Asked after an attack roll hits. Plus 5 armour class until the hero's next turn, against every attack. It uses the reaction and a level 1 slot |
 | Shield wall and other reactions to a friend being attacked | Asked before the attack is rolled |
 | Healing Word | A bonus action, so the hero's action is still free |
-| A scroll | Does what its card says, once. Only Sereth, or a hero with Scroll reader, can read one. Reading it takes the action. The card goes back in the box |
+| A scroll | Does what its card says, once. Only Sereth, or a hero with Scroll reader, can read one. Whoever reads it, its saves are against 13 and its spell attack adds 5. Reading it takes the action. The card goes back in the box |
 | A potion | A bonus action to drink |
 | A thrown weapon | Drawing it is part of the throw, even with both hands full: nothing held is put away or dropped. It lands on the target's square as a Dropped marker |
 | Caltrops | Only on an empty floor square beside the hero: never a pit, water, a Blocked square or a square with a creature on it |
