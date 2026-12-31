@@ -748,3 +748,18 @@ Joe, 23:40 to 23:45: Minor Illusion is not a fight spell; Charm Person takes the
 **Queued 00:45:** corin-words and corin-tricks (second versions), brannoc-blades, hilda-axes, fine-kit, blades-and-wand.
 
 **The moves engine (`dev/sim/best.py`, GUIDE 2.4b).** Six heroes from their real hero level 1 sheets, every move as data, the Dragon's two fights. Table play 1.5 to 2.3 falls a mission over the fifteen four-hero parties; best play 0.6 to 1.4 (K=8, 28 missions a party: noisy). Three real hero level 1 missions had 1, 0 and 0 falls, so the engine is harsher than real play and the cause is not yet found (Fate tokens, kit items and flash powder are not in it). Results in `dev/tests/best-l1/`.
+
+## 31 December 2026, 02:50 UTC: six more hero level 1 scenarios reviewed
+
+All six ran to their end, 3 repeats each. Records in `dev/tests/scenarios/`.
+
+| Job | Right (runs seen) | Not reached, or wrong |
+|---|---|---|
+| 14 corin-words v2 | Charm Person save with advantage 2 of 2 casts (the third run had Corvin out cold; Lantern refused the cast and kept the slot). Dissonant Whispers on Corvin: failed once, he bolted and Hilda was offered and took a free swing; passed once (half damage, no running). Vicious Mockery on Corvin: first cane attack two dice lower kept, second one die: "next attack only" is right | |
+| 15 brannoc-blades | Brannoc holds a **rapier**, not a shortsword (he found one in that game): Lantern refused the off-hand dagger in both tries because a rapier is not Light, which is the new rule applied correctly. Rapier +4, 1d8+2, Sneak Attack 1d6 with Hilda beside the target. Thrown dagger +4, 1d4+2, Dropped marker. Hilda's thrown handaxe +5, 1d6+3, two dice lower kept with a foe beside her, hammer and shield still in hand. Bardic Inspiration 3 to 2, d6 added. Rally d4+1 temporary. Second bonus action refused 2 of 2 | Sneak Attack with no friend beside the target never arose; the bow swap was never reached. **My scenario assumed the wrong weapon: third time the moment's own sheet was not read** |
+| 16 hilda-axes | Axes +5; off-hand DAMAGE 1d6 with no +3; Savage attacker two dice higher kept (2 runs); Shield bash refused with no shield in hand (2 runs); punch +5, 1d4+3 and a shove; flask of oil then Fire Bolt 1d10+5; cards put back in the box | Alchemist's fire mostly missed: burning turn after turn not seen. Caltrops laid, no foe crossed them. **Fault: Sereth's dagger DAMAGE read 1d4+4 in one run and 1d4+2 in another** (his sheet gives +2): the same kind of slip as Tamsin's +6 on 30 Dec |
+| 17 fine-kit | Masterwork hammer 6 or more; light crossbow 8 or more, 1d8+1d6+2; Tough 13 hit points; fine lute (d6 4, "stings him for 5"); Healer 1d6+4 | Sacred Flame +1, armour class 19 and the second Healer on one friend were not visible in what I read |
+| 18 blades-and-wand | Mage Armor with fine robes: 16 in 3 of 3, slot spent. Masterwork blades 6 or more; off-hand DAMAGE 1d6; mark and off-hand in one turn refused; masterwork mace 8 or more; Fire Bolt 1d10+1 | Blades-to-bow swap not reached |
+| 19 corin-tricks v2 | The picture needs no roll; Lantern said unprompted "it won't fool anyone mid-fight" | The lizard wandered off in two runs, so no fight started and the in-fight cast was not exercised |
+
+Queued 02:57: `brannoc-alone` (Sneak Attack with no friend, weapon swap cost, Sacred Flame +1, armour class 19, Healer twice) and `fire-and-caltrops`. That is 11 of the window's 12 jobs.
