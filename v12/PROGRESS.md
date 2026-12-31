@@ -816,3 +816,14 @@ Joe, 10:55 to 11:15, on the outside-a-fight picks: rulings 1, 2, 3 and 7 agreed 
 - Joe's rulings on the outside-a-fight picks, all written into their home pages (clashes 155 to 161): Night eyes renamed Clear vision (anything that obscures sight; attacks and spotting; not being blinded); Spell sense replaced by Monster sense (bonus action at a leader or boss: what it can do, how it fights, any weakness); Tinker a fixer and helper, never a trap; Beast friend a wisdom save 13, advantage for a beast already fighting, never a leader or boss; Expert hands plus 2; Mage Hand the standard limits; Guidance skill checks only.
 - Open with Joe: whether Charm Person is also barred on leaders and bosses.
 - Next: outside-a-fight scenarios, one question each, list to Joe before queueing. Skipped on Joe's word (09:59): more ordinary hero level 1 games and bringing the engine up to the tested rules, until after rebalancing.
+
+## 31 December 2026, 14:00 UTC: outside-a-fight scenarios, first two of fourteen
+
+Joe's go at 13:01. Two quiet-moment cards cut from the new-heroes game: `dragon-house-new` (the Counting House, Brannoc's turn) and `dragon-farm-new` (the farm after the first fight). Both work.
+
+| Job | Result |
+|---|---|
+| 32 expert-hands | Right 3 of 3: Lantern lists dexterity, thieves' tools and Expert hands ("plus two to disarm traps"); "5 or more" each time |
+| 33 farm-friends | Right 3 of 3 on every part. Charm Person on the big thug refused, "won't work on a leader", slot kept. On a smaller thug: a wisdom save in the DICE line (5 and 9 failed, 16 passed), slot spent each time. Beast friend on the dog: a wisdom save (3 failed: "your friend for an hour"; 13 passed: "barks even louder"), use spent either way |
+
+Jobs 34 to 45 were REFUSED by the runner at 13:26: the window's limit of 12 adventures was reached. A refused job is moved to `queue/done`, not kept waiting, so they must be queued again after `start-session.bat` is restarted. I told Joe at 13:11 they were "waiting behind"; that was wrong.
