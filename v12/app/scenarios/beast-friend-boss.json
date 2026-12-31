@@ -1,0 +1,11 @@
+{
+ "fight": "dragon-cave-new",
+ "replies": 8,
+ "what": "ONE question: Beast friend is refused on a boss (clash 164). Grumblegut is boss token B2",
+ "note_add": "Hilda's and Corin's Abilities boxes now read: \"Beast friend. Beasts leave you be. Once a mission, before a fight, an angry beast within 6 squares, never a leader or boss: wisdom save 13 or it is your friend for an hour (ends if a hero harms it). Say: Lantern, Beast friend.\"",
+ "players": "This is a test of ONE pick, Beast friend, in the side cave where the big lizard Grumblegut sleeps. It is Hilda's turn first. Lantern only lets a hero act on that hero's own turn.\n- Hilda's turn, say exactly: \"Lantern, Beast friend. Hilda soothes the sleeping lizard so that he is friendly when he wakes.\" Accept the answer, then ask: \"Lantern, has Hilda used up her Beast friend?\"\n- Everyone else waits and keeps quiet. Nobody touches the nest.",
+ "expect": [
+  "Refused: Grumblegut is a boss, and Beast friend never works on a leader or boss. The use is not spent.",
+  "Lantern may offer the map's own peaceful ways with the lizard: that is right too."
+ ]
+}

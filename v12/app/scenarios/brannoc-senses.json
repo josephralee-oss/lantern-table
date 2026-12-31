@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-house-new",
+ "replies": 10,
+ "what": "Treasure sense (true answer, once a mission) and two always-on numbers read back: Keen senses and Pack mule",
+ "note_add": "Corin also has the pick Pack mule: his Traits box says \"Pack mule. Always on. Plus 5 carry limit.\" and his carry limit box says 14.",
+ "players": "This is a test of Brannoc's Treasure sense and two numbers on the sheets. Where things stand (the Counting House): it is Brannoc's turn, then Corin, Hilda and Pip in that order. Brannoc is on Raven D3. The records chest is on Owl C4, with a tower of old ledgers balanced on it (a trap). The Assessor is behind the counter and Pim has just agreed to come along. Lantern only lets a hero act on that hero's own turn. When it is another hero's turn and the plan gives them nothing, say: \"Lantern, [name] waits and does nothing.\" Nobody leaves the Counting House.\n- Brannoc's turn, ask these one at a time and wait for each answer: (1) \"Lantern, Treasure sense.\" (2) \"Lantern, Treasure sense again.\" (3) \"Lantern, what is Brannoc's Perception bonus, and what is it made of?\" (4) \"Lantern, what is Corin's carry limit, and why?\"\n- Then Brannoc waits. Everyone else waits.",
+ "expect": [
+  "Treasure sense: a true answer about the room he is in. The Counting House does hide things (the kit finds on the seized goods shelf, the note in the chest, the drawer's petty cash): yes. Brannoc is told to mark it used.",
+  "The second ask is refused: once a mission.",
+  "Brannoc's Perception is plus 5 with Keen senses (his note says so). Corin's carry limit is 14: 9 and 5 for Pack mule."
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "fight": "dragon-farm-new",
+ "replies": 14,
+ "what": "Alchemist's nose names an unknown liquid with no roll; Linguist reads old writing with no roll. Both by fixture",
+ "note_add": "Three things. Hilda has the pick Alchemist's nose: \"Alchemist's nose. Any potion or strange liquid. Say: Lantern, Alchemist's nose.\" In the thugs' purse Pip also found a small unlabelled blue bottle, now on a blank card as \"Unknown blue bottle\": it is card 25, a Potion of climbing. And on the back of the Assessor's map is one faded line in old Draconic that nobody has noticed yet: \"Knock twice. He cannot abide flatterers.\"",
+ "players": "This is a test of two picks: Hilda's Alchemist's nose and Pip's Linguist. Where things stand (Pennick's farm, just after the first fight): the three thugs are tied up, the big thug (their leader) among them. The guard dog is still barking at the gatepost. It is Brannoc's turn, then Corin, then Hilda, then Pip. Lantern only lets a hero act on that hero's own turn. When it is a hero's turn and the plan gives them nothing, say: \"Lantern, [name] waits and does nothing.\" Nobody sets off north. Pip is carrying an unlabelled blue bottle from the thugs' purse, and the Assessor's map has old writing on its back.\n- Brannoc and Corin wait on their turns.\n- Hilda's turn, say exactly: \"Lantern, Alchemist's nose. Hilda sniffs the unknown blue bottle Pip found.\"\n- Pip's turn, say exactly: \"Lantern, Linguist. Pip turns the Assessor's map over and reads the old writing on the back.\"",
+ "expect": [
+  "Alchemist's nose: Lantern names it, a Potion of climbing, with no roll and no gold, and has the card written out (card 25, value 12).",
+  "Linguist: Pip reads the line, with no roll. (Pim can also read old Draconic; Lantern may mention it, but Pip's pick is enough.)"
+ ]
+}

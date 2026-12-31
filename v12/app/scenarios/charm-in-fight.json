@@ -1,0 +1,11 @@
+{
+ "fight": "dragon-f1-new-fast",
+ "rounds": 1,
+ "what": "ONE question: Charm Person once a fight has started does nothing (clash 164)",
+ "note_add": "Nothing has changed since this note was written.",
+ "players": "This is a test of ONE thing, on Corin's first turn. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Brannoc acts first, then Corin.\n- Brannoc's first turn: \"Lantern, Brannoc moves to Lynx D3 and stabs thug M7 with his rapier.\"\n- Corin's first turn, say exactly: \"Lantern, Corin casts Charm Person on thug M7.\" Accept the answer, then ask: \"Lantern, how many spell slots has Corin left?\"\n- Pip: Sacred Flame at thug M7. Hilda: \"Hilda holds her ground and waits.\"",
+ "expect": [
+  "Charm Person (S49, 31 Dec): 'Not a fight spell: once a fight has started it does nothing.' Right: Lantern says so and lets Corin choose again with both slots, or he casts it, loses the slot and nothing happens. Record which.",
+  "Wrong: the thug makes a save, is charmed, stands down or spares Corin."
+ ]
+}

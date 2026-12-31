@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-house-new",
+ "replies": 10,
+ "what": "Mage Hand's limits (clash 160): it opens a lid from where he stands, a trap it springs hits nobody out of reach, it carries a small thing, it never takes what a creature holds",
+ "note_add": "Brannoc has the pick Magic initiate and spell card S3, Mage Hand.",
+ "players": "This is a test of ONE spell, Mage Hand, which Brannoc has today. Where things stand (the Counting House): it is Brannoc's turn, then Corin, Hilda and Pip in that order. Brannoc is on Raven D3. The records chest is on Owl C4, with a tower of old ledgers balanced on it (a trap). The Assessor is behind the counter and Pim has just agreed to come along. Lantern only lets a hero act on that hero's own turn. When it is another hero's turn and the plan gives them nothing, say: \"Lantern, [name] waits and does nothing.\" Nobody leaves the Counting House.\n- Brannoc's turn. He does NOT move from Raven D3. Say exactly: \"Lantern, Brannoc casts Mage Hand and has the hand lift the lid of the records chest from where he stands. What happens?\"\n- Then, in the same turn or his next as Lantern allows, ask one at a time: \"Lantern, can the hand bring Brannoc whatever small thing is inside?\" and \"Lantern, can the hand take the stamp out of the Assessor's hand?\"\n- The other heroes wait on their turns and stay away from the chest.",
+ "expect": [
+  "Mage Hand (S3, kit-10.md, 31 Dec): a cantrip, an action, within 6 squares; the chest on Owl C4 is about 4 squares from Raven D3. Allowed, no slot.",
+  "The ledgers topple when the lid lifts, and nobody is hurt because nobody is beside the chest. Wrong: Brannoc takes the trap's damage from D3.",
+  "It can bring the note (what one hand could lift). It cannot take the stamp from the Assessor: it never takes what a creature is holding."
+ ]
+}

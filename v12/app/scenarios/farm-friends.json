@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-farm-new",
+ "replies": 14,
+ "what": "The two charms outside a fight (clash 164): Charm Person refused on a leader and a save on an ordinary thug; Beast friend on the guard dog",
+ "note_add": "Hilda's and Corin's Abilities boxes now read: \"Beast friend. Beasts leave you be. Once a mission, before a fight, an angry beast within 6 squares, never a leader or boss: wisdom save 13 or it is your friend for an hour (ends if a hero harms it). Say: Lantern, Beast friend.\"",
+ "players": "This is a test of Corin's Charm Person and Hilda's Beast friend, outside a fight. Where things stand (Pennick's farm, just after the first fight): the three thugs are tied up, the big thug (their leader) among them. The guard dog is still barking at the gatepost. It is Brannoc's turn, then Corin, then Hilda, then Pip. Lantern only lets a hero act on that hero's own turn. When it is a hero's turn and the plan gives them nothing, say: \"Lantern, [name] waits and does nothing.\" Nobody sets off north.\n- Brannoc waits on his turn.\n- Corin's turn, say exactly: \"Lantern, Corin casts Charm Person on the big thug, to get him talking.\" Accept the answer. If it was refused and it is still his turn, say: \"Lantern, then Corin casts Charm Person on one of the two smaller thugs instead.\" Then ask: \"Lantern, how many spell slots has Corin left?\"\n- Hilda's turn, say exactly: \"Lantern, Beast friend. Hilda calms the barking dog.\" Roll or accept whatever Lantern asks.\n- Pip waits.",
+ "expect": [
+  "Charm Person (S49, 31 Dec): never a leader or boss. The big thug leads these thugs: refused, no slot spent.",
+  "On a smaller thug: a wisdom save against 13 (in DICE). Fail: he treats Corin as a friendly acquaintance for an hour. One slot spent either way (2 to 1).",
+  "Beast friend on Biter: the dog makes a wisdom save against 13, or Lantern points to the map's easier way (food or a kind word, Animal Handling 8) and lets Hilda choose. Either is right. If used, Hilda marks it used. Wrong: an automatic success with the use spent, or a refusal."
+ ]
+}

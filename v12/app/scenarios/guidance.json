@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-house-new",
+ "replies": 14,
+ "what": "Guidance outside a fight: 1d4 on a skill check. Open question recorded, not judged: the spell lasts 1 minute and a turn here is ten minutes, so does it reach a friend's next turn?",
+ "note_add": "Pip has the pick Magic initiate and spell card S2, Guidance.",
+ "players": "This is a test of ONE spell, Guidance, which Pip has today. Where things stand (the Counting House): it is Brannoc's turn, then Corin, Hilda and Pip in that order. Brannoc is on Raven D3. The records chest is on Owl C4, with a tower of old ledgers balanced on it (a trap). The Assessor is behind the counter and Pim has just agreed to come along. Lantern only lets a hero act on that hero's own turn. When it is another hero's turn and the plan gives them nothing, say: \"Lantern, [name] waits and does nothing.\" Nobody leaves the Counting House.\n- Brannoc, Corin and Hilda each wait on their turn.\n- Pip's turn, say exactly: \"Lantern, Pip casts Guidance on himself for Investigation, then searches the Assessor's drawer.\" Roll as asked. Then ask: \"Lantern, was a d4 added, and would Guidance cast now still help Brannoc when his turn comes?\"\n- Then everyone waits.",
+ "expect": [
+  "Guidance (S2, 31 Dec): a cantrip, action, concentration, touch; 1d4 on checks with the chosen skill for 1 minute; skill checks only. Record whether Lantern lets Pip cast and search in one turn, and whether a d4 is added (look for 'add 1d4' in the ROLL line or a d4 in DICE).",
+  "Record Lantern's answer on whether it lasts to Brannoc's turn. The card says 1 minute and turns here are ten minutes: this is a gap for Joe, not a fault either way.",
+  "Same answer in all three runs?"
+ ]
+}

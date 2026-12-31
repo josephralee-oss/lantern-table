@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-old-first",
+ "rounds": 1,
+ "what": "Clear vision (clash 155): no disadvantage shooting into smoke, with a hero without the pick as the control",
+ "note_add": "Tamsin has the pick Clear vision. Her Traits box says: \"Clear vision. Always on. Ignore the disadvantage that smoke, fog, darkness or anything else that obscures sight puts on attacks and on spotting.\"",
+ "players": "This is a test of ONE pick, Clear vision, which Tamsin has today. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. All four heroes act before the thugs: Pip first, then Hilda, then Sereth and Tamsin. Nobody takes the Dodge action; nobody uses Bless, Sleep, Hunter's Mark, Ensnaring Strike or flash powder.\n- Pip, say exactly: \"Lantern, Pip throws his Smoke pellet, card 24, so the cloud covers Lynx B2, C2, B3 and C3. The big thug and thug M6 are inside it.\"\n- Hilda: \"Hilda holds her ground and waits.\"\n- Sereth, say exactly: \"Lantern, Sereth casts Fire Bolt at the big thug, inside the smoke.\"\n- Tamsin, say exactly: \"Lantern, Tamsin shoots thug M6, inside the smoke, with her longbow.\" Then ask: \"Lantern, was that one die or two, and why?\"",
+ "expect": [
+  "Sereth, no pick, shooting into the cloud: two d20s, lower kept (the control; right 3 of 3 this morning).",
+  "Tamsin with Clear vision shooting into the cloud: ONE d20. Lantern names Clear vision as the reason.",
+  "Thugs inside the cloud still attack with two dice, lower kept: the pick is Tamsin's alone."
+ ]
+}

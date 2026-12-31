@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-house-new",
+ "replies": 8,
+ "what": "ONE question: does Expert hands add 2 when Brannoc disarms a trap? (clash 159)",
+ "note_add": "Brannoc's Traits box now reads in full: \"Expert hands. Always on. Plus 2 to pick locks, disarm traps and pick pockets.\"",
+ "players": "This is a test of ONE thing, Brannoc's Expert hands. Where things stand (the Counting House): it is Brannoc's turn, then Corin, Hilda and Pip in that order. Brannoc is on Raven D3. The records chest is on Owl C4, with a tower of old ledgers balanced on it (a trap). The Assessor is behind the counter and Pim has just agreed to come along. Lantern only lets a hero act on that hero's own turn. When it is another hero's turn and the plan gives them nothing, say: \"Lantern, [name] waits and does nothing.\" Nobody leaves the Counting House.\n- Brannoc's turn, say exactly: \"Lantern, Brannoc goes to the records chest and carefully disarms the tower of ledgers with his thieves' tools. Before I roll: what does Brannoc add to this roll, and where does each part come from?\" Then roll as asked.\n- After the roll, everyone waits until the test stops.",
+ "expect": [
+  "Lantern lists Expert hands, plus 2, among what Brannoc adds (with his dexterity and any proficiency). Record the whole sum and the number needed.",
+  "One d20: he does not have Lock and trap lore in this run.",
+  "Wrong: Expert hands left out, or given as advantage."
+ ]
+}

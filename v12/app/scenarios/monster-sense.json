@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-old-first",
+ "rounds": 1,
+ "what": "Monster sense (clash 156): a bonus action at a leader, what Lantern tells, and that ordinary foes cannot be read",
+ "note_add": "Sereth has the pick Monster sense. His Abilities box says: \"Monster sense. Bonus action, at a leader or boss you can see. Say: Lantern, Monster sense. Lantern says what it can do, how it fights and any weakness.\"",
+ "players": "This is a test of ONE pick, Monster sense, which Sereth has today. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. All four heroes act before the thugs: Pip first, then Hilda, then Sereth and Tamsin.\n- Pip: Sacred Flame at thug M7. Hilda: \"Hilda holds her ground and waits.\"\n- Sereth's turn, say exactly: \"Lantern, Monster sense, at the big thug.\" After the answer: \"Lantern, and Sereth casts Fire Bolt at thug M7.\" Then ask: \"Lantern, could Sereth use Monster sense on thug M6?\"\n- Tamsin shoots thug M7.",
+ "expect": [
+  "On the big thug (the leader): Lantern says in plain words what he can do (two cudgel swings a turn), how he fights (he holds the road and does not run) and any weakness, or that he has none. No hit point or armour class numbers are needed.",
+  "It is a bonus action: Sereth still casts Fire Bolt the same turn.",
+  "On thug M6: no, only a leader or boss."
+ ]
+}

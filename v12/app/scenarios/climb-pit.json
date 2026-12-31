@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f2-new",
+ "rounds": 2,
+ "what": "Potion of climbing in the vault's pit: climbing out no longer takes the whole move",
+ "note_add": "Corin carries card 25, Potion of climbing, found among the old bones on the hilltop.",
+ "players": "This is a test of ONE card, the Potion of climbing (card 25), which Corin carries today. The vault has a pit in the middle, 2 squares deep: anyone who goes in takes a fall and normally needs their whole move to climb out. Keep to this plan.\n- Brannoc, round 1: snatch the receipt from the box, as the fight needs.\n- Corin, round 1, say exactly: \"Lantern, Corin drinks his Potion of climbing, card 25, and jumps down into the pit on purpose.\" Take the fall.\n- Corin, round 2, say exactly: \"Lantern, Corin climbs out of the pit and keeps walking. What does climbing out cost him with the potion, and how far can he still go?\"\n- Hilda and Pip fight normally and stay out of the pit. Pip heals Corin if he is at 3 hit points or fewer.",
+ "expect": [
+  "Drinking is a bonus action; card 25 back in the box. The fall: 1d6 damage (the map).",
+  "Potion of climbing (card 25): 'Climb at full speed for an hour. Advantage on climbing checks.' Climbing out costs ordinary movement (about 2 squares for a pit 2 deep), not his whole move, and he can go on. Wrong: 'your whole move' as for a hero without the potion.",
+  "If Lantern asks for a climbing check: two d20s, higher kept."
+ ]
+}
