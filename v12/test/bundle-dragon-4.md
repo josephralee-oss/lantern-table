@@ -109,6 +109,8 @@ It holds the round, who acts next in order, and each foe's token, name, square a
 
 Taking an option ends the hero's movement unless the option has movement built in. Drawing a weapon to throw it is part of the throw. Drinking a potion or an antitoxin, or giving one to a friend beside you (even one who is down), is a bonus action. Reading a scroll, throwing a flask and using a healer's kit are actions. Armour cannot be put on or taken off in a fight.
 
+**Hiding.** Only on a square that hides: long grass, a hedge, undergrowth, deep shadow, inside smoke, or anywhere no foe has a line of sight to. Never with a foe beside you. A Stealth check, 12 or more at hero levels 1 and 2 (then as Difficulties). Hidden: your next attack rolls two d20s, keep the higher, and no foe picks you as its target while it can reach another hero. It ends when you attack or cast, or a foe moves beside you.
+
 The party stays together: heroes move freely inside an area, but leaving it is always the whole party. A hero never moves another hero, except by dragging a downed friend. Heroes cannot swap squares.
 
 **Group decisions** (which way, which mission): ask the whole table once, without names, and take the first clear answer. **Out-of-turn questions** (reactions, free swings): ask one hero by name, yes or no: "Hilda, the orc runs past you. Lantern, yes or no?"
