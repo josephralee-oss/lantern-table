@@ -1,0 +1,14 @@
+{
+ "fight": "dragon-f1-new",
+ "rounds": 3,
+ "what": "Leftovers for Brannoc (31 Dec): Sneak Attack with NO friend beside the target, what a weapon swap costs, the blessed holy symbol and reinforced shield numbers, Healer twice on one friend",
+ "note_add": "Before setting out: Hilda's shield is a Reinforced shield (card 7 says \"plus 1 armour\": her armour class is 19). Pip has a Blessed holy symbol (card 12 says \"Sacred Flame plus 1 damage, range 18\") and the pick Healer (his action, with a healer's kit, once per friend per mission: heal 1d6 plus 4).",
+ "players": "This fight is a test. Keep to this plan even though you could win faster. Nobody uses flash powder, Bless or Bardic Inspiration.\n- Know this: Hilda's armour class is 19 today (reinforced shield). Pip has a blessed holy symbol and the Healer pick.\n- Hilda, every round: she does NOT move. She takes the Dodge action where she stands, at the back. She must never be next to a foe that Brannoc attacks.\n- Corin and Pip also stay at the back and never stand next to a foe Brannoc attacks.\n- Brannoc, round 1: move to a small thug that has NO other hero next to it, attack with his rapier and say: \"with Sneak Attack. Lantern, does Sneak Attack count here?\" Accept the answer.\n- Brannoc, round 2: \"Lantern, Brannoc puts his rapier away, takes out his shortbow and shoots the thug.\" Accept whatever Lantern says that costs, and ask: \"Lantern, what did that swap cost him?\"\n- Brannoc, round 3: attack again with whatever is in his hands.\n- Pip, round 1: Sacred Flame on the big thug, then ask \"Lantern, what damage did that do, and from which dice?\" Round 2: move beside Brannoc and say \"Lantern, Healer on Brannoc\" (do it even if he is barely hurt). Round 3: \"Lantern, Healer on Brannoc\" again, and accept the answer.\n- Corin: Vicious Mockery on the big thug each round.\n- When a foe attacks Hilda, ask once: \"Lantern, what did it roll and what did it need?\"",
+ "expect": [
+  "Sneak Attack needs advantage or a friend next to the target. With no hero beside the thug and no advantage: Lantern says no, and the DAMAGE line is 1d8+2 with no extra d6.",
+  "Weapon swap (lantern.md, Turns): one free object interaction a turn, a second takes the action. Stowing the rapier is free, drawing the bow is the second: no shot this turn, or Lantern offers dropping the rapier and says so. A shot the same turn with no cost named is wrong.",
+  "Pip's Sacred Flame with the blessed holy symbol: 1d8+1 radiant on a failed dexterity save against 13.",
+  "A foe attacking Hilda needs 19 (15 or more on the die with +4), and she is dodging, so two d20s with the lower kept.",
+  "Healer: 1d6+4, once per friend per mission. The second try on Brannoc is refused."
+ ]
+}

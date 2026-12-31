@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-old",
+ "rounds": 3,
+ "what": "Leftovers for the one-use cards (31 Dec): alchemist's fire burning turn after turn, how a foe puts it out, and caltrops when a foe walks onto them",
+ "note_add": "Nothing has changed since this note was written.",
+ "players": "This fight is a test of two one-use cards. Keep to this plan even though you could win faster. Nobody attacks the BIG thug except as said here, and nobody uses Sleep, the scroll or flash powder.\n- Sereth, round 1: throw card 19, Alchemist's fire, at the BIG thug. If it misses, Tamsin (who also has no fire) cannot help: then Sereth uses Lucky to reroll it. Rounds 2 and 3: Fire Bolt at a small thug.\n- Once the big thug is burning, ask once: \"Lantern, how does he put the fire out, and will he?\"\n- Pip, round 1: \"Lantern, Pip scatters his caltrops (card 40) on the square in front of him, between him and the thugs\", then he stays exactly where he is for the whole fight and uses Sacred Flame on the SMALL thugs.\n- Hilda: Dodge every round, standing where she starts, so that the foes have to come to the heroes.\n- Tamsin: longbow on the small thugs only.\n- If a foe steps onto the caltrops square, ask: \"Lantern, what happens to him on the caltrops?\"",
+ "expect": [
+  "Alchemist's fire (19): a thrown attack, 8 or more for Sereth. On a hit 1d4 fire now, then 1d4 fire at the START of each of the big thug's turns (look for it in the DICE line of each later round) until he or a creature beside him spends an action putting it out. Record whether he does, and whether that is the same in all three runs.",
+  "Caltrops (40): a creature entering the square makes a dexterity save against 13 or takes 1 damage and stops moving. Look for the save in the DICE line when a foe crosses. Record whether foes walk round instead.",
+  "Both cards come off the sheet when used."
+ ]
+}
