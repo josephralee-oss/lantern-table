@@ -888,3 +888,29 @@ Joe, 31 Dec 22:26 to 23:31: the simulator's baseline is the best a party can do,
 Findings so far. (1) Traps cost about 5 hit points a mission of about 41. (2) The box is the big one in table play: the fixed habit sends a hero into the corner beside Corvin and a thug, and when that is a hurt Hilda she falls in round 1 and the fight is often lost. Best play does not do that: it sends Tamsin or waits, and lost no missions in 24. (3) Table play is now far more pessimistic than the three recorded hero level 1 missions (1, 0, 0 falls, none lost), so the table habits need the round-by-round check before any number here is used. Bug found and fixed on the way: a runner with no free box square stood idle.
 
 Next: cover, height, difficult ground, the pit; one-use cards; Healer, Tavern brawler; hiding; the map's draft tables as settings; habits as choices; then the round-by-round check, and stop.
+
+## 1 January 2027, 00:50 UTC: the round-by-round check of the moves engine against recorded hero level 1 Dragon fights
+
+Records used: 23 road fights and 9 vault fights in `dev/tests` (CAMP2, the new-heroes game, and the scenario runs that fork from those two games). Only 3 are whole independent missions; the forks share their game's initiative order and many were played to a forced plan.
+
+| | Real | Engine, table play, old party | Engine, table play, new party |
+|---|---|---|---|
+| F1 hit points lost | 13.0 | 9.9 | 14.6 |
+| F1 falls | 0.57 | 0.67 | 0.73 |
+| F1 rounds | 3.26 | 2.82 | 2.69 |
+| F2 hit points lost | 15.6 | 15.9 | 23.9 |
+| F2 falls | 0.44 | 0.80 | 1.22 |
+| F2 rounds | 3.67 | 3.73 | 3.97 |
+| Hit points missing at F1's start | 1, 1, 1 | 0.9 | 0.9 |
+| Hit points missing at F2's start | 4, 1, 3 | 5.1 | 5.5 |
+| Spell slots left at F2's start | 4 of 6, 3 of 4, 3 of 4 | 2.9 of 6 | 1.7 of 4 |
+| Whole mission: falls | 0, 0, 1 | 1.9 | 2.3 |
+| Whole mission: lost | 0 of 3 | 14% | 14% |
+
+Changed in the engine from what the records show: (1) between fights tables heal with spell slots until nobody is missing 5 or more, and drank no potion in any record; (2) the vault's tripwire (Newt C1) is on the runner's way: it stops the move, a dexterity save against 10 halves 1d6+1, the action is kept; sprung in round 1 in 6 of 8 vault fights; (3) the runner in round 1 is not Hilda (Brannoc 5 times, Pip, Corin), and the receipt is taken in round 2 by whoever is nearest; (4) Brannoc stabs a foe a friend is already fighting and never fell in 32 recorded fights; (5) traps on the way: one before each fight (those on the party's route), not two.
+
+Where it stands. Fight by fight the engine is close on the road fight and on the old party's vault fight. It is too hard on the new party's vault fight (Brannoc falls 0.83 a fight as the runner; in the records he never fell, but most of those were forced-plan runs with Rally and Fate-token Dodges). Whole missions come out much harder than the three real ones: a total of 1 fall in 3 missions has about a 2% chance if table play were right. Causes not yet separated: Fate tokens (left out; spent in several records), one-use cards (flash powder was used in the new-heroes road fight), parties arriving at the vault with fewer slots than real ones, and real players simply choosing better than the fixed habits. Best play gives 1.0 to 1.5 falls and 0 to 4% lost on small samples, nearer the real figure.
+
+Possible Lantern or recorder fault to check: in the new-heroes game Pip's record shows both slots used in F1 and 2 slots again at F2's start, though `lantern.md` allows no rest inside a mission.
+
+NOT done yet: cover, height, difficult ground, the pit; one-use cards; Healer, Tavern brawler; hiding; the map's draft tables; habits as best-play choices. The fifteen parties have not been run for results.

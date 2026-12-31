@@ -42,12 +42,16 @@ FOE_PICK = os.environ.get('FOE_PICK', 'dice')      # 'dice': a foe choosing betw
 FIGHTS = []      # [(board, hero squares, [(spec, square)])], set by load()
 EXTRA = []       # per fight: dict(traps=n, hazards=[...], challenge=dict(squares, deadline) or None)
 PRICE = dict(potion=5)      # kit-10.md, One-use cards, Price
-HEAL_PLANS = ('table', 'slots', 'potions', 'none')
+HEAL_PLANS = ('table', 'keep', 'slots', 'potions', 'none')
 def load(step=1, heroes=4, rating=1000):
     import dragon as D, plainmap as P
     G = P.G_for(D.MAP, 1.0); fs, info = P.build(D.MAP, G, step, heroes, rating)
     FIGHTS[:] = fs
     EXTRA[:] = [dict(traps=D.MAP[f].get('traps', 0), hazards=D.MAP[f].get('hazards', []), challenge=D.MAP[f].get('challenge')) for f in ('F1', 'F2')]
+    EXTRA[1]['board_traps'] = [D.n2('Newt C1')]      # Silas's tripwire at the foot of the ladder (A5): on the north-wall way to the box. Sprung in round 1 in 6 of 8 recorded vault fights
+    # Traps a party actually passes (the Dragon map's areas, read 1 Jan): before F1 only the ledger tower on the records chest (the rake is in the
+    # barn doorway, off the road); before F2 the loose rock, and only on the goat track. So one each, not the two each that sized the old pages.
+    EXTRA[0]['traps'] = 1; EXTRA[1]['traps'] = 1
     return info
 
 class State:
@@ -92,7 +96,7 @@ class State:
         if os.environ.get('NOTRAPS'): X = dict(X, traps=0, hazards=[])
         if os.environ.get('NOBOX'): X = dict(X, challenge=None)
         s.walk_in(X)
-        ch = X.get('challenge'); s.receipt = False if ch else None; s.box = ch
+        ch = X.get('challenge'); s.receipt = False if ch else None; s.box = ch; s.btraps = set(X.get('board_traps', []))
         gl, gf = R.randint(1, 20), R.randint(1, 20)          # Lantern: one roll for the leader, one for the followers
         o = [(R.randint(1, 20) + h.init, R.random(), ('h', i)) for i, h in enumerate(s.H)] + [((gl if f.num == 0 else gf), R.random(), ('f', f.num)) for f in s.F]
         o.sort(key=lambda t: (-t[0], t[1])); s.order = [t[2] for t in o]; s.ti = 0; s.round = 1; s.over = False
@@ -159,7 +163,20 @@ class State:
         def cure(h): s.slots['Pip'] -= 1; s.heal(h, d(2, 8) + 3)
         hi = s.hero('Hilda')
         if plan != 'none' and hi and not hi.out and 'secondwind' not in s.used and hi.hp * 2 < hi.max: s.used.add('secondwind'); s.heal(hi, d(1, 10) + 1)
+        co = s.hero('Corin'); co = co if co and not co.out else None
+        def spell(h):       # Pip's Cure Wounds first, then Corin's Healing Word
+            if p and s.slots['Pip'] > 0: s.slots['Pip'] -= 1; s.heal(h, d(2, 8) + 3); return True
+            if co and s.slots['Corin'] > 0: s.slots['Corin'] -= 1; s.heal(h, d(2, 4) + 3); return True
+            return False
         if plan == 'table':
+            # What the recorded hero level 1 tables did (CAMP2, the new-heroes game, fine-kit; 1 Jan): they heal with spell slots after
+            # a fight until nobody is missing 5 or more, keeping none back, and did not drink a potion between fights in any record.
+            for _ in range(6):
+                h = max([x for x in s.H if not x.out], key=lambda x: x.max - x.hp, default=None)
+                if h is None or h.max - h.hp < 5 or not spell(h): break
+            for h in live():
+                if s.potions and h.hp * 3 < h.max: potion(h)
+        elif plan == 'keep':      # the 31 Dec habit, kept as a plan: a potion under half, then Cure Wounds under a third, keeping one slot
             for h in live():
                 if s.potions and h.hp * 2 < h.max: potion(h)
             for h in live():
@@ -237,6 +254,12 @@ class State:
         while c != u.pos: path.append(c); c = prev[c]
         for nxt in reversed(path):
             frm = u.pos; s.free_swings(u, frm, nxt); u.pos = nxt
+            if u.side == 'h' and nxt in getattr(s, 'btraps', ()):      # a trap on the fight's own squares: the move stops there (lantern.md, A move stops); dexterity save or a follower's hit, never a fall
+                s.btraps.discard(nxt)
+                n = d(1, 6) + 1      # recorded (8 vault fights): a dexterity save against 10, half on a pass; the mover keeps the action
+                if s.d20() + u.sv['dex'] >= 10: n //= 2
+                n = min(u.hp - 1, n); u.hp -= n; s.stats['hp'] += n; s.stats['trap'] += n
+                return False
             if (u.side == 'f' and not u.alive) or (u.side == 'h' and u.down): return False
         return True
     def paths(s, u):
@@ -318,6 +341,17 @@ class State:
              ('Brannoc', 'melee'): (4 + mw, 1, 6, 2), ('Brannoc', 'bow'): (4, 1, 8 if 'crossbow' in fl else 6, 2), ('Brannoc', 'throw'): (4, 1, 4, 2),
              ('Corin', 'melee'): (4 + mw, 1, 8, 2)}
         return T[(h.name, kind)]
+    def stopped_action(s, h):
+        """What recorded heroes did when a trap stopped their move: a cantrip or a shot, a blow at a foe beside them, else Dodge."""
+        F = s.foes()
+        if not F: return
+        near = [f for f in F if s.adj(h.pos, f.pos)]; t = min(near or F, key=lambda f: (f.hp, f.num))
+        if h.name == 'Pip' and s.B().sees(h.pos, t.pos): s.save_spell(h, t, 1, 8, 0, 12)
+        elif h.name == 'Corin' and s.B().sees(h.pos, t.pos): (lambda r: r[0] and setattr(t, 'mock', True))(s.save_spell(h, t, 1, 6, 0, 12))
+        elif h.name == 'Sereth' and s.B().sees(h.pos, t.pos): (lambda r: r and s.hurt_foe(t, d(r, 10), fire=True))(s.attack(h, t, 5, True))
+        elif h.name == 'Tamsin' and 'blades' not in s.flags.get('Tamsin', ()) and s.B().sees(h.pos, t.pos): s.strike(h, t, s.wstats(h, 'bow'), ranged=True)
+        elif near: s.strike(h, t, s.wstats(h, 'melee'))
+        else: h.dodge = True
     def sneak(s, h, f): return h.name == 'Brannoc' and s.lastadv >= 0 and ('sneak', s.round, s.ti) != getattr(h, 'sneaked', None) and (any(x is not h and s.adj(x.pos, f.pos) for x in s.up()) or f.asleep or f.incap or f.held)
     def strike(s, h, f, stats, ranged=False, offhand=False, fire=False):
         b, n, sd, fl = stats; r = s.attack(h, f, b, ranged)
@@ -474,6 +508,7 @@ def options(s, h):
             q = min(sq, key=lambda q: dist[q])
             if dist[q] <= h.move:
                 if s.walk(h, q, prev) and not h.down: s.receipt = True       # the move, then the action
+                elif not h.down: s.stopped_action(h)                         # stopped by a trap: the action is still his
             else:                                                            # too far: the move and a Dash towards it
                 near = [(dist[q2] if False else abs(dist[p] - 0), p) for p in dist for q2 in (q,) if dist[p] <= 2 * h.move and p not in occ]
                 best = min([p for _, p in near], key=lambda p: (cheb(p, q), dist[p]), default=None)
@@ -510,8 +545,12 @@ def table(s, h):
     nm = h.name; down = any((x.down and not x.out) or (not x.down and x.hp * 5 <= x.max * 2) for x in s.H); o = None
     if s.box and s.receipt is False and not os.environ.get('NORUN'):
         q0 = s.box['squares'][0]
-        fit = [x for x in s.up() if x.hp * 2 >= x.max]      # table habit: the nearest hero on half hit points or more goes; a badly hurt hero does not run into the corner
-        if fit and min(fit, key=lambda x: (cheb(x.pos, q0), x.name)) is h and pick('go for the receipt'): return do(s, h, pick('go for the receipt'))      # heal a friend who is down or at two fifths or less (new-heroes game, 30 Dec: both healers did)
+        # Table habit, from the 8 recorded vault fights with a runner (1 Jan): in round 1 a hero other than Hilda sets off (Brannoc 5 times,
+        # Pip, Corin), is stopped by the tripwire, and the receipt is taken in round 2 by whoever is nearest then, Hilda included.
+        fit = [x for x in s.up() if x.hp * 2 >= x.max and (s.round > 1 or x.name != 'Hilda')]
+        pref = dict(Brannoc=0, Corin=1, Pip=2, Tamsin=3, Sereth=4, Hilda=5)
+        key = (lambda x: (pref[x.name],)) if s.round == 1 else (lambda x: (cheb(x.pos, q0), x.name))
+        if fit and min(fit, key=key) is h and pick('go for the receipt'): return do(s, h, pick('go for the receipt'))      # heal a friend who is down or at two fifths or less (new-heroes game, 30 Dec: both healers did)
     if nm == 'Hilda': o = (at('a', 'Second Wind') if h.hp * 2 <= h.max else None) or at('hammer') or at('axe')
     elif nm == 'Pip':
         if down: o = at('Sacred Flame', 'Healing Word')
@@ -521,7 +560,18 @@ def table(s, h):
     elif nm == 'Sereth':
         if s.slots['Sereth'] and len(s.sleep_block(h)) >= 2 and s.round <= 2: o = pick('Sleep')
         o = o or at('Fire Bolt')
-    elif nm == 'Brannoc': o = at('shortsword') or at('shortbow') or at('light crossbow')
+    elif nm == 'Brannoc':
+        # Recorded Brannocs (23 road fights, 9 vault fights) never fell: they stab a foe a friend is already fighting, for Sneak Attack,
+        # and do not walk up to a fresh foe alone.
+        eng = [f for f in F if any(x is not h and s.adj(x.pos, f.pos) for x in s.up())]
+        if eng:
+            t2 = min(eng, key=lambda f: (f.hp, f.num)); i2 = [i for i, f in enumerate(F) if f is t2][0]
+            c = [x for x in O if 'shortsword' in x[0][0] and len(x[0]) == 1]
+            o = c[i2] if len(c) == len(F) else None
+        if not o:
+            c = [x for x in O if 'thrown dagger' in x[0][0]]
+            o = c[0] if c else None
+        o = o or at('shortbow') or at('light crossbow') or pick('Dodge') or at('shortsword')
     elif nm == 'Corin':
         if down: o = at('Vicious Mockery', 'Healing Word')
         o = o or (at('Vicious Mockery', 'Bardic Inspiration') if s.round == 1 else None) or at('Vicious Mockery')
