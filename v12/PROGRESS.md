@@ -871,7 +871,7 @@ Rulings, Joe, 20:26 to 21:40: clashes 176 to 180 (one-minute effects to the cast
 
 - 31 Dec 22:25 UTC. Draft fight attributes tables on the Dragon map (clash 181). FROM THE MAP: F1 no first strike, no talking; F2 the box timer, the tripwire, the two ways in; F3 asleep, two ways past, the boulder gives cover, rubble. PROPOSED BY ME, for Joe to rule: F1 first spell Possible on Perception 12, long grass on Lynx E3 to E5; F2 first spell Allowed, first strike and hide Possible by the tunnel on Stealth 12; F3 trap laid Possible on Stealth 10, hide behind the boulder on Bat E4 and E5, ground on Bat rows 1 to 3. Lantern is not yet told how to read the tables.
 
-## 1 January 2027, 00:05 UTC: moves engine, increment 1 (held locally while jobs 65 to 75 run)
+## 31 December 2026, 23:45 UTC: moves engine, increment 1 (held locally while jobs 65 to 75 run)
 
 Joe, 31 Dec 22:26 to 23:31: the simulator's baseline is the best a party can do, found by trying tactics; table play is reported beside it. Goal: the mission's result (win, partial, lose from the map's Exits), then survival, then kit. No spells or Fate in the goal. Normal only. Fate removed from the scorecard (clash 182). Group A hero level 2 picks signed off without tests (Lucky break, Hearty, Hardened, Extra slot, Fleet-footed, Keen senses); Group B in jobs 74 and 75.
 
@@ -889,7 +889,7 @@ Findings so far. (1) Traps cost about 5 hit points a mission of about 41. (2) Th
 
 Next: cover, height, difficult ground, the pit; one-use cards; Healer, Tavern brawler; hiding; the map's draft tables as settings; habits as choices; then the round-by-round check, and stop.
 
-## 1 January 2027, 00:50 UTC: the round-by-round check of the moves engine against recorded hero level 1 Dragon fights
+## 31 December 2026, 23:55 UTC: the round-by-round check of the moves engine against recorded hero level 1 Dragon fights
 
 Records used: 23 road fights and 9 vault fights in `dev/tests` (CAMP2, the new-heroes game, and the scenario runs that fork from those two games). Only 3 are whole independent missions; the forks share their game's initiative order and many were played to a forced plan.
 
