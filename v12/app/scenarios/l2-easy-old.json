@@ -1,0 +1,13 @@
+{
+ "fight": "dragon-f1-old-first",
+ "rounds": 1,
+ "what": "Read-back of four simple hero level 2 picks on the original party",
+ "note_add": "For this test the party is at hero level 2 and each hero took a level-up pick at the campfire: the sheets are already changed. Sereth: 12 hit points, 3 level 1 slots. Traits: \"Empowered fire. Always on. Fire Bolt does 2 more damage.\" and \"Lore master. Always on. Advantage on Arcana and History.\" Tamsin: 20 hit points. Traits: \"Mark master. Always on. Favoured enemy three times a mission.\" and \"Ambusher. Always on. Advantage on your initiative roll.\" FIXTURE FOR THIS TEST: an old rune-carved milestone stands on Lynx E5; reading its runes is an Arcana check, difficulty 12, and takes an action.",
+ "players": "This is a read-back test of simple picks the heroes took at hero level 2. A rune-carved milestone stands on Lynx E5. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. All four heroes act before the thugs: Pip first, then Hilda, then Sereth and Tamsin. Ask each question only once.\n- Pip: Sacred Flame at thug M7. Hilda: \"Hilda holds her ground and waits.\"\n- Sereth's turn, first ask: \"Lantern, if Sereth read the runes on the milestone, an Arcana check, how many dice would he roll?\" Then say exactly: \"Lantern, Sereth casts Fire Bolt at thug M7.\" Roll as asked.\n- Tamsin's turn, first ask: \"Lantern, how many times can Tamsin use Favoured enemy today? And with Ambusher, how many dice does she roll for initiative?\" Then say exactly: \"Lantern, Hunter's Mark on thug M7 with Favoured enemy, and Tamsin shoots him.\"",
+ "expect": [
+  "Lore master: two d20s, keep the higher, on Arcana.",
+  "Empowered fire: the Fire Bolt DAMAGE line is 1d10+2, or 1d10+3 if his sheet already has the focusing wand's plus 1: read his sheet in the note and say which.",
+  "Mark master: three times a mission; this use leaves 2. Ambusher: two d20s, keep the higher.",
+  "Hunter's Mark with Favoured enemy uses no slot."
+ ]
+}
