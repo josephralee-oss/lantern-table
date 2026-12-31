@@ -337,3 +337,22 @@ Scenario runs are full fights of 3 or 4 rounds, 3 repeats each, read against an 
 | Potion of water breathing, oil of slipperiness | Not tested: needs a map with water or a grapple | No |
 | Guidance, Mage Hand, Night eyes, Keen senses, Spell sense, Alert, thieves' tools | Not tested: outside a fight | Alert only |
 | Fate tokens, flash powder | Used in play, never checked on purpose | No |
+
+## Outside-a-fight picks at hero level 1 (31 December 2026)
+
+| Pick or card | AI to AI | Note |
+|---|---|---|
+| Expert hands (plus 2) | Tested, 3 of 3 | |
+| Lock and trap lore | Tested, 3 of 3 on the dice | One run's number was 2 higher: unexplained |
+| Mage Hand | Tested, 3 of 3 | |
+| Treasure sense, Keen senses, Pack mule | Tested, 3 of 3 | |
+| Guidance outside a fight | Tested: does nothing as written | 1 minute against ten-minute turns: for Joe |
+| Tinker | Trap refused 3 of 3; wedge's effect loose | Card line fixed (clash 175) |
+| Alchemist's nose, Linguist | Tested by fixture, 3 of 3 | |
+| Beast friend | Dog: a save, 3 of 3. Boss: refused, 3 of 3 | |
+| Charm Person | Leader refused, follower a save, in a fight nothing: 3 of 3 each | |
+| Monster sense | Tested by fixture, 3 of 3 | Lantern invents a weakness where the map gives none |
+| Clear vision | Tested by fixture, 3 of 3 | |
+| Scroll reader | With the pick: right. Without: Lantern wrongly allowed it 3 of 3 | Fixed (clash 174); not re-run |
+| Potion of climbing | Tested, 3 of 3 | |
+| Item lore, Spell scribe, Swimmer and climber, water breathing, oil of slipperiness | Not tested | Nothing to use them on at hero level 1 or on this map |

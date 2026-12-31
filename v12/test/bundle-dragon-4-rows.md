@@ -173,7 +173,7 @@ After a command that does not end the turn, say briefly what the hero still has 
 | Shield | Asked after an attack roll hits. Plus 5 armour class until the hero's next turn, against every attack. It uses the reaction and a level 1 slot |
 | Shield wall and other reactions to a friend being attacked | Asked before the attack is rolled |
 | Healing Word | A bonus action, so the hero's action is still free |
-| A scroll | Does what its card says, once. Reading it takes the action. The card goes back in the box |
+| A scroll | Does what its card says, once. Only Sereth, or a hero with Scroll reader, can read one. Reading it takes the action. The card goes back in the box |
 | A potion | A bonus action to drink |
 | A thrown weapon | Drawing it is part of the throw, even with both hands full: nothing held is put away or dropped. It lands on the target's square as a Dropped marker |
 | Caltrops | Only on an empty floor square beside the hero: never a pit, water, a Blocked square or a square with a creature on it |

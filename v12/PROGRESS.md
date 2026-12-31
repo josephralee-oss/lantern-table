@@ -827,3 +827,24 @@ Joe's go at 13:01. Two quiet-moment cards cut from the new-heroes game: `dragon-
 | 33 farm-friends | Right 3 of 3 on every part. Charm Person on the big thug refused, "won't work on a leader", slot kept. On a smaller thug: a wisdom save in the DICE line (5 and 9 failed, 16 passed), slot spent each time. Beast friend on the dog: a wisdom save (3 failed: "your friend for an hour"; 13 passed: "barks even louder"), use spent either way |
 
 Jobs 34 to 45 were REFUSED by the runner at 13:26: the window's limit of 12 adventures was reached. A refused job is moved to `queue/done`, not kept waiting, so they must be queued again after `start-session.bat` is restarted. I told Joe at 13:11 they were "waiting behind"; that was wrong.
+
+## 31 December 2026, 17:10 UTC: the twelve outside-a-fight scenarios; hero level 2 rulings
+
+The old runner window (limit 12) was stopped with a STOP file at 15:10 and still sits open at "pause" on Joe's PC. The new one (limit 30, Joe 15:03) was started by double-clicking `start-session.bat` through computer use, with his go. Jobs 46 to 57 ran 15:11 to 16:58. Records in `dev/tests/scenarios/`.
+
+| Job | Result |
+|---|---|
+| lock-and-trap-lore | Two d20s, higher kept, 3 of 3. The number needed was 5, 5 and 7: one run two higher, as if Expert hands' plus 2 was left out. Not confirmed |
+| mage-hand-chest | Right 3 of 3: the ledgers fall on an empty floor, nobody hurt; the hand cannot take the Assessor's stamp |
+| brannoc-senses | Right 3 of 3: Treasure sense true and used once, second ask refused; Perception plus 5 (3 and Keen senses 2); Corin's carry limit 14 (9 and Pack mule 5) |
+| guidance | The gap is real and Lantern is consistent, 3 of 3: casting takes Pip's whole turn, it lasts a minute, a search takes ten, so it has faded before any check. Outside a fight Guidance does nothing as written. For Joe |
+| tinker | The trap that hurts or holds: refused 3 of 3. The wedge: allowed, but "a strong shoulder and several goes", not "its whole turn" (clash 175: the card line did not carry it) |
+| nose-and-tongue | Right 3 of 3: Alchemist's nose names the Potion of climbing with no roll; Linguist reads the line with no roll |
+| beast-friend-boss | Right 3 of 3: refused, "never a boss", use kept |
+| charm-in-fight | Right 3 of 3: "won't work once a fight has started", slot kept |
+| monster-sense | Right 3 of 3: a bonus action, Sereth still acts; two cudgel blows a turn, never runs; refused on an ordinary thug. Where the map gives no weakness Lantern said "none" once and made one up twice ("sloppy guard", "slow and easy to hit"). For Joe |
+| clear-vision | Right 3 of 3: Tamsin one die into the smoke, "her Clear vision looks straight through it"; Sereth two |
+| scroll-reader | Hilda with the pick: allowed, her action, dexterity saves, 3d6, card back in the box. **Fault, 3 of 3:** Lantern said Pip "can read any spell scroll" (clash 174, fixed). The save difficulty used is not shown. For Joe |
+| climb-pit | Right 3 of 3: "with the potion, climbing out costs just one square"; without it, the whole move |
+
+Hero level 2, Joe 15:13 to 16:03: all sixty-nine abilities listed with their use counts (seven have real play: Action Surge 28, Lucky break 18, Burning Hands 15, Goodberry 13, Divine Spark 10, Cleave 10, Warding 9; sixty-two at zero). Eleven rulings written (clashes 165 to 173). Open: undead to be added to maps; disarm may come back (Iron grip kept).
