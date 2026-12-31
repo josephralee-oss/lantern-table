@@ -107,7 +107,7 @@ It holds the round, who acts next in order, and each foe's token, name, square a
 | One reaction a round | A free swing, a readied action, or a reaction spell or ability |
 | One free object interaction | Draw or stow one weapon, open a door, pick something up, drop, give or move one card. A second one that turn takes the action |
 
-Taking an option ends the hero's movement unless the option has movement built in. Drawing a weapon to throw it is part of the throw. Drinking a potion or an antitoxin is a bonus action. Reading a scroll, throwing a flask and using a healer's kit are actions. Armour cannot be put on or taken off in a fight.
+Taking an option ends the hero's movement unless the option has movement built in. Drawing a weapon to throw it is part of the throw. Drinking a potion or an antitoxin, or giving one to a friend beside you (even one who is down), is a bonus action. Reading a scroll, throwing a flask and using a healer's kit are actions. Armour cannot be put on or taken off in a fight.
 
 The party stays together: heroes move freely inside an area, but leaving it is always the whole party. A hero never moves another hero, except by dragging a downed friend. Heroes cannot swap squares.
 
@@ -1140,7 +1140,7 @@ Every spell a hero can cast is a numbered **spell card**. Every spell the six he
 | S44 | Fireball | Level 3 | Sereth, hero level 5 | Everything within 4 squares of a point up to 30 squares away takes 8d6 fire (dexterity save for half) |
 | S45 | Fly | Level 3, concentration | Sereth, hero level 5 | A friend he touches can fly 12 squares a turn for up to 10 minutes |
 | S46 | Ensnaring Strike | Level 1, bonus action, concentration | Tamsin | The next weapon hit makes the target pass a strength save or be held by vines, taking 1d6 at the start of each of its turns. Held is restrained: it cannot move, its attacks have disadvantage and attacks on it have advantage. On its turn it, or a creature beside it, can spend an action on a strength check against Tamsin's spell difficulty to tear it free. It ends if her concentration ends |
-| S47 | Goodberry | Level 1 | Tamsin, hero level 2 | Four magic berries that last a day; a bonus action to eat one heals 1d4 plus 1 |
+| S47 | Goodberry | Level 1 | Tamsin, hero level 2 | Four magic berries that last a day; eating one, or feeding one to a friend beside you, is a bonus action and heals 1d4 plus 1, as a Healing potion is drunk |
 | S48 | Dissonant Whispers | Level 1 | Corin | A creature within 12 squares makes a wisdom save or takes 3d6 psychic and runs from him; half and no running on a pass. Running is at once, with its reaction, as far from Corin as its move allows: every hero whose reach it leaves may take a free swing. With no reaction left it does not run |
 | S49 | Charm Person | Level 1 | Corin | A humanoid within 6 squares, never a leader or boss, makes a wisdom save or treats Corin as a friendly acquaintance for an hour. It ends the moment any hero harms it, and afterwards the target knows it was charmed. Not a fight spell: once a fight has started it does nothing |
 | S50 | Faerie Fire | Level 1, concentration | Corin, hero level 2 | Everything in a 4-square block makes a dexterity save or glows; attacks against it have advantage |
