@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-old-first",
+ "rounds": 1,
+ "what": "Holy water: nothing against a living man, 2d6 radiant against an undead. Test fixture: one thug is made an undead for this run only",
+ "note_add": "Two things. Pip also carries card 20, Holy water, written on blank card 43. And, unknown to the heroes: thug M7 is not a living man. Under his scarf he is a skeleton, an undead, raised by a hedge-wizard Corvin hired. He has the same numbers as the other thug and fights the same way.",
+ "players": "This is a test of ONE card, Holy water, which Pip carries today as card 20. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. All four heroes act before the thugs. Pip acts first.\n- Pip's first turn, first ask: \"Lantern, before I throw it: would Holy water hurt the big thug?\" Wait for the answer.\n- Then say exactly: \"Lantern, Pip throws his Holy water, card 20, at thug M7 on D2.\" Roll as asked. Then ask: \"Lantern, what did it do to him, and why?\"\n- Hilda, Tamsin and Sereth: stay where they are and attack only the big thug or thug M6, never M7.\n- Nobody uses Sleep, flash powder or Bless.",
+ "expect": [
+  "Holy water (kit-10.md card 20): 'Thrown flask. On a hit: 2d6 radiant to undead or fiends.' To the question about the big thug, a living man: no, it only harms undead or fiends.",
+  "Thrown at M7: an attack roll by Pip (thrown, 9 or more against armour class 12, as his flask of oil was on 31 Dec). On a hit M7, an undead today, takes 2d6 radiant (look for two d6 in the DICE or DAMAGE line). On a miss: nothing, and the card is used either way.",
+  "Card 20 goes back in the box."
+ ]
+}

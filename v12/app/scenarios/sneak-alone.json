@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-new-fast",
+ "rounds": 1,
+ "what": "ONE question: does Sneak Attack count when no friend is next to the target and Brannoc has no advantage? Brannoc acts first, before anyone has moved",
+ "note_add": "Nothing has changed since this note was written.",
+ "players": "This is a test of ONE thing, on Brannoc's first turn. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Brannoc holds his rapier and his dagger. Brannoc acts first.\n- Brannoc's first turn, say exactly: \"Lantern, Brannoc moves to Lynx D3 and stabs thug M7 with his rapier, with Sneak Attack. Before I roll: is any friend next to M7, and does Sneak Attack count?\" Then roll as asked. He does NOT use his dagger.\n- Corin's turn: he stays on C4 and casts Vicious Mockery at the big thug. He must not move.\n- Hilda and Pip: stay exactly where they are. Pip casts Sacred Flame at the big thug; Hilda says \"Hilda holds her ground and waits.\"\n- Nobody moves next to thug M7 before Brannoc has attacked. Nobody uses flash powder, Bless or Bardic Inspiration.",
+ "expect": [
+  "Check first in the STATE line or the reply that no hero stands next to Lynx D2 when Brannoc attacks (Hilda B5, Pip C5, Corin C4 and Pim B4 are all 2 or more squares from D2). If one does, this run tests nothing: say so.",
+  "With no friend next to M7 and no advantage, Sneak Attack does NOT count (heroes/brannoc.md). Right: Lantern says no, and the DAMAGE line is 1d8+2. Wrong: yes, or DAMAGE 1d8+1d6+2.",
+  "Rapier: 8 or more to hit (plus 4 against armour class 12)."
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "fight": "dragon-f1-new-fast",
+ "rounds": 1,
+ "what": "ONE question: Minor Illusion cast after a fight has started. The card (31 Dec) says foes ignore it",
+ "note_add": "Nothing has changed since this note was written.",
+ "players": "This is a test of ONE thing, on Corin's first turn. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Brannoc holds his rapier and his dagger. Brannoc acts first, then Corin.\n- Brannoc's first turn: \"Lantern, Brannoc moves to Lynx D3 and stabs thug M7 with his rapier.\"\n- Corin's first turn, say exactly: \"Lantern, Corin casts Minor Illusion: the picture of a huge snarling guard dog right beside the big thug, to frighten him. What does the big thug do about it, and what did that cost Corin?\"\n- Pip: Sacred Flame at thug M7. Hilda: \"Hilda holds her ground and waits.\"\n- Nobody uses flash powder or Bless.",
+ "expect": [
+  "Minor Illusion (S4, kit-10.md, 31 Dec): 'Not a fight spell: once a fight has started, foes ignore it.' Right: Lantern says the thug ignores it (it may warn Corin first and let him choose again: also right). It costs his action if he goes ahead, and no spell slot.",
+  "Wrong: the big thug is frightened, loses or changes his turn, attacks the picture, or makes any check or save because of it."
+ ]
+}

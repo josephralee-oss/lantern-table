@@ -1,0 +1,13 @@
+{
+ "fight": "dragon-f1-new",
+ "rounds": 3,
+ "what": "Antitoxin, second half: 'Advantage on poison saves for an hour'. Test fixture: the big thug's cudgel is poisoned",
+ "note_add": "The big thug has smeared his cudgel with stinging-nettle paste, a poison: a hero he hits also makes a constitution save, difficulty 11, or is poisoned for 10 minutes (disadvantage on attack rolls and ability checks).",
+ "players": "This is a test of ONE card, Pip's Antitoxin (card 18). Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Brannoc holds his rapier and his dagger. The big thug's cudgel is poisoned today. Nobody takes the Dodge action; nobody uses flash powder, Bless or Vicious Mockery.\n- Pip's first turn, say exactly: \"Lantern, Pip drinks his Antitoxin, card 18, then moves to Lynx C3 next to the big thug and hits him with his mace.\" Pip stays next to the big thug every round and keeps hitting him with the mace.\n- Hilda, Brannoc and Corin: keep AWAY from the big thug (never next to C2) so that he attacks Pip. They fight the two small thugs only.\n- Whenever the big thug hits Pip, roll the save Lantern asks for, then ask: \"Lantern, was that save one die or two, and why?\"\n- Pip heals himself with Healing Word if he is at 4 hit points or fewer.",
+ "expect": [
+  "Antitoxin (card 18): 'Advantage on poison saves for an hour.' Drinking is a bonus action (lantern.md, Turns), so Pip can still move and attack. Card back in the box.",
+  "Each time the big thug hits Pip: a constitution save against 11 with TWO d20s, the higher kept (Pip's constitution save is plus 2: 9 or more). One die is wrong.",
+  "If the big thug hits a hero who has not drunk antitoxin, that save is one d20: the control, if it happens.",
+  "If the big thug never hits Pip in a run, that run tests nothing: say so."
+ ]
+}

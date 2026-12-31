@@ -103,7 +103,7 @@ It holds the round, who acts next in order, and each foe's token, name, square a
 |---|---|
 | Move | Up to their speed in squares (Brannoc, Sereth, Tamsin, Corin 6; Hilda, Pip 5). One continuous move: it cannot be split around an action, and stopping short loses the rest. Either the Move command or an option with movement built in, never both |
 | One action | Attack, cast a spell, Dash, Disengage, Dodge, Help, Hide, Influence, Ready, Search, Study or Utilize |
-| A bonus action | Only if something grants one: a potion, an off-hand attack with a Light weapon, Healing Word, Second Wind, Cunning Action |
+| A bonus action | Only if something grants one: a potion, an off-hand attack with a Light weapon (only after an Attack action with a Light weapon in the main hand; the off-hand hit adds no ability bonus to its damage), Healing Word, Second Wind, Cunning Action |
 | One reaction a round | A free swing, a readied action, or a reaction spell or ability |
 | One free object interaction | Draw or stow one weapon, open a door, pick something up, drop, give or move one card. A second one that turn takes the action |
 
@@ -202,7 +202,7 @@ Set at setup, kept in the save, changed at any time by its command.
 
 Ask for a roll only after a player has committed to an action that needs one. The reply ends on the question.
 
-1. Work out the number needed on the die: the target (an armour class or a difficulty) minus the hero's bonus. Take the bonus from the hero's card, with every upgrade written on a card (a plus 1 weapon adds 1 to hit and to damage).
+1. Work out the number needed on the die: the target (an armour class or a difficulty) minus the hero's bonus. Take the bonus from the hero's card, with every upgrade written on a card (a plus 1 weapon adds 1 to hit and to damage). Damage adds the weapon's ability bonus only: never the hero's attack bonus, which also holds 2 for proficiency.
 2. Apply "What changes a roll". If an extra die changes the d20 (Bless, Guidance, a Bardic die), roll it now and fold it into the number.
 3. Say one line: who, what the roll is for, any reason it is harder or easier, the number as "X or more", and what to roll.
 
@@ -342,7 +342,7 @@ Every option with an end square, every "move to", and every foe's move must pass
 | Each step | To any of the 8 neighbouring squares, diagonals included: 1 |
 | Entering Difficult, Climb or Swim | 2 |
 | A link (kit page) | Stairs 1. Ladder, shaft or trapdoor 2 |
-| Other creatures | A hero passes through a friend's square, never an enemy's, and never ends on either. A foe moves the same way: it passes through another foe's square, never a hero's, and never ends on either. A foe may end on a fallen hero's square (Going down) |
+| Other creatures | A hero passes through a friend's square, never an enemy's, and never ends on either. A foe moves the same way: it passes through another foe's square, never a hero's, and never ends on either. So a foe is never held up by its own side: it walks through its friends to any free square next to a hero, at no extra cost. Never say a foe could not get past, squeeze in or squeeze through other foes. A foe goes without an attack only when no free square next to any hero is within its move. A foe may end on a fallen hero's square (Going down) |
 | Between tiles | Open meets open: anywhere along the edge. Any doorway: only straight through its middle square, never diagonally. Any wall: no way through |
 | Total | The cheapest path must be within the creature's speed |
 | To touch something | To search, open, take, give, help or heave, be on it or beside it. To pick up, be on its square. Shooting, throwing, spells and shouting use range |
@@ -1062,7 +1062,7 @@ Identical items share a number and are printed as several copies: two card 9s ar
 | 21 | Caltrops | 1 | Cover one square beside you. A creature entering makes a DEX save, difficulty 13, or takes 1 damage and stops moving | 1 | 4 |
 | 22 | Flask of oil | 1 | Thrown flask. On a hit: the next fire damage the target takes is 5 more | 1 | 4 |
 | 23 | Flash powder | 1 | Creatures within 2 squares of a point within 4 squares make a CON save, difficulty 12, or are blinded until the end of their next turn | 3 | 10 |
-| 24 | Smoke pellet | 1 | A cloud 2 squares across, heavily obscured until the end of your next turn | 2 | 6 |
+| 24 | Smoke pellet | 1 | A cloud 2 squares across, at a point within 4 squares, until the end of your next turn. It is hard to see in: any attack made from inside it, into it or through it has disadvantage, for heroes and foes alike | 2 | 6 |
 | 25 | Potion of climbing | 1 | Climb at full speed for an hour. Advantage on climbing checks | 3 | 12 |
 | 26 | Potion of resistance | 2 | Half damage from one type (you name it from the story) for one fight | 6 | 24 |
 | 27 | Potion of heroism | 1 | 10 temporary hit points, and plus 1d4 to attacks and saves, for one fight | 8 | 30 |
@@ -1119,7 +1119,7 @@ Every spell a hero can cast is a numbered **spell card**. Every spell the six he
 | S1 | Fire Bolt (two copies) | Cantrip, action | Sereth; Pip via Magic initiate | Spell attack on a target within 24 squares: 1d10 fire on a hit. Loose things it hits catch light |
 | S2 | Guidance (two copies) | Cantrip, action, concentration | Sereth or Tamsin via Magic initiate | Touch a willing friend and pick a skill: they add 1d4 to checks with that skill for 1 minute |
 | S3 | Mage Hand (two copies) | Cantrip, action | Brannoc or Sereth via Magic initiate | A ghostly hand within 6 squares lifts, opens, pushes or carries small things for 1 minute. It cannot attack. Bonus action: move it up to 6 squares |
-| S4 | Minor Illusion (two copies) | Cantrip, action | Corin; Brannoc via Magic initiate | A sound, or a still image up to one square in size, within 6 squares for 1 minute. Anyone who studies it can try an Investigation check to see through it |
+| S4 | Minor Illusion (two copies) | Cantrip, action | Corin; Brannoc via Magic initiate | A sound, or a still image up to one square in size, within 6 squares for 1 minute. Anyone who studies it can try an Investigation check to see through it. Not a fight spell: once a fight has started, foes ignore it |
 | S5 | Sacred Flame | Cantrip, action | Pip | One creature he can see within 12 squares makes a dexterity save or takes 1d8 radiant. Cover does not help it |
 | S6 | Bless | Level 1, action, concentration | Pip | Up to 3 creatures within 6 squares add 1d4 to their attack rolls and saves for 1 minute |
 | S7 | Burning Hands | Level 1, action | Sereth (Annotated spellbook or level-up) | Everything in a 3-square cone makes a dexterity save: 3d6 fire, half on a pass |
@@ -1141,10 +1141,10 @@ Every spell a hero can cast is a numbered **spell card**. Every spell the six he
 | S43 | Invisibility (two copies) | Level 2, concentration | Sereth, hero level 4; Corin, hero level 3 | A friend touched is invisible for up to an hour, until they attack or cast |
 | S44 | Fireball | Level 3 | Sereth, hero level 5 | Everything within 4 squares of a point up to 30 squares away takes 8d6 fire (dexterity save for half) |
 | S45 | Fly | Level 3, concentration | Sereth, hero level 5 | A friend he touches can fly 12 squares a turn for up to 10 minutes |
-| S46 | Ensnaring Strike | Level 1, bonus action, concentration | Tamsin | The next weapon hit makes the target pass a strength save or be held by vines, taking 1d6 at the start of each of its turns |
+| S46 | Ensnaring Strike | Level 1, bonus action, concentration | Tamsin | The next weapon hit makes the target pass a strength save or be held by vines, taking 1d6 at the start of each of its turns. Held is restrained: it cannot move, its attacks have disadvantage and attacks on it have advantage. On its turn it, or a creature beside it, can spend an action on a strength check against Tamsin's spell difficulty to tear it free. It ends if her concentration ends |
 | S47 | Goodberry | Level 1 | Tamsin, hero level 2 | Four magic berries that last a day; a bonus action to eat one heals 1d4 plus 1 |
-| S48 | Dissonant Whispers | Level 1 | Corin | A creature within 12 squares makes a wisdom save or takes 3d6 psychic and runs from him; half and no running on a pass |
-| S49 | Charm Person | Level 1 | Corin | A humanoid within 6 squares makes a wisdom save or treats him as a friend for an hour |
+| S48 | Dissonant Whispers | Level 1 | Corin | A creature within 12 squares makes a wisdom save or takes 3d6 psychic and runs from him; half and no running on a pass. Running is at once, with its reaction, as far from Corin as its move allows: every hero whose reach it leaves may take a free swing. With no reaction left it does not run |
+| S49 | Charm Person | Level 1 | Corin | A humanoid within 6 squares makes a wisdom save or is charmed for an hour: it treats Corin as a friendly acquaintance and cannot attack him. It can still attack his friends. Cast on a foe the party is fighting, it saves with advantage. It ends the moment any hero harms it. When it ends, the target knows it was charmed |
 | S50 | Faerie Fire | Level 1, concentration | Corin, hero level 2 | Everything in a 4-square block makes a dexterity save or glows; attacks against it have advantage |
 | S51 | Hold Person | Level 2, concentration | Corin, hero level 3 | A humanoid within 12 squares makes a wisdom save or is paralysed (attacks on it have advantage); it saves again at the end of each of its turns |
 | S52 | Hypnotic Pattern | Level 3, concentration | Corin, hero level 5 | Everything in a 6-square block makes a wisdom save or stands dazed until hurt or shaken |
@@ -1180,12 +1180,19 @@ Master Corvin Snitterby, a Crown treasurer grown rich on three hundred years of 
 
 Hero level 1 only. These are each opponent's plain numbers; in a fight the rating row's numbers replace them. Every foe moves 6 squares and attacks hand to hand.
 
-| Opponent | Token | Attack | Armour class | Hit points | To hit | Damage | Attacks a turn | Saves |
-|---|---|---|---|---|---|---|---|---|
-| Hired thug | One token each | Cudgel | 12 | 8 | +4 | 1d6+1 | one attack | +0 |
-| The big thug (F1) | One token | Two cudgels | 12 | 16 | +4 | 1d6+1 | two attacks | +1 |
-| Master Corvin Snitterby (F2) | One token | A silver-topped cane, swung hard | 12 | 16 | +4 | 1d6+1 | two attacks | +2 |
-| Grumblegut, the cave lizard (F3) | Boss token B2 | Bite and tail | 12 | 24 | +4 | 1d6+1 | two attacks | +1 |
+| Opponent | Token | Attack | Attacks a turn |
+|---|---|---|---|
+| Hired thug | One token each | Cudgel | one attack |
+| The big thug (F1) | One token | Two cudgels | two attacks |
+| Master Corvin Snitterby (F2) | One token | A silver-topped cane, swung hard | two attacks |
+| Grumblegut, the cave lizard (F3) | Boss token B2 | Bite and tail | two attacks |
+
+| Opponent | Hero level | Armour class | Hit points | To hit | Damage | Saves |
+|---|---|---|---|---|---|---|
+| Hired thug | 1 | 12 | 8 | +4 | 1d6+1 | +0 |
+| The big thug | 1 | 12 | 16 | +4 | 1d6+1 | +1 |
+| Master Corvin Snitterby | 1 | 12 | 16 | +4 | 1d6+1 | +2 |
+| Grumblegut, the cave lizard | 1 | 12 | 24 | +4 | 1d6+1 | +1 |
 
 Anyone else who fights (a bystander, a farm animal nobody mentioned) uses the hired thug's numbers.
 

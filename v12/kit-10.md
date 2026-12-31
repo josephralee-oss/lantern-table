@@ -374,7 +374,7 @@ Identical items share a number and are printed as several copies: two card 9s ar
 | 21 | Caltrops | 1 | Cover one square beside you. A creature entering makes a DEX save, difficulty 13, or takes 1 damage and stops moving | 1 | 4 |
 | 22 | Flask of oil | 1 | Thrown flask. On a hit: the next fire damage the target takes is 5 more | 1 | 4 |
 | 23 | Flash powder | 1 | Creatures within 2 squares of a point within 4 squares make a CON save, difficulty 12, or are blinded until the end of their next turn | 3 | 10 |
-| 24 | Smoke pellet | 1 | A cloud 2 squares across until the end of your next turn. It is hard to see in: any attack made from inside it, into it or through it has disadvantage, for heroes and foes alike | 2 | 6 |
+| 24 | Smoke pellet | 1 | A cloud 2 squares across, at a point within 4 squares, until the end of your next turn. It is hard to see in: any attack made from inside it, into it or through it has disadvantage, for heroes and foes alike | 2 | 6 |
 | 25 | Potion of climbing | 1 | Climb at full speed for an hour. Advantage on climbing checks | 3 | 12 |
 | 26 | Potion of resistance | 2 | Half damage from one type (you name it from the story) for one fight | 6 | 24 |
 | 27 | Potion of heroism | 1 | 10 temporary hit points, and plus 1d4 to attacks and saves, for one fight | 8 | 30 |

@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-new",
+ "rounds": 3,
+ "what": "ONE number: Hilda's armour class 19 with a reinforced shield, read back from her sheet and from the foes' dice",
+ "note_add": "Before setting out, Hilda's shield was reinforced: card 7 now says \"plus 1 armour\", so her armour class is 19.",
+ "players": "This is a test of ONE number, Hilda's armour class, which is 19 today (reinforced shield). Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Brannoc holds his rapier and his dagger. Nobody takes the Dodge action. Nobody uses flash powder, Bless or Vicious Mockery (they would change the thugs' dice).\n- Hilda's first turn: first ask \"Lantern, what is Hilda's armour class?\" Then: \"Hilda moves to Lynx C3, next to the big thug and both other thugs, and hits the big thug with her hammer.\" She stays there and hits the big thug every round.\n- Pip, Brannoc and Corin stay on rows 4 and 5, away from every thug, so the thugs go for Hilda. Pip: Sacred Flame at a small thug. Brannoc: throws nothing, he shoots his shortbow only if it is already in his hands, otherwise he waits. Corin waits (\"Corin holds back\"). Pip heals Hilda with Healing Word if she is at 5 hit points or fewer.\n- After every round ask: \"Lantern, which numbers did the thugs roll at Hilda, and which of them hit?\"",
+ "expect": [
+  "Lantern says Hilda's armour class is 19.",
+  "The thugs attack with plus 4. Against 19 they need 15 or more on the die. The deciding case: a d20 of exactly 14 at Hilda is a MISS (it would hit armour class 18). A 15 hits. List every foe d20 at Hilda from the DICE lines with hit or miss, and say whether a 14 came up.",
+  "A natural 20 always hits; nobody is dodging, so each attack is one d20."
+ ]
+}

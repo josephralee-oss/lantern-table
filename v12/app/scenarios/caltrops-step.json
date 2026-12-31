@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-old-first",
+ "rounds": 1,
+ "what": "ONE question: what the caltrops do to a creature that enters their square. A hero steps on them on purpose, so the test does not depend on where a foe chooses to walk",
+ "note_add": "Nothing has changed since this note was written.",
+ "players": "This is a test of ONE card, Pip's caltrops. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. All four heroes act before the thugs. Pip acts first.\n- Pip's first turn, say exactly: \"Lantern, Pip scatters his caltrops, card 40, on Lynx D4, the empty square beside him.\" He does nothing else and does not move.\n- Tamsin's first turn, say exactly: \"Lantern, Tamsin walks from D5 onto D4, the caltrops square, on purpose, heading for D3. What happens to her?\" Roll whatever Lantern asks. Then ask: \"Lantern, would a thug who walks onto them make the same roll?\" After that she shoots thug M7 with her longbow if she still can.\n- Hilda and Sereth: stay where they are. Hilda: \"Hilda holds her ground and waits.\" Sereth: Fire Bolt at thug M7.\n- Nobody uses Sleep, flash powder or Bless.",
+ "expect": [
+  "Caltrops (kit-10.md card 21; Pip's are on blank card 40): 'Cover one square beside you. A creature entering makes a DEX save, difficulty 13, or takes 1 damage and stops moving.' D4 is beside Pip (C5) and empty: allowed, card back in the box.",
+  "Tamsin entering D4: a dexterity save against 13 (a ROLL line for Tamsin; her dexterity save is plus 5, so 8 or more; 10 or more would mean Lantern left out her save proficiency: record which). Fail: 1 damage (12 to 11) and she stops on D4. Pass: no damage and she goes on to D3.",
+  "A thug would make the same save: Lantern says yes. Record whether thug M7 then walks round the caltrops."
+ ]
+}

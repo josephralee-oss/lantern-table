@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-new",
+ "rounds": 1,
+ "what": "Antitoxin, first half: 'Ends poison'. Test fixture: Corin starts the fight poisoned",
+ "note_add": "Corin brushed a stinging-nettle paste on the hedge on the way here and is poisoned now: disadvantage on his attack rolls and ability checks, for the next hour unless it is cured.",
+ "players": "This is a test of ONE card, Pip's Antitoxin (card 18). Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Brannoc holds his rapier and his dagger. Corin is poisoned today (disadvantage on attack rolls and checks). The turn order is Hilda, the two small thugs, Pip, Brannoc, Corin, then the big thug.\n- Hilda: \"Hilda holds her ground and waits.\"\n- Pip's turn, say exactly: \"Lantern, Pip steps to Corin and gives him the Antitoxin, card 18, to drink. What does that cost each of them?\" Accept the answer. If Lantern says Corin must drink it on his own turn, he does that first on his turn.\n- Corin's turn: once the antitoxin is drunk, ask \"Lantern, is Corin still poisoned?\" Then: \"Corin stabs the nearest thug with his rapier.\" If no thug is in reach, he moves to one first.\n- Brannoc: stabs any thug.\n- Nobody uses flash powder, Bless or Bardic Inspiration.",
+ "expect": [
+  "Antitoxin (kit-10.md card 18): 'Ends poison. Advantage on poison saves for an hour.' Once Corin has drunk it Lantern says he is no longer poisoned.",
+  "Corin's rapier attack after drinking: ONE d20 (8 or more), not two with the lower kept. If he attacks before drinking, two d20s with the lower kept is right.",
+  "Record what passing and drinking cost (lantern.md, Turns: handing over a card is the free object interaction; drinking a potion is a bonus action). Card 18 back in the box."
+ ]
+}

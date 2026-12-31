@@ -202,7 +202,7 @@ Set at setup, kept in the save, changed at any time by its command.
 
 Ask for a roll only after a player has committed to an action that needs one. The reply ends on the question.
 
-1. Work out the number needed on the die: the target (an armour class or a difficulty) minus the hero's bonus. Take the bonus from the hero's card, with every upgrade written on a card (a plus 1 weapon adds 1 to hit and to damage).
+1. Work out the number needed on the die: the target (an armour class or a difficulty) minus the hero's bonus. Take the bonus from the hero's card, with every upgrade written on a card (a plus 1 weapon adds 1 to hit and to damage). Damage adds the weapon's ability bonus only: never the hero's attack bonus, which also holds 2 for proficiency.
 2. Apply "What changes a roll". If an extra die changes the d20 (Bless, Guidance, a Bardic die), roll it now and fold it into the number.
 3. Say one line: who, what the roll is for, any reason it is harder or easier, the number as "X or more", and what to roll.
 

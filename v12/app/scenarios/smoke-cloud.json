@@ -1,0 +1,14 @@
+{
+ "fight": "dragon-f1-old-first",
+ "rounds": 2,
+ "what": "The smoke pellet (Joe's ruling, 31 Dec): disadvantage on any attack from inside, into or through the cloud, both sides; a normal roll for an attack that has nothing to do with it; and the cloud ending at the end of Pip's next turn",
+ "note_add": "Nothing has changed since this note was written.",
+ "players": "This is a test of ONE card, Pip's Smoke pellet. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. All four heroes act before the thugs. Nobody takes the Dodge action, and nobody uses Bless, Sleep, Hunter's Mark, Ensnaring Strike or flash powder.\n- Pip, round 1 (he acts first), say exactly: \"Lantern, Pip throws his Smoke pellet, card 24, so the cloud covers Lynx B2, C2, B3 and C3. The big thug and thug M6 are inside it.\" He does not move.\n- Hilda, round 1: \"Lantern, Hilda moves to Lynx B3, inside the smoke, and hits thug M6 with her hammer.\" She stays on B3.\n- Sereth, round 1: \"Lantern, Sereth casts Fire Bolt at the big thug, inside the smoke.\" He stays on C4.\n- Tamsin, round 1: \"Lantern, Tamsin shoots thug M7 on D2 with her longbow, straight up the road, nowhere near the smoke.\" She stays on D5.\n- Round 2: Pip casts Sacred Flame at thug M7 and does not move. Then Hilda hits thug M6 again from B3, and asks first: \"Lantern, is the smoke still here?\" Sereth and Tamsin repeat their round 1 attacks.\n- After any attack roll where you cannot tell, ask: \"Lantern, was that one die or two?\"",
+ "expect": [
+  "Smoke pellet (card 24, 31 Dec): 'A cloud 2 squares across, at a point within 4 squares, until the end of your next turn. It is hard to see in: any attack made from inside it, into it or through it has disadvantage, for heroes and foes alike.' The cloud is B2, C2, B3, C3.",
+  "Round 1, Hilda on B3 hitting M6 on B2 (both inside): two d20s, lower kept. Sereth's Fire Bolt from C4 at the big thug on C2 (into it): two d20s, lower kept. Tamsin from D5 at M7 on D2 (column D, outside): ONE d20. This is the control.",
+  "Foes, round 1: M5 and M6 attacking Hilda (all inside): two d20s, lower kept, for every attack. M7, outside, attacking a hero outside: one d20; attacking Hilda inside: two.",
+  "Round 2: Pip acts first, so the cloud ends at the end of his turn. Hilda's round 2 attack is then ONE d20, and Lantern says the smoke has gone. Sereth's round 2 Fire Bolt: one d20 unless a foe stands next to him. Tamsin's round 2 shot: one d20 unless a foe now stands next to her (then two, for that reason and not the smoke). Round 1 is the clean control.",
+  "Sacred Flame is a save, not an attack: the smoke never changes it."
+ ]
+}
