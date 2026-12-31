@@ -142,6 +142,8 @@ A second, separate engine, for judging moves, picks and kit against each other. 
 1. **Best play judges moves; it never sizes foes.** A player choosing perfectly beats fights a family would lose. Foe sizing stays with `mapsim.py` and table play.
 2. **A move counts as in the engine only after one real turn of it has been checked against a recorded fight or a scenario run** (`v12/author/test-routine.md`, part D). Until then its numbers are the card's, not the game's.
 
+**Foes choosing a target.** `FOE_PICK=dice` (the default) has a foe roll between equally near heroes, as Lantern's DICE lines show it doing; `FOE_PICK=weakest` has it take the one with fewest hit points. The change took table play from 1.49 to 1.18 falls a mission for the four original heroes (31 December).
+
 **"Worth" is noisy at small K.** With K=8 the pick of the best turn is partly luck, so small positive values are not evidence. Compare moves of the same cost (slot spells with slot spells), and raise K or N before acting on a number.
 
 ### 2.5 The known gaps

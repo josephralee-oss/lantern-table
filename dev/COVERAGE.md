@@ -297,3 +297,34 @@ Same counting as above. Evidence from any hero level counts, since a starting sp
 | Kit items from choice one | caltrops | 0 | 0 | Never |
 | Kit items from choice one | flask of oil | 0 | 0 | Never |
 | Kit items from choice one | scroll | 7 | 0 | In recorded fights |
+
+## Hero level 1 after the scenario runs of 30 and 31 December 2026
+
+Scenario runs are full fights of 3 or 4 rounds, 3 repeats each, read against an expected ruling written from the card (`v12/app/scenarios/*.json`, records in `dev/tests/scenarios/`). "In the engine" means `dev/sim/best.py`.
+
+| Move, pick or card | AI to AI | In the engine |
+|---|---|---|
+| Mage Armor in armour (refused, slot kept) | Tested, 3 of 3 | Not needed |
+| Mage Armor with fine robes (16) | Tested, 3 of 3 | Yes |
+| Ensnaring Strike | Tested, same ruling each run | Yes |
+| Dissonant Whispers, running and the free swing | Tested once each way (fail and pass) | Yes |
+| Charm Person in a fight | Advantage on the save 2 of 2 after the card change (2 of 3 before) | Yes |
+| Charm Person on a creature, on a friend | Tested, 3 of 3 refused or advised against | Not a fight move |
+| Vicious Mockery, next attack only | Tested, right | Yes |
+| Minor Illusion | Outside a fight tested; in a fight Lantern states the rule but no cast was seen | Not a fight move |
+| Sneak Attack with a friend beside the target | Tested | Yes |
+| Sneak Attack with no friend | Queued (`brannoc-alone`) | Yes |
+| Off-hand attack (Light only, no ability bonus) | Tested: refused after a rapier 2 of 2; 1d6 for Hilda's axe and Tamsin's blade | Yes |
+| Thrown dagger, thrown handaxe, Dropped marker | Tested | Yes (no marker) |
+| Weapon swap cost | Queued (`brannoc-alone`) | No |
+| Bardic Inspiration, Rally, one bonus action a turn | Tested | Yes (Rally as a pick) |
+| Twin axes, Savage attacker, Tavern brawler, Shield bash with no shield | Tested | Twin axes and Savage attacker yes; the other two no |
+| Twin blades, Hunter's Mark against the off-hand | Tested | Yes |
+| Flask of oil then fire (+5) | Tested | Oil flag only, nobody throws it |
+| Alchemist's fire burning, caltrops | Queued (`fire-and-caltrops`) | No |
+| Masterwork, light crossbow, Tough, fine lute, focusing wand, Healer | Tested | Yes, except Healer |
+| Reinforced shield (19), blessed holy symbol (+1) | Queued (`brannoc-alone`) | Yes |
+| Smoke pellet | Not tested: "heavily obscured" needs Joe's ruling first | No |
+| Holy water, antitoxin, potions of climbing and water breathing, oil of slipperiness | Not tested: the Dragon has nothing they act on | No |
+| Guidance, Mage Hand, Night eyes, Keen senses, Spell sense, Alert, thieves' tools | Not tested: outside a fight | Alert only |
+| Fate tokens, flash powder | Used in play, never checked on purpose | No |

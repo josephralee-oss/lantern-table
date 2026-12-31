@@ -763,3 +763,5 @@ All six ran to their end, 3 repeats each. Records in `dev/tests/scenarios/`.
 | 19 corin-tricks v2 | The picture needs no roll; Lantern said unprompted "it won't fool anyone mid-fight" | The lizard wandered off in two runs, so no fight started and the in-fight cast was not exercised |
 
 Queued 02:57: `brannoc-alone` (Sneak Attack with no friend, weapon swap cost, Sacred Flame +1, armour class 19, Healer twice) and `fire-and-caltrops`. That is 11 of the window's 12 jobs.
+
+**Engine, 03:05.** Foes now roll between equally near heroes (as Lantern does) instead of taking the weakest: table play 1.0 to 1.8 falls a mission over the fifteen parties, best play 0.6 to 1.4. Real: 1, 0, 0 over three missions, which with so few games is not proof the engine is wrong (about a 1 in 9 chance at 1.25 falls a mission). The one fight recorded in full had foes hit on 3 of 12 rolls where about 5 are expected. More natural hero level 1 games are needed before fitting anything. Results in `dev/tests/best-l1/`; coverage table added to `dev/COVERAGE.md`.

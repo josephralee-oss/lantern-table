@@ -37,6 +37,7 @@ class U:
     def copy(s):
         u = U.__new__(U); u.__dict__ = dict(s.__dict__); return u
 
+FOE_PICK = os.environ.get('FOE_PICK', 'dice')      # 'dice': a foe choosing between equally near heroes rolls for it; 'weakest': it takes the one with fewest hit points
 FIGHTS = []      # [(board, hero squares, [(spec, square)])], set by load()
 def load(step=1, heroes=4, rating=1000):
     import dragon as D, plainmap as P
@@ -239,14 +240,14 @@ class State:
         elif f.burning and not any(s.adj(f.pos, h.pos) for h in ts): f.burning = False; return     # puts the fire out when nobody is on it
         dist, _ = s.paths(f)
         def reach(h): return min([dist[p] for p in dist if s.adj(p, h.pos)] or [99])
-        t = min(ts, key=lambda h: (0 if s.adj(f.pos, h.pos) else 1, reach(h), h.hp, h.name))
+        t = min(ts, key=lambda h: (0 if s.adj(f.pos, h.pos) else 1, reach(h), R.random() if FOE_PICK == 'dice' else h.hp, h.name))      # Lantern rolls a die between equally near heroes (seen in every DICE line, 31 Dec)
         if not s.adj(f.pos, t.pos) and not f.held: s.go_adjacent(f, t)
         if not f.alive or not s.adj(f.pos, t.pos): return
         for _ in range(f.att):
             if t.down:
                 more = [h for h in ts if not h.down and s.adj(f.pos, h.pos)]
                 if not more: break
-                t = min(more, key=lambda h: h.hp)
+                t = min(more, key=lambda h: R.random() if FOE_PICK == 'dice' else h.hp)
             s.foe_hit(f, t)
     # ------------------------------------------------------------ hero moves
     def count(s, label):
