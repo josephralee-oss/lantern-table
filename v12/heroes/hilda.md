@@ -70,7 +70,7 @@ In the order of Hilda's Level-up pool (`stage-levelup.md`). Entries 11 to 15 onl
 | 6 | Hammer blow | Abilities | Once a fight, a hit knocks a foe your size or smaller flat on the ground. | "Hammer blow. Once a fight, when you hit. Say: Lantern, Hammer blow." |
 | 7 | Second breath | Traits | You can use Second Wind twice each mission. | "Second breath. Always on. Second Wind twice a mission." |
 | 8 | Watchful | Traits | When your opportunity attack hits, the foe stops dead. | "Watchful. Always on. Opportunity attack hits stop the foe." |
-| 9 | Taunt | Abilities | Once a fight, goad a foe within 6 squares into attacking you on its next turn. | "Taunt. Once a fight, foe within 6 squares. Say: Lantern, Taunt, and the foe." |
+| 9 | Taunt | Abilities | Once a fight, as a bonus action, goad a foe within 6 squares into attacking you on its next turn. | "Taunt. Once a fight, bonus action, foe within 6 squares. Say: Lantern, Taunt, and the foe." |
 | 10 | Thrower | Traits | Handaxes and daggers fly 6 squares, and drawing one is free. | "Thrower. Always on. Handaxes and daggers throw 6, draw for free." |
 | 11 | Indomitable | Abilities | Once a mission, reroll a save you just failed. | "Indomitable. Once a mission, after a failed save. Say: Lantern, Indomitable." |
 | 12 | Shield master | Traits | While holding a shield, when a dexterity save would halve damage, you take none. | "Shield master. Always on, with a shield. Dexterity saves for half take none." |

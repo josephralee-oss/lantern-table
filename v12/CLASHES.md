@@ -216,3 +216,6 @@ No serious fault. 20 of the 26 fixes from test 2 confirmed in play.
 | 168 | `heroes/brannoc.md`, `heroes/corin.md`, Fast talk | "Once a scene", and a scene is not defined anywhere | Joe, 31 December: twice a mission |
 | 169 | `stage-levelup.md`, Jack of all trades | Silent on initiative | Joe, 31 December: skill checks only (as Guidance, clash 161) |
 | 170 | `kit-10.md` S47 Goodberry, `lantern.md` Turns | Nothing said whether a berry or a potion can be given to a friend, or a friend who is down | Joe, 31 December: a berry works as a Healing potion does. Both: drinking or eating, or giving one to a friend beside you (even one who is down), is a bonus action (SRD 5.2) |
+| 171 | `heroes/brannoc.md`, Vanish | Hide for free once a fight, but Cunning Action already hides as a bonus action every turn | Joe, 31 December: hide anywhere, even in the open, with no check |
+| 172 | `stage-levelup.md`, Channel Divinity | Turn Undead gave no length | Joe, 31 December: a turned undead loses its next 2 turns, or until a hero harms it. (Joe: a later trait could make it 3) |
+| 173 | `heroes/hilda.md` Taunt, `heroes/pip.md` Sanctuary, `heroes/brannoc.md` Poisoner | The card lines gave no cost | Joe, 31 December: a bonus action each |

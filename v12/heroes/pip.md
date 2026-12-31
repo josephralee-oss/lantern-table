@@ -67,7 +67,7 @@ In the order of Pip's Level-up pool (`stage-levelup.md`). Entries 11 to 15 only 
 | 4 | Hearty | Traits | Plus 4 max hit points. | "Hearty. Always on. Plus 4 max hit points." |
 | 5 | Blessed strikes | Abilities | Once a fight, a mace hit does 1d8 more radiant damage. | "Blessed strikes. Once a fight, when your mace hits. Say: Lantern, Blessed strike." |
 | 6 | Free blessing | Abilities | Once a mission, cast Bless without using a spell slot. | "Free blessing. Once a mission, no slot. Say: Lantern, free Bless." |
-| 7 | Sanctuary | Abilities | Once a mission, shield a friend within 6 squares: foes can't attack them until they attack (a foe can try a wisdom save, difficulty 13, to ignore it). | "Sanctuary. Once a mission, friend within 6 squares. Say: Lantern, Sanctuary on, and the friend." |
+| 7 | Sanctuary | Abilities | Once a mission, as a bonus action, shield a friend within 6 squares: foes can't attack them until they attack (a foe can try a wisdom save, difficulty 13, to ignore it). | "Sanctuary. Once a mission, bonus action, friend within 6 squares. Say: Lantern, Sanctuary on, and the friend." |
 | 8 | Truthsense | Traits | Advantage on Insight to spot a lie. | "Truthsense. Always on. Advantage on Insight to spot lies." |
 | 9 | Fleet-footed | Traits | You're quick: move 1 more square every turn | "Fleet-footed. Always on. Move 1 more square." Also rewrite the Move box |
 | 10 | Radiant flame | Traits | Sacred Flame does 1d10 instead of 1d8. | "Radiant flame. Always on. Sacred Flame deals 1d10." |

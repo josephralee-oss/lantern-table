@@ -63,13 +63,13 @@ In the order of Brannoc's Level-up pool (`stage-levelup.md`). Entries 11 to 15 o
 | Entry | Pick | Box | Does | Card line |
 |---|---|---|---|---|
 | 1 | Dirty trick | Abilities | Once a fight, sand in the eyes: a foe next to you makes a constitution save, difficulty 12, or is blinded until the end of its next turn. | "Dirty trick. Once a fight, action, foe next to you. Say: Lantern, Dirty trick, and the foe." |
-| 2 | Vanish | Abilities | Once a fight, hide without using your action. | "Vanish. Once a fight, free. Say: Lantern, Vanish." |
+| 2 | Vanish | Abilities | Once a fight, hide anywhere, even in the open, with no check and without using your action. | "Vanish. Once a fight, free: hide anywhere, no check. Say: Lantern, Vanish." |
 | 3 | Expertise | Traits | Plus 2 more to Perception, on top of everything else. | "Expertise. Always on. Plus 2 more to Perception." |
 | 4 | Ambusher | Traits | Advantage on your initiative roll. | "Ambusher. Always on. Advantage on initiative." |
 | 5 | Knife thrower | Traits | Daggers fly 6 squares, and drawing one is free. | "Knife thrower. Always on. Daggers throw 6, draw for free." |
 | 6 | Slippery | Abilities | Once a mission, when you pass a dexterity save, you take no damage at all. | "Slippery. Once a mission, when you make a dexterity save. I'll ask." |
 | 7 | Lucky break | Abilities | Once a mission, a second go at any d20 roll, keeping the better one. | "Lucky break. Once a mission, any d20 roll, before or just after rolling. Say: Lantern, Lucky break. Roll again, keep the higher." |
-| 8 | Poisoner | Abilities | Once a mission, coat your blade: your next hit does 1d6 more poison damage. | "Poisoner. Once a mission, coat your blade. Say: Lantern, Poisoner." |
+| 8 | Poisoner | Abilities | Once a mission, as a bonus action, coat your blade: your next hit does 1d6 more poison damage. | "Poisoner. Once a mission, bonus action: coat your blade. Say: Lantern, Poisoner." |
 | 9 | Fast talk | Abilities | Twice a mission, advantage on a lie or a persuasive speech. | "Fast talk. Twice a mission, before a Deception or Persuasion roll. Say: Lantern, Fast talk." |
 | 10 | Fleet-footed | Traits | You're quick: move 1 more square every turn | "Fleet-footed. Always on. Move 1 more square." Also rewrite the Move box |
 | 11 | Evasion | Traits | When a dexterity save would halve damage, you take none if you pass and half if you fail. | "Evasion. Always on. Dexterity saves: pass for none, fail for half." |
