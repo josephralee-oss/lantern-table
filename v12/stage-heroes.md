@@ -114,7 +114,7 @@ What each pick does, the box it is written in, and its card line.
 | Magic initiate (cantrip) | Spell card | You learn one small spell you can cast as often as you like | Take its spell card: S3 Mage Hand, S4 Minor Illusion, S1 Fire Bolt or S2 Guidance |
 | Keen senses | Traits | You notice things: plus 2 to Perception, for spotting and hearing | "Keen senses. Always on. Plus 2 to Perception." |
 | Fleet-footed | Traits | You're quick: move 1 more square every turn | "Fleet-footed. Always on. Move 1 more square." Also rewrite the Move box |
-| Night eyes | Traits | Smoke, fog and darkness don't spoil your sight: you ignore the disadvantage they put on attacks | "Night eyes. Always on. Ignore the disadvantage smoke, fog and darkness put on attacks." |
+| Clear vision | Traits | Nothing that hides things from sight spoils yours: smoke, fog, mist, dust, darkness and the like. You ignore the disadvantage they put on attacks and on checks to spot things | "Clear vision. Always on. Ignore the disadvantage that smoke, fog, darkness or anything else that obscures sight puts on attacks and on spotting." |
 | Pack mule | Traits | You can carry far more: plus 5 to your carry limit | "Pack mule. Always on. Plus 5 carry limit." Also rewrite the Carry limit box |
 | Shield bash | Abilities | Once a fight, after you hit while holding a shield, shove the foe back a square | "Shield bash. Once a fight, after a hit while holding a shield. Say: Lantern, Shield bash." |
 | Rally | Abilities | Once a fight, a shout of encouragement: a friend within 6 squares gains 1d4 plus 1 temporary hit points, which soak up damage first | "Rally. Once a fight, bonus action, friend within 6 squares. Say: Lantern, Rally, and the friend." |

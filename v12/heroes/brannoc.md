@@ -39,7 +39,7 @@
 | 3 | Skilled (Persuasion, Investigation) | Swimmer and climber |
 | 4 | Tough | Item lore |
 | 5 | Fleet-footed | Lock and trap lore |
-| 6 | Night eyes | Archery training |
+| 6 | Clear vision | Archery training |
 | 7 | Pack mule | Treasure sense |
 | 8 | Magic initiate (Mage Hand) | Beast friend |
 | 9 | Keen senses | Tinker |

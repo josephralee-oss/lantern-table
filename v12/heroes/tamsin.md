@@ -41,7 +41,7 @@
 | 4 | Tough | Linguist |
 | 5 | Fleet-footed | Alchemist's nose |
 | 6 | Skilled (Athletics, Insight) | Item lore |
-| 7 | Night eyes | Lock and trap lore |
+| 7 | Clear vision | Lock and trap lore |
 | 8 | Pack mule | Tinker |
 | 9 | Magic initiate (Guidance) | Scroll reader |
 | 10 | Healer | Archery training |

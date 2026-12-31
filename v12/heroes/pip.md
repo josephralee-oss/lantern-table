@@ -39,7 +39,7 @@
 | 3 | Alert | Item lore |
 | 4 | Magic initiate (Fire Bolt) | Linguist |
 | 5 | Rally | Undead bane |
-| 6 | Night eyes | Swimmer and climber |
+| 6 | Clear vision | Swimmer and climber |
 | 7 | Pack mule | Alchemist's nose |
 | 8 | Skilled (Persuasion, Survival) | Beast friend |
 | 9 | Fleet-footed | Scroll reader |
