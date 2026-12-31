@@ -848,3 +848,23 @@ The old runner window (limit 12) was stopped with a STOP file at 15:10 and still
 | climb-pit | Right 3 of 3: "with the potion, climbing out costs just one square"; without it, the whole move |
 
 Hero level 2, Joe 15:13 to 16:03: all sixty-nine abilities listed with their use counts (seven have real play: Action Surge 28, Lucky break 18, Burning Hands 15, Goodberry 13, Divine Spark 10, Cleave 10, Warding 9; sixty-two at zero). Eleven rulings written (clashes 165 to 173). Open: undead to be added to maps; disarm may come back (Iron grip kept).
+
+## 31 December 2026, 22:05 UTC: seven hero level 1 re-tests (jobs 58 to 64); hero level 2 checks; rulings
+
+All seven finished, 3 repeats each, runner at 19 of 30. Records: `dev/tests/scenarios/*-transcript.md`.
+
+| Test | Result |
+|---|---|
+| guidance-next-turn | Right 3 of 3 (clashes 176, 179): still on Hilda after Brannoc's ten-minute search, d4 added; gone once Pip's next turn came. Who rolls the d4 varies (player once, Lantern twice) |
+| scroll-reader | MY TEST WAS WRONG, twice. Pip holds Scroll reader on this card's sheet ("Scroll reader. Always on. Can use any spell scroll."), so Lantern's yes was right 6 of 6 across both runs. There was no fault. The clause added to `lantern.md` (clash 175) is true and stays. Scroll save 13, from the scroll, said 3 of 3 (clash 178) |
+| tinker | Right 3 of 3: the wedge costs a foe its whole turn, said in those words; the tripwire refused |
+| monster-sense | Right 3 of 3 (clash 177): five things in order, weakness "none", numbers match the map (17 hit points, armour class 12). Nothing made up |
+| shield-14 | Not proven. Armour class 19 read back 3 of 3, but Lantern keeps foes' attack numbers secret and would not say what a 14 does. Only a real die of 14 can show it |
+| caltrops-damage | Not proven. My square was wrong: Lynx A4 and A5 are hedge. The players moved the test but Hilda's move was used up, so nobody stepped on them. Lantern's statements of the rule were right (12 or more for Hilda, 1 damage and stop) |
+| lock-lore-numbers | Explained. 5 is the disarm; 7 was a different roll, a check to find the trap first, which Lantern asked for in 1 run of 3. Two dice kept the higher 3 of 3 |
+
+Lesson for test design: read the moment's own sheet for EVERY hero named in a test, and the tile for every square named. Lantern never reveals foe numbers or difficulties, so a test cannot ask for them.
+
+Hero level 2, checked against nine recorded games at Joe's request: Action Surge (21 uses), Cleave (14), Warding (9 missions), Hardy (Hilda and Tamsin, taken at hero level 3: 20 to 28 to 32) and Archer's eye all applied correctly. Burning Hands: 5 casts, maths right, but 2 were the scroll and 3 were in one Map Shop test game (adventure 3) where Sereth did not hold the spell: Lantern offered it and charged slots. Open fault: a spell offered that is not on the sheet.
+
+Rulings, Joe, 20:26 to 21:40: clashes 176 to 180 (one-minute effects to the caster's next turn; Monster sense reads five things; scroll saves 13; cantrip cards reworded; hiding by square). Nine hero level 2 scenarios prepared (`l2-*`), undead by fixture; not queued. `dev/sim/ENGINE-INVENTORY.md`: the older engine in 45 pieces for Joe's decisions.
