@@ -809,3 +809,10 @@ Joe's go at 09:35. Pilot first (sneak-alone), then the rest. Records in `dev/tes
 - Queued 11:19: `offhand-rapier` (job 30) and `antitoxin-cure` second version (job 31).
 
 Joe, 10:55 to 11:15, on the outside-a-fight picks: rulings 1, 2, 3 and 7 agreed (Expert hands plus 2; Beast friend not mid-fight or on a named foe; Mage Hand standard; Guidance skill checks only). Tinker: agreed as fixer and helper, never a trap (fix, wedge, rig). Night eyes and Spell sense: under discussion.
+
+## 31 December 2026, 11:45 UTC: two follow-ups, and the outside-a-fight rulings
+
+- Job 30 `offhand-rapier`: refused 3 of 3 after the reword ("the rapier isn't a Light weapon"). Job 31 `antitoxin-cure` second version: Corin opened poisoned, drank as a bonus action, "the Antitoxin cured him", one die on his next attack, 3 of 3.
+- Joe's rulings on the outside-a-fight picks, all written into their home pages (clashes 155 to 161): Night eyes renamed Clear vision (anything that obscures sight; attacks and spotting; not being blinded); Spell sense replaced by Monster sense (bonus action at a leader or boss: what it can do, how it fights, any weakness); Tinker a fixer and helper, never a trap; Beast friend a wisdom save 13, advantage for a beast already fighting, never a leader or boss; Expert hands plus 2; Mage Hand the standard limits; Guidance skill checks only.
+- Open with Joe: whether Charm Person is also barred on leaders and bosses.
+- Next: outside-a-fight scenarios, one question each, list to Joe before queueing. Skipped on Joe's word (09:59): more ordinary hero level 1 games and bringing the engine up to the tested rules, until after rebalancing.

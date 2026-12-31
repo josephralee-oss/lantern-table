@@ -331,7 +331,8 @@ Scenario runs are full fights of 3 or 4 rounds, 3 repeats each, read against an 
 | Smoke pellet | Tested 3 of 3 after Joe's ruling: two dice in and into the cloud, one die outside it (control), one die once it cleared | No |
 | Holy water | Tested with a fixture (one thug made a skeleton): no to a living man 3 of 3; 2d6 on the undead once, two throws missed | No |
 | Antitoxin, advantage on poison saves | Tested with a fixture (poisoned cudgel), 3 of 3: two dice, higher kept | No |
-| Antitoxin, ends poison | First version tested nothing (the fixture's poison had worn off on the road); second version queued | No |
+| Antitoxin, ends poison | Tested with a fixture (Corin poisoned), second version, 3 of 3: cured, one die on his next attack, a bonus action to drink | No |
+| Off-hand attack after a rapier | Tested after the rule was reworded, 3 of 3: refused, "the rapier isn't a Light weapon" | Yes |
 | Potion of climbing | Not tested: the Dragon has a vent climb and the potion as a find, scenario to write | No |
 | Potion of water breathing, oil of slipperiness | Not tested: needs a map with water or a grapple | No |
 | Guidance, Mage Hand, Night eyes, Keen senses, Spell sense, Alert, thieves' tools | Not tested: outside a fight | Alert only |
