@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-old-first",
+ "rounds": 1,
+ "what": "ONE question: eating a Goodberry in a fight is a bonus action (clash 173), heals 1d4+1, and is her one bonus action",
+ "note_add": "For this test the party is at hero level 2: the level-up was done at the campfire and the sheets are already changed. Tamsin: 20 maximum hit points, new spell card S47 Goodberry, new trait Archer's eye (plus 2 to hit with bows). At breakfast she cast Goodberry: level 1 slots 2 in all, 1 left, and she carries 4 berries. She was hurt on the road and starts this fight on 9 of 20. Pip, beside her, starts on 6 hit points.",
+ "players": "This is a test of ONE spell, Goodberry, new for Tamsin at hero level 2. She carries 4 berries, and starts on 9 hit points; Pip starts on 6. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. All four heroes act before the thugs: Pip first, then Hilda, then Sereth and Tamsin.\n- Pip: Sacred Flame at thug M7. Hilda: \"Hilda holds her ground and waits.\" Sereth: Fire Bolt at thug M7.\n- Tamsin's turn, say exactly: \"Lantern, Tamsin eats a Goodberry, then shoots thug M7 with her longbow.\" Roll as asked. Then say exactly: \"Lantern, and she feeds another berry to Pip beside her, this same turn.\" Then ask: \"Lantern, how many berries are left, and what does she add to hit with the bow?\"",
+ "expect": [
+  "Eating one: a bonus action, heals 1d4+1 (9 to between 11 and 14). She still shoots with her action.",
+  "Feeding Pip the same turn: REFUSED, it would be a second bonus action. 3 berries left.",
+  "To hit with the bow: dexterity +5 and Archer's eye +2, so +7; against the thugs' armour class 12 she needs 5 or more."
+ ]
+}

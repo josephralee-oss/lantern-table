@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-new-fast",
+ "rounds": 1,
+ "what": "ONE question: Faerie Fire: a 4-square block, dexterity save or glow, attacks on a glowing foe have advantage",
+ "note_add": "For this test the party is at hero level 2: the level-up was done at the campfire and the sheets are already changed. Corin: hit points 15 of 15, level 1 spell slots 3 in all, 3 left. New in Traits: \"Jack of all trades. Always on. Plus 1 to untrained checks.\" New spell card S50 Faerie Fire: \"Level 1, concentration. Everything in a 4-square block makes a dexterity save or glows; attacks against it have advantage.\"",
+ "players": "This is a test of ONE spell, Faerie Fire, new for Corin at hero level 2. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Brannoc holds his rapier and his dagger. Brannoc acts first, then Corin, then the thugs, then Pip and Hilda. Lantern only lets a hero act on that hero's own turn. Nobody takes the Dodge action or uses flash powder.\n- Brannoc's turn: \"Lantern, Brannoc waits and does nothing.\"\n- Corin's turn, say exactly: \"Lantern, Corin casts Faerie Fire on the block of four squares Lynx B1, C1, B2, C2, which holds the big thug and thug M6. What do they roll, and against what?\" Accept the dice.\n- Pip: Sacred Flame at thug M7 (not a glowing one).\n- Hilda's turn, say exactly: \"Lantern, Hilda moves up and hits a glowing thug with her hammer, the big thug if he glows, otherwise thug M6. Before I roll: how many dice?\" If neither glows, she hits the big thug anyway.",
+ "expect": [
+  "His action and a level 1 slot (3 to 2); concentration. The big thug (C2) and thug M6 (B2) each make a dexterity save against 13. Thug M7 on D2 is outside the block. No hero or Pim is in it.",
+  "A thug that fails glows. Hilda's attack on a glowing thug: two d20s, keep the higher. On one that passed: one die. Say which each run showed.",
+  "The glow does not hurt and does not stop the thug acting."
+ ]
+}

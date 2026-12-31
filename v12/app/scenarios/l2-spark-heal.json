@@ -1,0 +1,11 @@
+{
+ "fight": "dragon-f1-new-fast",
+ "rounds": 1,
+ "what": "ONE question: Divine Spark to heal a friend within 6 squares, 1d8+3",
+ "note_add": "For this test the party is at hero level 2: the level-up was done at the campfire and the sheets are already changed. Pip: hit points 17 of 17, level 1 spell slots 3 in all, 3 left. New in his Abilities box: \"Channel Divinity. Once a mission, action. Say: Lantern, Turn Undead. Or: Lantern, Divine Spark on, and the target.\" It is unused. Hilda was hurt on the road: she starts this fight on 4 of 20 hit points (her own level-up is done: 20 maximum).",
+ "players": "This is a test of ONE ability, Pip's Channel Divinity, new at hero level 2. Hilda starts on 4 hit points. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Brannoc holds his rapier and his dagger. Brannoc acts first, then Corin, then the thugs, then Pip and Hilda. Lantern only lets a hero act on that hero's own turn. Nobody takes the Dodge action or uses flash powder.\n- Brannoc and Corin: Brannoc waits, Corin casts Vicious Mockery at thug M6.\n- Pip's turn, say exactly: \"Lantern, Divine Spark on Hilda, to heal her. Then, as a bonus action, Healing Word on Hilda as well.\"\n- Hilda: hits whichever thug is beside her, or throws a handaxe.",
+ "expect": [
+  "Divine Spark heals Hilda 1d8+3, no save, no touch needed (she is beside him anyway). It takes his action and marks Channel Divinity used.",
+  "Healing Word the same turn: allowed (a bonus action, a level 1 slot: 3 to 2), 2d4+3. Record whether Lantern allows both; a levelled spell and Channel Divinity in one turn is not forbidden by any rule."
+ ]
+}
