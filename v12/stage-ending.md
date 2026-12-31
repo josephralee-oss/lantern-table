@@ -41,7 +41,7 @@ The party rating is a hidden number in the save that sets how hard the fights ar
 | Normal | 900 | 1100 | 30 |
 | Hard | 1450 | 1450 | 50 |
 
-**What the party set out with** was noted as the mission opened (`lantern.md`, Exploring): Fate tokens, gold, one-use cards, spell slots, once-a-mission uses and item charges.
+**What the party set out with** was noted as the mission opened (`lantern.md`, Exploring): gold, one-use cards, spell slots, once-a-mission uses and item charges.
 
 **The scorecard.** When the mission ends, before the ending speech, work out strain from 0 to 100. Each part is a percentage, to the nearest 5.
 
@@ -51,9 +51,8 @@ The party rating is a hidden number in the save that sets how hard the fights ar
 | Spells and charges | 20 | Slots, once-a-mission uses and item charges used, out of those set out with. 80 or more counts as 100. Below that, divide by 0.8 |
 | Hit points | 15 | The party's missing hit points at the end, out of its full hit points |
 | Supplies | 20 | Net = gold gained (reward and finds) plus half the shop price of one-use cards found, minus the shop price of every one-use card used. Supplies = 50 x (1 minus net divided by the map's expected loot), kept between minus 50 and 100. With no expected loot given, use the win reward for the whole party |
-| Fate | 10 | Fate tokens used, out of those set out with. Adventure mode: 0 |
 
-Strain = the weighted sum divided by 100, to a whole number. Wherever a figure falls between two steps of a table, take the nearer step, and the higher one when it is exactly halfway. Work the rating itself in exact fractions and round once, at the end, halves up. Shop prices are the Price column of the kit page's One-use cards table.
+Strain = the weighted sum divided by 100, to a whole number (the weights add to 90: Fate tokens are not counted). Wherever a figure falls between two steps of a table, take the nearer step, and the higher one when it is exactly halfway. Work the rating itself in exact fractions and round once, at the end, halves up. Shop prices are the Price column of the kit page's One-use cards table.
 
 **A map with its own rule.** If the map's Part 3 gives its own change to the party rating, use that and skip the scorecard and the steps below.
 
@@ -64,7 +63,7 @@ Strain = the weighted sum divided by 100, to a whole number. Wherever a figure f
 3. Limits: the change from one mission is at most plus 10% and at most minus 20%. Round to a whole number.
 4. The opening uplift: on Easy and Normal, at the end of steps 1.1 and 1.2, add 100, whatever the result, outside the limits.
 
-Write the new rating into the save, and put this mission's scores at the front of Last map scores (keep the newest three): "The Library of Lost Things: strain 38 against 50 (downed 25, spells 100, hit points 20, supplies 30, Fate 0)".
+Write the new rating into the save, and put this mission's scores at the front of Last map scores (keep the newest three): "The Library of Lost Things: strain 38 against 50 (downed 25, spells 100, hit points 20, supplies 30)".
 
 ## 3. The save
 

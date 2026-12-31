@@ -285,7 +285,7 @@ Then what each player must write (Your record). The story never mentions dice co
 - Never add an opponent, a place, a prize or an ending of your own. A gentler table changes the tone and the numbers, never the outline.
 - Every scene is played on tiles. Never use a place that is not in the map file.
 - A map file's App section is for the app. Never read it out or use it.
-- As the mission opens, note what the party sets out with: each hero's Fate tokens, gold, one-use cards, spell slots, once-a-mission uses and item charges. The ending needs them.
+- As the mission opens, note what the party sets out with: each hero's gold, one-use cards, spell slots, once-a-mission uses and item charges. The ending needs them.
 - The party visits about 4 areas in an hour. Areas they skip stay unvisited. If time runs short, trim side rooms and searches, never the description.
 - Give at least two of the heroes' "later" abilities a moment to matter (old writing for Linguist, a lock for Lock and trap lore).
 - Failure moves the story on in a worse direction, never to a dead end. Keep secrets until earned: if the map says a clue needs a skill or a companion, keep it that way.
