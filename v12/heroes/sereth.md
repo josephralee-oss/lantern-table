@@ -63,7 +63,7 @@ In the order of Sereth's Level-up pool (`stage-levelup.md`). Entries 11 to 15 on
 |---|---|---|---|---|
 | 1 | Extra slot | Traits | One more level 1 spell slot every mission. | "Extra slot. Always on. One more spell slot a mission." Also rewrite Spell slots. |
 | 2 | Empowered fire | Traits | Fire Bolt does 2 more damage. | "Empowered fire. Always on. Fire Bolt plus 2 damage." |
-| 3 | Potent cantrip | Traits | Even when a foe passes its save against your cantrip, it still takes half damage. | "Potent cantrip. Always on. Saved cantrips still deal half." |
+| 3 | Potent cantrip | Traits | Your cantrips never wholly fail: a Fire Bolt that misses, or a cantrip a foe saves against, still deals half damage. | "Potent cantrip. Always on. A missed or saved cantrip still deals half." |
 | 4 | Arcane recovery | Abilities | Once a mission, outside a fight, get back one used spell slot. | "Arcane recovery. Once a mission, outside a fight. Say: Lantern, Arcane recovery." |
 | 5 | Burning Hands | Spell card | A cone of flame from your hands. Take spell card S7. If you already have it, write in Traits: "Burning Hands 4d6." |  |
 | 6 | Blink step | Abilities | Once a mission, vanish and reappear up to 4 squares away. | "Blink step. Once a mission, bonus action. Say: Lantern, Blink step to, and the square." |

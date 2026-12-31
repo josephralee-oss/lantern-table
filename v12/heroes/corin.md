@@ -65,7 +65,7 @@ In the order of Corin's Level-up pool (`stage-levelup.md`). Entries 11 to 15 onl
 | 1 | Extra slot | Traits | One more level 1 spell slot every mission. | "Extra slot. Always on. One more spell slot a mission." Also rewrite Spell slots. |
 | 2 | Inspiring song | Traits | Bardic Inspiration works one more time each mission. | "Inspiring song. Always on. One more inspiration a mission." |
 | 3 | Mocking wit | Traits | Vicious Mockery does 1d6 more. | "Mocking wit. Always on. Vicious Mockery plus 1d6." |
-| 4 | Fast talk | Abilities | Once a scene, advantage on a lie or a persuasive speech. | "Fast talk. Once a scene, before a Deception or Persuasion roll. Say: Lantern, Fast talk." |
+| 4 | Fast talk | Abilities | Twice a mission, advantage on a lie or a persuasive speech. | "Fast talk. Twice a mission, before a Deception or Persuasion roll. Say: Lantern, Fast talk." |
 | 5 | Song of rest | Abilities | Once a mission, outside a fight, play a tune: every friend heals 1d6. | "Song of rest. Once a mission, outside a fight. Say: Lantern, Song of rest." |
 | 6 | Fleet-footed | Traits | You're quick: move 1 more square every turn | "Fleet-footed. Always on. Move 1 more square." Also rewrite the Move box |
 | 7 | Hearty | Traits | Plus 4 max hit points. | "Hearty. Always on. Plus 4 max hit points." |
