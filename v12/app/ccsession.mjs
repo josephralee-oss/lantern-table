@@ -21,7 +21,7 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const Q = path.join(HERE, 'queue'), DONE = path.join(Q, 'done');
 fs.mkdirSync(DONE, { recursive: true });
-const MAX = Math.max(1, Math.min(12, parseInt(process.argv[2], 10) || 4));
+const MAX = Math.max(1, Math.min(30, parseInt(process.argv[2], 10) || 4));     // Joe, 31 December 2026: up to 30 adventures a window (was 12)
 const RUNNER_URL = 'https://raw.githubusercontent.com/josephralee-oss/lantern-table/rewrite-full/v12/app/ccsession.mjs', SELF = fileURLToPath(import.meta.url);
 const SCRIPT_URL = 'https://raw.githubusercontent.com/josephralee-oss/lantern-table/rewrite-full/v12/app/cchost.mjs';
 const NAME = /^[a-z0-9][a-z0-9-]{0,39}$/;
