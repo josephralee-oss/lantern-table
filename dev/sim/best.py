@@ -41,11 +41,12 @@ class U:
 FOE_PICK = os.environ.get('FOE_PICK', 'dice')      # 'dice': a foe choosing between equally near heroes rolls for it; 'weakest': it takes the one with fewest hit points
 FIGHTS = []      # [(board, hero squares, [(spec, square)])], set by load()
 EXTRA = []       # per fight: dict(traps=n, hazards=[...], challenge=dict(squares, deadline) or None)
-PRICE = dict(potion=5, greater=13, flash=3, fire=3, oil=1)      # kit-10.md, One-use cards, Price
+PRICE = dict(potion=5, greater=13, flash=3, fire=3, oil=1, caltrops=1, smoke=2, resist=6, heroism=8, breath=10, invis=5, revival=13, holy=3)      # kit-10.md, One-use cards, Price
 # One-use cards each hero sets out with, from the recorded hero level 1 sheets (new-heroes game for Hilda, Pip, Brannoc, Corin; CAMP2 and
 # the 31 Dec fight cards for Tamsin and Sereth). A flag 'kit:a,b' on a hero replaces it; 'nokit' empties it. Caltrops, smoke and antitoxin are not modelled.
 KIT = dict(Hilda=['flash'], Pip=['potion', 'potion'], Brannoc=['greater'], Corin=[], Tamsin=['potion', 'oil'], Sereth=['fire'])
-DEXHIT = dict(Hilda=3, Pip=3, Tamsin=5, Sereth=4, Brannoc=4, Corin=4)      # a thrown flask: attack with dexterity
+DEXHIT = dict(Hilda=3, Pip=3, Tamsin=5, Sereth=4, Brannoc=4, Corin=4)
+STEALTH = dict(Hilda=1, Pip=1, Tamsin=5, Sereth=2, Brannoc=6, Corin=2)      # heroes/*.md: Stealth where trained, else dexterity (Hilda and Pip roll it in heavy armour: lantern.md gives no penalty at these hero levels)      # a thrown flask: attack with dexterity
 REFINE = not os.environ.get('NOREFINE')
 SIG = float(os.environ.get('SIG', 1.5))      # how many standard errors better a move must be to replace the table habit
 HEAL_PLANS = ('table', 'keep', 'slots', 'potions', 'none')
@@ -69,7 +70,7 @@ class State:
     def clone(s):
         c = State.__new__(State); c.__dict__ = dict(s.__dict__)
         c.H = [h.copy() for h in s.H]; c.F = [f.copy() for f in s.F]
-        c.slots = dict(s.slots); c.kit = {k: list(v) for k, v in s.kit.items()}; c.used = set(s.used); c.order = list(s.order); c.bless = set(s.bless); c.stats = dict(s.stats)
+        c.slots = dict(s.slots); c.kit = {k: list(v) for k, v in s.kit.items()}; c.used = set(s.used); c.order = list(s.order); c.bless = set(s.bless); c.stats = dict(s.stats); c.caltrops = set(s.caltrops); c.breath = dict(s.breath)
         c.log = None; return c
     def __init__(s, party, flags=None):
         s.flags = {k: set(v) for k, v in (flags or {}).items()}; s.H = []
@@ -79,9 +80,10 @@ class State:
             if nm == 'Sereth': ac = (15 if 'magearmor' in fl else 12) + ('robes' in fl)
             if 'studded' in fl: ac += 1
             s.H.append(U(name=nm, side='h', hp=hp, max=hp, ac=ac, move=S['move'] + ('fleet' in fl), init=S['init'] + (2 if 'alert' in fl else 0), sv=S['sv'],
-                         down=False, out=False, stable=False, fails=0, succ=0, pos=None, react=True, conc=None, temp=0, dodge=False, insp=False, shield=False))
+                         down=False, out=False, stable=False, fails=0, succ=0, pos=None, react=True, conc=None, temp=0, dodge=False, insp=False, shield=False,
+                         acdrop=0, helped=False, resist=False, heroic=False, invis=False, hidden=False))
         s.slots = {h.name: SHEET[h.name]['slots'] - (1 if 'magearmor' in s.flags.get(h.name, ()) else 0) for h in s.H}
-        s.used = set(); s.kit = {}
+        s.used = set(); s.kit = {}; s.caltrops = set(); s.smoke = None; s.breath = {}
         for h in s.H:
             fl = s.flags.get(h.name, set()); k = list(KIT[h.name])
             if 'nokit' in fl or os.environ.get('NOKIT'): k = []
@@ -106,11 +108,12 @@ class State:
         for i, (sp, sq) in enumerate(foes):
             s.F.append(U(name=sp['name'], num=i, side='f', hp=sp['hp'], max=sp['hp'], ac=sp.get('ac', 12), hit=sp.get('hit', 4), dmg=sp['dmg'], att=sp.get('attacks', 1),
                          move=sp.get('speed', 6), save=sp.get('save', 1), pos=sq, alive=True, react=True, asleep=False, incap=False, fresh=False,
-                         mock=False, blind=False, held=False, oiled=False, burning=False, charmed=False, marked=False, ensn=False))
+                         mock=False, blind=False, held=False, oiled=False, burning=False, charmed=False, marked=False, ensn=False, disarmed=False, undead=sp.get('undead', False)))
         for h, sq in zip(s.H, hsq):
             h.pos = sq; h.react = True; h.conc = None; h.temp = 0; h.dodge = False; h.shield = False
+            h.acdrop = 0; h.helped = False; h.resist = False; h.heroic = False; h.invis = False; h.hidden = False
             if h.down and not h.out: h.down = False; h.stable = False; h.fails = h.succ = 0; h.hp = 1      # anyone down gets up on 1 after a fight; out cold stays out
-        s.used = {u for u in s.used if not u.startswith('fight:')}; s.bless = set()
+        s.used = {u for u in s.used if not u.startswith('fight:')}; s.bless = set(); s.caltrops = set(); s.smoke = None
         X = EXTRA[s.fi] if s.fi < len(EXTRA) else {}
         if os.environ.get('NOTRAPS'): X = dict(X, traps=0, hazards=[])
         if os.environ.get('NOBOX'): X = dict(X, challenge=None)
@@ -127,12 +130,12 @@ class State:
             alive = [h for h in s.H if not h.down]
             if not alive: return
             h = R.choice(alive)
-            if R.random() < 0.5 or s.d20() + h.sv['dex'] >= 11: continue
+            if R.random() < 0.5 or s.hsave(h, 'dex', 11): continue
             n = min(h.hp - 1, d(dmg[0], dmg[1]) + dmg[2]); h.hp -= n; s.stats['hp'] += n; s.stats['trap'] += n
         for z in X.get('hazards', []):
             if R.random() >= z.get('p', 1): continue
             for h in [h for h in s.H if not h.down]:
-                if s.d20() + h.sv['con' if z.get('ability', 'con') == 'con' else 'dex'] >= z['save']: continue
+                if s.hsave(h, 'con' if z.get('ability', 'con') == 'con' else 'dex', z['save']): continue
                 n = min(h.hp - 1, d(*z['dmg'][:2]) + z['dmg'][2]); h.hp -= n; s.stats['hp'] += n; s.stats['trap'] += n
     def death_save(s, h):
         """lantern.md, Going down, Challenge mode."""
@@ -145,6 +148,39 @@ class State:
         else: h.fails += 1
         if h.fails >= 3: h.out = True; s.stats['out'] += 1
         elif h.succ >= 3: h.stable = True
+    def hsave(s, h, ab, dc):
+        """A hero's save: Halfling luck for Pip, Bless and a potion of heroism add 1d4 each (kit-10.md S6, card 27)."""
+        return s.d20(0, h.name == 'Pip') + h.sv[ab] + (d(1, 4) if h.name in s.bless else 0) + (d(1, 4) if h.heroic else 0) >= dc
+    def line(s, a, b):
+        n = 4 * cheb(a, b); cells = set()
+        for i in range(1, n):
+            t = i / n; c = (int(round(a[0] + (b[0] - a[0]) * t)), int(round(a[1] + (b[1] - a[1]) * t)))
+            if c != a and c != b: cells.add(c)
+        return cells
+    def cover(s, a, b):
+        """lantern.md, attack table: half cover plus 2, three-quarters plus 5, from the printed squares the shot passes (mapsim, 17 Dec). Creatures give none: the page does not say so."""
+        if os.environ.get('NOCOVER') or cheb(a, b) <= 1: return 0
+        best = 0
+        for c in s.line(a, b):
+            ch = s.B().sq.get(c, '.')
+            if ch in 'PBsTO': best = max(best, 5)
+            elif ch in '=baxfo': best = max(best, 2)
+        return best
+    def height(s, a, b): return 0 if os.environ.get('NOHEIGHT') else 2 if s.B().sq.get(a) in M.RAISED and s.B().sq.get(b) not in M.RAISED else 0
+    def in_smoke(s, a, b):
+        if not s.smoke: return False
+        q = s.smoke[0]; return a in q or b in q or any(c in q for c in s.line(a, b))
+    def push(s, f, h):
+        """Shove a foe one square straight away from the hero, if that square is free (Shield bash, Tavern brawler). A push draws no free swings."""
+        sg = lambda v: (v > 0) - (v < 0); q = (f.pos[0] + sg(f.pos[0] - h.pos[0]), f.pos[1] + sg(f.pos[1] - h.pos[1]))
+        if f.alive and q != f.pos and q not in s.occ() and s.B().step_ok(f.pos, q): f.pos = q
+        return True
+    def slip(s, h):
+        """Disengage: the whole move, to the reachable free square farthest from the nearest foe, with no free swings."""
+        dist, _ = s.paths(h); occ = s.occ() - {h.pos}; F = s.foes()
+        if not F: return
+        c = [(-min(cheb(p, f.pos) for f in F), dist[p], p) for p in dist if dist[p] <= h.move and p not in occ]
+        if c: h.pos = min(c)[2]
     def unit(s, ref): return s.H[ref[1]] if ref[0] == 'h' else s.F[ref[1]]
     def check_over(s):
         if not s.foes(): s.over = True
@@ -168,8 +204,9 @@ class State:
                 if u.alive: s.foe_turn(u)
             elif u.down: s.death_save(u)
             else:
-                u.dodge = False; u.shield = False
+                u.dodge = False; u.shield = False; u.acdrop = 0
                 policy(s, u)
+                if s.smoke and s.smoke[1] == u.name: s.smoke = None if s.smoke[2] else (s.smoke[0], u.name, True)      # a smoke pellet lasts to the end of the thrower's next turn
             if not s.check_over(): s.advance()
     def between(s, plan='table'):
         """The walk between fights. Plans (best play chooses by looking ahead; table play uses 'table'):
@@ -185,6 +222,11 @@ class State:
                         s.kit[nm].remove(kind); s.stats['kit'] += PRICE[kind]; s.heal(h, d(dice[0], dice[1]) + dice[2]); return
         def cure(h): s.slots['Pip'] -= 1; s.heal(h, d(2, 8) + 3)
         hi = s.hero('Hilda')
+        if plan != 'none':      # Healer (stage-heroes.md): the kit heals 1d6 plus 4, once per friend per mission, and costs nothing
+            for hl in s.H:
+                if hl.out or hl.down or not s.fl(hl, 'healer'): continue
+                for x in live():
+                    if x is not hl and x.max - x.hp >= 4 and 'healer:' + hl.name + x.name not in s.used: s.used.add('healer:' + hl.name + x.name); s.heal(x, d(1, 6) + 4)
         if plan != 'none' and hi and not hi.out and 'secondwind' not in s.used and hi.hp * 2 < hi.max: s.used.add('secondwind'); s.heal(hi, d(1, 10) + 1)
         co = s.hero('Corin'); co = co if co and not co.out else None
         def spell(h):       # Pip's Healing Touch first, then Corin's Healing Word
@@ -220,17 +262,22 @@ class State:
     def attack(s, h, f, bonus, ranged=False, adv=0):
         """A hero's attack roll: 0 miss, 1 hit, 2 critical."""
         if f.asleep or f.incap or f.held or f.blind: adv += 1
+        if h.helped: adv += 1; h.helped = False
+        if h.hidden or h.invis: adv += 1; h.hidden = False; h.invis = False      # unseen: advantage, and the attack gives him away
         if ranged and any(s.awake(g) and s.adj(h.pos, g.pos) for g in s.foes()): adv -= 1
+        if s.in_smoke(h.pos, f.pos) and not s.fl(h, 'clearvision'): adv -= 1
         s.lastadv = adv; r = s.d20(adv, h.name == 'Pip')
+        if r == 1 and s.fl(h, 'lucky') and 'lucky:' + h.name not in s.used: s.used.add('lucky:' + h.name); r = max(r, R.randint(1, 20))
         if r == 1: return 0
         if r == 20: return 2
-        tot = r + bonus + (d(1, 4) if h.name in s.bless else 0)
-        if tot < f.ac and h.insp and tot + 6 >= f.ac: h.insp = False; tot += d(1, 6)      # Bardic Inspiration: spent on a near miss
-        if tot < f.ac and h.name == 'Sereth' and s.fl(h, 'lucky') and 'lucky' not in s.used:
-            s.used.add('lucky'); r2 = R.randint(1, 20)
+        ac = f.ac + (s.cover(h.pos, f.pos) if ranged else 0)
+        tot = r + bonus + (s.height(h.pos, f.pos) if ranged else 0) + (d(1, 4) if h.name in s.bless else 0) + (d(1, 4) if h.heroic else 0)
+        if tot < ac and h.insp and tot + 6 >= ac: h.insp = False; tot += d(1, 6)      # Bardic Inspiration: spent on a near miss
+        if tot < ac and s.fl(h, 'lucky') and 'lucky:' + h.name not in s.used:          # Lucky (any holder): once a mission, a second go, keep the better
+            s.used.add('lucky:' + h.name); r2 = R.randint(1, 20)
             if r2 == 20: return 2
-            tot = max(tot, r2 + bonus)
-        return 1 if tot >= f.ac else 0
+            tot = max(tot, tot - r + r2)
+        return 1 if tot >= ac else 0
     def hurt_foe(s, f, n, fire=False, by=None):
         if not f.alive or n <= 0: return
         if fire and f.oiled: n += 5; f.oiled = False
@@ -250,6 +297,7 @@ class State:
         c = h.conc; h.conc = None
         if not c: return
         if c[0] == 'bless': s.bless = set()
+        if c[0] == 'invis': h.invis = False
         if c[0] == 'ensn':
             for f in s.F: f.held = False; f.ensn = False
         if c[0] == 'sleep':
@@ -277,10 +325,14 @@ class State:
         while c != u.pos: path.append(c); c = prev[c]
         for nxt in reversed(path):
             frm = u.pos; s.free_swings(u, frm, nxt); u.pos = nxt
+            if nxt in s.caltrops:      # card 21: dexterity save 13 or 1 damage and the move stops
+                if u.side == 'f':
+                    if u.alive and not s.fsave(u, 13): s.hurt_foe(u, 1); return False
+                elif not u.down and not s.hsave(u, 'dex', 13): s.hurt_hero(u, 1); return False
             if u.side == 'h' and nxt in getattr(s, 'btraps', ()):      # a trap on the fight's own squares: the move stops there (lantern.md, A move stops); dexterity save or a follower's hit, never a fall
                 s.btraps.discard(nxt)
                 n = d(1, 6) + 1      # recorded (8 vault fights): a dexterity save against 10, half on a pass; the mover keeps the action
-                if s.d20() + u.sv['dex'] + (d(1, 4) if u.name in s.bless else 0) >= 10: n //= 2   # Bless adds to saves too (kit-10.md S6)
+                if s.hsave(u, 'dex', 10): n //= 2
                 n = min(u.hp - 1, n); u.hp -= n; s.stats['hp'] += n; s.stats['trap'] += n
                 return False
             if (u.side == 'f' and not u.alive) or (u.side == 'h' and u.down): return False
@@ -315,13 +367,15 @@ class State:
         if f.held: adv -= 1
         if f.mock: adv -= 1; f.mock = False
         if f.blind: adv -= 1
+        if h.invis or s.in_smoke(f.pos, h.pos): adv -= 1
         r = s.d20(adv)
         if r == 1: return
-        crit = r == 20; ac = h.ac + (5 if h.shield else 0)
+        crit = r == 20; ac = h.ac - h.acdrop + (5 if h.shield else 0)
         if not crit and r + f.hit < ac: return
         if not crit and h.name == 'Sereth' and not h.shield and h.react and s.slots['Sereth'] > 0 and r + f.hit < ac + 5:
             s.slots['Sereth'] -= 1; h.shield = True; h.react = False; s.count('Sereth: Shield'); return
-        n, sd, fl = f.dmg; s.hurt_hero(h, d(n * (2 if crit else 1), sd) + fl)
+        n, sd, fl = f.dmg; dm = d(n * (2 if crit else 1), sd) + fl
+        s.hurt_hero(h, dm // 2 if h.resist else dm)      # a potion of resistance halves the foes' weapon damage for the fight (card 26)
     def foe_turn(s, f):
         try: s.foe_turn2(f)
         finally: f.blind = False      # blinded until the end of its next turn
@@ -340,6 +394,7 @@ class State:
             return
         ts = [h for h in s.up() if not (f.charmed and h.name == 'Corin')]
         if not ts: return
+        ts = [h for h in ts if not (h.hidden or h.invis)] or ts      # a foe goes for a hero it can see while there is one
         if f.held:
             near = [h for h in ts if s.adj(f.pos, h.pos)]
             if not near:                                        # nobody in reach: its action to tear free (strength check, SRD)
@@ -355,7 +410,8 @@ class State:
         t = min(ts, key=lambda h: (0 if s.adj(f.pos, h.pos) else 1, reach(h), R.random() if FOE_PICK == 'dice' else h.hp, h.name))      # Lantern rolls a die between equally near heroes (seen in every DICE line, 31 Dec)
         if not s.adj(f.pos, t.pos) and not f.held: s.go_adjacent(f, t)
         if not f.alive or not s.adj(f.pos, t.pos): return
-        for _ in range(f.att):
+        natt = f.att - (1 if f.disarmed else 0); f.disarmed = False      # picking the weapon up costs one attack (lantern.md, Disarm)
+        for _ in range(natt):
             if t.down:
                 more = [h for h in ts if not h.down and s.adj(f.pos, h.pos)]
                 if not more: break
@@ -367,10 +423,11 @@ class State:
     def wstats(s, h, kind):
         fl = s.flags.get(h.name, set()); mw = 1 if 'masterwork' in fl else 0
         T = {('Hilda', 'melee'): (5 + mw, 1, 6 if 'axes' in fl else 8, 3), ('Hilda', 'throw'): (5, 1, 6, 3), ('Pip', 'melee'): (3 + mw, 1, 6, 1),
-             ('Tamsin', 'bow'): (5 + mw, 1, 8, 3 + ('barbed' in fl)), ('Tamsin', 'melee'): (5 + mw, 1, 6, 3), ('Sereth', 'melee'): (4, 1, 4, 2),
+             ('Tamsin', 'bow'): (5 + mw, 1, 8, 3 + ('barbed' in fl)), ('Tamsin', 'melee'): (5 + ('mwblades' in fl), 1, 6, 3), ('Sereth', 'melee'): (4, 1, 4, 2),
+             ('Brannoc', 'off'): (4 + mw, 1, 4, 2), ('Hilda', 'longbow'): (3, 1, 8, 1), ('Hilda', 'punch'): (5, 1, 4, 3), ('Pip', 'xbow'): (3, 1, 8, 1), ('Sereth', 'xbow'): (4, 1, 8, 2), ('Corin', 'xbow'): (4, 1, 8, 2),
              ('Brannoc', 'melee'): (4 + mw, 1, 6, 2), ('Brannoc', 'bow'): (4, 1, 8 if 'crossbow' in fl else 6, 2), ('Brannoc', 'throw'): (4, 1, 4, 2),
              ('Corin', 'melee'): (4 + mw, 1, 8, 2)}
-        return T[(h.name, kind)]
+        return T.get((h.name, kind)) or T[(h.name, 'melee')]
     def stopped_action(s, h):
         """What recorded heroes did when a trap stopped their move: a cantrip or a shot, a blow at a foe beside them, else Dodge."""
         F = s.foes()
@@ -394,10 +451,10 @@ class State:
             if s.d20() + f.save >= DC['Tamsin']: h.conc = None
             else: h.conc = ('ensn', f.num); f.held = True; f.ensn = True
         s.hurt_foe(f, dm, fire=fire); return True
-    def melee(s, h, f, bonus_action=False, reaction=False):
+    def melee(s, h, f, bonus_action=False, reaction=False, kind='melee'):
         if not reaction and not s.go_adjacent(h, f): return False
         if h.down or not f.alive: return False
-        return s.strike(h, f, s.wstats(h, 'melee'), offhand=bonus_action)
+        return s.strike(h, f, s.wstats(h, 'off' if bonus_action else kind), offhand=bonus_action)
     def shoot(s, h, f, kind='bow', rng=30):
         if not s.get_sight(h, f, rng) or h.down: return False
         return s.strike(h, f, s.wstats(h, kind), ranged=True)
@@ -502,7 +559,7 @@ def options(s, h):
                 def burn():
                     fs, hs = s.cone(h); s.slots[nm] -= 1
                     for g in fs: dm = d(3, 6); s.hurt_foe(g, dm // 2 if s.fsave(g, DC[nm]) else dm, fire=True)
-                    for x in hs: dm = d(3, 6); s.hurt_hero(x, dm // 2 if s.d20() + x.sv['dex'] >= DC[nm] else dm)
+                    for x in hs: dm = d(3, 6); s.hurt_hero(x, dm // 2 if s.hsave(x, 'dex', DC[nm]) else dm)
                 A.append((f'{nm}: Burning Hands', burn))
         A.append((f'{nm}: Dodge', lambda: setattr(h, 'dodge', True)))
     if nm == 'Brannoc':
@@ -535,7 +592,38 @@ def options(s, h):
                 if x is not h and not x.insp and x.name in ('Hilda', 'Tamsin', 'Brannoc', 'Sereth') and cheb(h.pos, x.pos) <= 12:
                     Bn.append(('Bardic Inspiration', lambda x=x, k=insp[0]: (s.used.add(k), setattr(x, 'insp', True))))
         A.append((f'{nm}: Dodge', lambda: setattr(h, 'dodge', True)))
-    if 'rally' in fl and 'fight:rally' not in s.used:
+    # ---- upgrades, picks and rules every hero can use (added 1 Jan: dev/sim/L1-COVERAGE.md)
+    adjf = [f for f in F if s.adj(h.pos, f.pos)]
+    if 'xbow' in fl and nm in ('Pip', 'Sereth', 'Corin'):      # light crossbow upgrade: two hands, so Pip's shield is down until his next turn
+        per_foe('light crossbow', lambda f: (setattr(h, 'acdrop', 2 if nm == 'Pip' else 0), s.shoot(h, f, 'xbow', 16)))
+    if nm == 'Hilda' and 'longbow' in fl and 'axes' not in fl:
+        per_foe('longbow', lambda f: (setattr(h, 'acdrop', 2), s.shoot(h, f, 'longbow', 30)))
+    if nm == 'Hilda' and 'balanced' in fl and 'axes' not in fl:      # balanced axes: throw 6 squares
+        for f in F:
+            if not s.adj(h.pos, f.pos) and 4 + h.move < cheb(h.pos, f.pos) <= 6 + h.move and ('fight:axe1' not in s.used or 'fight:axe2' not in s.used):
+                A.append((f'{nm}: thrown handaxe', lambda f=f: (s.used.add('fight:axe2' if 'fight:axe1' in s.used else 'fight:axe1'), s.get_sight(h, f, 6) and s.strike(h, f, s.wstats(h, 'throw'), ranged=True))))
+    if nm == 'Hilda' and 'bash' in fl and 'axes' not in fl and 'fight:bash' not in s.used:
+        per_foe('hammer and Shield bash', lambda f: s.melee(h, f) and (s.used.add('fight:bash'), s.push(f, h)))
+    if nm == 'Hilda' and 'brawler' in fl:
+        per_foe('punch and shove', lambda f: s.melee(h, f, kind='punch') and s.push(f, h))
+    if nm == 'Sereth':
+        for f in adjf: A.append((f'{nm}: dagger', lambda f=f: s.melee(h, f)))
+    if 'healer' in fl:      # Healer: the action, with the kit, once per friend per mission, 1d6 plus 4
+        for x in s.H:
+            if x is not h and not x.out and (x.down or x.max - x.hp >= 5) and 'healer:' + nm + x.name not in s.used:
+                A.append((f'{nm}: Healer', lambda x=x: s.go_adjacent(h, x) and (s.used.add('healer:' + nm + x.name), s.heal(x, d(1, 6) + 4))))
+    if adjf:
+        pr = dict(Brannoc=0, Hilda=1, Tamsin=2, Corin=3, Pip=4, Sereth=5)
+        fr = sorted([x for x in s.up() if x is not h and not x.helped], key=lambda x: pr[x.name])
+        if fr: A.append((f'{nm}: Help', lambda x=fr[0]: setattr(x, 'helped', True)))      # lantern.md: a friend's next attack has advantage
+        A.append((f'{nm}: Disengage', lambda: s.slip(h)))
+        for f in adjf:
+            if f.att >= 1 and not f.disarmed and s.awake(f):
+                def disarm(f=f):      # lantern.md, Disarm: the target's check first, then the attack roll must beat it; no damage; picking up costs a foe one attack
+                    if s.d20() + s.wstats(h, 'melee')[0] > s.d20() + f.save: f.disarmed = True
+                A.append((f'{nm}: Disarm', disarm))
+    if not (h.hidden or h.invis) and h.pos in getattr(s, 'hide_sq', ()) and not adjf:      # lantern.md, Hiding: an action at hero level 1, Stealth 12, only on a square that hides
+        A.append((f'{nm}: Hide', lambda: setattr(h, 'hidden', s.d20() + STEALTH[nm] >= 12)))
         for x in s.up():
             if x.max - x.hp >= 1 and cheb(h.pos, x.pos) <= 6: Bn.append(('Rally', lambda x=x: (s.used.add('fight:rally'), setattr(x, 'temp', max(x.temp, d(1, 4) + 1)))))
     kit = s.kit[nm]
@@ -546,6 +634,32 @@ def options(s, h):
             for x in s.H:      # to a friend beside you, even one who is down (lantern.md, Turns)
                 if x is not h and not x.out and s.adj(h.pos, x.pos) and (x.down or x.max - x.hp >= 6):
                     Bn.append((lab + ' to a friend', lambda x=x, kind=kind, dice=dice: (s.spend(h, kind), s.heal(x, d(dice[0], dice[1]) + dice[2]))))
+    if 'heroism' in kit: Bn.append(('potion of heroism', lambda: (s.spend(h, 'heroism'), setattr(h, 'temp', max(h.temp, 10)), setattr(h, 'heroic', True))))
+    if 'resist' in kit: Bn.append(('potion of resistance', lambda: (s.spend(h, 'resist'), setattr(h, 'resist', True))))
+    if 'breath' in kit or s.breath.get(nm, 0) > 0:      # card 30: three times, a bonus action, a target within 6 squares, dexterity save 13, 4d6 fire, half on a pass
+        near = [f for f in F if cheb(h.pos, f.pos) <= 6 and s.B().sees(h.pos, f.pos)]
+        if near:
+            def breathe(f=max(near, key=lambda f: f.hp)):
+                if 'breath' in s.kit[nm]: s.spend(h, 'breath'); s.breath[nm] = 3
+                s.breath[nm] -= 1; dm = d(4, 6); s.hurt_foe(f, dm // 2 if s.fsave(f, 13) else dm, fire=True)
+            Bn.append(('fire breath', breathe))
+    if 'caltrops' in kit and F:
+        occ = s.occ(); sq = [q for q in s.B().sq if cheb(q, h.pos) == 1 and q not in occ and q not in s.caltrops and s.B().step_ok(h.pos, q)]
+        if sq:
+            nf = min(F, key=lambda f: cheb(f.pos, h.pos))
+            A.append((f'{nm}: caltrops', lambda q=min(sq, key=lambda q: (cheb(q, nf.pos), q)): (s.spend(h, 'caltrops'), s.caltrops.add(q))))
+    if 'smoke' in kit and F and not s.smoke:
+        blks = [frozenset((h.pos[0] + dx + i, h.pos[1] + dy + j) for i in (0, 1) for j in (0, 1)) for dx in (-1, 0) for dy in (-1, 0)]
+        blk = max(blks, key=lambda b: sum(1 for x in s.up() if x.pos in b) - sum(1 for f in F if f.pos in b))
+        A.append((f'{nm}: smoke pellet', lambda: (s.spend(h, 'smoke'), setattr(s, 'smoke', (blk, nm, False)))))
+    if 'invis' in kit and (nm == 'Sereth' or 'scrollreader' in fl):      # card 31: unseen until he attacks or casts; concentration
+        A.append((f'{nm}: scroll of Invisibility', lambda: (s.spend(h, 'invis'), s.drop_conc(h), setattr(h, 'conc', ('invis',)), setattr(h, 'invis', True))))
+    if 'revival' in kit:
+        for x in s.H:
+            if x.out: A.append((f'{nm}: Scroll of Revival', lambda x=x: s.go_adjacent(h, x) and (s.spend(h, 'revival'), setattr(x, 'out', False), setattr(x, 'down', False), setattr(x, 'hp', 1), setattr(x, 'fails', 0))))
+    if 'holy' in kit:
+        for f in F:
+            if f.undead: A.append((f'{nm}: holy water', lambda f=f: s.get_sight(h, f, 4) and (s.spend(h, 'holy'), (lambda r: r and s.hurt_foe(f, d(2 * r, 6)))(s.attack(h, f, DEXHIT[nm], True)))))
     if 'flash' in kit and len(s.flash_point(h)) >= 1:
         def flash():
             got = s.flash_point(h); s.spend(h, 'flash')
@@ -589,9 +703,10 @@ def options(s, h):
             out.append(((al,) + ((f'{nm}: {bl}',) if bl else ()), af, bf))
     return out
 def do(s, h, opt):
-    labels, af, bf = opt; h.bonus_free = bf is None
+    labels, af, bf = opt; h.bonus_free = bf is None; was = h.invis or h.hidden
     if bf: bf()
     if not h.down: af()
+    if was and not any(w in labels[0] for w in ('Dodge', 'Disengage', 'Help', 'Hide', 'caltrops', 'smoke', 'Healer')): h.invis = False; h.hidden = False      # attacking or casting gives him away
     for l in labels: s.count(l)
 
 # ---------------------------------------------------------------- the two players
