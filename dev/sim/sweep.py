@@ -6,8 +6,10 @@ import os, sys, json, time, itertools, statistics as st, collections
 import best as B, mapsim as M
 T0 = time.time(); BUDGET = float(os.environ.get('BUDGET', 480)); N = int(os.environ.get('N', 1200))
 SH, NSH = [int(x) for x in os.environ.get('SHARD', '0/1').split('/')]
-OUT = os.environ.get('OUT', os.path.join('..', 'tests', 'variables', f'sweep-{SH}of{NSH}.jsonl'))
+PAGE = bool(os.environ.get('PAGE'))      # PAGE=1: the fights at the size their rating pages print (the six hero level 1 maps have a page at hero level 1)
+OUT = os.environ.get('OUT', os.path.join('..', 'tests', 'variables', f"sweep-{'page-' if PAGE else ''}{SH}of{NSH}.jsonl"))
 MAPS = ['dragon', 'thornwick', 'goblin', 'cake', 'pirates', 'crowfoot', 'ridge', 'valley', 'mine', 'pantrymap', 'circus', 'mapshop', 'library', 'clockwork', 'stargazer']
+if PAGE: MAPS = ['dragon', 'thornwick', 'goblin', 'cake', 'pirates', 'crowfoot']
 ALL = ['Hilda', 'Pip', 'Tamsin', 'Sereth', 'Brannoc', 'Corin']; PARTIES = [list(p) for p in itertools.combinations(ALL, 4)]
 RATINGS = (1000, 1450)
 def cases(fi, nf, own_goal, sleeps, has_kind):
@@ -65,7 +67,7 @@ if __name__ == '__main__':
         if mi % NSH != SH: continue
         B.MAPNAME = m
         for rating in RATINGS:
-            info = B.load(rating=rating, optional=True, traits=True)
+            info = B.load(rating=rating, optional=True, traits=True, page=PAGE)
             for fi in range(len(B.FIGHTS)):
                 b, hsq, foes = B.FIGHTS[fi]; c = collections.Counter(b.sq.values()); X = B.EXTRA[fi]
                 shape = dict(squares=len(b.sq), slow=sum(c[x] for x in M.DIFF), raised_or_climb=sum(c[x] for x in M.CLIMB | M.RAISED), blocked=sum(c[x] for x in M.BLOCK),

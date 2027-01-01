@@ -70,12 +70,19 @@ BTF = json.loads(os.environ.get('BTF', '{}'))
 # cap = n: only n foes are in the fight at once and the rest step in one for one as foes fall (Joe, 1 Jan: what a choke point does to a crowd).
 ADD = json.loads(os.environ.get('ADD', '{}'))
 MAPNAME = os.environ.get('MAP', 'dragon')      # 'dragon' or 'thornwick': the two maps played at hero level 1
-def load(step=1, heroes=4, rating=1000, optional=False, traits=False):
+def load(step=1, heroes=4, rating=1000, optional=False, traits=False, page=False):
     """optional: the third fight is loaded too (fight by fight work only: a mission would play it as a third fight).
-    traits: the followers keep their map's own kind (which shoot and how far, Pack hunter), at this hero level's numbers (Joe, 1 Jan)."""
+    traits: the followers keep their map's own kind (which shoot and how far, Pack hunter), at this hero level's numbers (Joe, 1 Jan).
+    page: size each fight as the map's rating page does, with the map's own factors for main, climax and optional (cal2.json, key map@hero level).
+    Off, every fight is the plain anchor size, which is smaller than most pages print (found 1 Jan: the Mine at hero level 2 came out with two beetles for the page's five)."""
     import importlib, plainmap as P, calib as C
     D = importlib.import_module(MAPNAME)
-    G = P.G_for(D.MAP, 1.0); fs, info = P.build(D.MAP, G, step, heroes, rating); ids = ['F1', 'F2']
+    G = P.G_for(D.MAP, 1.0)
+    if page:
+        cal = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cal2.json')))[f'{MAPNAME}@{step}'][str(heroes)]
+        c1, c2 = cal[0], cal[1]; c3 = cal[2] if len(cal) > 2 else 1.0
+        G['anchor'] = lambda level, role, hs: {'main': P.ANCH_ALL[level][0] * c1, 'climax': P.ANCH_ALL[level][1] * c2, 'optional': (P.ANCH_ALL[level][0] + P.ANCH_ALL[level][1]) / 2 * c3}[role] * hs
+    fs, info = P.build(D.MAP, G, step, heroes, rating); ids = ['F1', 'F2']
     if traits:
         fs = []
         for fid in ('F1', 'F2'):
