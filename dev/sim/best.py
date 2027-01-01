@@ -46,6 +46,8 @@ PRICE = dict(potion=5, greater=13, flash=3, fire=3, oil=1)      # kit-10.md, One
 # the 31 Dec fight cards for Tamsin and Sereth). A flag 'kit:a,b' on a hero replaces it; 'nokit' empties it. Caltrops, smoke and antitoxin are not modelled.
 KIT = dict(Hilda=['flash'], Pip=['potion', 'potion'], Brannoc=['greater'], Corin=[], Tamsin=['potion', 'oil'], Sereth=['fire'])
 DEXHIT = dict(Hilda=3, Pip=3, Tamsin=5, Sereth=4, Brannoc=4, Corin=4)      # a thrown flask: attack with dexterity
+REFINE = not os.environ.get('NOREFINE')
+SIG = float(os.environ.get('SIG', 1.5))      # how many standard errors better a move must be to replace the table habit
 HEAL_PLANS = ('table', 'keep', 'slots', 'potions', 'none')
 MAPNAME = os.environ.get('MAP', 'dragon')      # 'dragon' or 'thornwick': the two maps played at hero level 1
 def load(step=1, heroes=4, rating=1000):
@@ -588,9 +590,12 @@ def do(s, h, opt):
 
 # ---------------------------------------------------------------- the two players
 def table(s, h):
-    """Table play: one sensible habit per hero. A stand-in until fitted to recorded turns (see lockstep.py)."""
-    O = options(s, h); F = s.foes()
-    if not O: return
+    o = table_pick(s, h)
+    if o: do(s, h, o)
+def table_pick(s, h, O=None):
+    """Table play: one sensible habit per hero, partly fitted to the recorded Dragon fights (1 Jan). Returns the option, or None."""
+    O = options(s, h) if O is None else O; F = s.foes()
+    if not O: return None
     def has(o, *ws): return all(any(w in l for l in o[0]) for w in ws)
     def pick(*ws):
         c = [o for o in O if has(o, *ws)]; return c[0] if c else None
@@ -607,7 +612,7 @@ def table(s, h):
         fit = [x for x in s.up() if x.hp * 2 >= x.max and (s.round > 1 or x.name != 'Hilda')]
         pref = dict(Brannoc=0, Corin=1, Pip=2, Tamsin=3, Sereth=4, Hilda=5)
         key = (lambda x: (pref[x.name],)) if s.round == 1 else (lambda x: (cheb(x.pos, q0), x.name))
-        if fit and min(fit, key=key) is h and pick('go for the receipt'): return do(s, h, pick('go for the receipt'))      # heal a friend who is down or at two fifths or less (new-heroes game, 30 Dec: both healers did)
+        if fit and min(fit, key=key) is h and pick('go for the receipt'): return pick('go for the receipt')      # heal a friend who is down or at two fifths or less (new-heroes game, 30 Dec: both healers did)
     # One-use cards are not a table habit: one recorded use (flash powder, the new-heroes road fight) is too little to fit one, and as a fixed
     # round 1 habit it made table play worse (falls 1.98 to 2.29). Best play chooses them.
     if nm == 'Hilda': o = (at('a', 'Second Wind') if h.hp * 2 <= h.max else None) or at('hammer') or at('axe')
@@ -634,7 +639,7 @@ def table(s, h):
     elif nm == 'Corin':
         if down: o = at('Vicious Mockery', 'Healing Word')
         o = o or (at('Vicious Mockery', 'Bardic Inspiration') if s.round == 1 else None) or at('Vicious Mockery')
-    do(s, h, o or O[0])
+    return o or O[0]
 def result(s):
     """The map's Exits table: lose if the party was beaten; partial if the receipt burned; else win."""
     return 'lose' if s.lost else 'partial' if s.stats['burnt'] else 'win'
@@ -647,24 +652,36 @@ def make_best(K=8, ban=()):
         O = [o for o in options(s, h) if not any(b in l for l in o[0] for b in ban)]
         if not O: return
         if len(O) == 1: return do(s, h, O[0])
-        base = R.getrandbits(40); res = []; st = R.getstate(); hi = s.H.index(h)
-        for i, o in enumerate(O):
-            tot = 0.0
-            for k in range(K):
-                c = s.clone(); R.seed(base + k); ho = c.H[hi]
-                O2 = [x for x in options(c, ho) if not any(b in l for l in x[0] for b in ban)]     # same state, so the same list in the same order
-                do(c, ho, O2[i])
-                if not c.check_over(): c.advance()
-                c.play(table); tot += score(c)
-            res.append(tot / K)
+        base = R.getrandbits(40); st = R.getstate(); hi = s.H.index(h)
+        tp = table_pick(s, h, O); ti = next((i for i, o in enumerate(O) if o is tp), 0)
+        def roll(i, k):      # the rest of the mission after option i, on dice stream k, table play from there on
+            c = s.clone(); R.seed(base + k); ho = c.H[hi]
+            O2 = [x for x in options(c, ho) if not any(b in l for l in x[0] for b in ban)]     # same state, so the same list in the same order
+            do(c, ho, O2[i])
+            if not c.check_over(): c.advance()
+            c.play(table); return score(c)
+        sc = [[roll(i, k) for k in range(K)] for i in range(len(O))]
+        mean = lambda v: sum(v) / len(v)
+        # Second look (1 Jan). With K small the best of many noisy averages is often a do-nothing move that got lucky (Tamsin threw her oil
+        # flask on 15% of turns, in parties with no fire). So: the habit move and the three best challengers are played 2K more times, and a
+        # challenger replaces the habit only if it is better by more than SIG standard errors of the paired difference, dice stream by dice stream.
+        top = sorted([i for i in range(len(O)) if i != ti], key=lambda i: -mean(sc[i]))[:3]
+        if REFINE:
+            for i in [ti] + top: sc[i] += [roll(i, 1000 + k) for k in range(2 * K)]
+        bi = ti; best_gain = 0.0
+        for i in top:
+            dfs = [a - b for a, b in zip(sc[i], sc[ti])]; m = mean(dfs); n = len(dfs)
+            se = (sum((x - m) ** 2 for x in dfs) / max(1, n - 1) / n) ** 0.5
+            if m > SIG * se and m > best_gain: bi = i; best_gain = m
+        res = [mean(v) for v in sc]
         R.setstate(st)
-        bi = max(range(len(O)), key=lambda i: res[i])
         if s.log is not None:
             labs = set(l for o in O for l in o[0])
             for l in labs:
                 s.avail[l] += 1
                 without = max([res[i] for i, o in enumerate(O) if l not in o[0]] or [res[bi]])
                 if l in O[bi][0]: s.regret[l] += res[bi] - without       # how much worse the best turn without this move would have been
+        if s.log is not None and bi != ti: s.log['instead: ' + ' + '.join(x.split(': ')[1] for x in O[bi][0]) + '  <-  ' + ' + '.join(x.split(': ')[1] for x in O[ti][0]) + '  (' + h.name + ')'] += 1
         do(s, h, O[bi])
     def between_plan(s):
         base = R.getrandbits(40); st = R.getstate(); res = {}

@@ -12,4 +12,7 @@ print(f"\n{'move':38s} chosen / on offer")
 for k in sorted(av, key=lambda k: -(use[k] / max(1, av[k]))):
     print(f"{k:38s} {use[k]:5d} / {av[k]:5d} = {use[k] / max(1, av[k]):.0%}")
 for k in sorted(use):
-    if k.startswith('between') or k not in av: print(f"{k:38s} {use[k]:5d}")
+    if (k.startswith('between') or k not in av) and not k.startswith('instead'): print(f"{k:38s} {use[k]:5d}")
+print('\nchosen instead of the table habit (times per 100 missions of a party that holds the hero):')
+M = sum(r['n'] for r in rows)
+for k in sorted([k for k in use if k.startswith('instead')], key=lambda k: -use[k])[:45]: print(f"  {use[k]:5d}  {k[9:]}")

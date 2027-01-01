@@ -28,3 +28,45 @@ Files: `1jan/dragon-table-N3000.jsonl`, `1jan/dragon-best-K8-N100.jsonl`. Summar
 - Best: Hilda, Pip, Tamsin, Corin and Hilda, Tamsin, Sereth, Corin (0.89 falls).
 - Worst: the four parties without Hilda (1.24 to 1.50). Hilda is worth about 0.3 falls a mission.
 - The gap between table play and best play is about one fall a mission and ten points of missions lost: that is the cost of the fixed habits, mainly the runner in the vault.
+
+## Run 2: best play made stricter, the Dragon again (1 January, 02:05 to 03:35)
+
+**Why run 1's move shares were not to be trusted.** With 8 look-aheads a move, the best of a dozen noisy averages is often a do-nothing move that got lucky: Tamsin "chose" to throw her oil flask on 15% of its turns, even in the party where nobody deals fire. Playing the top three 16 more times did not cure it. So best play now works differently: it keeps the table habit unless another move is better by more than 1.5 standard errors, measured dice stream by dice stream over 24 look-aheads (`SIG`, `REFINE` in `best.py`). Run 1's file is kept as `1jan/dragon-best-K8-N100-noisy.jsonl`.
+
+File: `1jan/dragon-best-sig-K8-N100.jsonl` (15 parties, 100 missions each).
+
+| | Table play | Best play (stricter) | Run 1 (noisy) |
+|---|---|---|---|
+| Falls a mission | 1.71 to 2.77 | 0.86 to 1.32 | 0.89 to 1.50 |
+| Missions lost | 9% to 21% | 0% to 4% | 0% to 2% |
+
+### Where best play departs from the habit (times a mission, for a party holding that hero)
+| Hero | Does | Instead of the habit | A mission |
+|---|---|---|---|
+| Sereth | Magic Missile or Fire Bolt | Sleep | 0.47 |
+| Tamsin | Ensnaring Strike with her shot | Hunter's Mark | 0.28 |
+| Tamsin | shoots with no mark | Hunter's Mark | 0.17 |
+| Pip | mace | Sacred Flame | 0.37 |
+| Pip | mace or Sacred Flame | Bless in round 1 | 0.25 |
+| Brannoc | stabs or throws | running for the receipt | 0.30 |
+| Hilda | Dodge | hammer | 0.17 |
+| Hilda | thrown handaxe | walking up with the hammer | 0.14 |
+| Corin | rapier with Bardic Inspiration | Vicious Mockery | 0.27 |
+| Corin | Dissonant Whispers | Vicious Mockery | 0.30 |
+| Sereth | Magic Missile | Fire Bolt | 0.14 |
+
+### Reading it (provisional)
+- **Sleep looks weak.** In about half the missions best play refuses the habit of casting Sleep on two or more foes and spends the slot on Magic Missile, or just uses Fire Bolt. Same direction as the older simulator found on 31 December (taking Sleep away saved hit points in 3 fights of 4). Check the engine's Sleep against the card before believing it.
+- **Bless in round 1 is not worth Pip's turn** in these short fights (3 to 4 rounds): he does better attacking. Real tables cast it a lot.
+- **Pip as a second front-liner.** His mace beats Sacred Flame often. Likely because he has armour class 17 and standing in the line takes attacks off weaker friends. Not a fault that I can see.
+- **The vault's runner.** Brannoc often declines to run in round 1 and fights. The receipt is still almost never lost, because the fight is usually over before the end of round 4.
+- **Corin** does better stabbing with an inspiration die or casting Dissonant Whispers than mocking.
+- **Hilda** sometimes does better dodging or throwing than walking up: the habit of always closing is costly when she is hurt.
+
+### Parties
+- Best: Hilda, Tamsin, Sereth, Corin (0.86). Worst: Pip, Tamsin, Sereth, Brannoc (1.32) and Pip, Tamsin, Brannoc, Corin (1.31).
+- The spread under best play is small: 0.86 to 1.32. Under table play it is 1.71 to 2.77. Most of the difference between parties in table play comes from the habits, not the heroes.
+
+### Limits of this run
+- 100 missions a party: a party's falls figure is good to about plus or minus 0.12, so most party differences here are within the noise. Only the no-Hilda group and the extremes stand out.
+- Each pair of parties takes about 10 minutes, so a map is about 80 minutes.
