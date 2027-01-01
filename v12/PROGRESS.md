@@ -1089,3 +1089,13 @@ Question: does a hero without Trap setter get refused, does a failed save on a s
 No simulator forecast: these ask what Lantern rules, not how a fight goes. Notes give each pick as a save would (step 3c). Queued after the five-minute wait; commit in the log line below.
 
 Started 19:46:05: job 117 (five runs), job 118 queued behind it. Pages at commit dc5c853, pushed 19:40:30, queued after the five-minute wait. Runner had 17 adventures left; these use about 3.
+
+## 1 January 2027, 20:15: hero level 2 natural fights with the new heroes (Joe: "fire off a few, we'll need that data")
+
+Question: how do Brannoc and Corin play at hero level 2, and does the simulator's new hero level 2 build match them? They have never been recorded at hero level 2.
+
+Card `mine-f1-new`: the Mine's first fight (campaign step 2.1, rating 1151, the same fight as the seven recorded hero level 2 fights), with heroes 3 and 4 rewritten by hand as Brannoc (17 hit points, Cunning Action, Vanish) and Corin (15 hit points, three slots, Faerie Fire, Jack of all trades, Mocking wit), each written as a save would. Hilda and Pip as they were. The note is cut to the moment before the ladder.
+
+Job 119: mine-f1-new, players brief newheroes, five runs, natural play (no scenario).
+
+Forecast from the simulator (which does NOT yet match the seven recorded fights: it reads about 70% too hard there, so treat this as a ceiling): written in the log line below.
