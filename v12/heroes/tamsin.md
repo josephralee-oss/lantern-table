@@ -64,7 +64,7 @@ In the order of Tamsin's Level-up pool (`stage-levelup.md`). Entries 11 to 15 on
 | Entry | Pick | Box | Does | Card line |
 |---|---|---|---|---|
 | 1 | Hardy | Traits | Plus 4 max hit points. | "Hardy. Always on. Plus 4 max hit points." |
-| 2 | Steady aim | Abilities | Once a turn, if you haven't moved, a bonus action gives your next attack advantage. | "Steady aim. Bonus action, if you haven't moved. Say: Lantern, Steady aim." |
+| 2 | Steady aim | Abilities | Once a turn, if you haven't moved, a bonus action gives your next attack this turn 2 more damage. | "Steady aim. Bonus action, if you haven't moved: your next attack does 2 more damage. Say: Lantern, Steady aim." |
 | 3 | Pinning shot | Abilities | Once a fight, a bow hit also pins the foe: it can't move until the end of its next turn. | "Pinning shot. Once a fight, when your bow hits. Say: Lantern, Pinning shot." |
 | 4 | Ambusher | Traits | Advantage on your initiative roll. | "Ambusher. Always on. Advantage on initiative." |
 | 5 | Fleet-footed | Traits | You're quick: move 1 more square every turn | "Fleet-footed. Always on. Move 1 more square." Also rewrite the Move box |

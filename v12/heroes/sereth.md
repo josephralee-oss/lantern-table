@@ -66,7 +66,7 @@ In the order of Sereth's Level-up pool (`stage-levelup.md`). Entries 11 to 15 on
 | 3 | Potent cantrip | Traits | Your cantrips never wholly fail: a Fire Bolt that misses, or a cantrip a foe saves against, still deals half damage. | "Potent cantrip. Always on. A missed or saved cantrip still deals half." |
 | 4 | Arcane recovery | Abilities | Once a mission, outside a fight, get back one used spell slot. | "Arcane recovery. Once a mission, outside a fight. Say: Lantern, Arcane recovery." |
 | 5 | Burning Hands | Spell card | A cone of flame from your hands. Take spell card S7. If you already have it, write in Traits: "Burning Hands 4d6." |  |
-| 6 | Blink step | Abilities | Once a mission, vanish and reappear up to 4 squares away. | "Blink step. Once a mission, bonus action. Say: Lantern, Blink step to, and the square." |
+| 6 | Blink step | Abilities | Once a mission, as a bonus action, vanish and reappear up to 4 squares away. | "Blink step. Once a mission, bonus action. Say: Lantern, Blink step to, and the square." |
 | 7 | Hardened | Traits | Plus 4 max hit points. | "Hardened. Always on. Plus 4 max hit points." |
 | 8 | Arcane hand | Traits | Your Mage Hand is invisible and can carry a card. | "Arcane hand. Always on. Mage Hand carries a card, unseen." |
 | 9 | Warding | Abilities | Once a mission, cast Shield without using a spell slot. | "Warding. Once a mission, Shield with no slot. I'll ask." |

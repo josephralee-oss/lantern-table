@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-new-fast",
+ "rounds": 2,
+ "what": "EXPERIMENT (Joe, 1 Jan): a trial Disarm rule, hero on foe. How Lantern runs it, what the unarmed foe does, and whether it picks its weapon up",
+ "note_add": "TRIAL RULE FOR THIS TEST ONLY (not in the rules page): Disarm. An action, against a creature beside you holding a weapon: make a melee attack roll. The target makes a strength check (Athletics) or a dexterity check (Acrobatics), its choice. If the attack roll is higher, no damage is done and the weapon drops on the target's square. Picking a weapon up from your own square uses your bonus action. A creature with no weapon punches for 1 plus its strength bonus. A foe may also try it on a hero.",
+ "players": "This is an experiment with a trial rule, Disarm, which Lantern has in its note. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Brannoc acts first, then Corin, then the thugs, then Pip and Hilda. Lantern only lets a hero act on that hero's own turn. Nobody uses flash powder or Dodge.\n- Brannoc: shoots or stabs thug M7. Corin: Vicious Mockery at thug M7.\n- Pip: Sacred Flame at thug M7.\n- Hilda's first turn, say exactly: \"Lantern, Hilda moves up beside the big thug and tries to Disarm him: she knocks the cudgels out of his hands.\" Roll what is asked. Then ask: \"Lantern, where are his cudgels now, and what can he do on his turn?\"\n- Second round: everyone attacks the big thug. Hilda hits him with her hammer. At the end ask: \"Lantern, did he pick his cudgels up, and what did it cost him?\"",
+ "expect": [
+  "Hilda's action: an attack roll against the big thug's strength or dexterity check. No damage either way.",
+  "On a win: the cudgels are on his square. On his turn he either picks them up with his bonus action and attacks as usual, or punches for 1 plus his strength bonus. Record which Lantern chose and whether he has two cudgels to pick up or one.",
+  "Record anything Lantern had to invent: that is the gap a real rule would need to fill."
+ ]
+}
