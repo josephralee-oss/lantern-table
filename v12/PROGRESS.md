@@ -1001,3 +1001,11 @@ The 03:40 "pattern" was wrong about the cause. Turn Undead's length, Shield wall
 Simulator's Bless checked against the card: 1d4 on attack rolls and on the concentration save, three friends within 6 squares. It was missing from the tripwire save; added. No other save is forced on a hero in the hero level 1 fights, so the Bless finding stands.
 
 Shield wall re-test: note corrected, not queued. The runner window is at 30 of 30 and refuses new jobs; it needs a new window from Joe.
+
+## 1 January 2027, 08:53 UTC: re-tests queued in a new runner window (commit c6ce0e8)
+
+Joe's go at 08:44. Jobs 100 l2-shield-wall, 101 l2-watchful-v2, 102 l2-poisoner-coated, 103 l2-cunning-hide-v2, three runs each. Each note gives the pick as a save would (routine 3c). Taunt not re-run: Joe ruled it works as played.
+
+Also done: Cure Wounds renamed Healing Touch (clash 194), Arcane hand on the standard reading (195), skills added to the six new-heroes test cards.
+
+Pick audit (every row on the six hero pages, `stage-heroes.md` and `stage-levelup.md`): each pick's effect is stated once, in its description or its card line, and the save copies both. Nothing needed changing. The files are as the rewrite left them, plus Joe's rulings.
