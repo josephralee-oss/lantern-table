@@ -55,7 +55,9 @@ HEAL_PLANS = ('table', 'keep', 'slots', 'potions', 'none')
 BTF = json.loads(os.environ.get('BTF', '{}'))
 # ADD (1 Jan, the effects a map can add, by fight index): ranged = how many followers shoot (the second, fourth, sixth placed, as the hero level 1 maps have it),
 # range = their range in squares; late = [[round, n]] the last n followers placed come in that round instead of standing there at the start;
-# more = [[round, n]] n further followers come in that round; goal = the deadline round of a reach-and-act goal beside the leader's first square.
+# more = [[round, n]] n further followers come in that round (round 1: there from the start); goal = the deadline round of a reach-and-act goal, beside the
+# leader's first square, or with goal_turns = k on the squares k moves from the heroes' start and farthest from the foes (Joe, 1 Jan: measure the distance, not the leader);
+# cap = n: only n foes are in the fight at once and the rest step in one for one as foes fall (Joe, 1 Jan: what a choke point does to a crowd).
 ADD = json.loads(os.environ.get('ADD', '{}'))
 MAPNAME = os.environ.get('MAP', 'dragon')      # 'dragon' or 'thornwick': the two maps played at hero level 1
 def load(step=1, heroes=4, rating=1000):
@@ -132,6 +134,10 @@ class State:
                              move=sp.get('speed', 6), save=sp.get('save', 1), pos=foes[1 + k % max(1, len(foes) - 1)][1] if len(foes) > 1 else foes[0][1], alive=False, react=True, asleep=False, incap=False, fresh=False,
                              mock=False, blind=False, held=False, oiled=False, burning=False, charmed=False, marked=False, ensn=False, disarmed=False, undead=False, rng=0))
                 wave.append((rnd, nxt)); nxt += 1
+        s.cap = A.get('cap', 0)
+        if s.cap:
+            wave = [w for w in wave if w[1] < s.cap]
+            for f in s.F[s.cap:]: f.alive = False; f.hp = 0; wave.append((99, f.num))
         s.arr = tuple(sorted(wave))
         for h, sq in zip(s.H, hsq):
             h.pos = sq; h.react = True; h.conc = None; h.temp = 0; h.dodge = False; h.shield = False
@@ -145,12 +151,21 @@ class State:
         ch = X.get('challenge')
         if A.get('goal'):
             lp = foes[0][1]; sqs = [q for q in b.sq if cheb(q, lp) == 1 and b.sq[q] not in M.BLOCK and q not in {x[1] for x in foes}]
+            if A.get('goal_turns'):
+                k = A['goal_turns']; dm = {}
+                for q0 in hsq:
+                    for q, v in b.paths(q0, set())[0].items(): dm[q] = min(dm.get(q, 99), v)
+                taken = set(hsq) | {x[1] for x in foes}
+                ring = [q for q, v in dm.items() if 6 * (k - 1) < v <= 6 * k and q not in taken]
+                sqs = sorted(ring, key=lambda q: (-min(cheb(q, x[1]) for x in foes), q))[:2]
+                if not ring: raise ValueError(f'no square {k} moves from the heroes on this fight: the tiles are too small')
             ch = dict(kind='reach', squares=sqs or [lp], deadline=A['goal'])
         s.receipt = False if ch else None; s.box = ch; s.btraps = set(X.get('board_traps', []))
         gl, gf = R.randint(1, 20), R.randint(1, 20)          # Lantern: one roll for the leader, one for the followers
         o = [(R.randint(1, 20) + h.init, R.random(), ('h', i)) for i, h in enumerate(s.H)] + [((gl if f.num == 0 else gf), R.random(), ('f', f.num)) for f in s.F]      # foes still to come hold their place in the order and do nothing until they are in
         o.sort(key=lambda t: (-t[0], t[1])); s.order = [t[2] for t in o]; s.ti = 0; s.round = 1; s.over = False
         s.hide_sq = set(X.get('hide_sq', ())); s.snare = False
+        if s.arr: s.arrive(1)
         bf = dict(X.get('before', {})); bf.update(BTF.get(str(s.fi), {}))
         if bf: s.before(bf)
     def before(s, b):
@@ -242,9 +257,9 @@ class State:
         c = [(-min(cheb(p, f.pos) for f in F), dist[p], p) for p in dist if dist[p] <= h.move and p not in occ]
         if c: h.pos = min(c)[2]
     def unit(s, ref): return s.H[ref[1]] if ref[0] == 'h' else s.F[ref[1]]
-    def arrive(s, upto):
+    def arrive(s, upto, limit=99):
         """Foes due by this round come in on their first squares, or the nearest free one."""
-        due = [x for x in s.arr if x[0] <= upto]; s.arr = tuple(x for x in s.arr if x[0] > upto)
+        due = [x for x in s.arr if x[0] <= upto][:limit]; s.arr = tuple(x for x in s.arr if x not in due)
         for _, num in due:
             f = s.F[num]; occ = s.occ()
             if f.pos in occ:
@@ -253,6 +268,7 @@ class State:
                 f.pos = min(free, key=lambda q: (cheb(q, f.pos), q))
             f.alive = True; f.hp = f.max; f.came = s.round
     def check_over(s):
+        if getattr(s, 'cap', 0) and s.arr and len(s.foes()) < s.cap: s.arrive(99, s.cap - len(s.foes()))      # a place at the front is free: the next one steps in
         if not s.foes() and s.arr: s.arrive(s.arr[0][0])      # the last foe down brings the next lot at once
         if not s.foes(): s.over = True
         elif not s.up(): s.over = True; s.lost = True; s.stats['wipes'] += 1

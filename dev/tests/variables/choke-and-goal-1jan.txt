@@ -1,0 +1,50 @@
+Choke point as a cap on foes in the fight, and a goal by distance. 1 Jan 2027, 2000 fights a row, Hilda Pip Tamsin Sereth, table habits, no traps.
+NOT VALID: the 'goal 2 moves' and 'goal 3 moves' rows on dragon fight 1, dragon fight 2 and thornwick fight 2: those tiles have no square that far, and the run fell back to the leader's own square (fixed after: it now stops with an error). Valid for distance: thornwick fight 1 only.
+dragon fight 1
+  as printed: leader and two followers             hp lost  10.7 (1.00)  falls 0.69  rounds 3.2  lost 0%  goal missed 0%  most foes on one hero 1.6
+  goal 1 move away, clear of the foes, by round 3  hp lost  12.4 (1.16)  falls 0.65  rounds 3.4  lost 1%  goal missed 0%  most foes on one hero 1.5
+  goal 2 moves away, by round 3                    hp lost  12.4 (1.17)  falls 0.74  rounds 3.4  lost 1%  goal missed 6%  most foes on one hero 1.6
+  goal 2 moves away, by round 2                    hp lost  12.4 (1.17)  falls 0.73  rounds 3.4  lost 1%  goal missed 16%  most foes on one hero 1.6
+  goal 3 moves away, by round 3                    hp lost  12.4 (1.17)  falls 0.74  rounds 3.4  lost 1%  goal missed 6%  most foes on one hero 1.6
+  six foes, all at once                            hp lost  32.5 (3.05)  falls 2.56  rounds 6.6  lost 17%  goal missed 0%  most foes on one hero 2.1
+  six foes, four at a time                         hp lost  29.5 (2.77)  falls 2.22  rounds 6.1  lost 13%  goal missed 0%  most foes on one hero 2.1
+  six foes, three at a time                        hp lost  24.5 (2.30)  falls 1.74  rounds 5.8  lost 6%  goal missed 0%  most foes on one hero 1.9
+  six foes, two at a time                          hp lost  18.9 (1.77)  falls 1.17  rounds 5.4  lost 1%  goal missed 0%  most foes on one hero 1.5
+  three foes, three more in round 2                hp lost  25.8 (2.42)  falls 1.86  rounds 5.8  lost 8%  goal missed 0%  most foes on one hero 1.9
+  three foes, three more in round 3                hp lost  21.2 (1.99)  falls 1.41  rounds 5.6  lost 5%  goal missed 0%  most foes on one hero 1.8
+dragon fight 2
+  as printed: leader and two followers             hp lost  15.9 (1.00)  falls 0.77  rounds 3.8  lost 4%  goal missed 1%  most foes on one hero 1.4
+  goal 1 move away, clear of the foes, by round 3  hp lost  13.6 (0.85)  falls 0.47  rounds 3.7  lost 2%  goal missed 0%  most foes on one hero 1.3
+  goal 2 moves away, by round 3                    hp lost  15.2 (0.96)  falls 0.66  rounds 3.7  lost 3%  goal missed 14%  most foes on one hero 1.3
+  goal 2 moves away, by round 2                    hp lost  14.8 (0.93)  falls 0.63  rounds 3.7  lost 3%  goal missed 46%  most foes on one hero 1.3
+  goal 3 moves away, by round 3                    hp lost  15.2 (0.96)  falls 0.66  rounds 3.7  lost 3%  goal missed 14%  most foes on one hero 1.3
+  six foes, all at once                            hp lost  34.4 (2.16)  falls 2.40  rounds 6.6  lost 34%  goal missed 27%  most foes on one hero 1.9
+  six foes, four at a time                         hp lost  33.8 (2.13)  falls 2.45  rounds 6.4  lost 38%  goal missed 12%  most foes on one hero 2.0
+  six foes, three at a time                        hp lost  30.3 (1.91)  falls 2.04  rounds 6.4  lost 28%  goal missed 7%  most foes on one hero 1.7
+  six foes, two at a time                          hp lost  23.0 (1.45)  falls 1.24  rounds 6.0  lost 10%  goal missed 0%  most foes on one hero 1.4
+  three foes, three more in round 2                hp lost  31.9 (2.01)  falls 2.30  rounds 6.3  lost 35%  goal missed 11%  most foes on one hero 1.9
+  three foes, three more in round 3                hp lost  28.8 (1.81)  falls 1.88  rounds 6.2  lost 26%  goal missed 5%  most foes on one hero 1.8
+thornwick fight 1
+  as printed: leader and two followers             hp lost  10.8 (1.00)  falls 0.25  rounds 3.0  lost 0%  goal missed 0%  most foes on one hero 1.6
+  goal 1 move away, clear of the foes, by round 3  hp lost  14.0 (1.30)  falls 0.44  rounds 3.3  lost 2%  goal missed 0%  most foes on one hero 1.6
+  goal 2 moves away, by round 3                    hp lost  12.9 (1.19)  falls 0.37  rounds 3.3  lost 1%  goal missed 24%  most foes on one hero 1.6
+  goal 2 moves away, by round 2                    hp lost  12.3 (1.14)  falls 0.33  rounds 3.2  lost 0%  goal missed 75%  most foes on one hero 1.6
+  goal 3 moves away, by round 3                    hp lost  11.3 (1.05)  falls 0.28  rounds 3.1  lost 1%  goal missed 21%  most foes on one hero 1.6
+  six foes, all at once                            hp lost  35.9 (3.33)  falls 1.95  rounds 6.0  lost 21%  goal missed 0%  most foes on one hero 2.0
+  six foes, four at a time                         hp lost  33.5 (3.10)  falls 1.66  rounds 5.9  lost 17%  goal missed 0%  most foes on one hero 2.0
+  six foes, three at a time                        hp lost  25.2 (2.33)  falls 1.10  rounds 5.5  lost 7%  goal missed 0%  most foes on one hero 2.0
+  six foes, two at a time                          hp lost  20.3 (1.88)  falls 0.71  rounds 5.4  lost 2%  goal missed 0%  most foes on one hero 1.5
+  three foes, three more in round 2                hp lost  26.8 (2.49)  falls 1.14  rounds 5.4  lost 9%  goal missed 0%  most foes on one hero 1.8
+  three foes, three more in round 3                hp lost  21.8 (2.02)  falls 0.79  rounds 5.3  lost 4%  goal missed 0%  most foes on one hero 1.7
+thornwick fight 2
+  as printed: leader and two followers             hp lost  13.4 (1.00)  falls 0.61  rounds 3.5  lost 2%  goal missed 0%  most foes on one hero 1.7
+  goal 1 move away, clear of the foes, by round 3  hp lost  17.1 (1.28)  falls 0.85  rounds 3.8  lost 4%  goal missed 0%  most foes on one hero 1.6
+  goal 2 moves away, by round 3                    hp lost  15.7 (1.18)  falls 0.80  rounds 3.7  lost 5%  goal missed 22%  most foes on one hero 1.7
+  goal 2 moves away, by round 2                    hp lost  15.2 (1.14)  falls 0.76  rounds 3.6  lost 4%  goal missed 59%  most foes on one hero 1.7
+  goal 3 moves away, by round 3                    hp lost  15.7 (1.18)  falls 0.80  rounds 3.7  lost 5%  goal missed 22%  most foes on one hero 1.7
+  six foes, all at once                            hp lost  34.8 (2.60)  falls 2.58  rounds 5.7  lost 45%  goal missed 0%  most foes on one hero 2.2
+  six foes, four at a time                         hp lost  32.1 (2.40)  falls 2.24  rounds 5.9  lost 34%  goal missed 0%  most foes on one hero 2.0
+  six foes, three at a time                        hp lost  28.9 (2.16)  falls 1.85  rounds 6.0  lost 23%  goal missed 0%  most foes on one hero 2.0
+  six foes, two at a time                          hp lost  23.9 (1.79)  falls 1.29  rounds 6.1  lost 12%  goal missed 0%  most foes on one hero 1.5
+  three foes, three more in round 2                hp lost  30.9 (2.31)  falls 2.07  rounds 5.8  lost 29%  goal missed 0%  most foes on one hero 2.1
+  three foes, three more in round 3                hp lost  25.9 (1.94)  falls 1.55  rounds 5.8  lost 19%  goal missed 0%  most foes on one hero 1.9
