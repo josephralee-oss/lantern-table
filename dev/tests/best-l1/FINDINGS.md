@@ -108,4 +108,4 @@ The engine took TWO turns off a foe that failed the first save, even when it pas
 | Pip, Sereth, Brannoc, Corin | 2.09, 9% | 1.15, 0% |
 | Tamsin, Sereth, Brannoc, Corin | 1.93, 13% | 1.45, 3% |
 
-All 15 parties are now in. Best play across the Mill: 0.63 to 1.45 falls, 0% to 3% lost. The party with neither Hilda nor Pip (Tamsin, Sereth, Brannoc, Corin) is the weakest on best play, as on the Dragon.
+All 15 parties are now in. Best play across the Mill: 0.63 to 1.45 falls, 0% to 3% lost. The party with neither Hilda nor Pip (Tamsin, Sereth, Brannoc, Corin) is the weakest on best play here (on the Dragon the weakest were two no-Hilda parties).
