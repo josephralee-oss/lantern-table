@@ -1054,3 +1054,7 @@ Seven right. Two small things for Joe: a foe's dropped weapon got no marker; and
 | l2-trap-setter | The snare is granted, ten minutes, and its effect said right 3 of 3. One run also asked the cave table's Stealth check, two did not: the pages do not say whether the pick replaces it. The dragon stepping on it was not shown (my design: the party coaxed him away first) |
 
 Simulator part 4: Brannoc's bow, the tripwire save (10 to 11), the lone sleeping boss (does not agree with the records: open), headline figures re-run. `app/recorder.md` slots line tightened (clash 199). Link check 76.
+
+## 1 January 2027, 14:08 UTC: Iron grip and Trap setter ruled (clashes 200, 201)
+
+Iron grip: the grabbed creature's save has disadvantage. Trap setter: only a holder lays a snare; the fight's table says whether one may be laid and its check is still rolled. Re-tests l2-iron-grip-grapple-v2 and l2-trap-setter-v2 written (the second keeps the dragon on his nest and has Hilda, who lacks the pick, try first).

@@ -467,7 +467,7 @@ A fight starts when a hostile creature attacks, when the heroes see one coming f
 | Possible | Never offer it. Grant it when a player asks for it or does what the How column says, on the check given there |
 | No | Refuse, and give the reason from the How column as the story |
 
-The fight's On the squares table names its hiding squares, cover, height, traps and timers: use those and no others. A fight with no such tables: the table above.
+A snare needs a hero with Trap setter, whatever the table says; a check on the table's line is still rolled. The fight's On the squares table names its hiding squares, cover, height, traps and timers: use those and no others. A fight with no such tables: the table above.
 
 Then, in this order:
 
