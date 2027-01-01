@@ -204,3 +204,11 @@ Joe's frame: measure what a variable causes, not what it is. Seven effects plus 
 Not built: someone to protect; a thing to use other than a goal; foes with their own movement costs (the Pirates swim); reading a generated map. Only the Dragon and the Mill are loaded.
 
 `effects_alone.py` plays each effect alone on the four fights; results in `dev/tests/variables/effects-alone-*.json`. With no `ADD` and no `BTF` the engine gives the same numbers as before (checked on 600 missions, same seeds).
+
+## The sweep (set up 1 January 2027, evening)
+
+`load(optional=True, traits=True)` loads the third fight of a map and gives followers their map's own kind (which shoot and how far, Pack hunter: advantage while another foe that is not incapacitated is beside the same hero) at hero level 1 numbers. Off by default: with both off the engine gives the same numbers as before (checked, 600 missions, same seeds).
+
+`sweep.py` plays every fight of the fifteen maps (main, climax, optional) fight by fight at ratings 1000 and 1450, each effect alone, all fifteen parties in turn; results in `dev/tests/variables/sweep-*.jsonl`, one line a cell. About 1,700 cells.
+
+Not in the sweep: a boss's four squares (it stands on one), someone to protect, a thing to use that is not a goal, foes that swim, each map's one-off rules (Crake under the hedge in round 1), the alternative starting squares, the Siege. Traps are the generic one per fight, switched on and off.

@@ -60,12 +60,23 @@ BTF = json.loads(os.environ.get('BTF', '{}'))
 # cap = n: only n foes are in the fight at once and the rest step in one for one as foes fall (Joe, 1 Jan: what a choke point does to a crowd).
 ADD = json.loads(os.environ.get('ADD', '{}'))
 MAPNAME = os.environ.get('MAP', 'dragon')      # 'dragon' or 'thornwick': the two maps played at hero level 1
-def load(step=1, heroes=4, rating=1000):
-    import importlib, plainmap as P
+def load(step=1, heroes=4, rating=1000, optional=False, traits=False):
+    """optional: the third fight is loaded too (fight by fight work only: a mission would play it as a third fight).
+    traits: the followers keep their map's own kind (which shoot and how far, Pack hunter), at this hero level's numbers (Joe, 1 Jan)."""
+    import importlib, plainmap as P, calib as C
     D = importlib.import_module(MAPNAME)
-    G = P.G_for(D.MAP, 1.0); fs, info = P.build(D.MAP, G, step, heroes, rating)
+    G = P.G_for(D.MAP, 1.0); fs, info = P.build(D.MAP, G, step, heroes, rating); ids = ['F1', 'F2']
+    if traits:
+        fs = []
+        for fid in ('F1', 'F2'):
+            F = D.MAP[fid]; parts, extra = C.path_row(G, fid, step, heroes, rating)
+            fs.append((F['board'], F['heroes'][:heroes], C.foes_from(parts, extra, F['foes'], F['minion'][0], F.get('leader_range', 1), F.get('minion_kind'))))
+    if optional and 'F3' in D.MAP:
+        F = D.MAP['F3']; parts, extra = C.path_row(G, 'F3', step, heroes, rating)
+        fs.append((F['board'], F['heroes'][:heroes], C.foes_from(parts, extra, F['foes'], F['leader'], F.get('leader_range', 1))))
+        info.append(f"F3 {G['text'](parts)}"); ids.append('F3')
     FIGHTS[:] = fs
-    EXTRA[:] = [dict(traps=D.MAP[f].get('traps', 0), hazards=D.MAP[f].get('hazards', []), challenge=D.MAP[f].get('challenge')) for f in ('F1', 'F2')]
+    EXTRA[:] = [dict(traps=D.MAP[f].get('traps', 0), hazards=D.MAP[f].get('hazards', []), challenge=D.MAP[f].get('challenge'), sleeps=D.MAP[f].get('asleep', False)) for f in ids]
     if MAPNAME == 'dragon':
         EXTRA[1]['board_traps'] = [D.n2('Newt C1')]      # Silas's tripwire at the foot of the ladder (A5): on the north-wall way to the box. Sprung in round 1 in 8 of 8 recorded vault fights
         # Traps a party actually passes (the Dragon map's areas, read 1 Jan): before F1 only the ledger tower on the records chest (the rake is in the
@@ -119,21 +130,22 @@ class State:
                          move=sp.get('speed', 6), save=sp.get('save', 1), pos=sq, alive=True, react=True, asleep=False, incap=False, fresh=False,
                          mock=False, blind=False, held=False, oiled=False, burning=False, charmed=False, marked=False, ensn=False, disarmed=False, undead=sp.get('undead', False)))
         A = ADD.get(str(s.fi), {}); s.arr = (); s.tally = {}
-        for f in s.F: f.rng = 0
-        fol = [f for f in s.F if f.num > 0]
-        for f in fol[1::2][:A.get('ranged', 0)]: f.rng = A.get('range', 8)
+        for f, (sp, _) in zip(s.F, foes):      # the map's own kinds, when load() was asked for them; ADD plain = 1 plays them all hand to hand
+            f.rng = sp.get('range', 1) if sp.get('range', 1) > 2 and not A.get('plain') else 0; f.pack = bool(sp.get('pack')) and not A.get('plain')
         wave = []
         for rnd, n in A.get('late', []):      # held back: the same foes, later
             back = [f for f in s.F if f.num > 0 and f.alive][-n:] if n else []
             for f in back: f.alive = False; f.hp = 0; wave.append((rnd, f.num))
         nxt = len(s.F)
         for rnd, n in A.get('more', []):      # further foes: more of the same follower
-            sp = foes[1][0] if len(foes) > 1 else foes[0][0]
             for k in range(n):
+                sp = foes[1 + (nxt - 1) % (len(foes) - 1)][0] if len(foes) > 1 else foes[0][0]      # the map's own follower kinds, in turn
                 s.F.append(U(name=sp['name'], num=nxt, side='f', hp=0, max=sp['hp'], ac=sp.get('ac', 12), hit=sp.get('hit', 4), dmg=sp['dmg'], att=sp.get('attacks', 1),
                              move=sp.get('speed', 6), save=sp.get('save', 1), pos=foes[1 + k % max(1, len(foes) - 1)][1] if len(foes) > 1 else foes[0][1], alive=False, react=True, asleep=False, incap=False, fresh=False,
-                             mock=False, blind=False, held=False, oiled=False, burning=False, charmed=False, marked=False, ensn=False, disarmed=False, undead=False, rng=0))
+                             mock=False, blind=False, held=False, oiled=False, burning=False, charmed=False, marked=False, ensn=False, disarmed=False, undead=False, rng=0 if A.get('plain') or sp.get('range', 1) <= 2 else sp['range'], pack=bool(sp.get('pack')) and not A.get('plain')))
                 wave.append((rnd, nxt)); nxt += 1
+        fol = [f for f in s.F if f.num > 0]
+        for f in (fol if A.get('allshoot') else fol[1::2])[:A.get('ranged', 0)]: f.rng = A.get('range', 8)
         s.cap = A.get('cap', 0)
         if s.cap:
             wave = [w for w in wave if w[1] < s.cap]
@@ -458,6 +470,7 @@ class State:
     def foe_hit(s, f, h, ranged=False):
         adv = 0; s.stats['fatt'] += 1; s.tally[h.name] = s.tally.get(h.name, frozenset()) | {f.num}
         if ranged and any(s.adj(f.pos, x.pos) for x in s.up()): adv -= 1      # shooting with a hero beside it, as a hero does with a foe beside him
+        if getattr(f, 'pack', False) and any(g is not f and s.awake(g) and s.adj(g.pos, h.pos) for g in s.foes()): adv += 1      # lantern.md, What changes a roll: a Pack hunter, while another foe that is not incapacitated is beside the same hero, has advantage
         if h.dodge: adv -= 1
         if f.held: adv -= 1
         if f.mock: adv -= 1; f.mock = False
