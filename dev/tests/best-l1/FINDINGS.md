@@ -100,3 +100,12 @@ The engine took TWO turns off a foe that failed the first save, even when it pas
 - **Between fights:** the table habit kept in 82% of missions here (slots-first only 1%), unlike the Dragon (slots-first about 75%). The Mill hurts less, so there is less to heal.
 - **One-use cards are barely used:** flash powder, oil and alchemist's fire 1% to 2% of offers; potions 3% to 12%.
 - **Still out:** the Mill's own special rules, cover, height, hiding.
+
+### Run 3 completed (1 January, 07:05 to 07:30): the last three parties
+| Party | Table play: falls, lost | Best play: falls, lost |
+|---|---|---|
+| Pip, Tamsin, Brannoc, Corin | 1.59, 6% | 1.14, 0% |
+| Pip, Sereth, Brannoc, Corin | 2.09, 9% | 1.15, 0% |
+| Tamsin, Sereth, Brannoc, Corin | 1.93, 13% | 1.45, 3% |
+
+All 15 parties are now in. Best play across the Mill: 0.63 to 1.45 falls, 0% to 3% lost. The party with neither Hilda nor Pip (Tamsin, Sereth, Brannoc, Corin) is the weakest on best play, as on the Dragon.
