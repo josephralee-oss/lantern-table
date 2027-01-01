@@ -1103,3 +1103,16 @@ Forecast from the simulator (which does NOT yet match the seven recorded fights:
 Forecast for job 119, from the engine with the foes the page gives at 1151 (Old Clatter 37, five rock beetles 17, 2d6): hit points lost 109 of 69 (with healing), falls 5.0, rounds 12, lost 62%. The same engine gives the old party on the same fight 72.5 lost, 2.9 falls, 34% lost, where seven real fights gave 40.7 lost, 0.57 falls and no loss. So the engine is known to read this fight far too hard; the forecast is a ceiling and the run is partly to find out why.
 
 Found while forecasting: `best.load()` sizes fights from the plain anchor (factor 1.0) and does not use the page's factor (`cal2.json`: mine@2 4.88, thornwick@1 2.15, dragon@1 1.15). At hero level 2 it builds Old Clatter and two beetles where the page has five. Forecasts must take the page's row by hand until the loader is fixed. Today's sweep and effect tables are therefore on plain-sized fights on each map's tile, not on the printed fights.
+
+### Jobs 117 and 118: finished 20:14 and 20:28, reviewed 20:35
+
+| Job | Result |
+|---|---|
+| 117 l2-trap-setter-v3 (5 runs) | Pip refused 5 of 5 ("Only Brannoc knows how to set a snare"). The cave table's Stealth check asked 5 of 5 (4 or more); it failed once (a 2): the dragon woke and the snare was never set. The dragon stepped onto Bat C3 in 3 runs: save 14 and 15 passed (snare used up, Special token off), save 2 FAILED and he was held: "He can't move until he spends a turn tearing free". Run 3: he did not move in the rounds played |
+| 118 l2-shield-wall-v2 (3 runs) | Pip's armour class 17, 19 against that one attack with the wall: 3 of 3. "A 13 hits without it and misses with it; a 15 still hits": answered right in 1 run; in 2 runs Lantern said what the thugs add is secret and would not call a number ahead. Asked before a swing at a friend beside Hilda 3 of 3; once a fight 3 of 3. Real thug rolls under the wall: 5, 20 and 7, so still no real roll in the deciding band |
+
+Seen now: a hero without Trap setter refused; a snare holding a foe. Shield wall's plus 2 deciding: stated right, not yet rolled.
+
+Two things for Joe. (1) Held by the snare, the dragon still made both his attacks that turn and the next (a hero was beside him), and never needed to spend the action, because he had no need to move. The pick says "held until it spends an action to get free" and does not say whether a held foe may attack. The simulator takes its action away. (2) Lantern answered "what do the thugs add?" on 31 December and in one run here, and refused as a secret in two.
+
+Transcripts: `dev/tests/scenarios/l2-trap-setter-v3-transcript.md`, `l2-shield-wall-v2-transcript.md`. Job 119 (mine-f1-new, five runs) started 20:28:22.
