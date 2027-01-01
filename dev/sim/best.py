@@ -41,24 +41,33 @@ class U:
 FOE_PICK = os.environ.get('FOE_PICK', 'dice')      # 'dice': a foe choosing between equally near heroes rolls for it; 'weakest': it takes the one with fewest hit points
 FIGHTS = []      # [(board, hero squares, [(spec, square)])], set by load()
 EXTRA = []       # per fight: dict(traps=n, hazards=[...], challenge=dict(squares, deadline) or None)
-PRICE = dict(potion=5)      # kit-10.md, One-use cards, Price
+PRICE = dict(potion=5, greater=13, flash=3, fire=3, oil=1)      # kit-10.md, One-use cards, Price
+# One-use cards each hero sets out with, from the recorded hero level 1 sheets (new-heroes game for Hilda, Pip, Brannoc, Corin; CAMP2 and
+# the 31 Dec fight cards for Tamsin and Sereth). A flag 'kit:a,b' on a hero replaces it; 'nokit' empties it. Caltrops, smoke and antitoxin are not modelled.
+KIT = dict(Hilda=['flash'], Pip=['potion', 'potion'], Brannoc=['greater'], Corin=[], Tamsin=['potion', 'oil'], Sereth=['fire'])
+DEXHIT = dict(Hilda=3, Pip=3, Tamsin=5, Sereth=4, Brannoc=4, Corin=4)      # a thrown flask: attack with dexterity
 HEAL_PLANS = ('table', 'keep', 'slots', 'potions', 'none')
+MAPNAME = os.environ.get('MAP', 'dragon')      # 'dragon' or 'thornwick': the two maps played at hero level 1
 def load(step=1, heroes=4, rating=1000):
-    import dragon as D, plainmap as P
+    import importlib, plainmap as P
+    D = importlib.import_module(MAPNAME)
     G = P.G_for(D.MAP, 1.0); fs, info = P.build(D.MAP, G, step, heroes, rating)
     FIGHTS[:] = fs
     EXTRA[:] = [dict(traps=D.MAP[f].get('traps', 0), hazards=D.MAP[f].get('hazards', []), challenge=D.MAP[f].get('challenge')) for f in ('F1', 'F2')]
-    EXTRA[1]['board_traps'] = [D.n2('Newt C1')]      # Silas's tripwire at the foot of the ladder (A5): on the north-wall way to the box. Sprung in round 1 in 6 of 8 recorded vault fights
-    # Traps a party actually passes (the Dragon map's areas, read 1 Jan): before F1 only the ledger tower on the records chest (the rake is in the
-    # barn doorway, off the road); before F2 the loose rock, and only on the goat track. So one each, not the two each that sized the old pages.
-    EXTRA[0]['traps'] = 1; EXTRA[1]['traps'] = 1
+    if MAPNAME == 'dragon':
+        EXTRA[1]['board_traps'] = [D.n2('Newt C1')]      # Silas's tripwire at the foot of the ladder (A5): on the north-wall way to the box. Sprung in round 1 in 8 of 8 recorded vault fights
+        # Traps a party actually passes (the Dragon map's areas, read 1 Jan): before F1 only the ledger tower on the records chest (the rake is in the
+        # barn doorway, off the road); before F2 the loose rock, and only on the goat track. So one each, not the two each that sized the old pages.
+        EXTRA[0]['traps'] = 1; EXTRA[1]['traps'] = 1
+    else:
+        for X in EXTRA: X['traps'] = min(1, X['traps'])      # same reading for the Mill until its areas are read: one trap on the route before each fight
     return info
 
 class State:
     def clone(s):
         c = State.__new__(State); c.__dict__ = dict(s.__dict__)
         c.H = [h.copy() for h in s.H]; c.F = [f.copy() for f in s.F]
-        c.slots = dict(s.slots); c.used = set(s.used); c.order = list(s.order); c.bless = set(s.bless); c.stats = dict(s.stats)
+        c.slots = dict(s.slots); c.kit = {k: list(v) for k, v in s.kit.items()}; c.used = set(s.used); c.order = list(s.order); c.bless = set(s.bless); c.stats = dict(s.stats)
         c.log = None; return c
     def __init__(s, party, flags=None):
         s.flags = {k: set(v) for k, v in (flags or {}).items()}; s.H = []
@@ -70,10 +79,18 @@ class State:
             s.H.append(U(name=nm, side='h', hp=hp, max=hp, ac=ac, move=S['move'] + ('fleet' in fl), init=S['init'] + (2 if 'alert' in fl else 0), sv=S['sv'],
                          down=False, out=False, stable=False, fails=0, succ=0, pos=None, react=True, conc=None, temp=0, dodge=False, insp=False, shield=False))
         s.slots = {h.name: SHEET[h.name]['slots'] - (1 if 'magearmor' in s.flags.get(h.name, ()) else 0) for h in s.H}
-        s.used = set(); s.potions = 1 if any(h.name == 'Pip' for h in s.H) else 0
+        s.used = set(); s.kit = {}
+        for h in s.H:
+            fl = s.flags.get(h.name, set()); k = list(KIT[h.name])
+            if 'nokit' in fl or os.environ.get('NOKIT'): k = []
+            for f in fl:
+                if f.startswith('kit:'): k = [x for x in f[4:].split(',') if x]
+            s.kit[h.name] = k
         s.fi = -1; s.F = []; s.order = []; s.ti = 0; s.round = 0; s.over = True; s.bless = set(); s.lost = False
         s.stats = dict(drops=0, hp=0, rounds=0, wipes=0, out=0, burnt=0, kit=0, trap=0); s.receipt = None; s.lastadv = 0; s.log = collections.Counter(); s.avail = collections.Counter(); s.regret = collections.Counter()
     def fl(s, h, f): return f in s.flags.get(h.name, ())
+    def npot(s): return sum(1 for nm, k in s.kit.items() for x in k if x in ('potion', 'greater') and not s.hero(nm).out)
+    def spend(s, h, card): s.kit[h.name].remove(card); s.stats['kit'] += PRICE[card]
     def hero(s, nm): return next((h for h in s.H if h.name == nm), None)
     def B(s): return FIGHTS[s.fi][0]
     def foes(s): return [f for f in s.F if f.alive]
@@ -87,7 +104,7 @@ class State:
         for i, (sp, sq) in enumerate(foes):
             s.F.append(U(name=sp['name'], num=i, side='f', hp=sp['hp'], max=sp['hp'], ac=sp.get('ac', 12), hit=sp.get('hit', 4), dmg=sp['dmg'], att=sp.get('attacks', 1),
                          move=sp.get('speed', 6), save=sp.get('save', 1), pos=sq, alive=True, react=True, asleep=False, incap=False, fresh=False,
-                         mock=False, held=False, oiled=False, burning=False, charmed=False, marked=False, ensn=False))
+                         mock=False, blind=False, held=False, oiled=False, burning=False, charmed=False, marked=False, ensn=False))
         for h, sq in zip(s.H, hsq):
             h.pos = sq; h.react = True; h.conc = None; h.temp = 0; h.dodge = False; h.shield = False
             if h.down and not h.out: h.down = False; h.stable = False; h.fails = h.succ = 0; h.hp = 1      # anyone down gets up on 1 after a fight; out cold stays out
@@ -159,7 +176,11 @@ class State:
         potions: potions for anyone under half; no slots.   none: nothing."""
         live = lambda: sorted([h for h in s.H if not h.out], key=lambda h: h.hp / h.max)
         p = s.hero('Pip'); p = p if p and not p.out else None
-        def potion(h): s.potions -= 1; s.stats['kit'] += PRICE['potion']; s.heal(h, d(2, 4) + 2)
+        def potion(h):      # between fights anyone may hand a potion over: the plain ones first
+            for kind, dice in (('potion', (2, 4, 2)), ('greater', (4, 4, 4))):
+                for nm in s.kit:
+                    if kind in s.kit[nm] and not s.hero(nm).out:
+                        s.kit[nm].remove(kind); s.stats['kit'] += PRICE[kind]; s.heal(h, d(dice[0], dice[1]) + dice[2]); return
         def cure(h): s.slots['Pip'] -= 1; s.heal(h, d(2, 8) + 3)
         hi = s.hero('Hilda')
         if plan != 'none' and hi and not hi.out and 'secondwind' not in s.used and hi.hp * 2 < hi.max: s.used.add('secondwind'); s.heal(hi, d(1, 10) + 1)
@@ -175,20 +196,20 @@ class State:
                 h = max([x for x in s.H if not x.out], key=lambda x: x.max - x.hp, default=None)
                 if h is None or h.max - h.hp < 5 or not spell(h): break
             for h in live():
-                if s.potions and h.hp * 3 < h.max: potion(h)
+                if s.npot() and h.hp * 3 < h.max: potion(h)
         elif plan == 'keep':      # the 31 Dec habit, kept as a plan: a potion under half, then Cure Wounds under a third, keeping one slot
             for h in live():
-                if s.potions and h.hp * 2 < h.max: potion(h)
+                if s.npot() and h.hp * 2 < h.max: potion(h)
             for h in live():
                 if p and s.slots['Pip'] > 1 and h.hp * 3 < h.max: cure(h)
         elif plan == 'slots':
             for h in live():
                 if p and s.slots['Pip'] > 0 and h.hp * 2 < h.max: cure(h)
             for h in live():
-                if s.potions and h.hp * 3 < h.max: potion(h)
+                if s.npot() and h.hp * 3 < h.max: potion(h)
         elif plan == 'potions':
             for h in live():
-                if s.potions and h.hp * 2 < h.max: potion(h)
+                if s.npot() and h.hp * 2 < h.max: potion(h)
     # ------------------------------------------------------------ dice and damage
     def d20(s, adv=0, halfling=False):
         a, b = R.randint(1, 20), R.randint(1, 20); r = max(a, b) if adv > 0 else min(a, b) if adv < 0 else a
@@ -196,7 +217,7 @@ class State:
         return r
     def attack(s, h, f, bonus, ranged=False, adv=0):
         """A hero's attack roll: 0 miss, 1 hit, 2 critical."""
-        if f.asleep or f.incap or f.held: adv += 1
+        if f.asleep or f.incap or f.held or f.blind: adv += 1
         if ranged and any(s.awake(g) and s.adj(h.pos, g.pos) for g in s.foes()): adv -= 1
         s.lastadv = adv; r = s.d20(adv, h.name == 'Pip')
         if r == 1: return 0
@@ -291,6 +312,7 @@ class State:
         if h.dodge: adv -= 1
         if f.held: adv -= 1
         if f.mock: adv -= 1; f.mock = False
+        if f.blind: adv -= 1
         r = s.d20(adv)
         if r == 1: return
         crit = r == 20; ac = h.ac + (5 if h.shield else 0)
@@ -299,6 +321,9 @@ class State:
             s.slots['Sereth'] -= 1; h.shield = True; h.react = False; s.count('Sereth: Shield'); return
         n, sd, fl = f.dmg; s.hurt_hero(h, d(n * (2 if crit else 1), sd) + fl)
     def foe_turn(s, f):
+        try: s.foe_turn2(f)
+        finally: f.blind = False      # blinded until the end of its next turn
+    def foe_turn2(s, f):
         if f.burning: s.hurt_foe(f, d(1, 4), fire=True)
         if f.ensn and f.alive: s.hurt_foe(f, d(1, 6))
         if not f.alive: return
@@ -352,7 +377,7 @@ class State:
         elif h.name == 'Tamsin' and 'blades' not in s.flags.get('Tamsin', ()) and s.B().sees(h.pos, t.pos): s.strike(h, t, s.wstats(h, 'bow'), ranged=True)
         elif near: s.strike(h, t, s.wstats(h, 'melee'))
         else: h.dodge = True
-    def sneak(s, h, f): return h.name == 'Brannoc' and s.lastadv >= 0 and ('sneak', s.round, s.ti) != getattr(h, 'sneaked', None) and (any(x is not h and s.adj(x.pos, f.pos) for x in s.up()) or f.asleep or f.incap or f.held)
+    def sneak(s, h, f): return h.name == 'Brannoc' and s.lastadv >= 0 and ('sneak', s.round, s.ti) != getattr(h, 'sneaked', None) and (any(x is not h and s.adj(x.pos, f.pos) for x in s.up()) or f.asleep or f.incap or f.held or f.blind)
     def strike(s, h, f, stats, ranged=False, offhand=False, fire=False):
         b, n, sd, fl = stats; r = s.attack(h, f, b, ranged)
         if not r: return False
@@ -390,6 +415,15 @@ class State:
                     got = [g for g in s.foes() if g.pos in blk and s.awake(g)]
                     if best is None or len(got) > len(best): best = got
         return best or []
+    def flash_point(s, h):
+        """Flash powder (card 23): the point within 4 squares that catches most awake foes within 2 squares of it and no hero."""
+        best = []
+        for q in s.B().sq:
+            if cheb(q, h.pos) > 4: continue
+            if any(cheb(x.pos, q) <= 2 for x in s.up()): continue
+            got = [f for f in s.foes() if s.awake(f) and not f.blind and cheb(f.pos, q) <= 2]
+            if len(got) > len(best): best = got
+        return best
     def cone(s, h):
         """Burning Hands: the foes in the best 3-square cone from his square (a quarter-plane, cheb 3), and the friends caught in it."""
         best = ([], [])
@@ -496,7 +530,30 @@ def options(s, h):
     if 'rally' in fl and 'fight:rally' not in s.used:
         for x in s.up():
             if x.max - x.hp >= 1 and cheb(h.pos, x.pos) <= 6: Bn.append(('Rally', lambda x=x: (s.used.add('fight:rally'), setattr(x, 'temp', max(x.temp, d(1, 4) + 1)))))
-    if s.potions and h.max - h.hp >= 5: Bn.append(('healing potion', lambda: (setattr(s, 'potions', s.potions - 1), s.stats.__setitem__('kit', s.stats['kit'] + PRICE['potion']), s.heal(h, d(2, 4) + 2))))
+    kit = s.kit[nm]
+    for kind, dice in (('potion', (2, 4, 2)), ('greater', (4, 4, 4))):
+        if kind in kit:
+            lab = 'healing potion' if kind == 'potion' else 'greater healing potion'
+            if h.max - h.hp >= 5: Bn.append((lab, lambda kind=kind, dice=dice: (s.spend(h, kind), s.heal(h, d(dice[0], dice[1]) + dice[2]))))
+            for x in s.H:      # to a friend beside you, even one who is down (lantern.md, Turns)
+                if x is not h and not x.out and s.adj(h.pos, x.pos) and (x.down or x.max - x.hp >= 6):
+                    Bn.append((lab + ' to a friend', lambda x=x, kind=kind, dice=dice: (s.spend(h, kind), s.heal(x, d(dice[0], dice[1]) + dice[2]))))
+    if 'flash' in kit and len(s.flash_point(h)) >= 1:
+        def flash():
+            got = s.flash_point(h); s.spend(h, 'flash')
+            for f in got:
+                if s.d20() + f.save < 12: f.blind = True
+        A.append((f'{nm}: flash powder', flash))
+    for card, lab in (('fire', "alchemist's fire"), ('oil', 'flask of oil')):
+        if card in kit:
+            for f in F:
+                def throw(f=f, card=card):
+                    if not s.get_sight(h, f, 4) or h.down: return
+                    s.spend(h, card); r = s.attack(h, f, DEXHIT[nm], True)
+                    if not r: return
+                    if card == 'fire': s.hurt_foe(f, d(r, 4), fire=True); f.burning = f.alive
+                    else: f.oiled = True
+                A.append((f'{nm}: {lab}', throw))
     def box_open():      # a free objective square he can get to with his move and a Dash; blocked, he fights the foe in the way (mapsim, 27 Dec)
         occ = s.occ() - {h.pos}; dist, _ = s.paths(h)
         return h.pos in s.box['squares'] or any(q not in occ and dist.get(q, 99) <= 2 * h.move for q in s.box['squares'])
@@ -551,6 +608,8 @@ def table(s, h):
         pref = dict(Brannoc=0, Corin=1, Pip=2, Tamsin=3, Sereth=4, Hilda=5)
         key = (lambda x: (pref[x.name],)) if s.round == 1 else (lambda x: (cheb(x.pos, q0), x.name))
         if fit and min(fit, key=key) is h and pick('go for the receipt'): return do(s, h, pick('go for the receipt'))      # heal a friend who is down or at two fifths or less (new-heroes game, 30 Dec: both healers did)
+    # One-use cards are not a table habit: one recorded use (flash powder, the new-heroes road fight) is too little to fit one, and as a fixed
+    # round 1 habit it made table play worse (falls 1.98 to 2.29). Best play chooses them.
     if nm == 'Hilda': o = (at('a', 'Second Wind') if h.hp * 2 <= h.max else None) or at('hammer') or at('axe')
     elif nm == 'Pip':
         if down: o = at('Sacred Flame', 'Healing Word')
@@ -641,6 +700,7 @@ if __name__ == '__main__':
     ALL = ['Hilda', 'Pip', 'Tamsin', 'Sereth', 'Brannoc', 'Corin']
     parties = [list(p) for p in itertools.combinations(ALL, 4)]
     if os.environ.get('PARTY'): parties = [os.environ['PARTY'].split(',')]
+    if os.environ.get('PSLICE'): a0, b0 = os.environ['PSLICE'].split(':'); parties = parties[int(a0):int(b0)]
     flags = json.loads(os.environ.get('FLAGS', '{}'))
     t = time.time()
     with Pool(2) as pool: res = pool.map(_job, [(p, flags, n, mode, K, 1) for p in parties])
