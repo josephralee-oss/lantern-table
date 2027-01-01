@@ -65,3 +65,40 @@ Joe's PC holds 76 game records (`test-results/*/chain-*-data.jsonl`) with 275 fi
 - **An ambush against a fight that starts from talk: 1.02 against 0.72 falls.** A hint of about 1.4, inside what fight size could explain.
 - **Choosing ground does not show as a help** in the main fights (longer fights, no fewer falls): these are mostly the big set-piece fights, so size hides it.
 - Not yet done: the same cut by map, with each fight's size taken out. The records have every foe's numbers, so the plain sum can be worked out for each of the 259.
+
+## The played fights with size taken out (1 January 2027, 13:15)
+
+Each fight's plain size worked out from the foes the recorder listed (total hit points times total damage a round, halved, for each hero, against the hero level's anchor). Of 223 fights with a counted ending, **106 could be used**: 110 had a foe with no hit points or damage recorded, 7 had no hero numbers. The recorder's foe numbers are mostly inferred from play, the hero level is read from the heroes' hit points, and Easy, Normal and Hard tables are mixed. Small groups: gaps under about one and a half times are noise.
+
+Check on the method: the median size of a played main or climax fight was 1.55 times the anchor at hero level 1, 2.99 at 2, 3.56 at 3, 2.19 at 4. The sizing factors in the first table say 1.3 to 1.6, 2.0 to 3.7, 2.1 to 4.5, 2.5 to 4.0. Two separate routes, the same picture.
+
+| How it started (main and climax) | Fights | Size, times the anchor | Falls | Falls for each 1.0 of size | Hit points lost for each 1.0 of size |
+|---|---|---|---|---|---|
+| Talk broke down | 32 | 2.42 | 0.59 | 0.22 | 9% |
+| Other or not recorded | 20 | 2.18 | 0.65 | 0.21 | 9% |
+| Ambush by foes | 25 | 2.62 | 1.48 | 0.55 | 13% |
+| Party chose its ground | 10 | 1.57 | 1.40 | 0.65 | 15% |
+
+| Optional fights | Fights | Size | Falls | Falls for each 1.0 of size |
+|---|---|---|---|---|
+| Foe asleep | 12 | 1.11 | 0.75 | 0.45 |
+| Foe awake, party chose its ground | 3 | 1.21 | 3.00 | 1.64 |
+
+| Map (main and climax, all hero levels) | Fights | Size | Falls for each 1.0 of size | Hit points lost for each 1.0 of size |
+|---|---|---|---|---|
+| Clockwork | 6 | 3.11 | 0.06 | 6% |
+| Goblin Market | 5 | 2.02 | 0.10 | 8% |
+| Pantry | 15 | 2.47 | 0.14 | 10% |
+| Mine | 11 | 4.23 | 0.35 | 9% |
+| Dragon | 6 | 1.31 | 0.37 | 13% |
+| Map Shop | 12 | 2.29 | 0.44 | 11% |
+| Ridge | 4 | 3.60 | 0.46 | 8% |
+| Valley Road | 14 | 2.99 | 0.55 | 13% |
+| Library | 5 | 2.11 | 0.76 | 14% |
+| Siege | 7 | 0.77 | 0.78 | 20% |
+
+- **An ambush costs about two and a half times the falls of a fight that starts from talk, size for size** (0.55 against 0.22), and about one and a half times the hit points. With size out, the earlier hint became the clearest main-fight result. A provisional multiplier of 1.5 on hit points, more on falls.
+- **A sleeping foe: about a quarter to a third of the falls** of the same fight awake (0.45 against 1.64, three fights on the awake side). Keeps the earlier 0.3 to 0.5.
+- **"Party chose its ground" still reads as harder, not easier** (0.65), on ten fights, most of them the Siege's set pieces. Not to be trusted as a multiplier.
+- **Maps differ by up to ten times in falls for the same size, but only about three times in hit points lost** (6% to 20%). Falls are lumpy; hit points lost is the steadier yardstick for pricing a variable.
+- **The Siege is the outlier:** the smallest fights by plain size and the most costly. Waves and townsfolk are not in a plain sum.

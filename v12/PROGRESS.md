@@ -1029,3 +1029,9 @@ With nothing running: clashes 196 (Disarm) and 197 (Lantern follows a fight's ow
 | before-fight-cave (clash 197) | Right 3 of 3. Lantern's list: each may cast one spell, one first blow, hide behind the boulder, pick places on the first three rows; the snare NOT on the list. Asked for, the snare was granted on Stealth, 4 or more for Brannoc (10 less his 6). Hilda's whole strike on the sleeper, then initiative. Not shown: Bless, because Pip's slots were already spent on that card (my design) |
 
 Seven right. Two small things for Joe: a foe's dropped weapon got no marker; and Hilda's blow on the sleeping lizard rolled one d20 to hit with normal damage, where SRD 5.2 gives an attacker advantage against a sleeper and a critical from beside it. Lantern was not wrong by the pages as written: they do not say.
+
+## 1 January 2027, 13:25 UTC: played fights with size taken out; the map-variables file
+
+- `dev/sim/DRIFT.md`: three tables. The sizing factors by map and hero level (the plain monster sum undersells a main fight 1.6 times at hero level 1 and about 4 times from hero level 2); 259 played fights by how they started; and 106 of them with plain size taken out (110 dropped: a foe with no recorded numbers). Ambush against talk: about 2.5 times the falls and 1.5 times the hit points, size for size. A sleeping foe: a quarter to a third of the falls.
+- `v12/author/map-variables.md`: 44 variables in five groups, with where each is confirmed in use and a multiplier only where the records give one. Twenty-two rows still need a read of each map.
+- Jobs 111 to 114 queued at 13:00 (Hammer blow on a leader, Iron grip's grapple, Arcane hand, Trap setter): review at 14:00.
