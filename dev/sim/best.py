@@ -473,7 +473,7 @@ class State:
         for nxt in reversed(path):
             if u.side == 'f' and getattr(s, 'snare', False):
                 s.snare = False
-                if not s.fsave(u, 13): u.held = True; u.snared = True; return False
+                if not s.fsave(u, 13): u.snared = True; return False      # held by the snare: it cannot move (Joe, 1 Jan: movement only; it still attacks what it can reach)
             frm = u.pos
             if s.free_swings(u, frm, nxt): return False
             u.pos = nxt
@@ -551,9 +551,10 @@ class State:
                     f.asleep = True
                     if s.log is not None: s.log['sleep: fell asleep'] += 1
             return
-        if getattr(f, 'snared', False): f.snared = False; f.held = False; return      # its action to get out of the snare
+        snared = getattr(f, 'snared', False)
+        if snared and not (f.rng or any(s.adj(f.pos, h.pos) for h in s.up())): f.snared = False; return      # nobody in reach: its action to get out of the snare
         if getattr(f, 'turned', 0): f.turned -= 1; return      # Turn Undead: it loses its next two turns, or until a hero harms it
-        wasprone = getattr(f, 'prone', False); f.prone = False; pinned = getattr(f, 'pinned', False); f.pinned = False      # it stands up for half its move; a pinned foe cannot move this turn
+        wasprone = getattr(f, 'prone', False); f.prone = False; pinned = getattr(f, 'pinned', False) or snared; f.pinned = False      # it stands up for half its move; a pinned foe cannot move this turn
         ts = [h for h in s.up() if not (f.charmed and h.name == 'Corin')]
         if not ts: return
         ts = [h for h in ts if not (h.hidden or h.invis)] or ts      # a foe goes for a hero it can see while there is one

@@ -1,6 +1,6 @@
 """Read the sweep: each effect's figure (hit points lost against the same fight with nothing changed) and how it spreads across fights. python3 sweep_report.py"""
 import json, glob, collections, statistics as st
-R = [json.loads(l) for f in sorted(glob.glob('sweep-*of*.jsonl')) for l in open(f)]
+R = [json.loads(l) for f in sorted(glob.glob(__import__('sys').argv[1] if len(__import__('sys').argv) > 1 else 'sweep-[0-9]of*.jsonl')) for l in open(f)]
 R = [r for r in R if 'skipped' not in r]; K = lambda r: (r['map'], r['rating'], r['fight'])
 base = {K(r): r for r in R if r['case'] == 'as printed'}; six = {K(r): r for r in R if r['case'] == 'six foes'}
 sixflat = {}; by = collections.defaultdict(dict)

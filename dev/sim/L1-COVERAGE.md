@@ -212,3 +212,13 @@ Not built: someone to protect; a thing to use other than a goal; foes with their
 `sweep.py` plays every fight of the fifteen maps (main, climax, optional) fight by fight at ratings 1000 and 1450, each effect alone, all fifteen parties in turn; results in `dev/tests/variables/sweep-*.jsonl`, one line a cell. About 1,700 cells.
 
 Not in the sweep: a boss's four squares (it stands on one), someone to protect, a thing to use that is not a goal, foes that swim, each map's one-off rules (Crake under the hedge in round 1), the alternative starting squares, the Siege. Traps are the generic one per fight, switched on and off.
+
+## Page-sized fights and the snare (1 January 2027, 21:30)
+
+`load(page=True)` sizes each fight as its rating page does (the map's factors in `cal2.json`). Checked against the pages: the Dragon and the Goblin Market exact at 1000 and 1030, the Mill within 2 hit points, the Mine at hero level 2 the page's five beetles. Off by default, so older numbers stand.
+
+The sweep at page size (`PAGE=1`, six hero level 1 maps, 682 cells, `dev/tests/variables/sweep-page-*.jsonl`) gives the same figures as the plain-sized one within a few points, except: ambush 1.45 to 1.48 (plain 1.6), two more foes 1.41 to 1.45 (plain 1.5), and the lone boss, where first strike is 0.91, asleep 0.92, all three 0.81 (plain 0.86, 0.86, 0.72) and ambush 1.23 (plain 1.46). A bigger fight makes a one-off opening count for less.
+
+The pages with nothing changed, all fifteen parties, fresh party, one trap: falls 1.38 main, 1.34 climax, 2.91 optional at rating 1000. The pages were sized by the older simulator for 0.5 and 1.0. Not yet like for like (party, wear, rating): to check.
+
+A snared foe (Joe, 21:04): it cannot move; it still attacks what it can reach; with nobody in reach it spends its action getting free. Before, the engine took its action.
