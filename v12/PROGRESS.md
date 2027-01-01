@@ -1036,10 +1036,10 @@ Seven right. Two small things for Joe: a foe's dropped weapon got no marker; and
 - `v12/author/map-variables.md`: 44 variables in five groups, with where each is confirmed in use and a multiplier only where the records give one. Twenty-two rows still need a read of each map.
 - Jobs 111 to 114 queued at 13:00 (Hammer blow on a leader, Iron grip's grapple, Arcane hand, Trap setter): review at 14:00.
 
-## 1 January 2027, 14:05 UTC: hero level 1 simulator build, part 1 (Joe, 13:30: "Sort everything that might be needed in the simulator into the simulator")
+## 1 January 2027, 13:39 UTC: hero level 1 simulator build, part 1 (Joe, 13:30: "Sort everything that might be needed in the simulator into the simulator")
 
 `dev/sim/L1-COVERAGE.md` is the inventory. Built today: Healer, Shield bash, Tavern brawler, Clear vision, Lucky for every holder, Sereth's dagger, the crossbow and longbow upgrades, balanced axes, caltrops, smoke, heroism, resistance, fire breath, Invisibility and Revival scrolls, holy water, Help, Disengage, Disarm, Hide, cover and height, Halfling luck on saves. Found wrong and fixed: Brannoc's off-hand dagger (1d6 for 1d4), Lucky (Sereth only). Table play unchanged within dice (Dragon 2.09 to 2.07 and 2.29 to 2.30 falls; Mill 1.15 to 1.14 and 1.07 to 1.10). Still to do: the before-the-fight settings, terrain data by fight, checks against the recorded tests, the replay tools, Pip's slots.
 
-## 1 January 2027, 15:00 UTC: the engine replayed against 33 recorded hero level 1 fights
+## 1 January 2027, 13:53 UTC: the engine replayed against 33 recorded hero level 1 fights
 
 `dev/sim/replay_best.py` written (the older replay tools drive only mapsim). From each fight's own recorded start the engine now lands within 12% on damage taken (13.8 and 12.2; 12.3 and 11.9; 15.4 and 15.2) and the real fights sit at 53% to 58% of its spread. The gap before was the table habits, not the rules: real Hildas Dodge on a third of turns, real Sereths never cast Sleep, real Pips rarely Bless. Habits refitted to the records (`HABIT=old` for the old ones). Also built: the seven before-the-fight settings; engine numbers checked against 3,900 recorded rolls; Pip's slots is a recorder fault (`app/recorder.md` to tighten when the runner is idle).

@@ -71,7 +71,7 @@ Still to do is at the foot. Table play uses only the habits fitted to recorded g
 | Hiding (Stealth 12 on a square that hides; advantage on the next attack; foes go for a hero they can see) | Built 1 Jan. Needs each fight's hiding squares as data: see below |
 | Grapple, shove without a pick, knocked flat | Not built. No hero level 1 card uses them; Hammer blow and Iron grip are hero level 2 |
 
-## Before the fight (built 1 January, 14:20)
+## Before the fight (built 1 January, 13:45)
 
 Settings for each fight, all off unless given (`BTF='{"0": {"first_strike": 1}}'`, or a map's own table). Each tested on and off on the first fight of both maps, table play, 3000 fights. Hit points lost against the same fight with nothing set (1.00 = no change):
 
@@ -93,7 +93,7 @@ Settings for each fight, all off unless given (`BTF='{"0": {"first_strike": 1}}'
 - **Choose your ground** helps only where the start squares differ in distance (the Dragon's road, not the Mill).
 - **First strike for the new party on the Dragon (0.92):** the habit sends Brannoc up alone to stab, and he is then the nearest hero.
 
-## Checked against the recorded games (1 January, 14:30)
+## Checked against the recorded games (1 January, 13:47)
 
 3,900 recorded hero rolls in `dev/tests/scenarios/*-transcript.md`, each with the number Lantern asked for and the damage it rolled:
 
@@ -115,7 +115,7 @@ No Lantern fault found in the numbers. Saves, conditions and once-a-fight uses a
 
 **Pip's slots (the new-heroes game): a recorder fault, not Lantern's.** Lantern's own lines run 2, 1, 0 and "slots 0 of 2" into the vault. The record's second fight says he starts with 2. The recorder wrote his maximum. Its page (`v12/app/recorder.md`) needs the line tightened when no test is running.
 
-## Replayed against the recorded fights (1 January, 15:00)
+## Replayed against the recorded fights (1 January, 13:53)
 
 `replay_best.py` (new: the older replay tools only drive the older engine). 33 recorded natural-play hero level 1 fights in `dev/tests/l1-records` (no test brief told the players what to do), each started in the engine from its own recorded squares, hit points, slots, cards, loadout, foe numbers and turn order, and played 400 times.
 
