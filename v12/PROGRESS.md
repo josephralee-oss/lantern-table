@@ -951,3 +951,18 @@ Signed off from these: the hero level 2 automatic gains except Cunning Action's 
 Pattern: three faults tonight (Turn Undead's length, Shield wall's effect, Hammer blow's size) have one cause. The card line written on the sheet says when a pick is used but not what it does, and Lantern does not read the hero or level-up pages in a fight. The fix is in the card lines, not in `lantern.md`.
 
 No job slots are left, so Watchful and Taunt are listed for Joe, not re-run.
+
+## 1 January 2027, 05:35 UTC: jobs 84 to 91 reviewed (hero level 2 picks, second eight)
+
+| Test | Result |
+|---|---|
+| l2-slippery | Right. Brannoc passed the tripwire's dexterity save; Lantern asked "use it now, and you take no damage at all", yes, no damage, used for the mission. Lantern asks only after a pass, so a fail costs nothing. The fail branch did not come up |
+| l2-fast-talk | Right. Brannoc's Deception and Corin's Persuasion each two d20s keep the higher; each told one use left |
+| l2-sanctuary | Right. A bonus action beside Sacred Flame; each foe going for Corin rolled a wisdom save: the big thug failed and went for Hilda, M7 passed and attacked Corin; the choices offered to Corin say which would end it |
+| l2-pip-faith | Right. Shield of faith: a bonus action, Hilda 18 to 20 for the fight, rubbed back at the end. Blessed strike: said after the hit; where the hit had already dropped the thug Lantern kept it for a later hit (sensible, not on the card); later Lantern offers it itself on a hit, 1d8 more |
+| l2-free-blessing | Right. Bless cast, slots still 3 of 3, blessed heroes add 1d4, a second free Bless refused; Lantern adds that a slot would cast it again |
+| l2-rest-picks | Right. Song of rest 1d6 and Prayer of mending 1d8 to all four, the caster included; Arcane recovery 1 to 2; each once; a second refused. None took the hero's turn or any time on the clock ("you still have your turn") |
+| l2-disguise | Works once, free, no turn, an hour on the clock, and Lantern counts it down. It gives NO dice bonus: Lantern says "no papers, no inside knowledge". My design was poor: Corin changed in front of the Assessor, who saw through it at once. Still a gap for Joe: what the disguise is worth |
+| l2-potent-cantrip | Right. A missed Fire Bolt still burns: d10 6 halved to 3, d10 4 halved to 2. A critical and a normal hit also right |
+
+Seven right, one (Disguise artist) works but has no game effect written. No new Lantern faults in this group: these card lines all say what the pick does, which fits the pattern found at 03:40.
