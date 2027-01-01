@@ -70,3 +70,33 @@ File: `1jan/dragon-best-sig-K8-N100.jsonl` (15 parties, 100 missions each).
 ### Limits of this run
 - 100 missions a party: a party's falls figure is good to about plus or minus 0.12, so most party differences here are within the noise. Only the no-Hilda group and the extremes stand out.
 - Each pair of parties takes about 10 minutes, so a map is about 80 minutes.
+
+## Run 3: the Mill on stricter best play (1 January, 04:15 to 05:20)
+
+12 of the 15 parties, 100 missions each (K=8, SIG 1.5). The last three (Pip, Tamsin, Brannoc, Corin; Pip, Sereth, Brannoc, Corin; Tamsin, Sereth, Brannoc, Corin) were cut off by the 40 minute limit on a background job and are still to run. File: `1jan/mill-best-sig-K8-N100.jsonl`.
+
+### Sleep corrected first
+The engine took TWO turns off a foe that failed the first save, even when it passed the second. The card (kit-10.md S13, lantern.md) takes one: incapacitated through its next turn, then it saves again or sleeps. Fixed in `best.py` (`foe_turn2`). So Sleep was too STRONG in runs 1 and 2, and best play still passed it over. The Mill table-play file below predates the fix, so its figures flatter table play a little.
+
+| Party | Table play: falls, lost | Best play: falls, lost |
+|---|---|---|
+| Hilda, Pip, Tamsin, Sereth | 1.09, 5% | 0.72, 1% |
+| Hilda, Pip, Tamsin, Brannoc | 1.13, 4% | 0.76, 0% |
+| Hilda, Pip, Tamsin, Corin | 1.04, 2% | 0.63, 0% |
+| Hilda, Pip, Sereth, Brannoc | 1.05, 5% | 0.85, 1% |
+| Hilda, Pip, Sereth, Corin | 1.03, 3% | 0.97, 0% |
+| Hilda, Pip, Brannoc, Corin | 1.07, 2% | 0.75, 0% |
+| Hilda, Tamsin, Sereth, Brannoc | 1.18, 7% | 0.68, 1% |
+| Hilda, Tamsin, Sereth, Corin | 1.14, 5% | 0.81, 2% |
+| Hilda, Tamsin, Brannoc, Corin | 1.06, 3% | 0.71, 0% |
+| Hilda, Sereth, Brannoc, Corin | 1.22, 5% | 1.00, 1% |
+| Pip, Tamsin, Sereth, Brannoc | 1.60, 12% | 1.11, 1% |
+| Pip, Tamsin, Sereth, Corin | 1.95, 9% | 0.99, 0% |
+
+### Reading it (provisional)
+- **Same shape as the Dragon.** Best play 0.63 to 1.11 falls and 0% to 2% lost; table play 1.03 to 1.95 and 2% to 12%. The Mill is the easier map on both.
+- **Sleep, with the card's rule: still passed over.** Chosen on 42% of the turns it was on offer; Magic Missile taken in its place 259 times in 700 Sereth missions (0.37 a mission). With one lost turn on a failed save and a second save to stay down, it is weak against three or four foes with 7 to 15 hit points. This now agrees with the older simulator, with the card checked.
+- **The same departures repeat on a second map:** Pip's mace for Sacred Flame (0.19 a mission), Bless taken on only 25% of offers, Corin's Dissonant Whispers for Vicious Mockery (about 0.4), Hilda dodging (0.19) or throwing (0.09) rather than walking up, Tamsin's Ensnaring Strike for Hunter's Mark (0.27). Two maps agreeing makes these more likely real than noise.
+- **Between fights:** the table habit kept in 82% of missions here (slots-first only 1%), unlike the Dragon (slots-first about 75%). The Mill hurts less, so there is less to heal.
+- **One-use cards are barely used:** flash powder, oil and alchemist's fire 1% to 2% of offers; potions 3% to 12%.
+- **Still out:** the Mill's own special rules, cover, height, hiding.

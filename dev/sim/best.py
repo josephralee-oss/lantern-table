@@ -330,9 +330,10 @@ class State:
         if f.ensn and f.alive: s.hurt_foe(f, d(1, 6))
         if not f.alive: return
         if f.incap or f.asleep:
-            if f.fresh: f.fresh = False; return
-            if f.incap:                                         # Sleep: the second save at the end of its next turn
-                f.incap = False
+            # Sleep as the card has it (kit-10.md S13; corrected 1 Jan): incapacitated for its next turn, and at the END of that turn it saves
+            # again or falls asleep. Before this the engine took a second turn off it even when that save passed, which made Sleep too strong.
+            if f.incap:
+                f.incap = False; f.fresh = False
                 if not s.fsave(f, DC['Sereth']): f.asleep = True
             return
         ts = [h for h in s.up() if not (f.charmed and h.name == 'Corin')]
