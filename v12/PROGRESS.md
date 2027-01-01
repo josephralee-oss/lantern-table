@@ -1015,3 +1015,17 @@ Pick audit (every row on the six hero pages, `stage-heroes.md` and `stage-levelu
 The old runner window (30 of 30 used) was still open beside the new one and took the four job files first: "REFUSED (it would pass the limit)". Nothing ran from 08:53 to 09:34. My fault for not asking Joe to close the old window before queueing, and for not checking the log after queueing. Routine from now: after writing job files, read `session-log.txt` within two minutes and confirm "starting".
 
 With nothing running: clashes 196 (Disarm) and 197 (Lantern follows a fight's own tables) applied to `lantern.md`; bundles rebuilt; link check 76. New scenarios: disarm-hero-on-foe-v2, disarm-foe-on-hero-v2 (no trial note), before-fight-cave. Waiting for Joe to close the old window before the seven jobs are queued again.
+
+## 1 January 2027, 11:30 UTC: jobs 104 to 110 reviewed (re-tests and the two new rules)
+
+| Test | Result |
+|---|---|
+| l2-shield-wall (note now as a save) | Right 3 of 3: asked, one die for the thug, once a fight. The thug rolled 8, 2 and 4, so no roll fell where plus 2 decides |
+| l2-watchful-v2 | Right, both branches: a hit (twice) and "he stops dead in his tracks", his move over; a rolled 1 and he walked on |
+| l2-poisoner-coated | Right 3 of 3: "one d eight plus two, and one d six poison" with no bonus action; after a miss "the poison stays put", "until one of your hits lands"; spent on the hit |
+| l2-cunning-hide-v2 | Right 3 of 3: "6 or more" with Stealth on the sheet (8 on 31 December was the test card's missing skills). Hidden shot two dice with Sneak Attack |
+| disarm-hero-on-foe-v2 (clash 196) | Works. The thug's check rolled first, Hilda given the number; one cudgel drops; he "snatches his cudgel back... That costs him a swing" and attacks once. Not done: no Dropped marker placed for the foe's cudgel (he picked it up on his next turn each time). One run: Hilda asked for Disarm when it was not among her four choices and Lantern asked for a Fate token, as for any unoffered action |
+| disarm-foe-on-hero-v2 | Right: "Corin, put Dropped marker 1 on Lynx C3 for your rapier. Turn card 34 sideways"; picked up and attacked the same turn, marker off, card upright. Hilda: "Iron grip means nobody can knock her weapon away". Lantern now offers Disarm among the four choices often |
+| before-fight-cave (clash 197) | Right 3 of 3. Lantern's list: each may cast one spell, one first blow, hide behind the boulder, pick places on the first three rows; the snare NOT on the list. Asked for, the snare was granted on Stealth, 4 or more for Brannoc (10 less his 6). Hilda's whole strike on the sleeper, then initiative. Not shown: Bless, because Pip's slots were already spent on that card (my design) |
+
+Seven right. Two small things for Joe: a foe's dropped weapon got no marker; and Hilda's blow on the sleeping lizard rolled one d20 to hit with normal damage, where SRD 5.2 gives an attacker advantage against a sleeper and a critical from beside it. Lantern was not wrong by the pages as written: they do not say.
