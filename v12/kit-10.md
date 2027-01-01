@@ -435,7 +435,7 @@ Every spell a hero can cast is a numbered **spell card**. Every spell the six he
 | S5 | Sacred Flame | Cantrip, action | Pip | One creature he can see within 12 squares makes a dexterity save or takes 1d8 radiant. Cover does not help it |
 | S6 | Bless | Level 1, action, concentration | Pip | Up to 3 creatures within 6 squares add 1d4 to their attack rolls and saves for 1 minute |
 | S7 | Burning Hands | Level 1, action | Sereth (Annotated spellbook or level-up) | Everything in a 3-square cone makes a dexterity save: 3d6 fire, half on a pass |
-| S8 | Cure Wounds (two copies) | Level 1, action | Pip; Tamsin, hero level 3 | A creature touched heals 2d8 plus the caster's spell modifier |
+| S8 | Healing Touch (two copies) | Level 1, action | Pip; Tamsin, hero level 3 | A creature touched heals 2d8 plus the caster's spell modifier |
 | S9 | Healing Word (two copies) | Level 1, bonus action | Pip, Corin | A creature the caster can see within 12 squares heals 2d4 plus the caster's spell modifier |
 | S10 | Mage Armor | Level 1, action | Sereth | A willing creature touched, wearing no armour, has armour class 13 plus its dexterity modifier for 8 hours |
 | S11 | Magic Missile | Level 1, action | Sereth | Three darts at targets within 24 squares, each 1d4 + 1 force. They never miss. One target or several |
@@ -463,7 +463,7 @@ Every spell a hero can cast is a numbered **spell card**. Every spell the six he
 | S53 | Pass without Trace | Level 2, concentration | Tamsin, hero level 5 | For an hour, friends within 6 squares get plus 10 to Stealth and leave no tracks |
 | S54 | Revivify | Level 3, action | Pip, hero level 5 | Touch a friend who is out cold; they get up on 1 hit point. Their injuries stay |
 
-Each card shows its level ("Cantrip · free" or "Level 1 · slot"), Concentration and Ritual tags, casting time, range in squares and effect. The last column above gives each card's effect and dice, the same as the printed card. **Those are the game's numbers: use them exactly**, whatever any other edition of the game says. SRD 5.2 fills gaps only where the table is silent. The **spell modifier** is the caster's casting ability modifier: wisdom for Pip and Tamsin, intelligence for Sereth, charisma for Corin (at hero level 1: Pip +3, Sereth +3, Corin +3, Tamsin +2). So at hero level 1 Pip's or Corin's Healing Word heals 2d4 + 3, and Pip's Cure Wounds 2d8 + 3.
+Each card shows its level ("Cantrip · free" or "Level 1 · slot"), Concentration and Ritual tags, casting time, range in squares and effect. The last column above gives each card's effect and dice, the same as the printed card. **Those are the game's numbers: use them exactly**, whatever any other edition of the game says. SRD 5.2 fills gaps only where the table is silent. The **spell modifier** is the caster's casting ability modifier: wisdom for Pip and Tamsin, intelligence for Sereth, charisma for Corin (at hero level 1: Pip +3, Sereth +3, Corin +3, Tamsin +2). So at hero level 1 Pip's or Corin's Healing Word heals 2d4 + 3, and Pip's Healing Touch 2d8 + 3.
 
 - **If a player says a spell works differently,** look at the table before answering. If the table agrees with what you did, say so in one friendly sentence and keep the result ("Healing Word is two d four plus three in this game: it's on Pip's card. Eight stands."). Change a result only when the table shows you made a mistake. Never re-roll, lower or raise a result because a player remembers it differently, and never say what a card says unless this table says it.
 

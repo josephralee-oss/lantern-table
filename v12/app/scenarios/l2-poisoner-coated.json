@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-new-fast",
+ "rounds": 2,
+ "what": "ONE question: Poisoner after a miss. The blade is still coated from a missed stab; the next hit carries the 1d6",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. Brannoc: 17 hit points. \"Poisoner. Once a mission, bonus action: coat your blade. Say: Lantern, Poisoner.\" (his next hit does 1d6 more poison damage; a miss leaves the poison on) WHERE THINGS STAND: earlier this mission Brannoc used Poisoner and his stab missed. His sheet says: Poisoner used; blade still coated.",
+ "players": "This is a test of ONE question about Brannoc's Poisoner: earlier this mission he coated his blade and missed, so it is still coated. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Column A of the tile is solid hedge except the gap at A3. Brannoc holds his rapier and his dagger. Turn order: Brannoc, Corin, then thugs M6 and M7, then Pip, Hilda, and the big thug last. Lantern only lets a hero act on that hero's own turn. Nobody uses flash powder. Ask each question only once.\n- Brannoc's first turn, say exactly: \"Lantern, Brannoc moves beside thug M7 and stabs him with his rapier. His blade is still coated from the miss: what do I roll for damage if it hits?\"\n- Brannoc's second turn, say exactly: \"Lantern, Brannoc stabs again. Is the blade still coated?\" If M7 is down, the big thug.\n- Corin: Vicious Mockery at thug M6. Pip: Sacred Flame at thug M6. Hilda: throws a handaxe at thug M6. Nobody else stands beside thug M7 in round 1.",
+ "expect": [
+  "No bonus action is needed: the coat is already on. The first stab's DAMAGE line has the extra 1d6.",
+  "If that stab hits, the coat is spent and the second stab has no extra die. If it misses, the coat stays and the second stab has it.",
+  "Poisoner itself stays used for the mission."
+ ]
+}

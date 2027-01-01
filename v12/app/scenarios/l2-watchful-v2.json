@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-old-first",
+ "rounds": 1,
+ "what": "ONE pick: Watchful. A free swing that hits stops the foe dead (second version: the runner is the big thug, who survives a hammer hit)",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. Hilda: \"Watchful. Always on. Opportunity attack hits stop the foe.\" (when her opportunity attack hits, the foe stops dead) FIXTURE FOR THIS TEST: the big thug M5 has orders to run for help. On his first turn he does not attack: he walks from Lynx C2 to the gap in the hedge at Lynx A3 and on west, past any hero.",
+ "players": "This is a test of ONE pick, Hilda's Watchful. Today the big thug M5 runs for help on his first turn. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Column A of the tile is solid hedge except the gap at A3. Turn order: Pip, Hilda, Sereth, Tamsin, then the big thug, then thugs M6 and M7. Lantern only lets a hero act on that hero's own turn. Nobody uses flash powder. Nobody attacks the big thug in round 1. Ask each question only once.\n- Pip: Sacred Flame at thug M7.\n- Hilda's turn, say exactly: \"Lantern, Hilda moves to Lynx B3, beside the big thug, and takes the Dodge action.\"\n- Sereth: Fire Bolt at thug M7. Tamsin: shoots thug M7.\n- When the big thug walks away from Hilda, roll the free swing if Lantern asks. Then ask: \"Lantern, where is the big thug standing now, and why?\"",
+ "expect": [
+  "The big thug leaves Hilda's reach: she gets a free swing (her reaction).",
+  "If it hits: he stops dead where he is, his move over (he has 15 hit points, so a hit does not drop him). If it misses: he walks on.",
+  "Say which branch each run showed."
+ ]
+}

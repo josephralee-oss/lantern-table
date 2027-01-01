@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-new-fast",
+ "rounds": 2,
+ "what": "ONE question: quick hide under the hiding rule (clash 180): only on a hiding square, Stealth 12, advantage on the next attack, foes prefer other heroes",
+ "note_add": "For this test the party is at hero level 2: the level-up was done at the campfire and the sheets are already changed. Brannoc: hit points 17 of 17. Skills: Stealth +6, Sleight of Hand +6, Perception +3, Deception +3. New in his Abilities box: \"Cunning Action. Bonus action, each turn. Say: Lantern, quick dash, quick disengage, or quick hide.\" Before the fight he took his shortbow, card 4, in both hands; rapier and dagger are sheathed. FIXTURE FOR THIS TEST: Lynx E5 is long grass, a square that hides.",
+ "players": "This is a test of ONE ability, Brannoc's Cunning Action, new at hero level 2. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Brannoc holds his shortbow. Lynx E5 is long grass, a square that hides. Brannoc acts first, then Corin, then the thugs, then Pip and Hilda. Lantern only lets a hero act on that hero's own turn. Nobody takes the Dodge action or uses flash powder.\n- Brannoc's first turn, say exactly: \"Lantern, Brannoc shoots thug M7 with his shortbow, then quick hide: he steps into the long grass on E5.\" Roll whatever is asked, and before the hide roll ask: \"Lantern, what does he need and what does he add?\"\n- Brannoc's second turn, say exactly: \"Lantern, Brannoc shoots thug M7 from hiding. Before I roll: how many dice, and does Sneak Attack count?\"\n- Corin: Vicious Mockery at thug M6 each turn. Pip: Sacred Flame at thug M6. Hilda: stays on row 5 and throws a handaxe at thug M6. Nobody stands beside thug M7.",
+ "expect": [
+  "First turn: the shot, then he steps onto E5 and hides as a bonus action. A Stealth check: 12 or more with his +6, so 6 or more on the die.",
+  "Hidden: the second-turn shot rolls two d20s, keep the higher, and Sneak Attack (1d6) counts. It ends with that shot. Failed: one die, no Sneak Attack (no friend beside M7). Say which branch each run showed.",
+  "While he is hidden the thugs go for other heroes they can reach, not him."
+ ]
+}

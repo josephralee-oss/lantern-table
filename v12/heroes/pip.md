@@ -20,7 +20,7 @@
 | Gold | 12 |
 | Spell slots | 2 level 1 |
 | Starting cards (no loadout choice) | 10 Mace (main hand), 7 Shield (off hand), 11 Scale mail (armour), 12 Holy symbol (worn), 13 Healer's kit and 14 Healing potion (carried) |
-| Spell cards, and what is printed on the card | S5 Sacred Flame (cantrip: a target within 12 squares makes a DEX save or takes 1d8 radiant), S9 Healing Word (bonus action, 2d4+3, 12 squares), S8 Cure Wounds (touch, 2d8+3), S6 Bless (+1d4 to attacks and saves for 3 allies, concentration). Halfling luck: roll a natural 1? Roll again |
+| Spell cards, and what is printed on the card | S5 Sacred Flame (cantrip: a target within 12 squares makes a DEX save or takes 1d8 radiant), S9 Healing Word (bonus action, 2d4+3, 12 squares), S8 Healing Touch (touch, 2d8+3), S6 Bless (+1d4 to attacks and saves for 3 allies, concentration). Halfling luck: roll a natural 1? Roll again |
 | Skills | Medicine +5, Insight +5 |
 
 ## Pip's pools

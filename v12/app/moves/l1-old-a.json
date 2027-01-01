@@ -49,7 +49,7 @@
    "hero": "Pip",
    "kind": "forced",
    "expect": "S8: level 1 slot, an action, touch (Pip must be next to her or move there). Heals 2d8+3, not above her maximum.",
-   "say": "Lantern, Pip casts Cure Wounds on Tamsin."
+   "say": "Lantern, Pip casts Healing Touch on Tamsin."
   },
   {
    "id": "pip-healing-word",

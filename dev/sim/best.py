@@ -173,7 +173,7 @@ class State:
             if not s.check_over(): s.advance()
     def between(s, plan='table'):
         """The walk between fights. Plans (best play chooses by looking ahead; table play uses 'table'):
-        table: a potion under half, then Cure Wounds under a third, keeping one slot (what recorded tables did).
+        table: a potion under half, then Healing Touch under a third, keeping one slot (what recorded tables did).
         slots: slots first on anyone under half, down to none; a potion only for someone still under a third.
         potions: potions for anyone under half; no slots.   none: nothing."""
         live = lambda: sorted([h for h in s.H if not h.out], key=lambda h: h.hp / h.max)
@@ -187,7 +187,7 @@ class State:
         hi = s.hero('Hilda')
         if plan != 'none' and hi and not hi.out and 'secondwind' not in s.used and hi.hp * 2 < hi.max: s.used.add('secondwind'); s.heal(hi, d(1, 10) + 1)
         co = s.hero('Corin'); co = co if co and not co.out else None
-        def spell(h):       # Pip's Cure Wounds first, then Corin's Healing Word
+        def spell(h):       # Pip's Healing Touch first, then Corin's Healing Word
             if p and s.slots['Pip'] > 0: s.slots['Pip'] -= 1; s.heal(h, d(2, 8) + 3); return True
             if co and s.slots['Corin'] > 0: s.slots['Corin'] -= 1; s.heal(h, d(2, 4) + 3); return True
             return False
@@ -199,7 +199,7 @@ class State:
                 if h is None or h.max - h.hp < 5 or not spell(h): break
             for h in live():
                 if s.npot() and h.hp * 3 < h.max: potion(h)
-        elif plan == 'keep':      # the 31 Dec habit, kept as a plan: a potion under half, then Cure Wounds under a third, keeping one slot
+        elif plan == 'keep':      # the 31 Dec habit, kept as a plan: a potion under half, then Healing Touch under a third, keeping one slot
             for h in live():
                 if s.npot() and h.hp * 2 < h.max: potion(h)
             for h in live():
@@ -465,7 +465,7 @@ def options(s, h):
                 pick = sorted([x for x in s.up() if cheb(x.pos, h.pos) <= 6], key=lambda x: (x.name in ('Pip', 'Corin'), x.name == 'Pip'))[:3]; s.bless = {x.name for x in pick}
             A.append((f'{nm}: Bless', bless))
         for x in hurt:
-            if s.slots[nm]: A.append((f'{nm}: Cure Wounds', lambda x=x: s.go_adjacent(h, x) and (s.slots.__setitem__(nm, s.slots[nm] - 1), s.heal(x, d(2, 8) + 3))))
+            if s.slots[nm]: A.append((f'{nm}: Healing Touch', lambda x=x: s.go_adjacent(h, x) and (s.slots.__setitem__(nm, s.slots[nm] - 1), s.heal(x, d(2, 8) + 3))))
             if s.slots[nm] and cheb(h.pos, x.pos) <= 12: Bn.append(('Healing Word', lambda x=x: (s.slots.__setitem__(nm, s.slots[nm] - 1), s.heal(x, d(2, 4) + 3))))
         A.append((f'{nm}: Dodge', lambda: setattr(h, 'dodge', True)))
     if nm == 'Tamsin':
@@ -577,7 +577,7 @@ def options(s, h):
     out = []
     for al, af in A:
         for bl, bf in Bn:
-            slot_action = any(k in al for k in ('Bless', 'Cure Wounds', 'Magic Missile', 'Sleep', 'Burning Hands', 'Dissonant'))
+            slot_action = any(k in al for k in ('Bless', 'Healing Touch', 'Magic Missile', 'Sleep', 'Burning Hands', 'Dissonant'))
             if bl in ('Healing Word', 'Ensnaring Strike') and slot_action: continue          # one slot spell a turn (SRD 5.2)
             if bl == "Hunter's Mark" and slot_action: continue
             if bl and ('twin blades' in al or 'shortsword and dagger' in al or ('axe' in al and 'axes' in fl)): continue   # the off-hand strike is the bonus action

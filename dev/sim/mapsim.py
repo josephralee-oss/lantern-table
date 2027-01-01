@@ -629,7 +629,7 @@ class Mission:
             s.bless = True; return
         if not bonus_spell:
             l3 = s.level >= 3 and not OPT.get('nolife')
-            # Level 3 Pips at real tables cast Cure Wounds on a friend under half (Life Domain: 2 more), walking up to them first
+            # Level 3 Pips at real tables cast Healing Touch on a friend under half (Life Domain: 2 more), walking up to them first
             vlow = [x for x in s.standing() if x is not h and ((x.hp * 2 < x.max and cheb(x.pos, h.pos) <= 6) if (l3 or OPT.get('pipearly')) else (x.hp * 3 < x.max and cheb(x.pos, h.pos) <= 2))]
             if vlow and s.slots['Pip'] > 0:
                 STATS['pipCure'] = STATS.get('pipCure', 0) + 1; s.slots['Pip'] -= 1; s.heal(min(vlow, key=lambda x: x.hp / x.max), d(2, 8) + s.wis + (2 if l3 else 0)); return
@@ -753,7 +753,7 @@ class Mission:
                 if R.randint(1, 20) + bonus >= dc: continue
                 dd = d(z['dmg'][0], z['dmg'][1]) + z['dmg'][2]; h.hp = max(1, h.hp - dd); s.log.append(('hazard', h.name, dd))
     def rescue(s, h):
-        # 24 Dec: in real play Tamsin gets a downed friend up with a Goodberry (level 2+) or Cure Wounds (a slot), moving next to them first.
+        # 24 Dec: in real play Tamsin gets a downed friend up with a Goodberry (level 2+) or Healing Touch (a slot), moving next to them first.
         down = [x for x in s.H.values() if x.down and not getattr(x, 'out', False) and x is not h]
         if not down or h.down: return False
         if not hasattr(s, 'berries'): s.berries = 10 if s.level >= 2 else 0

@@ -84,7 +84,7 @@ Spell slots are written as level 1 slots / level 2 slots / level 3 slots.
 | Hero level | Hit points | Also | Spell slots box | Spell cards to take | Class feature |
 |---|---|---|---|---|---|
 | 2 | +8 | | | S47 Goodberry | Archer's eye |
-| 3 | +8 | 3 level 1 spell slots | "3 / 0" | S8 Cure Wounds | Hunter |
+| 3 | +8 | 3 level 1 spell slots | "3 / 0" | S8 Healing Touch | Hunter |
 | 4 | +8 | Dexterity 18 | | | |
 | 5 | +8 | Proficiency +3 | "4 / 2" | S53 Pass without Trace | Extra Attack |
 | 6 | +8 | | | | Roving |

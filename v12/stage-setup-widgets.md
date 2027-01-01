@@ -156,7 +156,7 @@ Eel:[12,'dddd',['#...#','.....','.....','.....','#...#']],Ram:[12,'dodo',['##.##
 const GEAR={
 Brannoc:['B',[[1,'Shortsword','start'],[2,'Dagger','start'],[3,'Leather armour','start'],[4,'Shortbow','start'],[5,"Thieves' tools",'start']]],
 Hilda:['H',[[6,'Warhammer','start'],[7,'Shield','start'],[8,'Chain mail','start'],[9,'Handaxe','start',2]]],
-Pip:['P',[[10,'Mace','start'],[7,'Shield','start'],[11,'Scale mail','start'],[12,'Holy symbol','start'],[13,"Healer's kit",'start'],[14,'Healing potion','start'],['S5','Sacred Flame','spell'],['S6','Bless','spell'],['S8','Cure Wounds','spell'],['S9','Healing Word','spell']]],
+Pip:['P',[[10,'Mace','start'],[7,'Shield','start'],[11,'Scale mail','start'],[12,'Holy symbol','start'],[13,"Healer's kit",'start'],[14,'Healing potion','start'],['S5','Sacred Flame','spell'],['S6','Bless','spell'],['S8','Healing Touch','spell'],['S9','Healing Word','spell']]],
 Sereth:['S',[[15,'Wand','start'],[2,'Dagger','start'],[16,'Robes','start'],['S1','Fire Bolt','spell'],['S10','Mage Armor','spell'],['S11','Magic Missile','spell'],['S12','Shield','spell'],['S13','Sleep','spell']]],
 Tamsin:['T',[[32,'Longbow','start'],[1,'Shortsword','start',2],[3,'Leather armour','start'],['S18',"Hunter's Mark",'spell'],['S46','Ensnaring Strike','spell']]],
 Corin:['C',[[34,'Rapier','start'],[2,'Dagger','start'],[3,'Leather armour','start'],[33,'Lute','start'],['S19','Vicious Mockery','spell'],['S4','Minor Illusion','spell'],['S9','Healing Word','spell'],['S48','Dissonant Whispers','spell'],['S49','Charm Person','spell']]]};
