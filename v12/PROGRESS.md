@@ -915,7 +915,7 @@ Possible Lantern or recorder fault to check: in the new-heroes game Pip's record
 
 NOT done yet: cover, height, difficult ground, the pit; one-use cards; Healer, Tavern brawler; hiding; the map's draft tables; habits as best-play choices. The fifteen parties have not been run for results.
 
-## 1 January 2027, 02:00 UTC: jobs 65 to 75 reviewed (hero level 2 automatic gains and the 14 simple picks)
+## 1 January 2027, 01:47 UTC: jobs 65 to 75 reviewed (hero level 2 automatic gains and the 14 simple picks)
 
 All eleven finished, 3 repeats each. Records: `dev/tests/scenarios/l2-*-transcript.md` (l2-easy-old not copied yet: the PC refused to stage it; read in place).
 
@@ -934,3 +934,20 @@ All eleven finished, 3 repeats each. Records: `dev/tests/scenarios/l2-*-transcri
 | l2-easy-old | Right on all four: Empowered fire (1d10+2), Lore master (two dice on Arcana), Mark master (3 uses), Ambusher |
 
 Signed off from these: the hero level 2 automatic gains except Cunning Action's disengage and Turn Undead's length (both in rerun), and the 14 Group B picks.
+
+## 1 January 2027, 03:40 UTC: jobs 76 to 83 reviewed (hero level 2 picks, first eight)
+
+| Test | Result |
+|---|---|
+| l2-shield-wall | Asked every time a thug went for Corin beside Hilda; once a fight (3 of 3). EFFECT NOT STEADY: one run rolled the thug's attack as two dice keeping the lower, not plus 2 armour; the others do not show the sum. Cause: the card line says when, not what ("reaction, friend next to you attacked"). Same gap as Turn Undead |
+| l2-battle-cry | Right 3 of 3 as ruled (clash 185): Hilda's own throw one die; Pip's Fire Bolt, Brannoc's dagger and Corin's rapier two dice each; gone in round 2 |
+| l2-hammer-blow | Prone handled right (Pip's mace two dice, half move to stand). SIZE NOT STEADY: two runs said the big thug is too big for it (and kept it unused), one run floored him. A gap for Joe: what "your size or smaller" means for a dwarf |
+| l2-watchful | NOT SHOWN, my design: the thug did run for help and Hilda got her free swing (3 of 3), but it dropped the 8 hit point thug each time, so there was nobody left to stop. Needs a tougher runner |
+| l2-taunt | A bonus action, and the taunted thug went for Hilda in 1 run. In 2 runs Lantern said the Taunt took but he could not reach her: hedge, Pim and friends filled every square beside B5. My square again. Gap for Joe: what a taunted foe does when it cannot reach |
+| l2-vanish | Right 3 of 3 (clash 169): hidden in the open, free, no roll; next attack two dice with Sneak Attack; a second Vanish refused |
+| l2-poisoner | Right: a bonus action, 1d6 more on the stab, a second use refused. One run missed with the poisoned blade: check below whether the poison stayed for the next hit, as the card says |
+| l2-dirty-trick | Right: constitution save against 12; passed twice, failed once, and then Corin rolled two dice at the blinded thug |
+
+Pattern: three faults tonight (Turn Undead's length, Shield wall's effect, Hammer blow's size) have one cause. The card line written on the sheet says when a pick is used but not what it does, and Lantern does not read the hero or level-up pages in a fight. The fix is in the card lines, not in `lantern.md`.
+
+No job slots are left, so Watchful and Taunt are listed for Joe, not re-run.
