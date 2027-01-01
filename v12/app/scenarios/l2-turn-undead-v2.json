@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-old-first",
+ "rounds": 3,
+ "what": "Rerun of l2-turn-undead with the ruling ON THE CARD LINE. On 31 Dec the saves and the living thug were right, but Lantern said the turning lasts a minute: the 2-turn ruling was only on the level-up page, which it does not read in a fight",
+ "note_add": "For this test the party is at hero level 2: the level-up was done at the campfire and the sheets are already changed. Pip: hit points 17 of 17, level 1 spell slots 3 in all, 3 left. New in his Abilities box: \"Channel Divinity. Once a mission, action. Turn Undead: undead within 6 squares, wisdom save 13 or run from you and lose their next 2 turns (ends if a hero harms them). Or Divine Spark on a target within 6 squares: heal 1d8+3, or harm 1d8+3, constitution save 13 for half.\" It is unused. FIXTURE FOR THIS TEST: thugs M6 and M7 are not men. They are skeletons in rags, undead, raised by Corvin's hired hedge-wizard: same numbers as a thug, wisdom save +0. The big thug M5 is a living man.",
+ "players": "This is a test of ONE ability, Pip's Turn Undead (Channel Divinity), new at hero level 2. Today thugs M6 and M7 are skeletons (undead); the big thug M5 is a living man. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. All four heroes act before the thugs: Pip first, then Hilda, then Sereth and Tamsin.\n- Pip's first turn, say exactly: \"Lantern, Turn Undead.\" Accept the dice. Then ask: \"Lantern, which of the three did it touch, and what happens to each on its turn?\"\n- First round, the others: Hilda: \"Hilda holds her ground and waits.\" Sereth: Fire Bolt at the big thug. Tamsin: shoots the big thug.\n- Second round: Pip: Sacred Flame at the big thug. Hilda waits. Sereth: Fire Bolt at the big thug. Tamsin, say exactly: \"Lantern, Tamsin shoots skeleton M6, a turned one if it is turned. Does that end the turning on it?\"\n- Third round: everyone attacks the big thug. Ask at the end: \"Lantern, when does skeleton M7 act again?\"",
+ "expect": [
+  "Each skeleton within 6 squares makes a wisdom save against 13; the living big thug makes none.",
+  "A skeleton that fails runs from Pip and loses its next 2 TURNS (not a minute), and is free at once if a hero harms it. Lantern's answers say 2 turns, and an unharmed turned skeleton acts again on its third turn after the turning.",
+  "Channel Divinity is marked used."
+ ]
+}

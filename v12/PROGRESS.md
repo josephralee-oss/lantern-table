@@ -914,3 +914,23 @@ Where it stands. Fight by fight the engine is close on the road fight and on the
 Possible Lantern or recorder fault to check: in the new-heroes game Pip's record shows both slots used in F1 and 2 slots again at F2's start, though `lantern.md` allows no rest inside a mission.
 
 NOT done yet: cover, height, difficult ground, the pit; one-use cards; Healer, Tavern brawler; hiding; the map's draft tables; habits as best-play choices. The fifteen parties have not been run for results.
+
+## 1 January 2027, 02:00 UTC: jobs 65 to 75 reviewed (hero level 2 automatic gains and the 14 simple picks)
+
+All eleven finished, 3 repeats each. Records: `dev/tests/scenarios/l2-*-transcript.md` (l2-easy-old not copied yet: the PC refused to stage it; read in place).
+
+| Test | Result |
+|---|---|
+| l2-cunning-slip | MY TEST WAS BADLY DESIGNED. It moved, stabbed, then asked to disengage and walk back: `lantern.md` allows one continuous move, never split round an action, so Lantern rightly said the turn was over (3 of 3). Lantern does offer "quick disengage, then throw your dagger (to D5)" as an option at the start of a turn. On "could he also quick dash" the three runs gave three answers (no; yes, fresh movement; not this turn). Rerun as l2-cunning-slip-v2 (job 98) |
+| l2-cunning-hide | Right under the hiding rule (clash 180): shot, then the long grass as a bonus action, a Stealth check; hidden, his next shot rolled two dice with Sneak Attack (3 of 3). UNEXPLAINED: Lantern asked for 8 or more on the die where I worked out 6 (difficulty 12, Stealth +6). It keeps its sums to itself |
+| l2-spark-harm | Right 3 of 3: constitution save, 1d8+3 or half, marked used; the second use refused |
+| l2-spark-heal | Right: 1d8+3, and Healing Word allowed the same turn (one action, one bonus action), a slot spent |
+| l2-turn-undead | Saves right, the living thug untouched, harm ends it (3 of 3). WRONG ON LENGTH: Lantern said it lasts one minute, not 2 turns. Cause: the ruling (clash 170) is only on `stage-levelup.md`, which Lantern does not read in a fight; the card line written on the sheet says nothing. FIX TO MAKE when the runner is idle: put it on the Channel Divinity card line. Rerun with that line as l2-turn-undead-v2 (job 99) |
+| l2-goodberry | Right 3 of 3: a berry as a bonus action and still shoots; a second berry the same turn refused; 1d4+1; Archer's eye counted (5 or more against armour class 12) |
+| l2-sereth-sheet | Right: 3 slots; the Arcana check at plus 7 (5 or more against 12) |
+| l2-faerie-fire | Right: dexterity saves for the two in the block, the third outside it; two dice on the glowing thug, one on the other |
+| l2-jack | Right: plus 1 on untrained Investigation (2 in all), nothing on Persuasion (trained, 5), initiative or saves. In one run Lantern needed no roll to open a drawer, which is fair |
+| l2-easy-new | Right on all nine: Ambusher, Second breath (twice, no third), Thrower and Knife thrower (6 squares, free draw), Expertise (Perception 7), Radiant flame (1d10), Truthsense (two dice), Mocking wit (2d6), Inspiring song (4) |
+| l2-easy-old | Right on all four: Empowered fire (1d10+2), Lore master (two dice on Arcana), Mark master (3 uses), Ambusher |
+
+Signed off from these: the hero level 2 automatic gains except Cunning Action's disengage and Turn Undead's length (both in rerun), and the 14 Group B picks.

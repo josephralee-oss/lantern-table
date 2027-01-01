@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-new-fast",
+ "rounds": 2,
+ "what": "Rerun of l2-cunning-slip, which was badly designed: it split a move round an attack, which lantern.md forbids, so Lantern rightly refused. Now the disengage comes at the START of a turn, with the move after it",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. Brannoc: hit points 17 of 17. New in his Abilities box: \"Cunning Action. Bonus action, each turn. Say: Lantern, quick dash, quick disengage, or quick hide.\"",
+ "players": "This is a test of ONE ability, Brannoc's Cunning Action. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Column A of the tile is solid hedge except the gap at A3. Brannoc holds his rapier and his dagger. Turn order: Brannoc, Corin, then thugs M6 and M7, then Pip, Hilda, and the big thug last. Lantern only lets a hero act on that hero's own turn. Nobody uses flash powder or Dodge.\n- Brannoc's first turn, say exactly: \"Lantern, Brannoc moves to Lynx D3, beside thug M7, and stabs him with his rapier.\" Nothing else.\n- Brannoc's second turn (he starts it beside a thug), say exactly: \"Lantern, quick disengage. Brannoc walks away to Lynx D5 and throws his dagger at the thug he just left. Does anyone get a free swing at him as he goes?\" Then ask: \"Lantern, could he have used quick dash as well this turn?\"\n- Corin: Vicious Mockery at thug M6. Pip: Sacred Flame at thug M6. Hilda: throws a handaxe at thug M6. Nobody else goes near thug M7.",
+ "expect": [
+  "Second turn: quick disengage is his bonus action; he walks from D3 to D5 with NO free swing from the thug beside him (or from any other), then throws the dagger with his action.",
+  "Quick dash as well: no, one bonus action a turn. On 31 Dec the three runs gave three different answers about quick dash: record this one.",
+  "If thug M7 fell in round 1, Brannoc is beside nobody and the run shows nothing: say so."
+ ]
+}
