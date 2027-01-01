@@ -42,3 +42,26 @@ Source: `cal2.json`. For each map and hero level the sizing search (`resize.py`)
 - **What this cannot show:** cover, difficult ground and hiding are not in this engine, so they are inside the factor only as far as the board's walls and heights carry them.
 
 Next: tag the 52 played fights (26 `mirror_*.json` files: real falls beside the engine's) with their map variables, for the gap this table cannot see.
+
+## The played games: how a fight started against how it went (1 January 2027, 12:50)
+
+Joe's PC holds 76 game records (`test-results/*/chain-*-data.jsonl`) with 275 fights, 259 of them with a full ending. Each records how the fight started and who struck first. Raw averages, NOT corrected for the fight's size, hero level or rating, so treat only the large gaps as real.
+
+| Fight | How it started | Fights | Falls | Rounds | Hit points lost |
+|---|---|---|---|---|---|
+| Main or climax | Ambush by foes | 54 | 1.02 | 5.4 | 26% |
+| Main or climax | Talk broke down | 57 | 0.72 | 5.4 | 22% |
+| Main or climax | Party chose its ground | 23 | 1.04 | 7.8 | 30% |
+| Main or climax | Other or story | 54 | 0.83 | 5.9 | 24% |
+| Optional | Foe asleep | 14 | 0.50 | 3.3 | 12% |
+| Optional | Party chose its ground, foe awake | 8 | 1.75 | 4.9 | 24% |
+
+| Optional fight | Fights | Falls | Hit points lost |
+|---|---|---|---|
+| A hero struck first | 19 | 0.53 | 12% |
+| Nobody recorded as striking first | 7 | 2.14 | 29% |
+
+- **A sleeping foe, or a hero's first strike, is the one before-the-fight variable the records price clearly:** the same kind of optional fight costs about a third of the falls and half the hit points. A first multiplier of roughly 0.3 to 0.5 on the fight's cost, to be checked in the simulator.
+- **An ambush against a fight that starts from talk: 1.02 against 0.72 falls.** A hint of about 1.4, inside what fight size could explain.
+- **Choosing ground does not show as a help** in the main fights (longer fights, no fewer falls): these are mostly the big set-piece fights, so size hides it.
+- Not yet done: the same cut by map, with each fight's size taken out. The records have every foe's numbers, so the plain sum can be worked out for each of the 259.
