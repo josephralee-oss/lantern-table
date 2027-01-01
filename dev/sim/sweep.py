@@ -7,7 +7,8 @@ import best as B, mapsim as M
 T0 = time.time(); BUDGET = float(os.environ.get('BUDGET', 480)); N = int(os.environ.get('N', 1200))
 SH, NSH = [int(x) for x in os.environ.get('SHARD', '0/1').split('/')]
 PAGE = bool(os.environ.get('PAGE'))      # PAGE=1: the fights at the size their rating pages print (the six hero level 1 maps have a page at hero level 1)
-OUT = os.environ.get('OUT', os.path.join('..', 'tests', 'variables', f"sweep-{'page-' if PAGE else ''}{SH}of{NSH}.jsonl"))
+TAG = os.environ.get('TAG', '')      # TAG=v2- : a second sweep after the fixes of the evening of 1 Jan (heroes hit a foe they can reach; a mark goes on the foe shot)
+OUT = os.environ.get('OUT', os.path.join('..', 'tests', 'variables', f"sweep-{TAG}{'page-' if PAGE else ''}{SH}of{NSH}.jsonl"))
 MAPS = ['dragon', 'thornwick', 'goblin', 'cake', 'pirates', 'crowfoot', 'ridge', 'valley', 'mine', 'pantrymap', 'circus', 'mapshop', 'library', 'clockwork', 'stargazer']
 if PAGE: MAPS = ['dragon', 'thornwick', 'goblin', 'cake', 'pirates', 'crowfoot']
 ALL = ['Hilda', 'Pip', 'Tamsin', 'Sereth', 'Brannoc', 'Corin']; PARTIES = [list(p) for p in itertools.combinations(ALL, 4)]

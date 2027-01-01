@@ -64,3 +64,27 @@ Fix (`TARGET=reach`, the default from hero level 2; `TARGET=weakest` is the old 
 | Old heroes, chamber (6): damage, falls, rounds | 43, 0.67, 6.7 | 73, 2.9, 8.5 | 65, 2.0, 7.8 |
 
 The new heroes now match. The old heroes are still about half as hard again. What the tables show there, not yet proven as the cause: the engine's Tamsin and Sereth shoot with a foe beside them on 70% and 87% of rolls (real 47% and 20%), and in round 1 the real foes did 0 or 3 damage in four of six fights where the engine averages 14.
+
+## 1 January, 22:30: the hero level 2 replay now matches
+
+Two more faults found by comparing hero by hero, and the recorded party's scrolls added.
+
+| Fault | What it did | Fix |
+|---|---|---|
+| A bonus action with its own target was paired with the wrong attack | Tamsin marked one foe and shot another (damage a hit 8.0 against a real 11.3); Healing Word went to the first hurt friend, not the worst off | The mark goes on the foe shot; the heal to the friend worst off. `PAIR=old` is the old way |
+| The replay left out two scrolls the 29 December party carried | Sereth's Scroll of Magic Missile (used in round 1 or 2 of every fight he held it) and Scroll of Burning Hands | Both are one-use cards in the engine now (`mmscroll`, `bhscroll`) |
+| Tamsin's barbed arrows were not read from the records | 1 less damage a hit | The replay reads them |
+
+| 12 recorded hero level 2 fights | Real | At the start of the evening | Now |
+|---|---|---|---|
+| Damage taken | 58.8 | 92.3 | 64.2 |
+| Rounds | 7.1 | 9.7 | 6.8 |
+| Falls | 1.58 | 3.62 | 1.99 |
+| New heroes (5): damage, falls, rounds | 84, 3.0, 8.2 | 116, 5.3, 9.9 | 85, 2.9, 7.8 |
+| Old heroes, chamber (6): damage, falls, rounds | 43, 0.67, 6.7 | 73, 2.9, 8.5 | 52, 1.4, 6.3 |
+
+The 33 hero level 1 fights with every fix on: 11.9, 11.6 and 15.0 against a real 13.8, 12.3 and 15.4 (before: 12.0, 12.1, 15.4). Still a match.
+
+Both fixes are the default at every hero level from 22:00 (Joe's yes). The 600-mission check is now falls 1.67, hit points 30.5317 (`TARGET=weakest PAIR=old` still gives 1.7533 and 31.235).
+
+Still open for the old heroes: the engine's falls are 1.4 against 0.67, and round 1 foe damage about 15 against a real 8.

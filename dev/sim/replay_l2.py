@@ -29,9 +29,10 @@ def setup(e):
             if word in w: fl.add(flag)
         if h['name'] in ('Hilda', 'Pip') and any(x in w for x in ('plus 1 to hit', '+1 to hit', 'masterwork')): fl.add('masterwork')
         if h['name'] == 'Hilda' and 'card 6 has' in w: fl.add('masterwork')
+        if h['name'] == 'Tamsin' and any(x in w for x in ('1d8+4', 'plus 1 damage', '+1 damage', 'barbed')): fl.add('barbed')
         if h['name'] == 'Corin': fl.add('mockingwit')      # on his card in the 1 Jan records (a trait, so not in the unused list)
         k = []
-        for word, card in (('flash powder', 'flash'), ('greater healing', 'greater'), ("alchemist's fire", 'fire'), ('flask of oil', 'oil'), ('caltrops', 'caltrops'), ('smoke', 'smoke')):
+        for word, card in (('scroll of magic missile', 'mmscroll'), ('scroll of burning hands', 'bhscroll'), ('flash powder', 'flash'), ('greater healing', 'greater'), ("alchemist's fire", 'fire'), ('flask of oil', 'oil'), ('caltrops', 'caltrops'), ('smoke', 'smoke')):
             if word in words(h, 'cards', 'usable_cards'): k.append(card)
         k += ['potion'] * max(0, int(h.get('potions') or 0) - k.count('greater')); fl.add('kit:' + ','.join(k)); flags[h['name']] = sorted(fl)
     foes = [(dict(name=f.get('name', 'foe'), hp=int(f.get('hp') or 13), ac=int(f.get('ac') or 13), hit=int(f.get('to_hit') or 4), dmg=dice(f.get('damage')), attacks=int(f.get('attacks') or 1)), nf(f['square'])) for f in sorted(e['foes'], key=lambda f: not f.get('leader', False))]

@@ -51,7 +51,7 @@ class U:
 FOE_PICK = os.environ.get('FOE_PICK', 'dice')      # 'dice': a foe choosing between equally near heroes rolls for it; 'weakest': it takes the one with fewest hit points
 FIGHTS = []      # [(board, hero squares, [(spec, square)])], set by load()
 EXTRA = []       # per fight: dict(traps=n, hazards=[...], challenge=dict(squares, deadline) or None)
-PRICE = dict(potion=5, greater=13, flash=3, fire=3, oil=1, caltrops=1, smoke=2, resist=6, heroism=8, breath=10, invis=5, revival=13, holy=3)      # kit-10.md, One-use cards, Price
+PRICE = dict(mmscroll=5, bhscroll=5, potion=5, greater=13, flash=3, fire=3, oil=1, caltrops=1, smoke=2, resist=6, heroism=8, breath=10, invis=5, revival=13, holy=3)      # kit-10.md, One-use cards, Price
 # One-use cards each hero sets out with, from the recorded hero level 1 sheets (new-heroes game for Hilda, Pip, Brannoc, Corin; CAMP2 and
 # the 31 Dec fight cards for Tamsin and Sereth). A flag 'kit:a,b' on a hero replaces it; 'nokit' empties it. Caltrops, smoke and antitoxin are not modelled.
 KIT = dict(Hilda=['flash'], Pip=['potion', 'potion'], Brannoc=['greater'], Corin=[], Tamsin=['potion', 'oil'], Sereth=['fire'])
@@ -750,7 +750,8 @@ def options(s, h):
             A.append((f'{nm}: Bless', bless))
         for x in hurt:
             if s.slots[nm]: A.append((f'{nm}: Healing Touch', lambda x=x: s.go_adjacent(h, x) and (s.slots.__setitem__(nm, s.slots[nm] - 1), s.heal(x, d(2, 8) + 3))))
-            if s.slots[nm] and cheb(h.pos, x.pos) <= 12: Bn.append(('Healing Word', lambda x=x: (s.slots.__setitem__(nm, s.slots[nm] - 1), s.heal(x, d(2, 4) + 3))))
+            if s.slots[nm] and cheb(h.pos, x.pos) <= 12:
+                hw = (lambda x=x: (s.slots.__setitem__(nm, s.slots[nm] - 1), s.heal(x, d(2, 4) + 3))); hw.hname = x.name; Bn.append(('Healing Word', hw))
         A.append((f'{nm}: Dodge', lambda: setattr(h, 'dodge', True)))
     if nm == 'Tamsin':
         if 'blades' in fl: per_foe('twin blades', lambda f: (s.melee(h, f), f.alive and not h.down and h.bonus_free and s.melee(h, f, True)))
@@ -764,7 +765,7 @@ def options(s, h):
                     elif any(k not in s.used for k in FE): s.used.add([k for k in FE if k not in s.used][0])
                     else: s.slots[nm] -= 1
                     s.drop_conc(h); h.conc = ('mark', f.num); f.marked = True
-                Bn.append(("Hunter's Mark", mark))
+                mark.tnum = f.num; Bn.append(("Hunter's Mark", mark))
         if 'steadyaim' in fl and 'blades' not in fl: Bn.append(('Steady aim', lambda: setattr(h, 'steady', True)))
         if s.berries:      # Goodberry: a bonus action, 1d4 plus 1, herself or a friend beside her
             if h.max - h.hp >= 4: Bn.append(('goodberry', lambda: (setattr(s, 'berries', s.berries - 1), s.heal(h, d(1, 4) + 1))))
@@ -841,7 +842,8 @@ def options(s, h):
             per_foe('Dissonant Whispers', whisper)
             # Charm Person: not a fight spell (Joe, 31 Dec, clash 173): no option here
         for x in hurt:
-            if s.slots[nm] and cheb(h.pos, x.pos) <= 12: Bn.append(('Healing Word', lambda x=x: (s.slots.__setitem__(nm, s.slots[nm] - 1), s.heal(x, d(2, 4) + 3))))
+            if s.slots[nm] and cheb(h.pos, x.pos) <= 12:
+                hw = (lambda x=x: (s.slots.__setitem__(nm, s.slots[nm] - 1), s.heal(x, d(2, 4) + 3))); hw.hname = x.name; Bn.append(('Healing Word', hw))
         insp = [k for k in (('bi1', 'bi2', 'bi3', 'bi4') if 'inspiring' in fl else ('bi1', 'bi2', 'bi3')) if k not in s.used]
         if insp:
             for x in s.up():
@@ -911,6 +913,14 @@ def options(s, h):
         A.append((f'{nm}: smoke pellet', lambda: (s.spend(h, 'smoke'), setattr(s, 'smoke', (blk, nm, False)))))
     if 'invis' in kit and (nm == 'Sereth' or 'scrollreader' in fl):      # card 31: unseen until he attacks or casts; concentration
         A.append((f'{nm}: scroll of Invisibility', lambda: (s.spend(h, 'invis'), s.drop_conc(h), setattr(h, 'conc', ('invis',)), setattr(h, 'invis', True))))
+    if 'mmscroll' in kit:      # Scroll of Magic Missile (a blank card in the 29 Dec campaign): an action, once, three darts of 1d4 plus 1, range 24; Sereth or a Scroll reader
+        per_foe('scroll of Magic Missile', lambda f: s.get_sight(h, f, 24) and (s.spend(h, 'mmscroll'), [s.hurt_foe(g, d(1, 4) + 1) for g in ([f] * 3 if f.hp > 7 or len(s.foes()) == 1 else [f, f] + [x for x in s.foes() if x is not f][:1])]))
+    if 'bhscroll' in kit and s.cone(h)[0]:      # Scroll of Burning Hands: an action, once, the cone, dexterity save 13, 3d6 fire, half on a pass
+        def bhs():
+            fs, hs = s.cone(h); s.spend(h, 'bhscroll')
+            for g in fs: dm = d(3, 6); s.hurt_foe(g, dm // 2 if s.fsave(g, 13) else dm, fire=True)
+            for x in hs: dm = d(3, 6); s.hurt_hero(x, dm // 2 if s.hsave(x, 'dex', 13) else dm)
+        A.append((f'{nm}: scroll of Burning Hands', bhs))
     if 'revival' in kit:
         for x in s.H:
             if x.out: A.append((f'{nm}: Scroll of Revival', lambda x=x: s.go_adjacent(h, x) and (s.spend(h, 'revival'), setattr(x, 'out', False), setattr(x, 'down', False), setattr(x, 'hp', 1), setattr(x, 'fails', 0))))
@@ -974,7 +984,8 @@ def do(s, h, opt):
 def table(s, h):
     o = table_pick(s, h)
     if o: do(s, h, o)
-def TARGET_MODE(): return os.environ.get('TARGET') or ('reach' if LEVEL >= 2 else 'weakest')
+def TARGET_MODE(): return os.environ.get('TARGET') or 'reach'      # from 22:00 on 1 Jan the default at every hero level (Joe's yes); TARGET=weakest is the old way
+def PAIR_MODE(): return os.environ.get('PAIR') != 'old'
 def table_pick(s, h, O=None):
     """Table play: one sensible habit per hero, partly fitted to the recorded Dragon fights (1 Jan). Returns the option, or None."""
     O = options(s, h) if O is None else O; F = s.foes()
@@ -999,7 +1010,23 @@ def table_pick(s, h, O=None):
         tim = [i for i, f in enumerate(F) if f is tm][0]
     def at(word, bonus=None, melee=False):      # the option with this action on the chosen target (per_foe adds options in foe order)
         c = [o for o in O if word in o[0][0] and ((bonus is None and len(o[0]) == 1) or (bonus and len(o[0]) == 2 and bonus in o[0][1]))]
-        n = len(F); k = tim if melee else ti; return c[k] if len(c) >= n and len(c) % n == 0 else (c[0] if c else None)
+        n = len(F); k = tim if melee else ti
+        if bonus and c and PAIR_MODE():
+            # Found 1 Jan: with a bonus action that has its own target (Hunter's Mark on a foe, Healing Word on a friend) the old index took the first foe's
+            # attack with the k-th bonus, so Tamsin marked one foe and shot another, and the heal went to whoever came first. Now: this foe's attack, the mark on
+            # the same foe, the heal on the friend worst off. PAIR=old gives the old way.
+            acts = []
+            for o in c:
+                if o[1] not in acts: acts.append(o[1])
+            if len(acts) == n:
+                mine = [o for o in c if o[1] is acts[k]]; want = F[k].num
+                same = [o for o in mine if getattr(o[2], 'tnum', None) == want]
+                if same: return same[0]
+                heal = [o for o in mine if getattr(o[2], 'hname', None)]
+                if heal: return min(heal, key=lambda o: (lambda x: (not x.down, x.hp / x.max))(s.hero(o[2].hname)))
+                if any(getattr(o[2], 'tnum', None) is not None for o in mine): return None      # a mark on offer, but not for this foe
+                return mine[0] if mine else None
+        return c[k] if len(c) >= n and len(c) % n == 0 else (c[0] if c else None)
     nm = h.name; down = any((x.down and not x.out) or (not x.down and x.hp * 5 <= x.max * 2) for x in s.H); o = None
     if s.box and s.receipt is False and not os.environ.get('NORUN'):
         q0 = s.box['squares'][0]
@@ -1031,6 +1058,7 @@ def table_pick(s, h, O=None):
         o = o or at('longbow') or at('twin blades')
     elif nm == 'Sereth':
         if not fit and s.slots['Sereth'] and len(s.sleep_block(h)) >= 2 and s.round <= 2: o = pick('Sleep')      # recorded Sereths never cast Sleep in 12 fights: Fire Bolt, with Shield kept for a hit
+        if not o and 'mmscroll' in s.kit.get('Sereth', ()) and s.round <= 2: o = at('scroll of Magic Missile')      # recorded: the scroll in round 1 or 2, every fight he held it
         if not o and LEVEL >= 2 and s.slots['Sereth']:      # hero level 2 records: Sleep in most fights (0.9 a fight), Magic Missile while slots last (1.7 a fight)
             if s.round == 1 and len(s.sleep_block(h)) >= 2 and rr < 0.8: o = pick('Sleep')
             elif rr < 0.6: o = at('Magic Missile')
