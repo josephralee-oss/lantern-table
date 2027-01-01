@@ -993,3 +993,11 @@ Hammer blow (never a leader or boss), Taunt (cannot reach: attacks whoever it li
 Found while checking the hide test: the new-heroes fight cards carry no skills for the heroes, so Lantern worked Brannoc's Stealth out as plus 4 (8 or more against 12) where his page says plus 6. A test-card gap, not a rules fault.
 
 Poisoner after a miss: in the 02:50 run Lantern's note kept "coat stays until he hits" through three rounds after the miss; the fight ended before he hit again, so the extra die on a later hit is not yet seen.
+
+## 1 January 2027, 08:55 UTC: the card-line changes withdrawn (clash 193)
+
+The 03:40 "pattern" was wrong about the cause. Turn Undead's length, Shield wall's effect and the hide number (8 for 6) were faults of my test notes: they gave Lantern a card line alone and no Numbers line, where a real save gives the card line, what the pick does, and the skills. Card lines for Channel Divinity, Shield wall, Hammer blow, Taunt, Poisoner and Disguise artist are back to their short form; Joe's rulings stay in the descriptions. Routine step 3c added. Still true faults of the rules as they were: Hammer blow's size (ruled, 188) and Taunt out of reach (ruled, 189).
+
+Simulator's Bless checked against the card: 1d4 on attack rolls and on the concentration save, three friends within 6 squares. It was missing from the tripwire save; added. No other save is forced on a hero in the hero level 1 fights, so the Bless finding stands.
+
+Shield wall re-test: note corrected, not queued. The runner window is at 30 of 30 and refuses new jobs; it needs a new window from Joe.

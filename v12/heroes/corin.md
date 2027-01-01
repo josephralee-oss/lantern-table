@@ -71,7 +71,7 @@ In the order of Corin's Level-up pool (`stage-levelup.md`). Entries 11 to 15 onl
 | 7 | Hearty | Traits | Plus 4 max hit points. | "Hearty. Always on. Plus 4 max hit points." |
 | 8 | Truthsense | Traits | Advantage on Insight to spot a lie. | "Truthsense. Always on. Advantage on Insight to spot lies." |
 | 9 | Lucky break | Abilities | Once a mission, a second go at any d20 roll, keeping the better one. | "Lucky break. Once a mission, any d20 roll, before or just after rolling. Say: Lantern, Lucky break. Roll again, keep the higher." |
-| 10 | Disguise artist | Abilities | Once a mission, for an hour, look and sound like someone else of about your size. It opens the story: no dice bonus. | "Disguise artist. Once a mission, for an hour, no dice bonus. Say: Lantern, disguise me as, and who." |
+| 10 | Disguise artist | Abilities | Once a mission, for an hour, look and sound like someone else of about your size. It opens the story: no dice bonus. | "Disguise artist. Once a mission, for an hour. Say: Lantern, disguise me as, and who." |
 | 11 | Countersong | Abilities | Once a mission, when a friend within 6 squares fails a save, they roll it again with advantage. | "Countersong. Once a mission, reaction. I'll ask." |
 | 12 | Battle verse | Traits | A friend can add your Bardic Inspiration die to a weapon's damage instead of a roll. | "Battle verse. Always on. Inspiration can add to damage." |
 | 13 | Steady mind | Traits | Advantage on saves to keep concentrating on a spell. | "Steady mind. Always on. Advantage to keep concentration." |

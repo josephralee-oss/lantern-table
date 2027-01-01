@@ -280,7 +280,7 @@ class State:
             if u.side == 'h' and nxt in getattr(s, 'btraps', ()):      # a trap on the fight's own squares: the move stops there (lantern.md, A move stops); dexterity save or a follower's hit, never a fall
                 s.btraps.discard(nxt)
                 n = d(1, 6) + 1      # recorded (8 vault fights): a dexterity save against 10, half on a pass; the mover keeps the action
-                if s.d20() + u.sv['dex'] >= 10: n //= 2
+                if s.d20() + u.sv['dex'] + (d(1, 4) if u.name in s.bless else 0) >= 10: n //= 2   # Bless adds to saves too (kit-10.md S6)
                 n = min(u.hp - 1, n); u.hp -= n; s.stats['hp'] += n; s.stats['trap'] += n
                 return False
             if (u.side == 'f' and not u.alive) or (u.side == 'h' and u.down): return False

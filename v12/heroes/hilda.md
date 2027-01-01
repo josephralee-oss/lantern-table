@@ -64,13 +64,13 @@ In the order of Hilda's Level-up pool (`stage-levelup.md`). Entries 11 to 15 onl
 |---|---|---|---|---|
 | 1 | Hardy | Traits | Plus 4 max hit points. | "Hardy. Always on. Plus 4 max hit points." |
 | 2 | Cleave | Abilities | Once a fight, when you drop a foe, swing straight on into another foe next to you. | "Cleave. Once a fight, when you drop a foe. Say: Lantern, Cleave, and a foe next to you." |
-| 3 | Shield wall | Abilities | Once a fight, when a friend next to you is attacked, raise your shield to give them plus 2 armour against that attack. | "Shield wall. Once a fight, reaction, friend next to you attacked: plus 2 armour against that attack. I'll ask." |
+| 3 | Shield wall | Abilities | Once a fight, when a friend next to you is attacked, raise your shield to give them plus 2 armour against that attack. | "Shield wall. Once a fight, reaction, friend next to you attacked. I'll ask." |
 | 4 | Battle cry | Abilities | Once a fight, as a bonus action, a roar: every other hero within 6 squares has advantage on their next attack, if they make it before your next turn. Not you. | "Battle cry. Once a fight, bonus action: other heroes within 6 squares, advantage on their next attack before your next turn. Say: Lantern, Battle cry." |
 | 5 | Iron grip | Traits | Nobody can knock your weapon away, and you have advantage on grapples. | "Iron grip. Always on. Can't be disarmed, advantage on grapples." |
-| 6 | Hammer blow | Abilities | Once a fight, a hit knocks the foe flat on the ground. Never a leader or boss. | "Hammer blow. Once a fight, when you hit: the foe is knocked flat. Never a leader or boss. Say: Lantern, Hammer blow." |
+| 6 | Hammer blow | Abilities | Once a fight, a hit knocks the foe flat on the ground. Never a leader or boss. | "Hammer blow. Once a fight, when you hit. Say: Lantern, Hammer blow." |
 | 7 | Second breath | Traits | You can use Second Wind twice each mission. | "Second breath. Always on. Second Wind twice a mission." |
 | 8 | Watchful | Traits | When your opportunity attack hits, the foe stops dead. | "Watchful. Always on. Opportunity attack hits stop the foe." |
-| 9 | Taunt | Abilities | Once a fight, as a bonus action, goad a foe within 6 squares into attacking you on its next turn. If it cannot reach you, it attacks whoever it likes. | "Taunt. Once a fight, bonus action, foe within 6 squares: it attacks you on its next turn if it can reach you. Say: Lantern, Taunt, and the foe." |
+| 9 | Taunt | Abilities | Once a fight, as a bonus action, goad a foe within 6 squares into attacking you on its next turn. If it cannot reach you, it attacks whoever it likes. | "Taunt. Once a fight, bonus action, foe within 6 squares. Say: Lantern, Taunt, and the foe." |
 | 10 | Thrower | Traits | Handaxes and daggers fly 6 squares, and drawing one is free. | "Thrower. Always on. Handaxes and daggers throw 6, draw for free." |
 | 11 | Indomitable | Abilities | Once a mission, reroll a save you just failed. | "Indomitable. Once a mission, after a failed save. Say: Lantern, Indomitable." |
 | 12 | Shield master | Traits | While holding a shield, when a dexterity save would halve damage, you take none. | "Shield master. Always on, with a shield. Dexterity saves for half take none." |
