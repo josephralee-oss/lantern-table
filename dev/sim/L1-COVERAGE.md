@@ -142,6 +142,24 @@ No Lantern fault found in the numbers. Saves, conditions and once-a-fight uses a
 
 Still different after refitting: the vault fight runs half a round longer in the engine (4.18 against 3.55).
 
+## Part 4 (1 January, 14:02)
+
+- **Brannoc's bow** is a move in the blades loadout, with the recorded habit (his bow on about half his later road turns).
+- **The tripwire's save was 10 in the engine; the records say 11** (Brannoc asked for 7 or more on 13 of 14). Fixed.
+- **Recorded dice agree:** Second Wind d10; Healing Word two d4 (23 cases); Healing Touch two d8.
+- **A lone sleeping boss (Grumblegut as recorded: 68 hit points, two attacks of 2d6+5), table play, 3000 fights:**
+
+| Setting | Old heroes: hit points lost | New heroes |
+|---|---|---|
+| Asleep | 0.90 | 0.91 |
+| First strike | 0.82 | 0.93 |
+| Asleep and first strike | 0.81 | 0.87 |
+| Asleep, first spell and first strike | 0.71 | 0.80 |
+
+**This does not agree with the played games.** The records give a sleeping optional foe 0.3 to 0.5 of the cost of an awake one (12 fights against 3), and 0.75 falls a fight where the engine gives 1.7 to 2.5. Either the engine's sleeper is too weak (it sleeps through round 1 only, and gives one hero one unseen blow) or the three awake fights in the records are too few to lean on. Not resolved: it needs the recorded sleeping-boss fights replayed turn by turn.
+
+- **Headline figures, table play with the fitted habits and everything above, 3000 missions a party:** the Dragon 1.87 to 3.17 falls and 6% to 29% lost (this morning 1.71 to 2.77, 9% to 21%); the Mill 0.97 to 2.06 and 2% to 13% (1.03 to 2.09, 2% to 13%). These are whole missions at rating 1000 with a trap before each fight. The recorded fights replayed above were single fights from rating 900 pages, which is why those agree and a whole mission still reads harder than the three real ones.
+
 ## Still to do
 
 1. (Done.)
@@ -150,4 +168,4 @@ Still different after refitting: the vault fight runs half a round longer in the
 4. Whether the replay tools (`lockstep.py`, `dicereplay.py`, `replay.py`, `rounds_compare.py`, `mirror_v12.py`) work with this engine.
 5. (Done: a recorder fault.)
 6. (Done: `replay_best.py`.)
-7. Brannoc's switch to his bow after round 1; the vault's extra half round; the sleeping-foe figure on a lone boss; saves and once-a-fight uses against the transcripts; hiding squares by fight.
+7. Open: the sleeping lone boss (engine 0.8 to 0.9, records 0.3 to 0.5); the vault fight's extra half round in the engine, to compare round by round; foes' saves against the transcripts (Lantern rolls them without saying the number needed); hiding squares by fight (only the Dragon has a table, and its long grass cell is wrong); a whole recorded mission replayed, not only single fights.

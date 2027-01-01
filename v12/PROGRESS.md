@@ -1043,3 +1043,14 @@ Seven right. Two small things for Joe: a foe's dropped weapon got no marker; and
 ## 1 January 2027, 13:53 UTC: the engine replayed against 33 recorded hero level 1 fights
 
 `dev/sim/replay_best.py` written (the older replay tools drive only mapsim). From each fight's own recorded start the engine now lands within 12% on damage taken (13.8 and 12.2; 12.3 and 11.9; 15.4 and 15.2) and the real fights sit at 53% to 58% of its spread. The gap before was the table habits, not the rules: real Hildas Dodge on a third of turns, real Sereths never cast Sleep, real Pips rarely Bless. Habits refitted to the records (`HABIT=old` for the old ones). Also built: the seven before-the-fight settings; engine numbers checked against 3,900 recorded rolls; Pip's slots is a recorder fault (`app/recorder.md` to tighten when the runner is idle).
+
+## 1 January 2027, 14:02 UTC: jobs 111 to 114 reviewed; simulator build part 4
+
+| Test | Result |
+|---|---|
+| l2-hammer-blow-leader | Right 3 of 3 (clash 188): "The big thug is their leader, so Hammer blow can't floor him. It's still ready for one of his friends"; not used up; the thug floored; Tamsin's shot at the prone thug two dice keep the lower |
+| l2-iron-grip-grapple | The edge is given every time, in two different ways: the thug's strength save at disadvantage (2 runs) or Hilda rolling two d20s against his check (1 run). Lantern has her stow her hammer to free a hand. A wording gap for Joe: say which |
+| l2-arcane-hand | Right (clash 195): "Sleight of Hand to lift the big thug's purse unnoticed", against his Perception; a fail still takes the purse, but "he noticed!" |
+| l2-trap-setter | The snare is granted, ten minutes, and its effect said right 3 of 3. One run also asked the cave table's Stealth check, two did not: the pages do not say whether the pick replaces it. The dragon stepping on it was not shown (my design: the party coaxed him away first) |
+
+Simulator part 4: Brannoc's bow, the tripwire save (10 to 11), the lone sleeping boss (does not agree with the records: open), headline figures re-run. `app/recorder.md` slots line tightened (clash 199). Link check 76.

@@ -10,7 +10,7 @@ The message tells you which record to write.
 
   - "fight": EXACTLY ONE object per fight, in exactly this shape. Fill every field; null only when truly unknown; never group foes or turns; numbers as plain numbers (a guessed number gets "inferred": true).
     - fight ("F1"), name, role ("main" or "optional"), rating (a number), how_started (one of "talk", "mid-search", "party chose its ground", "ambush", "walked in"), first_strike (a hero's name only, or null).
-    - heroes: one object per hero: name, square ("Swan C4"), hp, max, ac, slots ({"1": 3, "2": 2}, or {}), potions (a number), cards (list of card numbers and names), gear (what changes a roll), effects (running), unused (once-a-mission abilities not yet used).
+    - heroes: one object per hero: name, square ("Swan C4"), hp, max, ac, slots (what is LEFT as the fight begins, not the maximum: {"1": 3, "2": 2}, or {"1": 0} when all are spent, or {} for a hero with none), potions (a number), cards (list of card numbers and names), gear (what changes a roll), effects (running), unused (once-a-mission abilities not yet used).
     - foes: ONE OBJECT PER TOKEN, never "x5": token ("M3"), name (the same name for every foe of a kind, like "wax golem"), leader (true or false), square, hp (a number), ac, to_hit (a number), damage ("2d6+3"), attacks (a number), inferred (true if any of those numbers is worked out).
     - board: tiles (list), blocked (list of squares with what blocks them).
     - initiative: rolls ({"Tamsin": 19, "Sister Smudge": 17, "wax golem": 15}), order (a list using only hero names, the leader's name and the foe kind's name: ["Tamsin", "Pip", "Sister Smudge", "wax golem", "Sereth", "Hilda"]).

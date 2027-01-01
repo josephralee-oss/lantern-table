@@ -372,7 +372,7 @@ class State:
             if u.side == 'h' and nxt in getattr(s, 'btraps', ()):      # a trap on the fight's own squares: the move stops there (lantern.md, A move stops); dexterity save or a follower's hit, never a fall
                 s.btraps.discard(nxt)
                 n = d(1, 6) + 1      # recorded (8 vault fights): a dexterity save against 10, half on a pass; the mover keeps the action
-                if s.hsave(u, 'dex', 10): n //= 2
+                if s.hsave(u, 'dex', 11): n //= 2      # 11: recorded Brannocs (dexterity save +4) were asked for 7 or more, 13 times of 14
                 n = min(u.hp - 1, n); u.hp -= n; s.stats['hp'] += n; s.stats['trap'] += n
                 return False
             if (u.side == 'f' and not u.alive) or (u.side == 'h' and u.down): return False
@@ -607,6 +607,8 @@ def options(s, h):
         if 'bow' in fl or 'crossbow' in fl: per_foe('light crossbow' if 'crossbow' in fl else 'shortbow', lambda f: s.shoot(h, f, 'bow', 16))
         else:
             per_foe('shortsword and dagger', lambda f: (s.melee(h, f), 'rapier' not in fl and f.alive and not h.down and s.melee(h, f, True)))      # flag rapier: a found rapier in the main hand (1d8, not Light, so no off-hand strike), as the recorded new-heroes Brannoc carried
+            for f in F:      # the shortbow he carries in the blades loadout (card 4): recorded Brannocs shot it on 8 of 14 road turns after round 1. Stowing and drawing is let pass, as Lantern let it
+                if not s.adj(h.pos, f.pos): A.append((f'{nm}: shortbow', lambda f=f: s.shoot(h, f, 'bow', 16)))
             if 'fight:dagger' not in s.used:
                 for f in F:
                     if not s.adj(h.pos, f.pos): A.append((f'{nm}: thrown dagger', lambda f=f: (s.used.add('fight:dagger'), s.get_sight(h, f, 4) and s.strike(h, f, s.wstats(h, 'throw'), ranged=True))))
@@ -803,7 +805,9 @@ def table_pick(s, h, O=None):
     elif nm == 'Brannoc':
         # Recorded Brannocs (23 road fights, 9 vault fights) never fell: they stab a foe a friend is already fighting, for Sneak Attack,
         # and do not walk up to a fresh foe alone.
-        eng = [f for f in F if any(x is not h and s.adj(x.pos, f.pos) for x in s.up())]
+        if fit and s.round > 1 and s.fi == 0 and rr < 0.55 and not any(s.adj(h.pos, f.pos) for f in F):
+            c = [x for x in O if 'shortbow' in x[0][0] and len(x[0]) == 1]; o = c[0] if c else None
+        eng = [] if o else [f for f in F if any(x is not h and s.adj(x.pos, f.pos) for x in s.up())]
         if eng:
             t2 = min(eng, key=lambda f: (f.hp, f.num)); i2 = [i for i, f in enumerate(F) if f is t2][0]
             c = [x for x in O if 'shortsword' in x[0][0] and len(x[0]) == 1]

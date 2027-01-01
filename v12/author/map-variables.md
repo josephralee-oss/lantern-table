@@ -1,6 +1,6 @@
 # Map variables: the map maker's menu (draft, 1 January 2027)
 
-Everything on a map, beyond which foes and how many, that changes how hard a fight is: 44 rows in five groups. The middle column lists only maps where the use is confirmed (the Dragon's own tables, or the simulator's map files); a word search of the maps proved too loose to trust, so the other rows say so and wait for a read of each map. The multiplier column is filled only where the records support one (`dev/sim/DRIFT.md`); the rest wait for the simulator.
+Everything on a map, beyond which foes and how many, that changes how hard a fight is: 44 rows in five groups. The middle column lists only maps where the use is confirmed (the Dragon's own tables, or the simulator's map files); a word search of the maps proved too loose to trust, so the other rows say so and wait for a read of each map. The multiplier column is filled only where the records support one (the drift notes, DRIFT.md in the simulator folder); the rest wait for the simulator.
 
 **Two terms come before any row here.** Hero level: a main fight needs about 1.6 times the plain monster sum at hero level 1 and about 4 times from hero level 2. Main or climax: the climax needs about half the main fight's factor.
 
