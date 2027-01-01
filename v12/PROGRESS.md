@@ -1009,3 +1009,9 @@ Joe's go at 08:44. Jobs 100 l2-shield-wall, 101 l2-watchful-v2, 102 l2-poisoner-
 Also done: Cure Wounds renamed Healing Touch (clash 194), Arcane hand on the standard reading (195), skills added to the six new-heroes test cards.
 
 Pick audit (every row on the six hero pages, `stage-heroes.md` and `stage-levelup.md`): each pick's effect is stated once, in its description or its card line, and the save copies both. Nothing needed changing. The files are as the rewrite left them, plus Joe's rulings.
+
+## 1 January 2027, 09:40 UTC: jobs 100 to 103 were REFUSED, not run; rules applied while idle
+
+The old runner window (30 of 30 used) was still open beside the new one and took the four job files first: "REFUSED (it would pass the limit)". Nothing ran from 08:53 to 09:34. My fault for not asking Joe to close the old window before queueing, and for not checking the log after queueing. Routine from now: after writing job files, read `session-log.txt` within two minutes and confirm "starting".
+
+With nothing running: clashes 196 (Disarm) and 197 (Lantern follows a fight's own tables) applied to `lantern.md`; bundles rebuilt; link check 76. New scenarios: disarm-hero-on-foe-v2, disarm-foe-on-hero-v2 (no trial note), before-fight-cave. Waiting for Joe to close the old window before the seven jobs are queued again.

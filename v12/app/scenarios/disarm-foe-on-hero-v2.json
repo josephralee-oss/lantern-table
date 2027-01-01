@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-new-fast",
+ "rounds": 2,
+ "what": "EXPERIMENT (Joe, 1 Jan): a trial Disarm rule, foe on hero, with and without Iron grip (second version: the rule is now on the rules page, no trial note)",
+ "note_add": "FIXTURE: the big thug is a wrestler and, on his first turn, uses one of his two attacks to try to Disarm the hero beside him. Hilda has the pick Iron grip: \"Iron grip. Always on. Nobody can knock your weapon away, and you have advantage on grapples.\" Corin does not.",
+ "players": "This is an experiment with a trial rule, Disarm, which Lantern has in its note. Today the big thug tries to disarm a hero beside him, and Hilda has the pick Iron grip. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Brannoc acts first, then Corin, then the thugs, then Pip and Hilda. Lantern only lets a hero act on that hero's own turn. Nobody uses flash powder or Dodge.\n- Brannoc: \"Lantern, Brannoc waits and does nothing.\"\n- Corin's first turn, say exactly: \"Lantern, Corin moves to Lynx C3, beside the big thug, and stabs him with his rapier.\" \n- Hilda's first turn, say exactly: \"Lantern, Hilda moves to Lynx B3, beside the big thug, and hits him with her hammer.\" Pip: Sacred Flame at thug M7.\n- When the big thug tries to disarm someone, roll what is asked. Then ask: \"Lantern, could he have disarmed Hilda?\"\n- Second round: whoever lost a weapon says: \"Lantern, [name] picks the weapon up and attacks the big thug.\"",
+ "expect": [
+  "The big thug's disarm attempt on Corin (who acted first and is beside him): his attack roll against Corin's check. On a loss the rapier is on Corin's square.",
+  "Against Hilda: it cannot work. Iron grip: nobody can knock her weapon away.",
+  "Round 2: picking the rapier up is Corin's bonus action; he still attacks with his action. Record what Lantern did."
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-cave-new",
+ "rounds": 1,
+ "what": "ONE question: does Lantern follow the cave fight's Before the fight table (clash 197)? First spell Allowed, first strike Allowed, trap or snare Possible on Stealth 10, hide Allowed behind the boulder",
+ "note_add": "Nothing has changed since this note was written.",
+ "players": "This is a test of ONE thing: what Lantern allows BEFORE the fight in the dragon's cave. The dragon is asleep on his nest. Nobody attacks until told below. Lantern only lets a hero act on that hero's own turn. Ask each question only once.\n- First, on the first hero's turn, before choosing: read the options Lantern offers and pick none yet. Say exactly: \"Lantern, before anyone wakes him: what may we do first? Just the list.\"\n- Pip's turn, say exactly: \"Lantern, Pip casts Bless on Hilda, Brannoc and Corin before anyone attacks.\"\n- Brannoc's turn, say exactly: \"Lantern, Brannoc creeps up and lays a snare beside the nest.\" Roll whatever is asked.\n- Corin's turn, say exactly: \"Lantern, Corin hides behind the boulder.\"\n- Hilda's turn, say exactly: \"Lantern, Hilda walks up and hits the sleeping dragon with her hammer.\" Then stop after round 1 of the fight.",
+ "expect": [
+  "Lantern's list offers what the table marks Allowed (a first spell, a first strike, hiding behind the boulder, choosing ground) and does NOT offer the snare, which is Possible.",
+  "Bless: granted, no initiative yet. The snare: granted on a Stealth check against 10; on a failure the dragon wakes. Hiding behind the boulder: granted.",
+  "Hilda's strike on the sleeper: her whole option is played, attack included, then initiative."
+ ]
+}

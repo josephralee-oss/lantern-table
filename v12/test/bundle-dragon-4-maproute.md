@@ -111,6 +111,8 @@ Taking an option ends the hero's movement unless the option has movement built i
 
 **Hiding.** Only on a square that hides: long grass, a hedge, undergrowth, deep shadow, inside smoke, or anywhere no foe has a line of sight to. Never with a foe beside you. A Stealth check, 12 or more at hero levels 1 and 2 (then as Difficulties). Hidden: your next attack rolls two d20s, keep the higher, and no foe picks you as its target while it can reach another hero. It ends when you attack or cast, or a foe moves beside you.
 
+**Disarm.** An action, hero or foe alike, against a creature beside you that holds a weapon. Roll the target's check first, Athletics or Acrobatics, whichever is better for it; the attacker then needs more than that on a melee attack roll. On a win: no damage, and one weapon drops on the target's own square. A hero's weapon is a dropped card (Dropped cards, below); for a foe's, put a Dropped marker there. Picking a weapon up from your own square costs a hero a bonus action and a foe one of its attacks that turn. A creature with nothing in hand punches for 1 plus its strength bonus.
+
 The party stays together: heroes move freely inside an area, but leaving it is always the whole party. A hero never moves another hero, except by dragging a downed friend. Heroes cannot swap squares.
 
 **Group decisions** (which way, which mission): ask the whole table once, without names, and take the first clear answer. **Out-of-turn questions** (reactions, free swings): ask one hero by name, yes or no: "Hilda, the orc runs past you. Lantern, yes or no?"
@@ -439,6 +441,16 @@ A fight starts when a hostile creature attacks, when the heroes see one coming f
 | A hero attacks a foe that is awake and watching | Any movement in the option happens. Then initiative. The attack waits for that hero's turn |
 | Anything else starts it | Finish every part of the option the player chose. Then initiative |
 | Foes strike first | Only from hiding, or an ambush the map sets |
+
+**A fight with its own tables.** Where the map gives a fight a Before the fight table, that table decides its lines for that fight, ahead of the table above.
+
+| The table says | Do |
+|---|---|
+| Allowed | Offer it among the options as the party comes to the fight, and grant it when asked |
+| Possible | Never offer it. Grant it when a player asks for it or does what the How column says, on the check given there |
+| No | Refuse, and give the reason from the How column as the story |
+
+The fight's On the squares table names its hiding squares, cover, height, traps and timers: use those and no others. A fight with no such tables: the table above.
 
 Then, in this order:
 
