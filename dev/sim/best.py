@@ -50,6 +50,9 @@ STEALTH = dict(Hilda=1, Pip=1, Tamsin=5, Sereth=2, Brannoc=6, Corin=2)      # he
 REFINE = not os.environ.get('NOREFINE')
 SIG = float(os.environ.get('SIG', 1.5))      # how many standard errors better a move must be to replace the table habit
 HEAL_PLANS = ('table', 'keep', 'slots', 'potions', 'none')
+# Before the fight (lantern.md, A fight with its own tables): settings by fight number, all off unless given. BTF='{"0": {"first_strike": 1}}'.
+# Keys: first_spell, first_strike, asleep, trap_laid, hide_first, choose_ground, ambush.
+BTF = json.loads(os.environ.get('BTF', '{}'))
 MAPNAME = os.environ.get('MAP', 'dragon')      # 'dragon' or 'thornwick': the two maps played at hero level 1
 def load(step=1, heroes=4, rating=1000):
     import importlib, plainmap as P
@@ -122,6 +125,38 @@ class State:
         gl, gf = R.randint(1, 20), R.randint(1, 20)          # Lantern: one roll for the leader, one for the followers
         o = [(R.randint(1, 20) + h.init, R.random(), ('h', i)) for i, h in enumerate(s.H)] + [((gl if f.num == 0 else gf), R.random(), ('f', f.num)) for f in s.F]
         o.sort(key=lambda t: (-t[0], t[1])); s.order = [t[2] for t in o]; s.ti = 0; s.round = 1; s.over = False
+        s.hide_sq = set(X.get('hide_sq', ())); s.snare = False
+        bf = dict(X.get('before', {})); bf.update(BTF.get(str(s.fi), {}))
+        if bf: s.before(bf)
+    def before(s, b):
+        """What the fight's Before the fight table allows, played as a table would (the habit; best play is not asked here)."""
+        F = s.F
+        if b.get('choose_ground'):      # fighters on the start squares nearest the foes, casters farthest
+            sq = sorted([h.pos for h in s.H], key=lambda q: min(cheb(q, f.pos) for f in F))
+            rank = dict(Hilda=0, Brannoc=1, Pip=2, Corin=3, Tamsin=4, Sereth=5)
+            if 'blades' in s.flags.get('Tamsin', ()): rank['Tamsin'] = 1
+            if s.flags.get('Brannoc', set()) & {'bow', 'crossbow'}: rank['Brannoc'] = 4
+            for h, q in zip(sorted(s.H, key=lambda h: rank[h.name]), sq): h.pos = q
+        if b.get('asleep'): F[0].asleep = True; F[0].nat = True      # the leader sleeps until hurt, or until the end of round 1
+        if b.get('hide_first'):
+            for h in s.up():
+                if STEALTH[h.name] >= 5: h.hidden = s.d20() + STEALTH[h.name] >= 12
+        if b.get('trap_laid'): s.snare = True      # the first foe to move: dexterity save 13 or held until it spends an action
+        if b.get('first_spell'):      # each hero may cast one spell before initiative: the two that last the fight
+            p = s.hero('Pip'); t = s.hero('Tamsin')
+            if p and not p.down and s.slots['Pip'] >= 2:
+                s.slots['Pip'] -= 1; p.conc = ('bless',); s.bless = {x.name for x in sorted(s.up(), key=lambda x: (x.name in ('Pip', 'Corin'), x.name == 'Pip'))[:3]}; s.count('Pip: Bless')
+            if t and not t.down and any(k not in s.used for k in ('fe1', 'fe2')):
+                s.used.add('fe1' if 'fe1' not in s.used else 'fe2'); t.conc = ('mark', F[0].num); F[0].marked = True; s.count("Tamsin: Hunter's Mark")
+        if b.get('first_strike'):      # one hero's whole option before initiative, unseen, so with advantage
+            pref = dict(Brannoc=0, Tamsin=1, Hilda=2, Sereth=3, Corin=4, Pip=5); up = s.up()
+            if up:
+                h = min(up, key=lambda h: pref[h.name]); h.hidden = True; o = table_pick(s, h)
+                if o: do(s, h, o)
+        if b.get('ambush'):      # foes strike first: each acts once before initiative
+            for f in list(F):
+                if f.alive and s.up(): s.foe_turn(f)
+        s.check_over()
     def walk_in(s, X):
         """Traps and hazards on the way to this fight (mapsim, 24 Dec): about half the traps are found; one that goes off asks a
         dexterity save, difficulty 11, and does a follower's hit. Neither ever drops a hero."""
@@ -191,6 +226,8 @@ class State:
         if s.ti >= len(s.order):
             s.ti = 0; s.round += 1; s.stats['rounds'] += 1
             for u in s.H + s.F: u.react = True
+            for f in s.F:
+                if getattr(f, 'nat', False): f.nat = False; f.asleep = False
             if s.box and s.receipt is False and s.round > s.box['deadline']: s.receipt = None; s.stats['burnt'] += 1      # the receipt burns: a partial at best
             if s.round > 30: s.over = True
     def play(s, policy, mission=True):
@@ -324,6 +361,9 @@ class State:
         path = []; c = dest
         while c != u.pos: path.append(c); c = prev[c]
         for nxt in reversed(path):
+            if u.side == 'f' and getattr(s, 'snare', False):
+                s.snare = False
+                if not s.fsave(u, 13): u.held = True; u.snared = True; return False
             frm = u.pos; s.free_swings(u, frm, nxt); u.pos = nxt
             if nxt in s.caltrops:      # card 21: dexterity save 13 or 1 damage and the move stops
                 if u.side == 'f':
@@ -392,6 +432,7 @@ class State:
                     f.asleep = True
                     if s.log is not None: s.log['sleep: fell asleep'] += 1
             return
+        if getattr(f, 'snared', False): f.snared = False; f.held = False; return      # its action to get out of the snare
         ts = [h for h in s.up() if not (f.charmed and h.name == 'Corin')]
         if not ts: return
         ts = [h for h in ts if not (h.hidden or h.invis)] or ts      # a foe goes for a hero it can see while there is one
@@ -425,7 +466,7 @@ class State:
         T = {('Hilda', 'melee'): (5 + mw, 1, 6 if 'axes' in fl else 8, 3), ('Hilda', 'throw'): (5, 1, 6, 3), ('Pip', 'melee'): (3 + mw, 1, 6, 1),
              ('Tamsin', 'bow'): (5 + mw, 1, 8, 3 + ('barbed' in fl)), ('Tamsin', 'melee'): (5 + ('mwblades' in fl), 1, 6, 3), ('Sereth', 'melee'): (4, 1, 4, 2),
              ('Brannoc', 'off'): (4 + mw, 1, 4, 2), ('Hilda', 'longbow'): (3, 1, 8, 1), ('Hilda', 'punch'): (5, 1, 4, 3), ('Pip', 'xbow'): (3, 1, 8, 1), ('Sereth', 'xbow'): (4, 1, 8, 2), ('Corin', 'xbow'): (4, 1, 8, 2),
-             ('Brannoc', 'melee'): (4 + mw, 1, 6, 2), ('Brannoc', 'bow'): (4, 1, 8 if 'crossbow' in fl else 6, 2), ('Brannoc', 'throw'): (4, 1, 4, 2),
+             ('Brannoc', 'melee'): (4 + mw, 1, 8 if 'rapier' in fl else 6, 2), ('Corin', 'throw'): (4, 1, 4, 2), ('Brannoc', 'bow'): (4, 1, 8 if 'crossbow' in fl else 6, 2), ('Brannoc', 'throw'): (4, 1, 4, 2),
              ('Corin', 'melee'): (4 + mw, 1, 8, 2)}
         return T.get((h.name, kind)) or T[(h.name, 'melee')]
     def stopped_action(s, h):
@@ -565,7 +606,7 @@ def options(s, h):
     if nm == 'Brannoc':
         if 'bow' in fl or 'crossbow' in fl: per_foe('light crossbow' if 'crossbow' in fl else 'shortbow', lambda f: s.shoot(h, f, 'bow', 16))
         else:
-            per_foe('shortsword and dagger', lambda f: (s.melee(h, f), f.alive and not h.down and s.melee(h, f, True)))
+            per_foe('shortsword and dagger', lambda f: (s.melee(h, f), 'rapier' not in fl and f.alive and not h.down and s.melee(h, f, True)))      # flag rapier: a found rapier in the main hand (1d8, not Light, so no off-hand strike), as the recorded new-heroes Brannoc carried
             if 'fight:dagger' not in s.used:
                 for f in F:
                     if not s.adj(h.pos, f.pos): A.append((f'{nm}: thrown dagger', lambda f=f: (s.used.add('fight:dagger'), s.get_sight(h, f, 4) and s.strike(h, f, s.wstats(h, 'throw'), ranged=True))))
@@ -574,6 +615,9 @@ def options(s, h):
         lute = 1 if 'lute' in fl else 0
         per_foe('Vicious Mockery', lambda f: (lambda r: r[0] and setattr(f, 'mock', True))(s.save_spell(h, f, 1, 6, lute, 12)))
         per_foe('rapier', lambda f: s.melee(h, f))
+        if 'fight:cdagger' not in s.used:      # his off-hand dagger, thrown (13 recorded uses)
+            for f in F:
+                if not s.adj(h.pos, f.pos): A.append((f'{nm}: thrown dagger', lambda f=f: (s.used.add('fight:cdagger'), s.get_sight(h, f, 4) and s.strike(h, f, s.wstats(h, 'throw'), ranged=True))))
         if s.slots[nm]:
             def whisper(f):
                 failed, cast = s.save_spell(h, f, 3, 6, 0, 12, half=True)
@@ -622,7 +666,7 @@ def options(s, h):
                 def disarm(f=f):      # lantern.md, Disarm: the target's check first, then the attack roll must beat it; no damage; picking up costs a foe one attack
                     if s.d20() + s.wstats(h, 'melee')[0] > s.d20() + f.save: f.disarmed = True
                 A.append((f'{nm}: Disarm', disarm))
-    if not (h.hidden or h.invis) and h.pos in getattr(s, 'hide_sq', ()) and not adjf:      # lantern.md, Hiding: an action at hero level 1, Stealth 12, only on a square that hides
+    if not (h.hidden or h.invis) and (h.pos in getattr(s, 'hide_sq', ()) or (s.smoke and h.pos in s.smoke[0])) and not adjf:      # lantern.md, Hiding: an action at hero level 1, Stealth 12, only on a square that hides
         A.append((f'{nm}: Hide', lambda: setattr(h, 'hidden', s.d20() + STEALTH[nm] >= 12)))
         for x in s.up():
             if x.max - x.hp >= 1 and cheb(h.pos, x.pos) <= 6: Bn.append(('Rally', lambda x=x: (s.used.add('fight:rally'), setattr(x, 'temp', max(x.temp, d(1, 4) + 1)))))
@@ -818,7 +862,7 @@ def make_best(K=8, ban=()):
     return best
 def mission(party, flags=None, policy=table, seed=None):
     if seed is not None: R.seed(seed)
-    s = State(party, flags); s.start_fight(); s.play(policy); return s
+    s = State(party, flags); s.start_fight(); s.play(policy, mission=not os.environ.get('ONEFIGHT')); return s
 def run(party, flags, n, policy_name='table', K=8, seed=1, ban=()):
     pol = table if policy_name == 'table' else make_best(K, ban)
     tot = collections.Counter(); log = collections.Counter(); av = collections.Counter(); rg = collections.Counter()

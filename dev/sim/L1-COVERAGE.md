@@ -71,10 +71,55 @@ Still to do is at the foot. Table play uses only the habits fitted to recorded g
 | Hiding (Stealth 12 on a square that hides; advantage on the next attack; foes go for a hero they can see) | Built 1 Jan. Needs each fight's hiding squares as data: see below |
 | Grapple, shove without a pick, knocked flat | Not built. No hero level 1 card uses them; Hammer blow and Iron grip are hero level 2 |
 
+## Before the fight (built 1 January, 14:20)
+
+Settings for each fight, all off unless given (`BTF='{"0": {"first_strike": 1}}'`, or a map's own table). Each tested on and off on the first fight of both maps, table play, 3000 fights. Hit points lost against the same fight with nothing set (1.00 = no change):
+
+| Setting | Dragon, old party | Dragon, new party | Mill, old party | Mill, new party |
+|---|---|---|---|---|
+| First spell (Bless, Hunter's Mark) | 0.86 | 0.89 | 0.87 | 0.90 |
+| First strike (one hero, unseen) | 0.71 | 0.92 | 0.75 | 0.72 |
+| Leader asleep | 0.80 | 0.75 | 0.82 | 0.79 |
+| Snare laid | 0.76 | 0.77 | 0.88 | 0.88 |
+| Hide first | 0.98 | 0.98 | 0.97 | 0.93 |
+| Choose your ground | 0.85 | 0.75 | 1.00 | 1.00 |
+| Ambush by foes | 1.79 | 1.50 | 1.83 | 1.54 |
+| First spell and first strike together | 0.61 | 0.83 | 0.65 | 0.61 |
+| The two multiplied | 0.61 | 0.82 | 0.65 | 0.65 |
+
+- **Ambush: 1.5 to 1.8.** The played games gave about 1.5 on hit points lost (DRIFT.md). The engine and the records agree.
+- **Two settings together come out at the product of the two**, in all four cases. Joe's assumption of a multiplier for each variable holds for this pair.
+- **Leader asleep: about 0.8 here** against 0.3 to 0.5 in the records. Not a clash yet: the records are optional fights against one big sleeping foe; these are leaders with followers still awake. To be checked on a lone-boss fight.
+- **Choose your ground** helps only where the start squares differ in distance (the Dragon's road, not the Mill).
+- **First strike for the new party on the Dragon (0.92):** the habit sends Brannoc up alone to stab, and he is then the nearest hero.
+
+## Checked against the recorded games (1 January, 14:30)
+
+3,900 recorded hero rolls in `dev/tests/scenarios/*-transcript.md`, each with the number Lantern asked for and the damage it rolled:
+
+| Hero and move | Lantern: needs, damage | Engine |
+|---|---|---|
+| Hilda, warhammer | 7, 1d8+3 | Same |
+| Hilda, thrown handaxe | 7, 1d6+3 | Same |
+| Pip, mace | 9, 1d6+1 | Same |
+| Pip and Sereth, Fire Bolt | 7, 1d10 | Same |
+| Tamsin, longbow | 7, 1d8+4 (she holds barbed arrows on that card); with Hunter's Mark 1d8+1d6+4 | Same with the barbed flag |
+| Sereth, dagger | 8, 1d4+2 | Same |
+| Corin, rapier | 8, 1d8+2 | Same |
+| Corin, thrown dagger | 8, 1d4+2 | Was missing: built |
+| Brannoc, rapier | 8, 1d8+2, one attack; with Sneak Attack 1d8+1d6+2 | He found a rapier in that game (a kit find, card 41). The engine gave him his sheet's shortsword and dagger. Flag `rapier` added so a replay uses what he held |
+| Brannoc, thrown dagger; shortbow | 8, 1d4+2; 8, 1d6+2 | Same |
+| Thrown flasks (alchemist's fire 1d4, oil) | 9 for Hilda and Pip, 8 for Sereth | Same |
+
+No Lantern fault found in the numbers. Saves, conditions and once-a-fight uses are still to be checked the same way.
+
+**Pip's slots (the new-heroes game): a recorder fault, not Lantern's.** Lantern's own lines run 2, 1, 0 and "slots 0 of 2" into the vault. The record's second fight says he starts with 2. The recorder wrote his maximum. Its page (`v12/app/recorder.md`) needs the line tightened when no test is running.
+
 ## Still to do
 
-1. Before the fight, as settings for each fight, all off by default: first spell, first strike, foe asleep, trap laid, hide first, choose ground, ambush.
+1. (Done.)
 2. Hiding squares, cover and height for the fights as data. Found while reading the tiles: the Dragon map's draft table gives long grass on Lynx E3 to E5, but column E of that tile is hedge. That cell is wrong and needs Joe's eye.
 3. Each move checked against how Lantern ran it in the recorded AI-to-AI tests (dev/tests/scenarios), and recorded fights replayed through the engine.
 4. Whether the replay tools (`lockstep.py`, `dicereplay.py`, `replay.py`, `rounds_compare.py`, `mirror_v12.py`) work with this engine.
-5. The Pip slots question in the new-heroes game.
+5. (Done: a recorder fault.)
+6. The replay tools are all tied to the older engine (`mapsim`): a replay for `best.py` has to be written. It takes a recorded fight's start and dice and reports the first turn where the engine differs.
