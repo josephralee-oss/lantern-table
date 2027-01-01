@@ -119,3 +119,32 @@ All 15 parties are now in. Best play across the Mill: 0.63 to 1.45 falls, 0% to 
 | Go on to fall asleep | 0.46 | 0.55 |
 
 Clustering is not the limit: the engine picks the best four squares and catches two or three foes. The limit is the card: two saves (foes fail a save against 13 about 55% of the time), and damage ends it. A slot and an action buy about 1.2 lost foe turns and half a sleeper. Magic Missile for the same slot does about 10 sure damage, which drops a thug outright.
+
+## Always-on picks, upgrades and loadouts on the Dragon (1 January, 09:57 to 10:10)
+
+`best_flags.py`, table play, 400 missions for each of the ten parties a hero is in, with and without the one thing (same dice). File: `1jan/dragon-flags-table-N400.json`. A change smaller than about 0.05 falls is noise.
+
+| Worth most (falls a mission) | Change |
+|---|---|
+| Tamsin, twin blades loadout instead of the bow | -0.45 |
+| Tough on Corin | -0.35 |
+| Tough on Brannoc | -0.31 |
+| Tough on Hilda | -0.24 |
+| Studded leather on Brannoc | -0.15 |
+| Hilda's reinforced shield; Corin's studded leather; Tamsin's barbed arrows | -0.12 |
+| Savage attacker on Hilda; Tough on Pip | -0.11 |
+| Sereth's wand; Tough on Sereth | -0.10 |
+
+| Worth nothing, or worse | Change |
+|---|---|
+| Mage Armor cast before the mission (Sereth) | +0.15 (it costs one of his two slots) |
+| Brannoc's bow loadout | +0.08 |
+| Hilda's axes loadout | +0.06 |
+| Fleet-footed on Pip, Brannoc, Corin; Alert on Pip, Brannoc, Corin, Tamsin, Sereth; Pip's masterwork mace | 0.00 to -0.03 |
+
+Reading it (provisional, table play only):
+- **Tough is the strongest always-on pick at hero level 1** on the three heroes with 9 to 12 hit points: three more is a quarter to a third more. Candidate for "overpowered".
+- **Alert and Fleet-footed do nothing measurable** here. Candidates for "underpowered", though the engine has no searching, chases or surprise, where they would matter.
+- **Tamsin's blades at -0.45 is too big to believe yet.** Check the engine's blades loadout against her page before anyone acts on it.
+- Mage Armor before the mission is a loss while Sereth has two slots.
+- Once-a-fight and once-a-mission picks are not in this table: they need best play (slower), next.
