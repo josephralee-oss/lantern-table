@@ -1062,3 +1062,12 @@ Iron grip: the grabbed creature's save has disadvantage. Trap setter: only a hol
 ## 1 January 2027, 14:19 UTC: the sleeping-foe disagreement settled
 
 The engine was right and my comparison was wrong. The records' "awake" lone-foe fights are mostly Mossback the troll (7 of 13, with the one total knock-out); the sleeping foes are other monsters. Like for like (Old Slurp, asleep four times, awake twice) sleep is worth 0.78 on hit points lost; the engine gives 0.8 to 0.9. In play the sleep buys one extra hero turn with advantage before the foe acts (3.2 turns against 2.2), which is what the engine's first strike does. `DRIFT.md` and `author/map-variables.md` corrected; the 0.3 to 0.5 is withdrawn. No engine change.
+
+## 1 January 2027, 14:47 UTC: jobs 115 and 116 reviewed
+
+| Test | Result |
+|---|---|
+| l2-iron-grip-grapple-v2 (clash 200) | Right 3 of 3: the thug's save against the grab rolled twice, lower kept ("Iron grip made the thug struggle at a disadvantage"); Hilda rolls nothing and hooks her hammer on her belt first |
+| l2-trap-setter-v2 (clash 201) | The cave table's Stealth check asked 3 of 3 (4 or more for Brannoc); a Special token marks the snare; the dragon walked onto it in two runs and rolled a dexterity save (17 and 14: passed both, snare used up). Not shown: a hero without the pick refused. The card opens on Pip's turn, so Hilda's turn never came before the fight (my design) |
+
+Hero level 2 in AI-to-AI play: every pick and automatic gain has been played. Not yet seen: a snare holding a foe (both saves passed), a refusal for a hero without Trap setter, Shield wall's plus 2 deciding a hit.
