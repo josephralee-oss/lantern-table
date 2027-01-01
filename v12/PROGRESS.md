@@ -1087,3 +1087,5 @@ Question: does a hero without Trap setter get refused, does a failed save on a s
 | 118 | l2-shield-wall-v2 (road card, new heroes) | 3 | The deciding number is asked straight first (a 13 against Pip, with and without the wall), as the Shield tests of 31 December did: the band is two numbers wide, so waiting for the dice takes about ten fights |
 
 No simulator forecast: these ask what Lantern rules, not how a fight goes. Notes give each pick as a save would (step 3c). Queued after the five-minute wait; commit in the log line below.
+
+Started 19:46:05: job 117 (five runs), job 118 queued behind it. Pages at commit dc5c853, pushed 19:40:30, queued after the five-minute wait. Runner had 17 adventures left; these use about 3.
