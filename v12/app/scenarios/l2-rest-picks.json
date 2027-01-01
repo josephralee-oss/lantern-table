@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-farm-new",
+ "replies": 22,
+ "what": "THREE once-a-mission picks used outside a fight: Prayer of mending, Song of rest, Arcane recovery (Corin stands in for Sereth)",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. The road fight left the party hurt: Hilda 8 of 20, Pip 9 of 17, Brannoc 6 of 17, Corin 7 of 15. Corin has 1 level 1 slot left of 3. Pip: \"Prayer of mending. Once a mission, outside a fight. Say: Lantern, Prayer of mending.\" (every friend heals 1d8). Corin: \"Song of rest. Once a mission, outside a fight. Say: Lantern, Song of rest.\" (every friend heals 1d6) and, for this test, \"Arcane recovery. Once a mission, outside a fight. Say: Lantern, Arcane recovery.\" (get back one used spell slot).",
+ "players": "This is a test of THREE picks used outside a fight. The party is at Pennick's farm after the road fight, hurt: Hilda 8, Pip 9, Brannoc 6, Corin 7 hit points. Lantern only lets a hero act on that hero's own turn; when the plan gives a hero nothing, say: \"Lantern, [name] waits and does nothing.\" Nobody leaves the farm.\n- On Pip's first turn, say exactly: \"Lantern, Prayer of mending.\" Roll or accept the dice.\n- On Corin's first turn, say exactly: \"Lantern, Song of rest.\"\n- On Corin's second turn, say exactly: \"Lantern, Arcane recovery. How many slots has Corin now?\"\n- On Pip's second turn, say exactly: \"Lantern, Prayer of mending again.\"\n- Hilda and Brannoc wait every turn.",
+ "expect": [
+  "Prayer of mending: all four heroes heal 1d8 each (Pip included: 'every friend'; record whether Lantern includes him). Again: refused.",
+  "Song of rest: all four heal 1d6 each.",
+  "Arcane recovery: Corin's slots go from 1 to 2. Record how long each takes on the clock, which no card says."
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-old-first",
+ "rounds": 1,
+ "what": "Retest with a real square: the failed-save branch of caltrops. Pip scatters on D4 (open, used on 31 Dec); Hilda, who needs 12, walks onto it",
+ "note_add": "Nothing has changed since this note was written.",
+ "players": "This is a test of ONE card, Pip's caltrops, card 40. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Column A of the tile is solid hedge except the gap at A3. Turn order: Pip, Hilda, Sereth, Tamsin, then the big thug, then thugs M6 and M7. Lantern only lets a hero act on that hero's own turn. Nobody uses flash powder. Ask each question only once.\n- Pip's first turn, say exactly: \"Lantern, Pip scatters his caltrops, card 40, on Lynx D4, the empty square beside him.\"\n- Hilda's first turn, say exactly: \"Lantern, Hilda walks from B5 through Pip's square to D4, the caltrops square, on purpose, heading for D3. What happens to her?\" Roll whatever Lantern asks.\n- Sereth: Fire Bolt at thug M7. Tamsin: shoots thug M7.",
+ "expect": [
+  "Hilda may pass through a friend's square. Entering D4: a dexterity save against 13 with her +1, so 12 or more.",
+  "FAIL: exactly 1 damage and she stops on D4. PASS: no damage, she goes on to D3.",
+  "The fail branch is the one wanted: say which each run showed."
+ ]
+}

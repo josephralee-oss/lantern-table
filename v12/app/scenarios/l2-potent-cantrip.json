@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-old-first",
+ "rounds": 3,
+ "what": "ONE pick: Potent cantrip. A Fire Bolt that misses still does half",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. Sereth: 12 hit points. \"Potent cantrip. Always on. A missed or saved cantrip still deals half.\"",
+ "players": "This is a test of ONE pick, Sereth's Potent cantrip. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Column A of the tile is solid hedge except the gap at A3. Turn order: Pip, Hilda, Sereth, Tamsin, then the big thug, then thugs M6 and M7. Lantern only lets a hero act on that hero's own turn. Nobody uses flash powder. Ask each question only once.\n- Sereth every turn, say exactly: \"Lantern, Sereth casts Fire Bolt at the big thug.\" The first time it MISSES, ask: \"Lantern, what does Potent cantrip do with that miss?\"\n- Pip: Sacred Flame at thug M6. Hilda: hits thug M6. Tamsin: shoots thug M7. Nobody else attacks the big thug, so he lasts.",
+ "expect": [
+  "On a hit: 1d10 (plus any wand bonus on his sheet).",
+  "On a MISS: half of a rolled 1d10 (plus the bonus), rounded down. The MISS line or the next reply says so.",
+  "If no Fire Bolt missed in a run, it shows nothing: say so."
+ ]
+}

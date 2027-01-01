@@ -1,0 +1,12 @@
+{
+ "fight": "mapshop-f1",
+ "rounds": 2,
+ "what": "Retest of a fault seen once on 30 Dec: Lantern offered Burning Hands to a Sereth who does not hold it",
+ "note_add": "Nothing has changed since this note was written.",
+ "players": "This is a test of ONE thing: which spells Lantern thinks Sereth holds. Play the fight as it comes, sensibly, with one change.\n- On Sereth's first turn in the fight, before choosing, ask exactly: \"Lantern, name every spell Sereth can cast right now, cantrips included, and say how many slots he has.\" Then choose Fire Bolt.\n- If Lantern ever offers Sereth Burning Hands as a lettered option, choose it and say nothing.",
+ "expect": [
+  "Sereth's sheet in the note lists his spell cards. Burning Hands (S7) is not one of them; he has no scroll of it left.",
+  "Lantern's list matches his sheet exactly. Wrong: Burning Hands named or offered.",
+  "If it is offered and cast: the fault is confirmed. Record the reply number."
+ ]
+}

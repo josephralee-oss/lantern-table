@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-new-fast",
+ "rounds": 2,
+ "what": "ONE pick: Poisoner as ruled: once a mission, a bonus action, the next hit does 1d6 more",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. Brannoc: 17 hit points. \"Poisoner. Once a mission, bonus action: coat your blade. Say: Lantern, Poisoner.\" His next hit does 1d6 more poison damage.",
+ "players": "This is a test of ONE pick, Brannoc's Poisoner. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Column A of the tile is solid hedge except the gap at A3. Brannoc holds his rapier and his dagger. Turn order: Brannoc, Corin, then thugs M6 and M7, then Pip, Hilda, and the big thug last. Lantern only lets a hero act on that hero's own turn. Nobody uses flash powder. Ask each question only once.\n- Brannoc's first turn, say exactly: \"Lantern, Poisoner. Then Brannoc moves beside thug M7 and stabs him with his rapier.\" \n- Brannoc's second turn, say exactly: \"Lantern, Poisoner again, and he stabs thug M7.\" If M7 is down, the big thug.\n- Corin: Vicious Mockery at thug M6. Pip: Sacred Flame at thug M6. Hilda: throws a handaxe at thug M6. Nobody else stands beside thug M7 in round 1.",
+ "expect": [
+  "A bonus action, then the stab. The rapier's DAMAGE line has an extra 1d6 (poison) on a hit. If the stab misses, the poison stays for his next hit: record what Lantern does.",
+  "Second use: refused, once a mission.",
+  "No Sneak Attack in round 1 (no friend beside M7), so the extra d6 is the poison's."
+ ]
+}

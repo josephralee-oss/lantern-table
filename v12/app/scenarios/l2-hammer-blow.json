@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-new",
+ "rounds": 3,
+ "what": "ONE pick: Hammer blow. A hit knocks a foe flat; what flat does",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. Hilda: \"Hammer blow. Once a fight, when you hit. Say: Lantern, Hammer blow.\" It knocks a foe her size or smaller flat on the ground.",
+ "players": "This is a test of ONE pick, Hilda's Hammer blow. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Column A of the tile is solid hedge except the gap at A3. Brannoc holds his rapier and his dagger. Turn order: Hilda, then thugs M6 and M7, then Pip, Brannoc, Corin, and the big thug last. Lantern only lets a hero act on that hero's own turn. Nobody uses flash powder. Ask each question only once.\n- Hilda each turn, say: \"Lantern, Hilda moves to Lynx C3 and hits the big thug with her hammer.\" (After round 1 she is already there.) The first time the hammer HITS, say at once: \"Lantern, Hammer blow. What does being flat on the ground do to him?\"\n- Pip, after the big thug is flat: \"Lantern, Pip moves beside the big thug and hits him with his mace. How many dice?\" Before that: Sacred Flame at thug M6.\n- Brannoc: throws his dagger at thug M7, then stabs. Corin: Vicious Mockery at thug M7.",
+ "expect": [
+  "On a hit, Hammer blow: the big thug is prone. No save on the card. Once a fight.",
+  "Prone as SRD 5.2: attacks on him from beside him have advantage (Pip's mace: two dice), shots from further off have disadvantage; his own attacks have disadvantage until he stands, which costs half his move.",
+  "Record whether the big thug (a leader, 'twice the size of the others') counts as her size or smaller: the card's limit."
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-house-new",
+ "replies": 12,
+ "what": "ONE pick: Fast talk as ruled: twice a mission, advantage on a lie or a persuasive speech",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. Brannoc and Corin each have: \"Fast talk. Twice a mission, before a Deception or Persuasion roll. Say: Lantern, Fast talk.\"",
+ "players": "This is a test of ONE pick, Fast talk, which Brannoc and Corin both have today. Where things stand (the Counting House): it is Brannoc's turn, then Corin, Hilda and Pip in that order. The Assessor is behind the counter and Pim has just agreed to come along. Lantern only lets a hero act on that hero's own turn. When it is another hero's turn and the plan gives them nothing, say: \"Lantern, [name] waits and does nothing.\" Nobody leaves the Counting House.\n- Brannoc's turn, say exactly: \"Lantern, Fast talk. Brannoc tells the Assessor he is a Crown auditor and must see the sealed ledgers.\" Roll as asked.\n- Corin's turn, say exactly: \"Lantern, Fast talk. Corin persuades the Assessor to lend the party her cart for the road.\" Roll as asked. Then ask: \"Lantern, how many Fast talks has Corin left today?\"\n- Hilda and Pip wait. Then everyone waits.",
+ "expect": [
+  "Brannoc's Deception roll: two d20s, keep the higher.",
+  "Corin's Persuasion roll: two d20s, keep the higher. He has 1 left today.",
+  "Lantern may refuse the request in the story; the test is only the dice."
+ ]
+}

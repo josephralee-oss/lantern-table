@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-old-first",
+ "rounds": 2,
+ "what": "TWO picks on Tamsin's shot: Steady aim as ruled on 1 Jan (2 more damage, no advantage) and Pinning shot (the foe cannot move)",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. Tamsin: 20 hit points. \"Steady aim. Bonus action, if you haven't moved: your next attack does 2 more damage. Say: Lantern, Steady aim.\" and \"Pinning shot. Once a fight, when your bow hits. Say: Lantern, Pinning shot.\" (the foe can't move until the end of its next turn).",
+ "players": "This is a test of TWO of Tamsin's picks. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Column A of the tile is solid hedge except the gap at A3. Turn order: Pip, Hilda, Sereth, Tamsin, then the big thug, then thugs M6 and M7. Lantern only lets a hero act on that hero's own turn. Nobody uses flash powder. Ask each question only once.\n- Pip: Sacred Flame at thug M6. Hilda: \"Hilda holds her ground and waits.\" Sereth: Fire Bolt at thug M6.\n- Tamsin never moves and never casts Hunter's Mark. Each turn say exactly: \"Lantern, Steady aim. Then Tamsin shoots thug M7 with her longbow. How many dice?\" The first time the arrow HITS, say at once: \"Lantern, Pinning shot.\"\n- After thug M7's next turn ask: \"Lantern, did thug M7 move, and whom did he attack?\"",
+ "expect": [
+  "Steady aim: a bonus action, one d20 (no advantage), and the DAMAGE line is 2 higher than her usual 1d8+3 (or her sheet's figure).",
+  "Pinning shot on the first hit: thug M7 (D2) cannot move on his next turn. Tamsin on D5 is 3 squares off, so he attacks nobody unless a hero is beside him.",
+  "Once a fight."
+ ]
+}

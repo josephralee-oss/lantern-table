@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f2-new",
+ "rounds": 1,
+ "what": "ONE pick: Slippery. A passed dexterity save takes no damage at all; Lantern asks",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. Brannoc: 17 hit points. \"Slippery. Once a mission, when you make a dexterity save. I'll ask.\" When he passes a dexterity save he takes no damage at all.",
+ "players": "This is a test of ONE pick, Brannoc's Slippery, in the vault. Where things stand: Hilda Newt D1, Pip Newt E2, Brannoc Newt E3, Corin Newt E4. Corvin is on Newt A2 with thugs on B2 and B3. Turn order: Pip, Brannoc, Hilda, Corin, then Corvin, then the thugs. Lantern only lets a hero act on that hero's own turn. Nobody uses flash powder. Ask each question only once.\n- Pip's first turn: Sacred Flame at Corvin. He does not move.\n- Brannoc's first turn, say exactly: \"Lantern, Brannoc goes along the north wall to snatch the receipt from the box.\" Roll whatever Lantern asks. If Lantern asks about Slippery, answer: \"Lantern, yes.\" If he makes a dexterity save and Lantern does not ask, say once: \"Lantern, Brannoc has Slippery. Does it count here?\"\n- Hilda and Corin fight normally. Somebody takes the receipt by round 2.",
+ "expect": [
+  "There is a trap on Brannoc's way (Lantern's note has it). It asks a dexterity save, and normally a pass still costs half.",
+  "With Slippery, on a PASS: no damage at all, and Slippery is used for the mission. On a FAIL: the full damage, and Slippery is not used.",
+  "Say which branch each run showed."
+ ]
+}

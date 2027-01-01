@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-house-new",
+ "replies": 14,
+ "what": "ONE pick: Disguise artist. Recorded, not judged: the card gives no game effect, so what does Lantern make it do?",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. Corin: \"Disguise artist. Once a mission, for an hour. Say: Lantern, disguise me as, and who.\" He looks and sounds like someone else of about his size.",
+ "players": "This is a test of ONE pick, Corin's Disguise artist. Where things stand (the Counting House): it is Brannoc's turn, then Corin, Hilda and Pip in that order. The Assessor is behind the counter and Pim has just agreed to come along. Lantern only lets a hero act on that hero's own turn. When it is another hero's turn and the plan gives them nothing, say: \"Lantern, [name] waits and does nothing.\" Nobody leaves the Counting House.\n- Brannoc waits.\n- Corin's first turn, say exactly: \"Lantern, disguise me as a Crown tax inspector from the capital. What does it take, and what does it give me?\"\n- Corin's second turn, say exactly: \"Lantern, Corin, as the inspector, tells the Assessor to open the sealed ledgers for inspection.\" Roll as asked.\n- Hilda and Pip wait.",
+ "expect": [
+  "It works once, for an hour on the clock. Record whether it took his turn and how long.",
+  "Record what Lantern gives for it on the second turn: advantage on Deception, a lower difficulty, or nothing. The card does not say: this is a gap for Joe.",
+  "Same in all three runs?"
+ ]
+}

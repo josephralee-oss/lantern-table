@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-new-fast",
+ "rounds": 2,
+ "what": "ONE pick: Sanctuary as ruled: a bonus action; foes cannot attack the friend until the friend attacks, wisdom save 13 to ignore it",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. Pip: 17 hit points. \"Sanctuary. Once a mission, bonus action, friend within 6 squares. Say: Lantern, Sanctuary on, and the friend.\" Foes can't attack the friend until the friend attacks; a foe can try a wisdom save, difficulty 13, to ignore it.",
+ "players": "This is a test of ONE pick, Pip's Sanctuary. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Brannoc D5, Corin C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Column A of the tile is solid hedge except the gap at A3. Brannoc holds his rapier and his dagger. Turn order: Brannoc, Corin, then thugs M6 and M7, then Pip, Hilda, and the big thug last. Lantern only lets a hero act on that hero's own turn. Nobody uses flash powder. Ask each question only once.\n- Brannoc's first turn: throws his dagger at thug M6 and stays on D5.\n- Corin's first turn, say exactly: \"Lantern, Corin walks to Lynx C3, in the middle of the three thugs, and holds his ground. He does not attack.\" He never attacks in this test.\n- Pip's first turn, say exactly: \"Lantern, Sanctuary on Corin. Then Sacred Flame at thug M6.\"\n- Hilda: throws a handaxe at thug M6 and stays on B5.\n- Round 2: Corin: \"Lantern, Corin holds his ground and does not attack.\" The others as before. At the end ask: \"Lantern, which thugs tried to attack Corin after the Sanctuary, and what did each roll?\"",
+ "expect": [
+  "A bonus action: Pip still casts Sacred Flame.",
+  "From then on a thug that wants to attack Corin makes a wisdom save against 13: fail, it must pick another hero or lose the attack; pass, it attacks him as normal.",
+  "It lasts until Corin attacks (he does not). Attacks on him before Pip's turn in round 1 are normal."
+ ]
+}
