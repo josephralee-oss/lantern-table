@@ -1116,3 +1116,22 @@ Seen now: a hero without Trap setter refused; a snare holding a foe. Shield wall
 Two things for Joe. (1) Held by the snare, the dragon still made both his attacks that turn and the next (a hero was beside him), and never needed to spend the action, because he had no need to move. The pick says "held until it spends an action to get free" and does not say whether a held foe may attack. The simulator takes its action away. (2) Lantern answered "what do the thugs add?" on 31 December and in one run here, and refused as a secret in two.
 
 Transcripts: `dev/tests/scenarios/l2-trap-setter-v3-transcript.md`, `l2-shield-wall-v2-transcript.md`. Job 119 (mine-f1-new, five runs) started 20:28:22.
+
+### Job 119 (mine-f1-new, five natural fights): finished 21:34, reviewed 21:50
+
+Records checked against the set-up: Brannoc 17 hit points, Corin 15 and three slots, Vanish and Mocking wit held; Old Clatter 37 and five rock beetles 17, armour class 13, +4, 2d6, as the page's row. All five fights won.
+
+| | Real, new heroes (5) | Forecast (engine) | Real, old heroes (7, 29 Dec) |
+|---|---|---|---|
+| Hit points lost | 84 (29 to 145) | 109 | 41 |
+| Falls | 3.0 (0, 0, 1, 6, 8) | 5.0 | 0.6 |
+| Rounds | 8.2 | 12 | 6.3 |
+| Lost | 0 of 5 | 62% | 0 of 7 |
+
+Round by round (`dev/sim/l2_rounds.py`), the first column to part: the heroes' damage from round 2 on. Old heroes: round 1 real 18.3 against engine 19.3, round 2 32.8 against 21.8, round 3 24.0 against 16.6. New heroes: round 1 12.8 against 17.6, round 2 25.8 against 11.9, round 3 26.0 against 10.7. Foe damage in round 1: old heroes 7.8 real against 13.7 (2.2 of 5.5 real foe turns had no attack: they could not reach), new heroes 17.8 against 18.6.
+
+Tried and NOT the cause: potions in the fight (real tables drank or handed over 2 to 5 a fight, the engine none; with the habit on, the engine's falls go from 3.84 to 3.62 and damage taken rises). Kept as a habit at hero level 2 since the records show it; switch `NOPOTIONHABIT=1`.
+
+No cause proven. Unexplained: the engine's heroes do about half the real damage a round once round 1 is over. Records: `dev/tests/l2-records/`.
+
+Joe's rulings of 21:04 written in (clashes 203 and 204) at 21:55, runner waiting: a foe's numbers are not a secret; held by a snare is movement only.

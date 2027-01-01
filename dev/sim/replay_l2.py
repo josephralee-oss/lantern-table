@@ -7,7 +7,7 @@ import best as B
 B.MAPNAME = 'mine'; B.load(step=2)
 import mine as D
 N = int(os.environ.get('N', 400)); NAMEFN = {0: D.n1, 1: D.n2}
-CAT = [('action surge', 'Action Surge'), ('cleave', 'Cleave'), ('divine spark', 'Divine Spark'), ('channel', 'Divine Spark'), ('goodberr', 'goodberry'), ('shield bash', 'Shield bash'), ('bless', 'Bless'), ('healing word', 'Healing Word'), ('healing touch', 'Healing Touch'), ('cure wounds', 'Healing Touch'),
+CAT = [('vanish', 'Vanish'), ('disengage', 'quick disengage'), ('faerie', 'Faerie Fire'), ('whisper', 'Dissonant Whispers'), ('mockery', 'Vicious Mockery'), ('inspir', 'Bardic Inspiration'), ('rally', 'Rally'), ('rapier', 'rapier'), ('shortsword', 'blade'), ('stab', 'blade'), ('sneak', 'blade'), ('blade', 'blade'), ('dagger', 'dagger'), ('action surge', 'Action Surge'), ('cleave', 'Cleave'), ('divine spark', 'Divine Spark'), ('channel', 'Divine Spark'), ('goodberr', 'goodberry'), ('shield bash', 'Shield bash'), ('bless', 'Bless'), ('healing word', 'Healing Word'), ('healing touch', 'Healing Touch'), ('cure wounds', 'Healing Touch'),
        ('sacred flame', 'Sacred Flame'), ('fire bolt', 'Fire Bolt'), ('magic missile', 'Magic Missile'), ('sleep', 'Sleep'), ('second wind', 'Second Wind'), ('handaxe', 'thrown handaxe'), ('hammer', 'hammer'), ('mace', 'mace'),
        ('hunter', "longbow with Hunter's Mark"), ('mark', "longbow with Hunter's Mark"), ('ensnar', 'Ensnaring Strike'), ('longbow', 'longbow'), ('bow', 'longbow'), ('alchemist', "alchemist's fire"), ('oil', 'flask of oil'), ('potion', 'healing potion'), ('dodge', 'Dodge'),
        ('shield', 'Shield'), ('disengage', 'Disengage'), ('slip', 'Disengage'), ('help', 'Help'), ('dash', 'Dash')]
@@ -25,12 +25,15 @@ def setup(e):
         if isinstance(t, dict): acts[t.get('who')] += ' ' + str(t.get('action')).lower()
     for h in e['heroes']:
         fl = set(); w = words(h, 'unused', 'once_unused', 'gear', 'cards', 'usable_cards', 'effects') + acts[h['name']]
-        for word, flag in (('shield bash', 'bash'), ('cleave', 'cleave'), ('lucky', 'lucky'), ('warding', 'warding'), ('wand', 'wand'), ('barbed', 'barbed')):
+        for word, flag in (('shield bash', 'bash'), ('cleave', 'cleave'), ('lucky', 'lucky'), ('warding', 'warding'), ('wand', 'wand'), ('barbed', 'barbed'), ('vanish', 'vanish'), ('rally', 'rally')):
             if word in w: fl.add(flag)
+        if h['name'] in ('Hilda', 'Pip') and any(x in w for x in ('plus 1 to hit', '+1 to hit', 'masterwork')): fl.add('masterwork')
+        if h['name'] == 'Hilda' and 'card 6 has' in w: fl.add('masterwork')
+        if h['name'] == 'Corin': fl.add('mockingwit')      # on his card in the 1 Jan records (a trait, so not in the unused list)
         k = []
         for word, card in (('flash powder', 'flash'), ('greater healing', 'greater'), ("alchemist's fire", 'fire'), ('flask of oil', 'oil'), ('caltrops', 'caltrops'), ('smoke', 'smoke')):
             if word in words(h, 'cards', 'usable_cards'): k.append(card)
-        k += ['potion'] * int(h.get('potions') or 0); fl.add('kit:' + ','.join(k)); flags[h['name']] = sorted(fl)
+        k += ['potion'] * max(0, int(h.get('potions') or 0) - k.count('greater')); fl.add('kit:' + ','.join(k)); flags[h['name']] = sorted(fl)
     foes = [(dict(name=f.get('name', 'foe'), hp=int(f.get('hp') or 13), ac=int(f.get('ac') or 13), hit=int(f.get('to_hit') or 4), dmg=dice(f.get('damage')), attacks=int(f.get('attacks') or 1)), nf(f['square'])) for f in sorted(e['foes'], key=lambda f: not f.get('leader', False))]
     return fi, flags, foes, [nf(h['square']) for h in e['heroes']]
 def one(e, su, seed):
@@ -78,7 +81,7 @@ def real_by_round(e):
     for r in sorted(out): tot += out[r]; res[r] = tot
     return res
 if __name__ == '__main__':
-    files = sorted(glob.glob('../tests/campaign-29dec/**/*.jsonl', recursive=True) + glob.glob('../tests/fight-tests/**/*.jsonl', recursive=True)); rows = []; useR = collections.Counter(); useE = collections.Counter(); heroes = set()
+    files = sorted(glob.glob('../tests/campaign-29dec/**/*.jsonl', recursive=True) + glob.glob('../tests/fight-tests/**/*.jsonl', recursive=True) + glob.glob('../tests/l2-records/*data.jsonl')); rows = []; useR = collections.Counter(); useE = collections.Counter(); heroes = set()
     for f in files:
         for l in open(f):
             try: e = json.loads(l)

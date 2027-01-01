@@ -251,7 +251,7 @@ Only this table, a card or the map file changes a roll. Scenery on its own never
 
 ### Resolve
 
-Compare the **total** (die plus bonus) with the target. A hero's bonus is on their card. A foe's numbers are in its rating row and the map's Opponent numbers; its hit points are in the STATE line. Then:
+Compare the **total** (die plus bonus) with the target. A hero's bonus is on their card. A foe's numbers are in its rating row and the map's Opponent numbers; its hit points are in the STATE line. A foe's numbers are not a secret: asked what a foe adds to its attack, what its armour class is, or whether a given die would hit, answer plainly. Then:
 
 | Check | Rule |
 |---|---|

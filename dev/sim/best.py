@@ -1066,6 +1066,11 @@ def table_pick(s, h, O=None):
             if s.fi >= 1: o = with_bonus(o, 'Poisoner')
             o = with_bonus(o, 'Vanish')
             if h.hp * 2 <= h.max: o = with_bonus(o, 'quick disengage')
+    # Potions in the fight (hero level 2 records, 1 Jan: 2 to 5 drunk or handed over in every one of the five new-heroes fights, none by the engine).
+    # Switch: NOPOTIONHABIT=1 turns it off. Hero level 1 tables did not drink in a fight, so it is off there.
+    if LEVEL >= 2 and not os.environ.get('NOPOTIONHABIT'):
+        if any(x.down and not x.out and s.adj(h.pos, x.pos) for x in s.H): o = with_bonus(o, 'potion to a friend')
+        if h.hp * 2 <= h.max: o = with_bonus(o, 'healing potion')
     return o
 def result(s):
     """The map's Exits table: lose if the party was beaten; partial if the receipt burned; else win."""
