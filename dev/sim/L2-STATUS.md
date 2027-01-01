@@ -48,3 +48,19 @@ The recorded foes' damage dice are marked "inferred" in the records (2d6); the r
 Rally's guard line had been lost in `best.py`: it was offered only to a hero standing on a hiding square, and to any hero. Fixed. Earlier flag results for `rally` at hero level 1 measured nothing. The hero level 1 headline numbers did not use it.
 
 The "25 hero level 2 fights" in the records are campaign steps 2.1 to 2.6. Only step 2.1 (7 fights) is hero level 2; the other 18 are hero levels 3 and 4.
+
+## 1 January, 22:20: one cause proven, one gap left
+
+Round by round and hero by hero (`l2_rounds.py`; per round, damage uncapped on both sides), the engine's hand-to-hand heroes rolled far fewer attacks: Hilda 0.58 to 0.73 a round against a real 1.07 to 1.10, Brannoc 0.42 against 0.93. Turn by turn: with a foe beside her, Hilda's hammer turn made no attack 2.5 times a fight and an attack 3.2 times; Brannoc's blades 3.6 against 1.9. The table habit sent a hand-to-hand hero at the weakest foe on the whole board. With six foes round the pit he walked away from the foe beside him, took its free swing, and often could not get there.
+
+Fix (`TARGET=reach`, the default from hero level 2; `TARGET=weakest` is the old way and stays the default at hero level 1): a foe beside him, else one he can reach this turn, else the nearest.
+
+| 12 recorded fights | Real | Before | After |
+|---|---|---|---|
+| Damage taken | 58.8 | 92.3 | 74.8 |
+| Rounds | 7.1 | 9.7 | 7.8 |
+| Falls | 1.58 | 3.62 | 2.42 |
+| New heroes (5): damage, falls, rounds | 84, 3.0, 8.2 | 116, 5.3, 9.9 | 91, 3.1, 8.2 |
+| Old heroes, chamber (6): damage, falls, rounds | 43, 0.67, 6.7 | 73, 2.9, 8.5 | 65, 2.0, 7.8 |
+
+The new heroes now match. The old heroes are still about half as hard again. What the tables show there, not yet proven as the cause: the engine's Tamsin and Sereth shoot with a foe beside them on 70% and 87% of rolls (real 47% and 20%), and in round 1 the real foes did 0 or 3 damage in four of six fights where the engine averages 14.

@@ -974,6 +974,7 @@ def do(s, h, opt):
 def table(s, h):
     o = table_pick(s, h)
     if o: do(s, h, o)
+def TARGET_MODE(): return os.environ.get('TARGET') or ('reach' if LEVEL >= 2 else 'weakest')
 def table_pick(s, h, O=None):
     """Table play: one sensible habit per hero, partly fitted to the recorded Dragon fights (1 Jan). Returns the option, or None."""
     O = options(s, h) if O is None else O; F = s.foes()
@@ -983,9 +984,22 @@ def table_pick(s, h, O=None):
         c = [o for o in O if has(o, *ws)]; return c[0] if c else None
     tgt = min(F, key=lambda f: (f.asleep or f.incap, f.hp <= 0, 0 if f.marked else 1, f.hp, f.num))
     ti = [i for i, f in enumerate(F) if f is tgt][0]
-    def at(word, bonus=None):      # the option with this action on the chosen target (per_foe adds options in foe order)
+    # Who a hand-to-hand hero goes for (found 1 Jan on the twelve recorded hero level 2 Mine fights): the engine sent him at the weakest foe on the board, so with
+    # six foes round a pit he walked off from the foe beside him, took its free swing and often arrived nowhere: about half of Hilda's and two thirds of Brannoc's
+    # blade turns made no attack. Real players hit a foe beside them, else one they can reach this turn. TARGET=weakest gives the old way (the default at hero level 1,
+    # where the 33 recorded fights were fitted with it); TARGET=reach is the default from hero level 2.
+    tim = ti
+    if TARGET_MODE() == 'reach':
+        adjs = [f for f in F if s.adj(h.pos, f.pos)]
+        if adjs: tm = min(adjs, key=lambda f: (f.asleep or f.incap, 0 if f.marked else 1, f.hp, f.num))
+        else:
+            dist, _ = s.paths(h); occ = s.occ() - {h.pos}
+            can = [f for f in F if any(dist.get(p, 99) <= h.move and p not in occ and s.adj(p, f.pos) for p in dist)]
+            tm = min(can, key=lambda f: (f.asleep or f.incap, f.hp, f.num)) if can else min(F, key=lambda f: (cheb(h.pos, f.pos), f.hp, f.num))
+        tim = [i for i, f in enumerate(F) if f is tm][0]
+    def at(word, bonus=None, melee=False):      # the option with this action on the chosen target (per_foe adds options in foe order)
         c = [o for o in O if word in o[0][0] and ((bonus is None and len(o[0]) == 1) or (bonus and len(o[0]) == 2 and bonus in o[0][1]))]
-        n = len(F); return c[ti] if len(c) >= n and len(c) % n == 0 else (c[0] if c else None)
+        n = len(F); k = tim if melee else ti; return c[k] if len(c) >= n and len(c) % n == 0 else (c[0] if c else None)
     nm = h.name; down = any((x.down and not x.out) or (not x.down and x.hp * 5 <= x.max * 2) for x in s.H); o = None
     if s.box and s.receipt is False and not os.environ.get('NORUN'):
         q0 = s.box['squares'][0]
@@ -1000,14 +1014,14 @@ def table_pick(s, h, O=None):
     # Habits fitted to the 33 recorded natural-play hero level 1 fights (dev/tests/l1-records, replay_best.py, 1 Jan). HABIT=old gives the 31 Dec habits.
     fit = os.environ.get('HABIT') != 'old'; rr = R.random()
     if nm == 'Hilda':
-        o = at('a', 'Second Wind') if h.hp * 2 <= h.max else None
+        o = at('a', 'Second Wind', melee=True) if h.hp * 2 <= h.max else None
         if not o and fit and LEVEL < 2 and rr < 0.38: o = pick('Dodge')      # (hero level 2: 0 Dodges in 7 recorded fights)  recorded Hildas Dodge on 28 of 91 turns with no Second Wind: she walks up and holds the line
-        o = o or at('hammer') or at('axe')
+        o = o or at('hammer', melee=True) or at('axe', melee=True)
     elif nm == 'Pip':
         if down: o = at('Sacred Flame', 'Healing Word')
         if not o and s.round == 1 and s.slots['Pip'] >= 2 and len(F) >= 2 and not s.bless and (not fit or rr < (0.55 if LEVEL >= 2 else 0.15)): o = pick('Bless')      # recorded: Bless in 4 of 33 fights
         if not o and fit and LEVEL < 2 and 0.15 <= rr < 0.35: o = pick('Dodge')      # recorded Pips Dodge on about a fifth of turns
-        if not o and LEVEL >= 2 and any(s.adj(h.pos, f.pos) for f in F) and rr < 0.7: o = at('mace')      # hero level 2 records: the mace when a foe is on him (1.7 a fight against 2.7 Sacred Flames)
+        if not o and LEVEL >= 2 and any(s.adj(h.pos, f.pos) for f in F) and rr < 0.7: o = at('mace', melee=True)      # hero level 2 records: the mace when a foe is on him (1.7 a fight against 2.7 Sacred Flames)
         if not o and fit and 'firebolt' in s.flags.get('Pip', ()) and rr > 0.75: o = at('Fire Bolt')
         o = o or at('Sacred Flame')
     elif nm == 'Tamsin':
@@ -1027,6 +1041,9 @@ def table_pick(s, h, O=None):
         if fit and s.round > 1 and s.fi == 0 and rr < 0.55 and not any(s.adj(h.pos, f.pos) for f in F):
             c = [x for x in O if 'shortbow' in x[0][0] and len(x[0]) == 1]; o = c[0] if c else None
         eng = [] if o else [f for f in F if any(x is not h and s.adj(x.pos, f.pos) for x in s.up())]
+        if eng and TARGET_MODE() == 'reach':      # a foe a friend is on AND that he can hit this turn; else the foe he can hit
+            dist, _ = s.paths(h); occ = s.occ() - {h.pos}; can = [f for f in F if s.adj(h.pos, f.pos) or any(dist.get(p, 99) <= h.move and p not in occ and s.adj(p, f.pos) for p in dist)]
+            eng = [f for f in eng if f in can] or can
         if eng:
             t2 = min(eng, key=lambda f: (f.hp, f.num)); i2 = [i for i, f in enumerate(F) if f is t2][0]
             c = [x for x in O if 'shortsword' in x[0][0] and len(x[0]) == 1]
@@ -1034,7 +1051,7 @@ def table_pick(s, h, O=None):
         if not o:
             c = [x for x in O if 'thrown dagger' in x[0][0]]
             o = c[0] if c else None
-        o = o or at('shortbow') or at('light crossbow') or pick('Dodge') or at('shortsword')
+        o = o or at('shortbow') or at('light crossbow') or pick('Dodge') or at('shortsword', melee=True)
     elif nm == 'Corin':
         if down: o = at('Vicious Mockery', 'Healing Word')
         if not o and fit and s.round == 1 and s.fi == 1 and s.slots['Corin'] and rr < 0.55:      # recorded: Dissonant Whispers at the leader to open the vault fight, 6 of 11
@@ -1051,7 +1068,7 @@ def table_pick(s, h, O=None):
         return o
     if nm == 'Hilda':
         if LEVEL >= 2 and 'surge' not in s.used and len(o[0]) == 1 and ('hammer' in o[0][0] or 'axe' in o[0][0]) and 'thrown' not in o[0][0]:
-            c = [x for x in O if 'Action Surge' in x[0][0] and len(x[0]) == 1]; o = c[ti] if len(c) == len(F) and any(s.adj(h.pos, f.pos) for f in F) else o      # Action Surge: her first blow with a foe already on her (recorded: used in the first fight, early)
+            c = [x for x in O if 'Action Surge' in x[0][0] and len(x[0]) == 1]; o = c[tim] if len(c) == len(F) and any(s.adj(h.pos, f.pos) for f in F) else o      # Action Surge: her first blow with a foe already on her (recorded: used in the first fight, early)
         if s.round <= 2: o = with_bonus(o, 'Battle cry', 'Taunt')
     elif nm == 'Pip':
         if LEVEL >= 2 and down and len(o[0]) == 1 and pick('Divine Spark to heal'): o = pick('Divine Spark to heal')      # a friend down or low and no slot left for Healing Word
