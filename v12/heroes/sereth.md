@@ -68,7 +68,7 @@ In the order of Sereth's Level-up pool (`stage-levelup.md`). Entries 11 to 15 on
 | 5 | Burning Hands | Spell card | A cone of flame from your hands. Take spell card S7. If you already have it, write in Traits: "Burning Hands 4d6." |  |
 | 6 | Blink step | Abilities | Once a mission, as a bonus action, vanish and reappear up to 4 squares away. | "Blink step. Once a mission, bonus action. Say: Lantern, Blink step to, and the square." |
 | 7 | Hardened | Traits | Plus 4 max hit points. | "Hardened. Always on. Plus 4 max hit points." |
-| 8 | Arcane hand | Traits | Your Mage Hand is invisible and can carry a card. | "Arcane hand. Always on. Mage Hand carries a card, unseen." |
+| 8 | Arcane hand | Traits | Your Mage Hand is invisible and can carry a card or move one loose thing, in a fight too (a torch to the oil barrel). | "Arcane hand. Always on. Mage Hand is unseen and carries a card or moves one loose thing." |
 | 9 | Warding | Abilities | Once a mission, cast Shield without using a spell slot. | "Warding. Once a mission, Shield with no slot. I'll ask." |
 | 10 | Lore master | Traits | Advantage on Arcana and History. | "Lore master. Always on. Advantage on Arcana and History." |
 | 11 | Counter-charm | Abilities | Once a mission, when a foe within 12 squares casts a spell of level 2 or lower, it fails. | "Counter-charm. Once a mission, reaction, a foe casts within 12 squares. I'll ask." |

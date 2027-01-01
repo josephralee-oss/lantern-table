@@ -985,3 +985,11 @@ Window total, jobs 65 to 99: 35 tests. Right 26; works but a gap in the rule 5 (
 ## 1 January 2027, 07:30 UTC: two card lines corrected (runner idle, 30 of 30 used)
 
 Clashes 186 and 187: Channel Divinity and Shield wall now carry their effect on the line the sheet holds. Bundles rebuilt, link check 76 (baseline). Left for Joe: Hammer blow's size, Taunt when the foe cannot reach, Disguise artist's worth, Poisoner after a miss, disarm, and a pass over every other pick's card line.
+
+## 1 January 2027, 08:40 UTC: Joe's rulings on five picks (clashes 188 to 192)
+
+Hammer blow (never a leader or boss), Taunt (cannot reach: attacks whoever it likes), Poisoner (a miss keeps the poison), Disguise artist (story opener, no dice bonus), Arcane hand (carries a card or moves one loose thing, in a fight too). Each effect is on the card line. Bundles rebuilt, link check 76.
+
+Found while checking the hide test: the new-heroes fight cards carry no skills for the heroes, so Lantern worked Brannoc's Stealth out as plus 4 (8 or more against 12) where his page says plus 6. A test-card gap, not a rules fault.
+
+Poisoner after a miss: in the 02:50 run Lantern's note kept "coat stays until he hits" through three rounds after the miss; the fight ended before he hit again, so the extra die on a later hit is not yet seen.
