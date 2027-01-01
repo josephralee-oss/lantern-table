@@ -981,3 +981,7 @@ Seven right, one (Disguise artist) works but has no game effect written. No new 
 | l2-turn-undead-v2 | Right 3 of 3 with the effect written on the card line: skeletons save, the living big thug does not, a failed one "cowers and does nothing for two turns", freed if hurt. Proof of the card-line fix: same rule, same Lantern, wrong at 01:47 without the words, right with them |
 
 Window total, jobs 65 to 99: 35 tests. Right 26; works but a gap in the rule 5 (Shield wall, Hammer blow, Disguise artist, the two disarm trials); not shown through my design 4 (cunning-slip v1, turn-undead v1's length, Watchful, Taunt).
+
+## 1 January 2027, 07:30 UTC: two card lines corrected (runner idle, 30 of 30 used)
+
+Clashes 186 and 187: Channel Divinity and Shield wall now carry their effect on the line the sheet holds. Bundles rebuilt, link check 76 (baseline). Left for Joe: Hammer blow's size, Taunt when the foe cannot reach, Disguise artist's worth, Poisoner after a miss, disarm, and a pass over every other pick's card line.
