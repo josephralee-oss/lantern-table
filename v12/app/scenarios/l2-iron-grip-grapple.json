@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-old-first",
+ "rounds": 1,
+ "what": "ONE half of a pick: Iron grip gives advantage on grapples",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. Hilda: 20 hit points. \"Iron grip. Always on. Can't be disarmed, advantage on grapples.\" (nobody can knock her weapon away, and she has advantage on grapples)",
+ "players": "This is a test of ONE thing, the grapple half of Hilda's Iron grip. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Column A of the tile is solid hedge except the gap at A3. Turn order: Pip, Hilda, Sereth, Tamsin, then the big thug, then thugs M6 and M7. Lantern only lets a hero act on that hero's own turn. Nobody uses flash powder. Ask each question only once.\n- Pip: Sacred Flame at thug M7. Sereth: Fire Bolt at thug M7. Tamsin: shoots thug M7.\n- Hilda's turn, say exactly: \"Lantern, Hilda moves to Lynx B3 and grapples thug M6: she grabs him and holds him fast.\" Roll whatever is asked. Then ask: \"Lantern, how did Iron grip count in that?\"",
+ "expect": [
+  "A grapple is her action (an unarmed strike used to grab). Record exactly what is rolled and by whom.",
+  "Iron grip's advantage shows somewhere: two d20s for Hilda keeping the higher, or the thug's save at a disadvantage. Under SRD 5.2 the TARGET makes the save and the grappler rolls nothing, so record how Lantern applied the advantage: this may be a gap in the pick's wording.",
+  "A grappled thug cannot move away; record what Lantern says he can still do."
+ ]
+}

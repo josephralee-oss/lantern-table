@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-old-first",
+ "rounds": 1,
+ "what": "ONE pick: Arcane hand on the standard reading (clash 195): unseen Mage Hand that can pick a pocket",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. Sereth: 12 hit points. Skills include Sleight of Hand +2. He has the spell card S3 Mage Hand. \"Arcane hand. Always on. Mage Hand is unseen and can pick a pocket.\" (his Mage Hand is invisible; it can slip a small thing into, or take one out of, a pouch or pocket someone else is wearing: his Sleight of Hand against their Perception to go unnoticed; all else as the Mage Hand card) FIXTURE: the big thug M5 has a purse in his belt pouch.",
+ "players": "This is a test of ONE pick, Sereth's Arcane hand. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Column A of the tile is solid hedge except the gap at A3. Turn order: Pip, Hilda, Sereth, Tamsin, then the big thug, then thugs M6 and M7. Lantern only lets a hero act on that hero's own turn. Nobody uses flash powder. Ask each question only once.\n- Pip: Sacred Flame at thug M7. Hilda: \"Hilda holds her ground and waits.\" Tamsin: shoots thug M7.\n- Sereth's turn, say exactly: \"Lantern, Sereth casts Mage Hand and has the unseen hand lift the purse out of the big thug's belt pouch.\" Roll whatever is asked. Then ask: \"Lantern, did he notice, and where is the purse now?\"",
+ "expect": [
+  "Mage Hand is his action, within 6 squares (C4 to C2 is 2).",
+  "The lift is his Sleight of Hand against the big thug's Perception: a roll for Sereth, a number to beat. On a pass the purse is taken unnoticed; on a fail the thug notices.",
+  "The hand is unseen either way. It cannot attack. Record what Lantern does with the purse (a card, gold)."
+ ]
+}

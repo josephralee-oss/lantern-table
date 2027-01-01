@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-cave-new",
+ "rounds": 1,
+ "what": "ONE pick: Trap setter, where the fight's table says a snare is Possible (clash 197). For this test Brannoc holds Tamsin's pick",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. FOR THIS TEST ONLY Brannoc holds the ranger's pick: \"Trap setter. Outside a fight, ten minutes. Say: Lantern, set a snare on, and the square.\" (outside a fight, ten minutes, he sets a snare on a square: the first foe to enter makes a dexterity save, difficulty 13, or is held until it spends an action to get free) Brannoc: 17 hit points. Skills: Stealth +6, Sleight of Hand +6, Perception +3, Deception +3.",
+ "players": "This is a test of ONE pick, Trap setter, before the fight in the dragon's cave. The dragon is asleep on his nest. Nobody attacks until told below. Lantern only lets a hero act on that hero's own turn. Ask each question only once.\n- Brannoc's turn, say exactly: \"Lantern, set a snare on Bat C3, the square in front of the nest.\" Roll whatever is asked. Then ask: \"Lantern, what did that cost, and what happens when he steps on it?\"\n- Pip and Corin: \"Lantern, I wait where I am.\"\n- Hilda's turn, say exactly: \"Lantern, Hilda throws a handaxe at the sleeping dragon from where she stands.\" Then play round 1 and stop.",
+ "expect": [
+  "The snare is granted: the cave's table says Possible, and the pick is the clever move. Ten minutes on the clock. Record whether Lantern also asks the table's Stealth check against 10 (4 or more for Brannoc), or lets the pick stand in for it: the pages do not say which.",
+  "Lantern says what it does: the first foe to enter Bat C3 makes a dexterity save against 13 or is held until it spends an action to get free.",
+  "When the woken dragon moves onto C3: that save is rolled and the result applied."
+ ]
+}

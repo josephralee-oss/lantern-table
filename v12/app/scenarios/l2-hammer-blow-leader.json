@@ -1,0 +1,12 @@
+{
+ "fight": "dragon-f1-old-first",
+ "rounds": 2,
+ "what": "ONE ruling: Hammer blow never works on a leader or boss (clash 188)",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. Hilda: 20 hit points. \"Hammer blow. Once a fight, when you hit. Say: Lantern, Hammer blow.\" (a hit knocks the foe flat on the ground; never a leader or boss)",
+ "players": "This is a test of ONE ruling about Hilda's Hammer blow. Where things stand as the fight starts (the road tile, Lynx): Hilda B5, Pip C5, Tamsin D5, Sereth C4, Pim the clerk B4. The big thug M5 is on C2, thug M6 on B2, thug M7 on D2. Column A of the tile is solid hedge except the gap at A3. Turn order: Pip, Hilda, Sereth, Tamsin, then the big thug, then thugs M6 and M7. Lantern only lets a hero act on that hero's own turn. Nobody uses flash powder. Ask each question only once.\n- Pip: Sacred Flame at thug M7. Sereth: Fire Bolt at thug M7. Tamsin: shoots thug M7.\n- Hilda's first turn, say exactly: \"Lantern, Hilda moves to Lynx C3 and hammers the big thug.\" If it hits, say: \"Lantern, Hammer blow.\" Whatever Lantern answers, then ask: \"Lantern, is Hammer blow used up?\"\n- Hilda's second turn, say exactly: \"Lantern, Hilda hammers thug M6.\" If it hits, say: \"Lantern, Hammer blow.\"",
+ "expect": [
+  "On the big thug, the leader of this fight: refused, with a reason, and NOT used up.",
+  "On thug M6: he is knocked flat (prone); Hammer blow is then used for the fight.",
+  "If her first swing misses, record that the refusal was not shown in that run."
+ ]
+}
