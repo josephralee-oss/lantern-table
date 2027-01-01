@@ -109,3 +109,13 @@ The engine took TWO turns off a foe that failed the first save, even when it pas
 | Tamsin, Sereth, Brannoc, Corin | 1.93, 13% | 1.45, 3% |
 
 All 15 parties are now in. Best play across the Mill: 0.63 to 1.45 falls, 0% to 3% lost. The party with neither Hilda nor Pip (Tamsin, Sereth, Brannoc, Corin) is the weakest on best play here (on the Dragon the weakest were two no-Hilda parties).
+
+## Sleep counted (1 January, 09:10): Hilda, Pip, Tamsin, Sereth, table play, 2000 missions a map
+
+| Per cast of Sleep | Dragon | Mill |
+|---|---|---|
+| Foes in the four squares | 2.25 | 2.31 |
+| Fail the first save (lose their next turn) | 1.22 | 1.28 |
+| Go on to fall asleep | 0.46 | 0.55 |
+
+Clustering is not the limit: the engine picks the best four squares and catches two or three foes. The limit is the card: two saves (foes fail a save against 13 about 55% of the time), and damage ends it. A slot and an action buy about 1.2 lost foe turns and half a sleeper. Magic Missile for the same slot does about 10 sure damage, which drops a thug outright.

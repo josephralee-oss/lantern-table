@@ -1,0 +1,41 @@
+diff --git a/dev/sim/best.py b/dev/sim/best.py
+index 0dc1c70..b692249 100644
+--- a/dev/sim/best.py
++++ b/dev/sim/best.py
+@@ -334,7 +334,9 @@ class State:
+             # again or falls asleep. Before this the engine took a second turn off it even when that save passed, which made Sleep too strong.
+             if f.incap:
+                 f.incap = False; f.fresh = False
+-                if not s.fsave(f, DC['Sereth']): f.asleep = True
++                if not s.fsave(f, DC['Sereth']):
++                    f.asleep = True
++                    if s.log is not None: s.log['sleep: fell asleep'] += 1
+             return
+         ts = [h for h in s.up() if not (f.charmed and h.name == 'Corin')]
+         if not ts: return
+@@ -490,8 +492,11 @@ def options(s, h):
+             if s.sleep_block(h):
+                 def sleep():
+                     got = s.sleep_block(h); s.slots[nm] -= 1; s.drop_conc(h); h.conc = ('sleep',)
++                    if s.log is not None: s.log['sleep: casts counted'] += 1; s.log['sleep: foes in the block'] += len(got)
+                     for g in got:
+-                        if not s.fsave(g, DC[nm]): g.incap = True; g.fresh = True
++                        if not s.fsave(g, DC[nm]):
++                            g.incap = True; g.fresh = True
++                            if s.log is not None: s.log['sleep: failed the first save'] += 1
+                 A.append((f'{nm}: Sleep', sleep))
+             if 'burn' in fl and s.cone(h)[0]:
+                 def burn():
+diff --git a/v12/lantern.md b/v12/lantern.md
+index 08b57f3..0d592e5 100644
+--- a/v12/lantern.md
++++ b/v12/lantern.md
+@@ -111,6 +111,8 @@ Taking an option ends the hero's movement unless the option has movement built i
+ 
+ **Hiding.** Only on a square that hides: long grass, a hedge, undergrowth, deep shadow, inside smoke, or anywhere no foe has a line of sight to. Never with a foe beside you. A Stealth check, 12 or more at hero levels 1 and 2 (then as Difficulties). Hidden: your next attack rolls two d20s, keep the higher, and no foe picks you as its target while it can reach another hero. It ends when you attack or cast, or a foe moves beside you.
+ 
++**Disarm.** An action, hero or foe alike, against a creature beside you that holds a weapon. Roll the target's check first, Athletics or Acrobatics, whichever is better for it; the attacker then needs more than that on a melee attack roll. On a win: no damage, and one weapon drops on the target's own square. A hero's weapon is a dropped card (Dropped cards, below); for a foe's, put a Dropped marker there. Picking a weapon up from your own square costs a hero a bonus action and a foe one of its attacks that turn. A creature with nothing in hand punches for 1 plus its strength bonus.
++
+ The party stays together: heroes move freely inside an area, but leaving it is always the whole party. A hero never moves another hero, except by dragging a downed friend. Heroes cannot swap squares.
+ 
+ **Group decisions** (which way, which mission): ask the whole table once, without names, and take the first clear answer. **Out-of-turn questions** (reactions, free swings): ask one hero by name, yes or no: "Hilda, the orc runs past you. Lantern, yes or no?"

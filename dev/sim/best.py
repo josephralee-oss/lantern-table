@@ -334,7 +334,9 @@ class State:
             # again or falls asleep. Before this the engine took a second turn off it even when that save passed, which made Sleep too strong.
             if f.incap:
                 f.incap = False; f.fresh = False
-                if not s.fsave(f, DC['Sereth']): f.asleep = True
+                if not s.fsave(f, DC['Sereth']):
+                    f.asleep = True
+                    if s.log is not None: s.log['sleep: fell asleep'] += 1
             return
         ts = [h for h in s.up() if not (f.charmed and h.name == 'Corin')]
         if not ts: return
@@ -490,8 +492,11 @@ def options(s, h):
             if s.sleep_block(h):
                 def sleep():
                     got = s.sleep_block(h); s.slots[nm] -= 1; s.drop_conc(h); h.conc = ('sleep',)
+                    if s.log is not None: s.log['sleep: casts counted'] += 1; s.log['sleep: foes in the block'] += len(got)
                     for g in got:
-                        if not s.fsave(g, DC[nm]): g.incap = True; g.fresh = True
+                        if not s.fsave(g, DC[nm]):
+                            g.incap = True; g.fresh = True
+                            if s.log is not None: s.log['sleep: failed the first save'] += 1
                 A.append((f'{nm}: Sleep', sleep))
             if 'burn' in fl and s.cone(h)[0]:
                 def burn():
