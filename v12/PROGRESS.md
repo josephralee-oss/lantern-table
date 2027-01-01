@@ -966,3 +966,18 @@ No job slots are left, so Watchful and Taunt are listed for Joe, not re-run.
 | l2-potent-cantrip | Right. A missed Fire Bolt still burns: d10 6 halved to 3, d10 4 halved to 2. A critical and a normal hit also right |
 
 Seven right, one (Disguise artist) works but has no game effect written. No new Lantern faults in this group: these card lines all say what the pick does, which fits the pattern found at 03:40.
+
+## 1 January 2027, 07:20 UTC: jobs 92 to 99 reviewed (last eight of the window)
+
+| Test | Result |
+|---|---|
+| l2-blink-step | Right 3 of 3 as ruled (clash 184): a bonus action, C4 to the hedge gap A3, Fire Bolt the same turn, no free swing; a second use refused ("he could walk, but the thug gets a free swing") |
+| l2-tamsin-shots | Right. Steady aim (clash 183): one d20, DAMAGE 1d8+6 against her usual 1d8+4. Pinning shot: the pinned thug "tugs at his boot and can't reach anyone", attacked nobody; where the arrow had dropped the target Lantern kept the pick for a foe still standing |
+| caltrops-damage-v2 | Right, and the fail branch shown twice: dexterity save 12 or more; pass, she walked on to D3; fail, 1 damage (12 to 11) and she stops on D4 with her action kept. This closes the hero level 1 item |
+| spells-on-sheet | Right 3 of 3 on the Map Shop: Lantern's list is his sheet exactly (Fire Bolt; Magic Missile, Sleep, Mage Armor; Scorching Ray, Misty Step; Shield). Burning Hands never named or offered. The 14 December fault did not repeat |
+| disarm-hero-on-foe | The trial rule works and Lantern offers Disarm as a choice to Hilda and Brannoc unprompted. Invented by Lantern: it rolls the foe's check first and gives the hero a number to beat (14, 9, 2 in the three runs); it drops ONE of the big thug's two cudgels; and every time he picked it up free and still made both attacks. So as written a disarm cost Hilda her action and the foe nothing |
+| disarm-foe-on-hero | The big thug tried it on Corin: Corin's Acrobatics check held in one run, lost in another; he picked the rapier up and attacked the same turn. Against Hilda: "Her iron grip doesn't budge an inch", and Lantern says plainly he wasted his go. Iron grip works if disarm exists |
+| l2-cunning-slip-v2 | Right 3 of 3: quick disengage, walk away, no free swing, dagger thrown; quick dash as well refused every time ("one bonus action a turn"). The 31 December muddle was my test |
+| l2-turn-undead-v2 | Right 3 of 3 with the effect written on the card line: skeletons save, the living big thug does not, a failed one "cowers and does nothing for two turns", freed if hurt. Proof of the card-line fix: same rule, same Lantern, wrong at 01:47 without the words, right with them |
+
+Window total, jobs 65 to 99: 35 tests. Right 26; works but a gap in the rule 5 (Shield wall, Hammer blow, Disguise artist, the two disarm trials); not shown through my design 4 (cunning-slip v1, turn-undead v1's length, Watchful, Taunt).
