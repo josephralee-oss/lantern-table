@@ -1099,3 +1099,7 @@ Card `mine-f1-new`: the Mine's first fight (campaign step 2.1, rating 1151, the 
 Job 119: mine-f1-new, players brief newheroes, five runs, natural play (no scenario).
 
 Forecast from the simulator (which does NOT yet match the seven recorded fights: it reads about 70% too hard there, so treat this as a ceiling): written in the log line below.
+
+Forecast for job 119, from the engine with the foes the page gives at 1151 (Old Clatter 37, five rock beetles 17, 2d6): hit points lost 109 of 69 (with healing), falls 5.0, rounds 12, lost 62%. The same engine gives the old party on the same fight 72.5 lost, 2.9 falls, 34% lost, where seven real fights gave 40.7 lost, 0.57 falls and no loss. So the engine is known to read this fight far too hard; the forecast is a ceiling and the run is partly to find out why.
+
+Found while forecasting: `best.load()` sizes fights from the plain anchor (factor 1.0) and does not use the page's factor (`cal2.json`: mine@2 4.88, thornwick@1 2.15, dragon@1 1.15). At hero level 2 it builds Old Clatter and two beetles where the page has five. Forecasts must take the page's row by hand until the loader is fixed. Today's sweep and effect tables are therefore on plain-sized fights on each map's tile, not on the printed fights.
