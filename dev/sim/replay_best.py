@@ -80,7 +80,7 @@ def one(e, su, seed):
             u.dodge = False; u.shield = False; u.acdrop = 0; B.table(s, u)
         rnd = s.round
         if not s.check_over(): s.advance()
-        if s.over or s.round != rnd: byround[rnd] = s.stats['hp']
+        if s.over or s.round != rnd: byround[rnd] = s.stats['hp']; s.foegone = getattr(s, 'foegone', {}); s.foegone[rnd] = sum(f.max - max(f.hp, 0) for f in s.F)
     return s, byround
 def real_by_round(e):
     party = {h['name'] for h in e['heroes']}; out = collections.Counter()
@@ -104,8 +104,15 @@ if __name__ == '__main__':
             rb = real_by_round(e); realhp = e.get('hp_lost') if isinstance(e.get('hp_lost'), (int, float)) else (max(rb.values()) if rb else 0)
             pct = lambda v, x: sum(1 for a in v if a < x) / len(v) + sum(1 for a in v if a == x) / len(v) / 2
             r1 = st.mean(b.get(1, 0) for _, b in sims)
+            # A recorded test fight is often cut off by the run's round limit with foes still standing (8 of the 11 vault fights): its rounds and
+            # damage are then a floor, not the fight's. Like for like: both sides to the end of the last round the record has whole.
+            unfinished = (en.get('foes_standing') or 0) > 0 and 'beaten' not in str(en.get('why')).lower()
+            lastr = max([int(t.get('round') or 0) for t in e.get('turns') or [] if isinstance(t, dict)] or [0]); k = lastr - 1 if unfinished else lastr
+            cut = lambda b: b.get(k, b[max(b)] if b else 0) if unfinished else (b[max(b)] if b else 0)
+            real_k = rb.get(k, max([v for r, v in rb.items() if r <= k] or [0])) if unfinished else realhp
+            sim_k = st.mean(cut(b) for _, b in sims)
             rows.append(dict(key=key, file=os.path.basename(f)[:34], real_hp=realhp, sim_hp=st.mean(hp), p_hp=pct(hp, realhp), real_rounds=en.get('rounds'), sim_rounds=st.mean(rd), p_rounds=pct(rd, en.get('rounds') or 0),
-                             real_falls=en.get('drops') or 0, sim_falls=st.mean(dr), real_r1=rb.get(1, 0), sim_r1=r1))
+                             real_falls=en.get('drops') or 0, sim_falls=st.mean(dr), real_r1=rb.get(1, 0), sim_r1=r1, unfinished=unfinished, real_k=real_k, sim_k=sim_k))
             for t in e.get('turns') or []:
                 if isinstance(t, dict) and t.get('who') in party and t.get('kind', 'turn') == 'turn': useR[(key, t['who'], cat(str(t.get('action'))))] += 1
             for s, _ in sims:
@@ -125,4 +132,9 @@ if __name__ == '__main__':
         for w, c in labs:
             a = useR.get((key, w, c), 0) / nf[key]; b = useE.get((key, w, c), 0) / nf[key]
             if max(a, b) >= 0.15: print(f"   {w:8s} {c:22s} real {a:4.2f}   engine {b:4.2f}" + ('   <-- differs' if abs(a - b) > 0.35 and (a > 2 * b or b > 2 * a) else ''))
+    print('\nLike for like (a cut-off fight compared only to the end of its last whole round)\n')
+    print('| Fight, party | Fights | Cut off by the round limit | Damage taken to the same point: real, engine | Finished fights only, rounds: real, engine |'); print('|---|---|---|---|---|')
+    for key in sorted(nf):
+        R = [r for r in rows if r['key'] == key]; Fi = [r for r in R if not r['unfinished']]; m = st.mean
+        print(f"| {key[0]}, {key[1]} | {len(R)} | {len(R) - len(Fi)} | {m(r['real_k'] for r in R):.1f}, {m(r['sim_k'] for r in R):.1f} | " + (f"{m(r['real_rounds'] for r in Fi):.2f}, {m(r['sim_rounds'] for r in Fi):.2f} ({len(Fi)})" if Fi else 'none finished') + ' |')
     json.dump(rows, open(os.environ.get('OUT', '/tmp/replay_rows.json'), 'w'))

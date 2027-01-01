@@ -1267,7 +1267,7 @@ Who fights, and with what numbers, comes from the Party rating section. Each ent
 
 | On the squares | |
 |---|---|
-| Squares that hide | The hedge side of the road: none inside the hedge itself, which is solid. Long grass on Lynx E3 to E5 |
+| Squares that hide | None. Both hedges are solid; the only gap is Lynx A3 |
 | Cover and height | None |
 | Traps | None |
 | Objective or timer | None |
@@ -1343,7 +1343,7 @@ Who fights, and with what numbers, comes from the Party rating section. Each ent
 
 | On the squares | |
 |---|---|
-| Squares that hide | Behind the boulder: Bat E4, E5 |
+| Squares that hide | Behind the boulder (it stands on Bat D4): Bat E3 |
 | Cover and height | The boulder, Bat D4 |
 | Traps | None |
 | Objective or timer | None |

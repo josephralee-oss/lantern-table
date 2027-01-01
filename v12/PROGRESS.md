@@ -1071,3 +1071,8 @@ The engine was right and my comparison was wrong. The records' "awake" lone-foe 
 | l2-trap-setter-v2 (clash 201) | The cave table's Stealth check asked 3 of 3 (4 or more for Brannoc); a Special token marks the snare; the dragon walked onto it in two runs and rolled a dexterity save (17 and 14: passed both, snare used up). Not shown: a hero without the pick refused. The card opens on Pip's turn, so Hilda's turn never came before the fight (my design) |
 
 Hero level 2 in AI-to-AI play: every pick and automatic gain has been played. Not yet seen: a snare holding a foe (both saves passed), a refusal for a hero without Trap setter, Shield wall's plus 2 deciding a hit.
+
+## 1 January 2027, 15:19 UTC: the vault's half round explained; the Dragon map's hiding cells corrected (clash 202)
+
+- The vault fight "ran half a round longer in the engine" because 7 of the 11 recorded vault fights were cut off by the test's round limit. Like for like, fights over by round 3: 3 of 10 real, 38% in the engine. Real tables do about 4 more damage in round 1 and the engine evens out by round 3.
+- Dragon map, On the squares: the road has no hiding square (column E of Lynx is hedge); the cave's is Bat E3 (E4 and E5 are wall). Both cells were mine and unchecked against the tiles. Bundles rebuilt.

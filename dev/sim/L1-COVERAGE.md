@@ -160,6 +160,22 @@ Still different after refitting: the vault fight runs half a round longer in the
 
 - **Headline figures, table play with the fitted habits and everything above, 3000 missions a party:** the Dragon 1.87 to 3.17 falls and 6% to 29% lost (this morning 1.71 to 2.77, 9% to 21%); the Mill 0.97 to 2.06 and 2% to 13% (1.03 to 2.09, 2% to 13%). These are whole missions at rating 1000 with a trap before each fight. The recorded fights replayed above were single fights from rating 900 pages, which is why those agree and a whole mission still reads harder than the three real ones.
 
+## The vault's "extra half round", worked out (15:19, 1 January)
+
+Not an engine fault: the recorded fights were cut short. Seven of the eleven recorded vault fights stop at the test run's round limit with a foe still standing ("not finished in this part of the transcript"), so their rounds are a floor. Round by round from the same starts:
+
+| | Real | Engine |
+|---|---|---|
+| Foes' hit points gone (of 34) by the end of round 1 | 16.8 | 12.2 |
+| By the end of round 2 | 24.6 | 20.8 |
+| By the end of round 3 | 25.3 | 27.1 |
+| Fights finished by the end of round 3 | 3 of 10 | 38% |
+| Damage the heroes took, to the last round the record has whole | 10.9 | 12.5 |
+
+- Fight length agrees once like is compared with like (30% and 38% over by round 3).
+- **What is left:** real tables hit harder in round 1 (about 4 more of the foes' 34 hit points), and the engine catches up by round 3. The engine's heroes spend more round 1 turns on the receipt (1.6 a fight against 1.3) and take 15% more damage to the same point. Small, and in the habits, not the rules.
+- `replay_best.py` now prints this like-for-like table for every fight, and the three road-fight groups agree on it too (11.9 and 11.6; 11.8 and 11.1).
+
 ## Still to do
 
 1. (Done.)
@@ -168,4 +184,4 @@ Still different after refitting: the vault fight runs half a round longer in the
 4. Whether the replay tools (`lockstep.py`, `dicereplay.py`, `replay.py`, `rounds_compare.py`, `mirror_v12.py`) work with this engine.
 5. (Done: a recorder fault.)
 6. (Done: `replay_best.py`.)
-7. (Settled: the sleeping foe. The records, like for like, give 0.78; the engine 0.8 to 0.9. See DRIFT.md.) Open: the vault fight's extra half round in the engine, to compare round by round; foes' saves against the transcripts (Lantern rolls them without saying the number needed); hiding squares by fight (only the Dragon has a table, and its long grass cell is wrong); a whole recorded mission replayed, not only single fights.
+7. (Settled: the sleeping foe. The records, like for like, give 0.78; the engine 0.8 to 0.9. See DRIFT.md.) (Settled: the vault's half round was cut-off records.) Open: foes' saves against the transcripts (Lantern rolls them without saying the number needed); hiding squares by fight (the Dragon's table corrected, clash 202: none on the road, Bat E3 in the cave); a whole recorded mission replayed, not only single fights.
