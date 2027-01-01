@@ -1,0 +1,954 @@
+[
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Hilda",
+  "pick": "hardy",
+  "falls": 1.205,
+  "hp": 52.4,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Hilda",
+  "pick": "cleave",
+  "falls": 1.265,
+  "hp": 50.295,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Hilda",
+  "pick": "shieldwall",
+  "falls": 1.2675,
+  "hp": 50.8325,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Hilda",
+  "pick": "battlecry",
+  "falls": 1.165,
+  "hp": 49.0775,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Hilda",
+  "pick": "hammerblow",
+  "falls": 1.3525,
+  "hp": 51.8725,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Hilda",
+  "pick": "secondbreath",
+  "falls": 1.23,
+  "hp": 51.6175,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Hilda",
+  "pick": "watchful",
+  "falls": 1.3375,
+  "hp": 51.9425,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Hilda",
+  "pick": "taunt",
+  "falls": 1.0675,
+  "hp": 49.49,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Hilda",
+  "pick": "thrower",
+  "falls": 1.3375,
+  "hp": 51.9425,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Pip",
+  "pick": "extraslot",
+  "falls": 1.295,
+  "hp": 51.6325,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Pip",
+  "pick": "mending",
+  "falls": 1.3275,
+  "hp": 52.185,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Pip",
+  "pick": "shieldfaith",
+  "falls": 1.2325,
+  "hp": 49.765,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Pip",
+  "pick": "hardy",
+  "falls": 1.1825,
+  "hp": 52.09,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Pip",
+  "pick": "blessedstrikes",
+  "falls": 1.3375,
+  "hp": 51.9425,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Pip",
+  "pick": "freebless",
+  "falls": 1.335,
+  "hp": 52.0525,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Pip",
+  "pick": "sanctuary",
+  "falls": 1.3325,
+  "hp": 51.73,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Pip",
+  "pick": "fleet",
+  "falls": 1.31,
+  "hp": 51.345,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Pip",
+  "pick": "radiant",
+  "falls": 1.24,
+  "hp": 50.4225,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Tamsin",
+  "pick": "hardy",
+  "falls": 1.3075,
+  "hp": 51.8475,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Tamsin",
+  "pick": "steadyaim",
+  "falls": 1.19,
+  "hp": 48.7825,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Tamsin",
+  "pick": "pinning",
+  "falls": 1.165,
+  "hp": 50.1225,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Tamsin",
+  "pick": "ambusher",
+  "falls": 1.265,
+  "hp": 50.2325,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Tamsin",
+  "pick": "fleet",
+  "falls": 1.3425,
+  "hp": 51.9725,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Tamsin",
+  "pick": "lucky",
+  "falls": 1.1775,
+  "hp": 48.1125,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Tamsin",
+  "pick": "markmaster",
+  "falls": 1.3375,
+  "hp": 51.9425,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Tamsin",
+  "pick": "watchful",
+  "falls": 1.3375,
+  "hp": 51.9425,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Tamsin",
+  "pick": "goodberry",
+  "falls": 1.2775,
+  "hp": 51.3225,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Sereth",
+  "pick": "extraslot",
+  "falls": 1.3275,
+  "hp": 51.7525,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Sereth",
+  "pick": "empowered",
+  "falls": 1.185,
+  "hp": 48.4475,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Sereth",
+  "pick": "potent",
+  "falls": 1.1475,
+  "hp": 49.2175,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Sereth",
+  "pick": "recovery",
+  "falls": 1.3375,
+  "hp": 51.8875,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Sereth",
+  "pick": "burn",
+  "falls": 1.3375,
+  "hp": 51.9425,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Sereth",
+  "pick": "blink",
+  "falls": 1.0575,
+  "hp": 49.42,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Sereth",
+  "pick": "hardy",
+  "falls": 1.025,
+  "hp": 52.045,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Tamsin",
+   "Sereth"
+  ],
+  "hero": "Sereth",
+  "pick": "warding",
+  "falls": 1.3275,
+  "hp": 51.7525,
+  "base_falls": 1.3375,
+  "base_hp": 51.9425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Hilda",
+  "pick": "hardy",
+  "falls": 1.7625,
+  "hp": 70.0225,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Hilda",
+  "pick": "cleave",
+  "falls": 1.8375,
+  "hp": 68.4375,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Hilda",
+  "pick": "shieldwall",
+  "falls": 1.83,
+  "hp": 68.97,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Hilda",
+  "pick": "battlecry",
+  "falls": 1.765,
+  "hp": 69.0,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Hilda",
+  "pick": "hammerblow",
+  "falls": 1.855,
+  "hp": 70.255,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Hilda",
+  "pick": "secondbreath",
+  "falls": 1.7925,
+  "hp": 70.245,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Hilda",
+  "pick": "watchful",
+  "falls": 1.8425,
+  "hp": 69.7675,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Hilda",
+  "pick": "taunt",
+  "falls": 1.3525,
+  "hp": 65.0775,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Hilda",
+  "pick": "thrower",
+  "falls": 1.8425,
+  "hp": 69.8425,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Pip",
+  "pick": "extraslot",
+  "falls": 1.7325,
+  "hp": 69.6,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Pip",
+  "pick": "mending",
+  "falls": 1.785,
+  "hp": 69.9725,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Pip",
+  "pick": "shieldfaith",
+  "falls": 1.5225,
+  "hp": 64.905,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Pip",
+  "pick": "hardy",
+  "falls": 1.8175,
+  "hp": 70.02,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Pip",
+  "pick": "blessedstrikes",
+  "falls": 1.8425,
+  "hp": 69.8425,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Pip",
+  "pick": "freebless",
+  "falls": 1.8325,
+  "hp": 69.76,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Pip",
+  "pick": "sanctuary",
+  "falls": 1.76,
+  "hp": 69.295,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Pip",
+  "pick": "fleet",
+  "falls": 1.8425,
+  "hp": 69.8425,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Pip",
+  "pick": "radiant",
+  "falls": 1.7575,
+  "hp": 68.18,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Brannoc",
+  "pick": "dirtytrick",
+  "falls": 1.8425,
+  "hp": 69.8425,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Brannoc",
+  "pick": "vanish",
+  "falls": 1.905,
+  "hp": 70.1575,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Brannoc",
+  "pick": "ambusher",
+  "falls": 1.5625,
+  "hp": 66.245,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Brannoc",
+  "pick": "knifethrower",
+  "falls": 1.8425,
+  "hp": 69.8425,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Brannoc",
+  "pick": "slippery",
+  "falls": 1.81,
+  "hp": 69.2275,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Brannoc",
+  "pick": "lucky",
+  "falls": 1.8175,
+  "hp": 68.5025,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Brannoc",
+  "pick": "poisoner",
+  "falls": 1.8425,
+  "hp": 69.7,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Brannoc",
+  "pick": "fleet",
+  "falls": 1.835,
+  "hp": 69.77,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Corin",
+  "pick": "extraslot",
+  "falls": 1.7425,
+  "hp": 69.3175,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Corin",
+  "pick": "inspiring",
+  "falls": 1.8425,
+  "hp": 69.8425,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Corin",
+  "pick": "mockingwit",
+  "falls": 1.395,
+  "hp": 62.665,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Corin",
+  "pick": "songofrest",
+  "falls": 1.7725,
+  "hp": 69.8525,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Corin",
+  "pick": "fleet",
+  "falls": 1.8375,
+  "hp": 69.7625,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Corin",
+  "pick": "hardy",
+  "falls": 1.625,
+  "hp": 70.25,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ },
+ {
+  "party": [
+   "Hilda",
+   "Pip",
+   "Brannoc",
+   "Corin"
+  ],
+  "hero": "Corin",
+  "pick": "lucky",
+  "falls": 1.8425,
+  "hp": 69.8425,
+  "base_falls": 1.8425,
+  "base_hp": 69.8425
+ }
+]

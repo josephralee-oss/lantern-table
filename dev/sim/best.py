@@ -33,6 +33,16 @@ DC = dict(Pip=13, Sereth=13, Corin=13, Tamsin=12)
 #  Sereth: magearmor (cast before the mission, one slot), burn (Burning Hands known), wand (focusing), robes (fine), tough, lucky
 #  Brannoc: bow (loadout B), crossbow, masterwork, studded, tough
 #  Corin: rally, lute (fine lute), masterwork, studded, tough
+# Hero level 2 (1 Jan 2027; stage-levelup.md section 3 and 6, heroes/*.md Part 2, Joe's rulings in CLASHES 186 to 202). LEVEL=1 leaves every number as it was.
+LEVEL = int(os.environ.get('LEVEL', 1))
+L2HP = dict(Hilda=8, Brannoc=7, Pip=7, Sereth=5, Tamsin=8, Corin=6)
+# Automatic at hero level 2: Action Surge (Hilda), Cunning Action (Brannoc: quick hide, quick disengage; quick dash is not built), Channel Divinity (Pip: Divine Spark
+# to heal or harm, Turn Undead), a third level 1 slot (Pip, Sereth, Corin), Archer's eye (Tamsin, plus 2 to hit with bows), Faerie Fire (Corin), Goodberry (Tamsin: flag goodberry
+# = cast before the mission for one slot, four berries). Scholar and Jack of all trades change no fight.
+# Pick flags: Hilda hardy cleave shieldwall battlecry hammerblow secondbreath watchful taunt thrower (irongrip: nothing to do, no foe disarms or is grabbed here);
+#  Brannoc dirtytrick vanish ambusher knifethrower slippery lucky poisoner fleet; Pip extraslot mending shieldfaith hardy blessedstrikes freebless sanctuary fleet radiant;
+#  Sereth extraslot empowered potent recovery burn blink hardy warding; Tamsin hardy steadyaim pinning ambusher fleet lucky markmaster watchful (trapsetter: lay the snare with BTF trap_laid);
+#  Corin extraslot inspiring mockingwit songofrest fleet hardy lucky. Picks that only change story or skill checks are not flags.
 class U:
     def __init__(s, **k): s.__dict__.update(k)
     def copy(s):
@@ -95,14 +105,16 @@ class State:
     def __init__(s, party, flags=None):
         s.flags = {k: set(v) for k, v in (flags or {}).items()}; s.H = []
         for nm in party:
-            S = SHEET[nm]; fl = s.flags.get(nm, set()); hp = S['hp'] + (3 if 'tough' in fl else 0); ac = S['ac']
+            S = SHEET[nm]; fl = s.flags.get(nm, set()); hp = S['hp'] + (3 if 'tough' in fl else 0) + (L2HP[nm] + (1 if 'tough' in fl else 0) if LEVEL >= 2 else 0) + (4 if 'hardy' in fl else 0); ac = S['ac']
             if nm == 'Hilda': ac = 16 if 'axes' in fl else 18 + ('shield1' in fl)
             if nm == 'Sereth': ac = (15 if 'magearmor' in fl else 12) + ('robes' in fl)
             if 'studded' in fl: ac += 1
-            s.H.append(U(name=nm, side='h', hp=hp, max=hp, ac=ac, move=S['move'] + ('fleet' in fl), init=S['init'] + (2 if 'alert' in fl else 0), sv=S['sv'],
+            s.H.append(U(name=nm, side='h', hp=hp, max=hp, ac=ac, move=S['move'] + ('fleet' in fl), init=S['init'] + (2 if 'alert' in fl else 0), amb='ambusher' in fl, sv=S['sv'],
                          down=False, out=False, stable=False, fails=0, succ=0, pos=None, react=True, conc=None, temp=0, dodge=False, insp=False, shield=False,
                          acdrop=0, helped=False, resist=False, heroic=False, invis=False, hidden=False))
-        s.slots = {h.name: SHEET[h.name]['slots'] - (1 if 'magearmor' in s.flags.get(h.name, ()) else 0) for h in s.H}
+        s.slots = {h.name: SHEET[h.name]['slots'] - (1 if 'magearmor' in s.flags.get(h.name, ()) else 0) + (1 if LEVEL >= 2 and h.name in ('Pip', 'Sereth', 'Corin') else 0) + (1 if 'extraslot' in s.flags.get(h.name, ()) else 0) for h in s.H}
+        s.berries = 0
+        if LEVEL >= 2 and 'goodberry' in s.flags.get('Tamsin', ()) and 'Tamsin' in s.slots: s.slots['Tamsin'] -= 1; s.berries = 4
         s.used = set(); s.kit = {}; s.caltrops = set(); s.smoke = None; s.breath = {}; s.tally = {}; s.arr = ()
         for h in s.H:
             fl = s.flags.get(h.name, set()); k = list(KIT[h.name])
@@ -146,6 +158,8 @@ class State:
                 wave.append((rnd, nxt)); nxt += 1
         fol = [f for f in s.F if f.num > 0]
         for f in (fol if A.get('allshoot') else fol[1::2])[:A.get('ranged', 0)]: f.rng = A.get('range', 8)
+        for f in s.F: f.prone = False; f.pinned = False; f.taunt = False; f.glow = False; f.turned = 0
+        for h in s.H: h.sfaith = False; h.sanct = False; h.cry = False; h.steady = False; h.slipafter = False
         s.cap = A.get('cap', 0)
         if s.cap:
             wave = [w for w in wave if w[1] < s.cap]
@@ -174,7 +188,7 @@ class State:
             ch = dict(kind='reach', squares=sqs or [lp], deadline=A['goal'])
         s.receipt = False if ch else None; s.box = ch; s.btraps = set(X.get('board_traps', []))
         gl, gf = R.randint(1, 20), R.randint(1, 20)          # Lantern: one roll for the leader, one for the followers
-        o = [(R.randint(1, 20) + h.init, R.random(), ('h', i)) for i, h in enumerate(s.H)] + [((gl if f.num == 0 else gf), R.random(), ('f', f.num)) for f in s.F]      # foes still to come hold their place in the order and do nothing until they are in
+        o = [((max(R.randint(1, 20), R.randint(1, 20)) if h.amb else R.randint(1, 20)) + h.init, R.random(), ('h', i)) for i, h in enumerate(s.H)] + [((gl if f.num == 0 else gf), R.random(), ('f', f.num)) for f in s.F]      # foes still to come hold their place in the order and do nothing until they are in
         o.sort(key=lambda t: (-t[0], t[1])); s.order = [t[2] for t in o]; s.ti = 0; s.round = 1; s.over = False
         s.hide_sq = set(X.get('hide_sq', ())); s.snare = False
         if s.arr: s.arrive(1)
@@ -307,7 +321,9 @@ class State:
                 if u.alive: s.foe_turn(u)
             elif u.down: s.death_save(u)
             else:
-                u.dodge = False; u.shield = False; u.acdrop = 0
+                u.dodge = False; u.shield = False; u.acdrop = 0; u.tpos = u.pos; u.steady = False
+                if u.name == 'Hilda':
+                    for x in s.H: x.cry = False
                 policy(s, u)
                 if s.smoke and s.smoke[1] == u.name: s.smoke = None if s.smoke[2] else (s.smoke[0], u.name, True)      # a smoke pellet lasts to the end of the thrower's next turn
             if not s.check_over(): s.advance()
@@ -325,12 +341,27 @@ class State:
                         s.kit[nm].remove(kind); s.stats['kit'] += PRICE[kind]; s.heal(h, d(dice[0], dice[1]) + dice[2]); return
         def cure(h): s.slots['Pip'] -= 1; s.heal(h, d(2, 8) + 3)
         hi = s.hero('Hilda')
+        if plan != 'none':      # hero level 2 picks used outside a fight: Prayer of mending, Song of rest, Arcane recovery, and the berries
+            miss = sum(x.max - x.hp for x in s.H if not x.out)
+            for who, flag, die in (('Pip', 'mending', 8), ('Corin', 'songofrest', 6)):
+                c = s.hero(who)
+                if c and not c.out and s.fl(c, flag) and flag not in s.used and miss >= 3 * len(s.H):
+                    s.used.add(flag)
+                    for x in s.H:
+                        if not x.out: s.heal(x, d(1, die)) if x.down else setattr(x, 'hp', min(x.max, x.hp + d(1, die)))
+            se = s.hero('Sereth')
+            if se and not se.out and s.fl(se, 'recovery') and 'recovery' not in s.used and s.slots['Sereth'] < SHEET['Sereth']['slots'] + (1 if LEVEL >= 2 else 0): s.used.add('recovery'); s.slots['Sereth'] += 1
+            ta = s.hero('Tamsin')
+            while s.berries and ta and not ta.out:
+                x = max([y for y in s.H if not y.out], key=lambda y: y.max - y.hp)
+                if x.max - x.hp < 3: break
+                s.berries -= 1; s.heal(x, d(1, 4) + 1)
         if plan != 'none':      # Healer (stage-heroes.md): the kit heals 1d6 plus 4, once per friend per mission, and costs nothing
             for hl in s.H:
                 if hl.out or hl.down or not s.fl(hl, 'healer'): continue
                 for x in live():
                     if x is not hl and x.max - x.hp >= 4 and 'healer:' + hl.name + x.name not in s.used: s.used.add('healer:' + hl.name + x.name); s.heal(x, d(1, 6) + 4)
-        if plan != 'none' and hi and not hi.out and 'secondwind' not in s.used and hi.hp * 2 < hi.max: s.used.add('secondwind'); s.heal(hi, d(1, 10) + 1)
+        if plan != 'none' and hi and not hi.out and ('secondwind' not in s.used or (s.fl(hi, 'secondbreath') and 'secondwind2' not in s.used)) and hi.hp * 2 < hi.max: s.used.add('secondwind2' if 'secondwind' in s.used else 'secondwind'); s.heal(hi, d(1, 10) + LEVEL)
         co = s.hero('Corin'); co = co if co and not co.out else None
         def spell(h):       # Pip's Healing Touch first, then Corin's Healing Word
             if p and s.slots['Pip'] > 0: s.slots['Pip'] -= 1; s.heal(h, d(2, 8) + 3); return True
@@ -366,6 +397,9 @@ class State:
         """A hero's attack roll: 0 miss, 1 hit, 2 critical."""
         if f.asleep or f.incap or f.held or f.blind: adv += 1
         if h.helped: adv += 1; h.helped = False
+        if getattr(h, 'cry', False): adv += 1; h.cry = False      # Battle cry: advantage on the next attack before Hilda's next turn
+        if getattr(f, 'glow', False): adv += 1      # Faerie Fire
+        if getattr(f, 'prone', False): adv += -1 if ranged and not s.adj(h.pos, f.pos) else 1      # knocked flat (SRD): advantage from beside it, disadvantage from farther off
         if h.hidden or h.invis: adv += 1; h.hidden = False; h.invis = False      # unseen: advantage, and the attack gives him away
         if ranged and any(s.awake(g) and s.adj(h.pos, g.pos) for g in s.foes()): adv -= 1
         if s.in_smoke(h.pos, f.pos) and not s.fl(h, 'clearvision'): adv -= 1
@@ -384,7 +418,7 @@ class State:
     def hurt_foe(s, f, n, fire=False, by=None):
         if not f.alive or n <= 0: return
         if fire and f.oiled: n += 5; f.oiled = False
-        f.hp -= n; f.asleep = False; f.incap = False; f.charmed = False
+        f.hp -= n; f.asleep = False; f.incap = False; f.charmed = False; f.turned = 0
         if f.hp <= 0:
             f.alive = False
             for h in s.H:
@@ -407,6 +441,8 @@ class State:
             for f in s.F: f.asleep = False; f.incap = False
         if c[0] == 'mark':
             for f in s.F: f.marked = False
+        if c[0] == 'ff':
+            for f in s.F: f.glow = False
     def heal(s, h, n):
         if h.out: return
         h.fails = h.succ = 0; h.stable = False
@@ -422,7 +458,8 @@ class State:
         else:
             for h in s.up():
                 if h.react and s.adj(h.pos, frm) and not s.adj(h.pos, to):
-                    h.react = False; s.melee(h, mover, bonus_action=False, reaction=True)
+                    h.react = False
+                    if s.melee(h, mover, bonus_action=False, reaction=True) and s.fl(h, 'watchful'): return True      # Watchful: the foe stops dead
     def walk(s, u, dest, prev):
         path = []; c = dest
         while c != u.pos: path.append(c); c = prev[c]
@@ -430,7 +467,9 @@ class State:
             if u.side == 'f' and getattr(s, 'snare', False):
                 s.snare = False
                 if not s.fsave(u, 13): u.held = True; u.snared = True; return False
-            frm = u.pos; s.free_swings(u, frm, nxt); u.pos = nxt
+            frm = u.pos
+            if s.free_swings(u, frm, nxt): return False
+            u.pos = nxt
             if nxt in s.caltrops:      # card 21: dexterity save 13 or 1 damage and the move stops
                 if u.side == 'f':
                     if u.alive and not s.fsave(u, 13): s.hurt_foe(u, 1); return False
@@ -438,7 +477,7 @@ class State:
             if u.side == 'h' and nxt in getattr(s, 'btraps', ()):      # a trap on the fight's own squares: the move stops there (lantern.md, A move stops); dexterity save or a follower's hit, never a fall
                 s.btraps.discard(nxt)
                 n = d(1, 6) + 1      # recorded (8 vault fights): a dexterity save against 10, half on a pass; the mover keeps the action
-                if s.hsave(u, 'dex', 11): n //= 2      # 11: recorded Brannocs (dexterity save +4) were asked for 7 or more, 13 times of 14
+                if s.hsave(u, 'dex', 11): n = 0 if (s.fl(u, 'slippery') and 'slippery' not in s.used and not s.used.add('slippery')) else n // 2      # 11: recorded Brannocs (dexterity save +4) were asked for 7 or more, 13 times of 14
                 n = min(u.hp - 1, n); u.hp -= n; s.stats['hp'] += n; s.stats['trap'] += n
                 return False
             if (u.side == 'f' and not u.alive) or (u.side == 'h' and u.down): return False
@@ -468,7 +507,9 @@ class State:
         return s.walk(h, min(spots)[2], prev)
     # ------------------------------------------------------------ foes (lantern.md: nearest hero it can reach, all its attacks)
     def foe_hit(s, f, h, ranged=False):
-        adv = 0; s.stats['fatt'] += 1; s.tally[h.name] = s.tally.get(h.name, frozenset()) | {f.num}
+        adv = 0; s.stats['fatt'] += 1; s.tally[h.name] = s.tally.get(h.name, frozenset()) | {f.num}; wall = 2 if getattr(h, 'sfaith', False) else 0
+        hi = s.hero('Hilda')
+        if hi and hi is not h and not hi.down and hi.react and s.fl(hi, 'shieldwall') and 'fight:wall' not in s.used and s.adj(hi.pos, h.pos): s.used.add('fight:wall'); hi.react = False; wall += 2; s.count('Hilda: Shield wall')
         if ranged and any(s.adj(f.pos, x.pos) for x in s.up()): adv -= 1      # shooting with a hero beside it, as a hero does with a foe beside him
         if getattr(f, 'pack', False) and any(g is not f and s.awake(g) and s.adj(g.pos, h.pos) for g in s.foes()): adv += 1      # lantern.md, What changes a roll: a Pack hunter, while another foe that is not incapacitated is beside the same hero, has advantage
         if h.dodge: adv -= 1
@@ -478,10 +519,13 @@ class State:
         if h.invis or s.in_smoke(f.pos, h.pos): adv -= 1
         r = s.d20(adv)
         if r == 1: return
-        crit = r == 20; ac = h.ac - h.acdrop + (5 if h.shield else 0) + (s.cover(f.pos, h.pos) if ranged else 0); hit = f.hit + (s.height(f.pos, h.pos) if ranged else 0)
+        crit = r == 20; ac = h.ac - h.acdrop + wall + (5 if h.shield else 0) + (s.cover(f.pos, h.pos) if ranged else 0); hit = f.hit + (s.height(f.pos, h.pos) if ranged else 0)
         if not crit and r + hit < ac: return
-        if not crit and h.name == 'Sereth' and not h.shield and h.react and s.slots['Sereth'] > 0 and r + hit < ac + 5:
-            s.slots['Sereth'] -= 1; h.shield = True; h.react = False; s.count('Sereth: Shield'); return
+        free = h.name == 'Sereth' and s.fl(h, 'warding') and 'warding' not in s.used
+        if not crit and h.name == 'Sereth' and not h.shield and h.react and (s.slots['Sereth'] > 0 or free) and r + hit < ac + 5:
+            if free: s.used.add('warding')
+            else: s.slots['Sereth'] -= 1
+            h.shield = True; h.react = False; s.count('Sereth: Shield'); return
         n, sd, fl = f.dmg; dm = d(n * (2 if crit else 1), sd) + fl
         s.hurt_hero(h, dm // 2 if h.resist else dm)      # a potion of resistance halves the foes' weapon damage for the fight (card 26)
     def foe_turn(s, f):
@@ -501,13 +545,18 @@ class State:
                     if s.log is not None: s.log['sleep: fell asleep'] += 1
             return
         if getattr(f, 'snared', False): f.snared = False; f.held = False; return      # its action to get out of the snare
+        if getattr(f, 'turned', 0): f.turned -= 1; return      # Turn Undead: it loses its next two turns, or until a hero harms it
+        wasprone = getattr(f, 'prone', False); f.prone = False; pinned = getattr(f, 'pinned', False); f.pinned = False      # it stands up for half its move; a pinned foe cannot move this turn
         ts = [h for h in s.up() if not (f.charmed and h.name == 'Corin')]
         if not ts: return
         ts = [h for h in ts if not (h.hidden or h.invis)] or ts      # a foe goes for a hero it can see while there is one
+        if any(getattr(h, 'sanct', False) for h in ts):      # Sanctuary: a wisdom save, difficulty 13, to attack that friend at all
+            ts = [h for h in ts if not h.sanct or s.fsave(f, 13)]
+            if not ts: return
         s.stats['fturn'] += f.att
         if f.rng:      # the maps' nature lines: it shoots the nearest hero it can see, every turn; it only moves to get a shot
             ok = lambda p, h: cheb(p, h.pos) <= f.rng and s.B().sees(p, h.pos)
-            if not any(ok(f.pos, h) for h in ts) and not f.held:
+            if not any(ok(f.pos, h) for h in ts) and not f.held and not pinned:
                 dist, prev = s.paths(f); occ = s.occ() - {f.pos}
                 spots = [(dist[p], p) for p in dist if dist[p] <= f.move and p not in occ and any(ok(p, h) for h in ts)]
                 if spots: s.walk(f, min(spots)[1], prev)
@@ -532,8 +581,12 @@ class State:
         elif f.burning and not any(s.adj(f.pos, h.pos) for h in ts): f.burning = False; return     # puts the fire out when nobody is on it
         dist, _ = s.paths(f)
         def reach(h): return min([dist[p] for p in dist if s.adj(p, h.pos)] or [99])
-        t = min(ts, key=lambda h: (0 if s.adj(f.pos, h.pos) else 1, reach(h), R.random() if FOE_PICK == 'dice' else h.hp, h.name))      # Lantern rolls a die between equally near heroes (seen in every DICE line, 31 Dec)
-        if not s.adj(f.pos, t.pos) and not f.held: s.go_adjacent(f, t)
+        t = min(ts, key=lambda h: (0 if s.adj(f.pos, h.pos) else 1, reach(h), R.random() if FOE_PICK == 'dice' else h.hp, h.name))
+        if getattr(f, 'taunt', False):      # Taunt: it attacks Hilda on its next turn if it can reach her (clash 189)
+            f.taunt = False; hi = s.hero('Hilda')
+            if hi in ts and (s.adj(f.pos, hi.pos) or reach(hi) <= (f.move // 2 if wasprone else f.move)): t = hi
+             # Lantern rolls a die between equally near heroes (seen in every DICE line, 31 Dec)
+        if not s.adj(f.pos, t.pos) and not f.held and not pinned: s.go_adjacent(f, t, f.move // 2 if wasprone else None)
         if not f.alive or not s.adj(f.pos, t.pos): return
         natt = f.att - (1 if f.disarmed else 0); f.disarmed = False      # picking the weapon up costs one attack (lantern.md, Disarm)
         for _ in range(natt):
@@ -548,7 +601,7 @@ class State:
     def wstats(s, h, kind):
         fl = s.flags.get(h.name, set()); mw = 1 if 'masterwork' in fl else 0
         T = {('Hilda', 'melee'): (5 + mw, 1, 6 if 'axes' in fl else 8, 3), ('Hilda', 'throw'): (5, 1, 6, 3), ('Pip', 'melee'): (3 + mw, 1, 6, 1),
-             ('Tamsin', 'bow'): (5 + mw, 1, 8, 3 + ('barbed' in fl)), ('Tamsin', 'melee'): (5 + ('mwblades' in fl), 1, 6, 3), ('Sereth', 'melee'): (4, 1, 4, 2),
+             ('Tamsin', 'bow'): (5 + mw + (2 if LEVEL >= 2 else 0), 1, 8, 3 + ('barbed' in fl)), ('Tamsin', 'melee'): (5 + ('mwblades' in fl), 1, 6, 3), ('Sereth', 'melee'): (4, 1, 4, 2),
              ('Brannoc', 'off'): (4 + mw, 1, 4, 2), ('Hilda', 'longbow'): (3, 1, 8, 1), ('Hilda', 'punch'): (5, 1, 4, 3), ('Pip', 'xbow'): (3, 1, 8, 1), ('Sereth', 'xbow'): (4, 1, 8, 2), ('Corin', 'xbow'): (4, 1, 8, 2),
              ('Brannoc', 'melee'): (4 + mw, 1, 8 if 'rapier' in fl else 6, 2), ('Corin', 'throw'): (4, 1, 4, 2), ('Brannoc', 'bow'): (4, 1, 8 if 'crossbow' in fl else 6, 2), ('Brannoc', 'throw'): (4, 1, 4, 2),
              ('Corin', 'melee'): (4 + mw, 1, 8, 2)}
@@ -572,10 +625,21 @@ class State:
         if s.fl(h, 'savage') and 'fight:savage' not in s.used and not ranged: s.used.add('fight:savage'); dm = max(dm, d(n * r, sd) + (0 if offhand else fl))
         if f.marked and h.name == 'Tamsin': dm += d(r, 6)
         if s.sneak(h, f): h.sneaked = ('sneak', s.round, s.ti); dm += d(r, 6)
+        if getattr(h, 'steady', False):      # Steady aim: 2 more damage if she has not moved this turn
+            h.steady = False
+            if h.pos == getattr(h, 'tpos', None): dm += 2
+        if getattr(h, 'poison', False) and not ranged: h.poison = False; dm += d(r, 6)      # Poisoner: the next hit; a miss leaves it on (clash 190)
+        if h.name == 'Pip' and not ranged and s.fl(h, 'blessedstrikes') and 'fight:bstrike' not in s.used: s.used.add('fight:bstrike'); dm += d(r, 8)
+        if h.name == 'Hilda' and not ranged and s.fl(h, 'hammerblow') and 'fight:hblow' not in s.used and f.num != 0 and f.hp > dm: s.used.add('fight:hblow'); f.prone = True; s.count('Hilda: Hammer blow')      # never a leader or boss (clash 188)
+        if h.name == 'Tamsin' and ranged and s.fl(h, 'pinning') and 'fight:pin' not in s.used and f.hp > dm: s.used.add('fight:pin'); f.pinned = True; s.count('Tamsin: Pinning shot')
         if h.conc == ('ensn', None):                           # Ensnaring Strike rides on her next hit
             if s.d20() + f.save >= DC['Tamsin']: h.conc = None
             else: h.conc = ('ensn', f.num); f.held = True; f.ensn = True
-        s.hurt_foe(f, dm, fire=fire); return True
+        s.hurt_foe(f, dm, fire=fire)
+        if h.name == 'Hilda' and not f.alive and not ranged and s.fl(h, 'cleave') and 'fight:cleave' not in s.used:      # Cleave: once a fight, straight on into another foe next to her
+            nx = [g for g in s.foes() if s.adj(h.pos, g.pos)]
+            if nx: s.used.add('fight:cleave'); s.count('Hilda: Cleave'); s.strike(h, min(nx, key=lambda g: (g.hp, g.num)), stats)
+        return True
     def melee(s, h, f, bonus_action=False, reaction=False, kind='melee'):
         if not reaction and not s.go_adjacent(h, f): return False
         if h.down or not f.alive: return False
@@ -637,15 +701,43 @@ def options(s, h):
             if not s.adj(h.pos, f.pos) and cheb(h.pos, f.pos) <= 4 + h.move and ('fight:axe1' not in s.used or 'fight:axe2' not in s.used) and 'axes' not in fl:
                 A.append((f'{nm}: thrown handaxe', lambda f=f: (s.used.add('fight:axe2' if 'fight:axe1' in s.used else 'fight:axe1'), s.get_sight(h, f, 4) and s.strike(h, f, s.wstats(h, 'throw'), ranged=True))))
         A.append((f'{nm}: Dodge', lambda: (F and s.go_adjacent(h, min(F, key=lambda f: cheb(h.pos, f.pos))), setattr(h, 'dodge', True))))
-        if 'secondwind' not in s.used and h.max - h.hp >= 4: Bn.append(('Second Wind', lambda: (s.used.add('secondwind'), s.heal(h, d(1, 10) + 1))))
+        if ('secondwind' not in s.used or ('secondbreath' in fl and 'secondwind2' not in s.used)) and h.max - h.hp >= 4: Bn.append(('Second Wind', lambda: (s.used.add('secondwind2' if 'secondwind' in s.used else 'secondwind'), s.heal(h, d(1, 10) + LEVEL))))
+        if LEVEL >= 2 and 'surge' not in s.used:      # Action Surge: once a mission, a second action on her turn
+            def surge(f):
+                s.used.add('surge'); s.melee(h, f)
+                g = f if f.alive else min(s.foes(), key=lambda x: (cheb(h.pos, x.pos), x.hp), default=None)
+                if g and not h.down: s.melee(h, g)
+            per_foe(('axe' if 'axes' in fl else 'hammer') + ' twice (Action Surge)', surge)
+        if 'battlecry' in fl and 'fight:cry' not in s.used and any(x is not h and cheb(x.pos, h.pos) <= 6 for x in s.up()):
+            Bn.append(('Battle cry', lambda: (s.used.add('fight:cry'), [setattr(x, 'cry', True) for x in s.up() if x is not h and cheb(x.pos, h.pos) <= 6])))
+        if 'taunt' in fl and 'fight:taunt' not in s.used:
+            tf = [f for f in F if cheb(f.pos, h.pos) <= 6 and s.awake(f)]
+            if tf: Bn.append(('Taunt', lambda f=min(tf, key=lambda f: f.num): (s.used.add('fight:taunt'), setattr(f, 'taunt', True))))
     if nm == 'Pip':
         sym = 'symbol' in fl
-        per_foe('Sacred Flame', lambda f: s.save_spell(h, f, 1, 8, 1 if sym else 0, 18 if sym else 12))
+        per_foe('Sacred Flame', lambda f: s.save_spell(h, f, 1, 10 if 'radiant' in fl else 8, 1 if sym else 0, 18 if sym else 12))
+        if LEVEL >= 2 and 'channel' not in s.used:      # Channel Divinity, once a mission, an action: Divine Spark heals or harms 1d8 plus 3 within 6 squares; Turn Undead
+            for x in hurt:
+                if cheb(h.pos, x.pos) <= 6: A.append((f'{nm}: Divine Spark to heal', lambda x=x: (s.used.add('channel'), s.heal(x, d(1, 8) + 3))))
+            def spark(f):
+                if not s.get_sight(h, f, 6) or h.down: return
+                s.used.add('channel'); dm = d(1, 8) + 3; s.hurt_foe(f, dm // 2 if s.d20() + f.save >= 13 else dm)
+            per_foe('Divine Spark to harm', spark)
+            und = [f for f in F if f.undead and cheb(f.pos, h.pos) <= 6]
+            if und: A.append((f'{nm}: Turn Undead', lambda: (s.used.add('channel'), [setattr(f, 'turned', 2) for f in und if not s.fsave(f, 13)])))
+        if 'shieldfaith' in fl and 'fight:sfaith' not in s.used:
+            fr = [x for x in s.up() if x is not h and cheb(x.pos, h.pos) <= 12]
+            if fr: Bn.append(('Shield of faith', lambda x=max(fr, key=lambda x: (sum(1 for f in F if s.adj(f.pos, x.pos)), -x.ac, x.name == 'Hilda')): (s.used.add('fight:sfaith'), setattr(x, 'sfaith', True))))
+        if 'sanctuary' in fl and 'sanctuary' not in s.used:
+            fr = [x for x in s.H if x is not h and not x.out and cheb(x.pos, h.pos) <= 6 and (x.down or x.hp * 3 <= x.max)]
+            if fr: Bn.append(('Sanctuary', lambda x=min(fr, key=lambda x: x.hp): (s.used.add('sanctuary'), setattr(x, 'sanct', True))))
         per_foe('mace', lambda f: s.melee(h, f))
         if 'firebolt' in fl: per_foe('Fire Bolt', lambda f: s.get_sight(h, f, 24) and (lambda r: r and s.hurt_foe(f, d(r, 10), fire=True))(s.attack(h, f, 5, True)))
-        if s.slots[nm] and not s.bless:
+        freeb = 'freebless' in fl and 'freebless' not in s.used
+        if (s.slots[nm] or freeb) and not s.bless:
             def bless():
-                s.slots[nm] -= 1; s.drop_conc(h); h.conc = ('bless',)
+                s.used.add('freebless') if freeb else s.slots.__setitem__(nm, s.slots[nm] - 1)
+                s.drop_conc(h); h.conc = ('bless',)
                 pick = sorted([x for x in s.up() if cheb(x.pos, h.pos) <= 6], key=lambda x: (x.name in ('Pip', 'Corin'), x.name == 'Pip'))[:3]; s.bless = {x.name for x in pick}
             A.append((f'{nm}: Bless', bless))
         for x in hurt:
@@ -655,20 +747,33 @@ def options(s, h):
     if nm == 'Tamsin':
         if 'blades' in fl: per_foe('twin blades', lambda f: (s.melee(h, f), f.alive and not h.down and h.bonus_free and s.melee(h, f, True)))
         else: per_foe('longbow', lambda f: s.shoot(h, f))
-        free = sum(1 for k in ('fe1', 'fe2') if k not in s.used)
+        FE = ('fe1', 'fe2', 'fe3') if 'markmaster' in fl else ('fe1', 'fe2')
+        free = sum(1 for k in FE if k not in s.used)
         for f in F:
             if not f.marked and (free or s.slots[nm] or h.conc == ('mark', None)):
                 def mark(f=f):
                     if h.conc == ('mark', None): pass
-                    elif any(k not in s.used for k in ('fe1', 'fe2')): s.used.add('fe1' if 'fe1' not in s.used else 'fe2')
+                    elif any(k not in s.used for k in FE): s.used.add([k for k in FE if k not in s.used][0])
                     else: s.slots[nm] -= 1
                     s.drop_conc(h); h.conc = ('mark', f.num); f.marked = True
                 Bn.append(("Hunter's Mark", mark))
+        if 'steadyaim' in fl and 'blades' not in fl: Bn.append(('Steady aim', lambda: setattr(h, 'steady', True)))
+        if s.berries:      # Goodberry: a bonus action, 1d4 plus 1, herself or a friend beside her
+            if h.max - h.hp >= 4: Bn.append(('goodberry', lambda: (setattr(s, 'berries', s.berries - 1), s.heal(h, d(1, 4) + 1))))
+            for x in s.H:
+                if x is not h and not x.out and s.adj(h.pos, x.pos) and (x.down or x.max - x.hp >= 5): Bn.append(('goodberry to a friend', lambda x=x: (setattr(s, 'berries', s.berries - 1), s.heal(x, d(1, 4) + 1))))
         if s.slots[nm] and (h.conc is None or h.conc[0] != 'ensn'):
             Bn.append(('Ensnaring Strike', lambda: (s.slots.__setitem__(nm, s.slots[nm] - 1), s.drop_conc(h), setattr(h, 'conc', ('ensn', None)))))
     if nm == 'Sereth':
-        w = 1 if 'wand' in fl else 0
-        per_foe('Fire Bolt', lambda f: s.get_sight(h, f, 24) and (lambda r: r and s.hurt_foe(f, d(r, 10) + w, fire=True))(s.attack(h, f, 5, True)))
+        w = (1 if 'wand' in fl else 0) + (2 if 'empowered' in fl else 0)
+        def bolt(f):      # Empowered fire: 2 more; Potent cantrip: a miss still does half
+            if not s.get_sight(h, f, 24): return
+            r = s.attack(h, f, 5, True)
+            if r: s.hurt_foe(f, d(r, 10) + w, fire=True)
+            elif 'potent' in fl: s.hurt_foe(f, (d(1, 10) + w) // 2, fire=True)
+        if 'empowered' in fl or 'potent' in fl: per_foe('Fire Bolt', bolt)
+        else: per_foe('Fire Bolt', lambda f: s.get_sight(h, f, 24) and (lambda r: r and s.hurt_foe(f, d(r, 10) + w, fire=True))(s.attack(h, f, 5, True)))
+        if 'blink' in fl and 'blink' not in s.used and any(s.adj(h.pos, f.pos) for f in F): Bn.append(('Blink step', lambda: (s.used.add('blink'), s.slip(h))))
         if s.slots[nm]:
             per_foe('Magic Missile', lambda f: s.get_sight(h, f, 24) and (s.slots.__setitem__(nm, s.slots[nm] - 1), [s.hurt_foe(g, d(1, 4) + 1) for g in ([f] * 3 if f.hp > 7 or len(s.foes()) == 1 else [f, f] + [x for x in s.foes() if x is not f][:1])]))
             if s.sleep_block(h):
@@ -695,11 +800,24 @@ def options(s, h):
                 if not s.adj(h.pos, f.pos): A.append((f'{nm}: shortbow', lambda f=f: s.shoot(h, f, 'bow', 16)))
             if 'fight:dagger' not in s.used:
                 for f in F:
-                    if not s.adj(h.pos, f.pos): A.append((f'{nm}: thrown dagger', lambda f=f: (s.used.add('fight:dagger'), s.get_sight(h, f, 4) and s.strike(h, f, s.wstats(h, 'throw'), ranged=True))))
+                    if not s.adj(h.pos, f.pos): A.append((f'{nm}: thrown dagger', lambda f=f: (s.used.add('fight:dagger'), s.get_sight(h, f, 6 if 'knifethrower' in fl else 4) and s.strike(h, f, s.wstats(h, 'throw'), ranged=True))))
+        if 'dirtytrick' in fl and 'fight:dirty' not in s.used:
+            for f in F:
+                if s.adj(h.pos, f.pos) and s.awake(f): A.append((f'{nm}: Dirty trick', lambda f=f: (s.used.add('fight:dirty'), s.d20() + f.save < 12 and setattr(f, 'blind', True))))
+        if 'vanish' in fl and 'fight:vanish' not in s.used and not h.hidden: Bn.append(('Vanish', lambda: (s.used.add('fight:vanish'), setattr(h, 'hidden', True))))
+        if 'poisoner' in fl and 'poisoner' not in s.used: Bn.append(('Poisoner', lambda: (s.used.add('poisoner'), setattr(h, 'poison', True))))
+        if LEVEL >= 2:      # Cunning Action: a bonus action to hide (on a square that hides, Stealth 12) or to slip away after the blow
+            if not h.hidden and h.pos in getattr(s, 'hide_sq', ()) and not any(s.adj(h.pos, f.pos) for f in F): Bn.append(('quick hide', lambda: setattr(h, 'hidden', s.d20() + STEALTH[nm] >= 12)))
+            Bn.append(('quick disengage', lambda: setattr(h, 'slipafter', True)))
         A.append((f'{nm}: Dodge', lambda: setattr(h, 'dodge', True)))
     if nm == 'Corin':
         lute = 1 if 'lute' in fl else 0
-        per_foe('Vicious Mockery', lambda f: (lambda r: r[0] and setattr(f, 'mock', True))(s.save_spell(h, f, 1, 6, lute, 12)))
+        per_foe('Vicious Mockery', lambda f: (lambda r: r[0] and setattr(f, 'mock', True))(s.save_spell(h, f, 2 if 'mockingwit' in fl else 1, 6, lute, 12)))
+        if LEVEL >= 2 and s.slots[nm] and F and not any(f.glow for f in F):      # Faerie Fire: a 4-square block, dexterity save or attacks against it have advantage; concentration
+            blks = [frozenset((f.pos[0] + dx + i, f.pos[1] + dy + j) for i in (0, 1) for j in (0, 1)) for f in F for dx in (-1, 0) for dy in (-1, 0)]
+            blk = max(blks, key=lambda b: (sum(1 for f in F if f.pos in b), sorted(b)))
+            if any(cheb(h.pos, q) <= 12 for q in blk):
+                A.append((f'{nm}: Faerie Fire', lambda: (s.slots.__setitem__(nm, s.slots[nm] - 1), s.drop_conc(h), setattr(h, 'conc', ('ff',)), [setattr(f, 'glow', True) for f in F if f.pos in blk and not s.fsave(f, DC[nm])])))
         per_foe('rapier', lambda f: s.melee(h, f))
         if 'fight:cdagger' not in s.used:      # his off-hand dagger, thrown (13 recorded uses)
             for f in F:
@@ -716,7 +834,7 @@ def options(s, h):
             # Charm Person: not a fight spell (Joe, 31 Dec, clash 173): no option here
         for x in hurt:
             if s.slots[nm] and cheb(h.pos, x.pos) <= 12: Bn.append(('Healing Word', lambda x=x: (s.slots.__setitem__(nm, s.slots[nm] - 1), s.heal(x, d(2, 4) + 3))))
-        insp = [k for k in ('bi1', 'bi2', 'bi3') if k not in s.used]
+        insp = [k for k in (('bi1', 'bi2', 'bi3', 'bi4') if 'inspiring' in fl else ('bi1', 'bi2', 'bi3')) if k not in s.used]
         if insp:
             for x in s.up():
                 if x is not h and not x.insp and x.name in ('Hilda', 'Tamsin', 'Brannoc', 'Sereth') and cheb(h.pos, x.pos) <= 12:
@@ -754,6 +872,7 @@ def options(s, h):
                 A.append((f'{nm}: Disarm', disarm))
     if not (h.hidden or h.invis) and (h.pos in getattr(s, 'hide_sq', ()) or (s.smoke and h.pos in s.smoke[0])) and not adjf:      # lantern.md, Hiding: an action at hero level 1, Stealth 12, only on a square that hides
         A.append((f'{nm}: Hide', lambda: setattr(h, 'hidden', s.d20() + STEALTH[nm] >= 12)))
+    if 'rally' in fl and 'fight:rally' not in s.used:      # Rally (Hilda, Corin): once a fight, a bonus action, a friend within 6 squares gains 1d4 plus 1 temporary hit points
         for x in s.up():
             if x.max - x.hp >= 1 and cheb(h.pos, x.pos) <= 6: Bn.append(('Rally', lambda x=x: (s.used.add('fight:rally'), setattr(x, 'temp', max(x.temp, d(1, 4) + 1)))))
     kit = s.kit[nm]
@@ -836,6 +955,10 @@ def do(s, h, opt):
     labels, af, bf = opt; h.bonus_free = bf is None; was = h.invis or h.hidden
     if bf: bf()
     if not h.down: af()
+    if getattr(h, 'slipafter', False):
+        h.slipafter = False
+        if not h.down and any(s.adj(h.pos, f.pos) for f in s.foes()): s.slip(h)
+    if getattr(h, 'sanct', False) and not any(w in labels[0] for w in ('Dodge', 'Disengage', 'Help', 'Hide')): h.sanct = False
     if was and not any(w in labels[0] for w in ('Dodge', 'Disengage', 'Help', 'Hide', 'caltrops', 'smoke', 'Healer')): h.invis = False; h.hidden = False      # attacking or casting gives him away
     for l in labels: s.count(l)
 
@@ -870,21 +993,25 @@ def table_pick(s, h, O=None):
     fit = os.environ.get('HABIT') != 'old'; rr = R.random()
     if nm == 'Hilda':
         o = at('a', 'Second Wind') if h.hp * 2 <= h.max else None
-        if not o and fit and rr < 0.38: o = pick('Dodge')      # recorded Hildas Dodge on 28 of 91 turns with no Second Wind: she walks up and holds the line
+        if not o and fit and LEVEL < 2 and rr < 0.38: o = pick('Dodge')      # (hero level 2: 0 Dodges in 7 recorded fights)  recorded Hildas Dodge on 28 of 91 turns with no Second Wind: she walks up and holds the line
         o = o or at('hammer') or at('axe')
     elif nm == 'Pip':
         if down: o = at('Sacred Flame', 'Healing Word')
-        if not o and s.round == 1 and s.slots['Pip'] >= 2 and len(F) >= 2 and not s.bless and (not fit or rr < 0.15): o = pick('Bless')      # recorded: Bless in 4 of 33 fights
-        if not o and fit and 0.15 <= rr < 0.35: o = pick('Dodge')      # recorded Pips Dodge on about a fifth of turns
+        if not o and s.round == 1 and s.slots['Pip'] >= 2 and len(F) >= 2 and not s.bless and (not fit or rr < (0.55 if LEVEL >= 2 else 0.15)): o = pick('Bless')      # recorded: Bless in 4 of 33 fights
+        if not o and fit and LEVEL < 2 and 0.15 <= rr < 0.35: o = pick('Dodge')      # recorded Pips Dodge on about a fifth of turns
+        if not o and LEVEL >= 2 and any(s.adj(h.pos, f.pos) for f in F) and rr < 0.7: o = at('mace')      # hero level 2 records: the mace when a foe is on him (1.7 a fight against 2.7 Sacred Flames)
         if not o and fit and 'firebolt' in s.flags.get('Pip', ()) and rr > 0.75: o = at('Fire Bolt')
         o = o or at('Sacred Flame')
     elif nm == 'Tamsin':
-        if not fit: o = at('longbow', "Hunter's Mark") or at('twin blades', "Hunter's Mark")
+        if not fit or LEVEL >= 2: o = at('longbow', "Hunter's Mark") or at('twin blades', "Hunter's Mark")      # hero level 2 records: she marks, and moves the mark, on nearly every turn (4.1 marked shots a fight to 1.9 plain)
         elif s.round == 1 and rr < 0.5: o = at('longbow', "Hunter's Mark") or at('twin blades', "Hunter's Mark")      # recorded: marked in round 1 in half the fights, rarely after
         elif s.round == 1 and rr < 0.75: o = at('longbow', 'Ensnaring Strike')
         o = o or at('longbow') or at('twin blades')
     elif nm == 'Sereth':
         if not fit and s.slots['Sereth'] and len(s.sleep_block(h)) >= 2 and s.round <= 2: o = pick('Sleep')      # recorded Sereths never cast Sleep in 12 fights: Fire Bolt, with Shield kept for a hit
+        if not o and LEVEL >= 2 and s.slots['Sereth']:      # hero level 2 records: Sleep in most fights (0.9 a fight), Magic Missile while slots last (1.7 a fight)
+            if s.round == 1 and len(s.sleep_block(h)) >= 2 and rr < 0.8: o = pick('Sleep')
+            elif rr < 0.6: o = at('Magic Missile')
         o = o or at('Fire Bolt')
     elif nm == 'Brannoc':
         # Recorded Brannocs (23 road fights, 9 vault fights) never fell: they stab a foe a friend is already fighting, for Sneak Attack,
@@ -905,7 +1032,33 @@ def table_pick(s, h, O=None):
         if not o and fit and s.round == 1 and s.fi == 1 and s.slots['Corin'] and rr < 0.55:      # recorded: Dissonant Whispers at the leader to open the vault fight, 6 of 11
             c = [x for x in O if 'Dissonant' in x[0][0] and len(x[0]) == 1]; o = c[0] if c else None
         o = o or (at('Vicious Mockery', 'Bardic Inspiration') if s.round == 1 and (not fit or rr < 0.4) else None) or at('Vicious Mockery')
-    return o or O[0]
+    o = o or O[0]
+    # Hero level 2 and its picks: GUESSED habits (1 Jan), to be fitted to recorded play as the hero level 1 ones were. Each only adds to the turn already chosen.
+    fl = s.flags.get(nm, set())
+    def with_bonus(o, *names):      # the same action with one of these bonus actions, first name first
+        if len(o[0]) != 1: return o
+        for n in names:
+            c = [x for x in O if x[1] is o[1] and len(x[0]) == 2 and n in x[0][1]]
+            if c: return c[0]
+        return o
+    if nm == 'Hilda':
+        if LEVEL >= 2 and 'surge' not in s.used and len(o[0]) == 1 and ('hammer' in o[0][0] or 'axe' in o[0][0]) and 'thrown' not in o[0][0]:
+            c = [x for x in O if 'Action Surge' in x[0][0] and len(x[0]) == 1]; o = c[ti] if len(c) == len(F) and any(s.adj(h.pos, f.pos) for f in F) else o      # Action Surge: her first blow with a foe already on her (recorded: used in the first fight, early)
+        if s.round <= 2: o = with_bonus(o, 'Battle cry', 'Taunt')
+    elif nm == 'Pip':
+        if LEVEL >= 2 and down and len(o[0]) == 1 and pick('Divine Spark to heal'): o = pick('Divine Spark to heal')      # a friend down or low and no slot left for Healing Word
+        if down: o = with_bonus(o, 'Sanctuary')
+        if s.round == 1: o = with_bonus(o, 'Shield of faith')
+    elif nm == 'Sereth': o = with_bonus(o, 'Blink step')
+    elif nm == 'Tamsin':
+        if h.hp * 2 <= h.max: o = with_bonus(o, 'goodberry')
+        if 'longbow' in o[0][0]: o = with_bonus(o, 'Steady aim')
+    elif nm == 'Brannoc':
+        if any(w in o[0][0] for w in ('shortsword', 'shortbow', 'crossbow', 'dagger')):
+            if s.fi >= 1: o = with_bonus(o, 'Poisoner')
+            o = with_bonus(o, 'Vanish')
+            if h.hp * 2 <= h.max: o = with_bonus(o, 'quick disengage')
+    return o
 def result(s):
     """The map's Exits table: lose if the party was beaten; partial if the receipt burned; else win."""
     return 'lose' if s.lost else 'partial' if s.stats['burnt'] else 'win'
