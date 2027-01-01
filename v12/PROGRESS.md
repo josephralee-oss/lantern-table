@@ -1058,3 +1058,7 @@ Simulator part 4: Brannoc's bow, the tripwire save (10 to 11), the lone sleeping
 ## 1 January 2027, 14:08 UTC: Iron grip and Trap setter ruled (clashes 200, 201)
 
 Iron grip: the grabbed creature's save has disadvantage. Trap setter: only a holder lays a snare; the fight's table says whether one may be laid and its check is still rolled. Re-tests l2-iron-grip-grapple-v2 and l2-trap-setter-v2 written (the second keeps the dragon on his nest and has Hilda, who lacks the pick, try first).
+
+## 1 January 2027, 14:19 UTC: the sleeping-foe disagreement settled
+
+The engine was right and my comparison was wrong. The records' "awake" lone-foe fights are mostly Mossback the troll (7 of 13, with the one total knock-out); the sleeping foes are other monsters. Like for like (Old Slurp, asleep four times, awake twice) sleep is worth 0.78 on hit points lost; the engine gives 0.8 to 0.9. In play the sleep buys one extra hero turn with advantage before the foe acts (3.2 turns against 2.2), which is what the engine's first strike does. `DRIFT.md` and `author/map-variables.md` corrected; the 0.3 to 0.5 is withdrawn. No engine change.

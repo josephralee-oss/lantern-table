@@ -9,8 +9,8 @@ Everything on a map, beyond which foes and how many, that changes how hard a fig
 | # | Variable | Where it is known to be used | Multiplier (provisional) |
 |---|---|---|---|
 | 1 | First spell before initiative | Dragon (all three fights, in its tables) |  |
-| 2 | First strike on a foe that cannot see it coming | Dragon (cave and vault, in its tables) | 0.3 to 0.5 on an optional fight (records) |
-| 3 | Foe asleep at the start | Dragon, Mill, Goblin, Pirates, Pantry, Mine, Library, Map Shop, Clockwork, Stargazer (the optional fight) | 0.3 to 0.5 on an optional fight (records) |
+| 2 | First strike on a foe that cannot see it coming | Dragon (cave and vault, in its tables) | about 0.8 (records and simulator) |
+| 3 | Foe asleep at the start | Dragon, Mill, Goblin, Pirates, Pantry, Mine, Library, Map Shop, Clockwork, Stargazer (the optional fight) | about 0.8 (records and simulator) |
 | 4 | Trap or snare laid by the party | Dragon (cave: Possible) |  |
 | 5 | Hide first | Dragon (cave and vault, in its tables) |  |
 | 6 | Talk it down, or talk the climax down | Mill, Goblin, Crowfoot, Ridge (the climax) |  |
@@ -77,7 +77,8 @@ Everything on a map, beyond which foes and how many, that changes how hard a fig
 
 | Variable | Multiplier | From |
 |---|---|---|
-| Foe asleep, or a hero strikes first | 0.3 to 0.5 of the falls, about half the hit points | 12 sleeping-foe optional fights against 3 awake |
+| Foe asleep, with the first strike it allows | About 0.8 on hit points lost | Old Slurp met asleep four times and awake twice (0.78); the simulator on a lone boss (0.8 to 0.9). An earlier 0.3 to 0.5 compared sleeping beasts with a harder monster and is withdrawn |
+| First spell; first strike; snare laid; choose ground; hide first | 0.85 to 0.9; 0.7 to 0.9; 0.75 to 0.9; 0.75 to 1.0; about 1.0 | Simulator, both hero level 1 maps. Two together multiply |
 | Foes ambush the party | About 1.5 on hit points lost, about 2.5 on falls, against a fight that starts from talk | 25 ambushes against 32 from talk, size taken out |
 | Waves and someone to protect (the Siege) | The plain sum undersells it most of all: the smallest fights by size, the most costly | 7 fights |
 

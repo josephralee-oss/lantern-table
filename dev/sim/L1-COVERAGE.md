@@ -168,4 +168,4 @@ Still different after refitting: the vault fight runs half a round longer in the
 4. Whether the replay tools (`lockstep.py`, `dicereplay.py`, `replay.py`, `rounds_compare.py`, `mirror_v12.py`) work with this engine.
 5. (Done: a recorder fault.)
 6. (Done: `replay_best.py`.)
-7. Open: the sleeping lone boss (engine 0.8 to 0.9, records 0.3 to 0.5); the vault fight's extra half round in the engine, to compare round by round; foes' saves against the transcripts (Lantern rolls them without saying the number needed); hiding squares by fight (only the Dragon has a table, and its long grass cell is wrong); a whole recorded mission replayed, not only single fights.
+7. (Settled: the sleeping foe. The records, like for like, give 0.78; the engine 0.8 to 0.9. See DRIFT.md.) Open: the vault fight's extra half round in the engine, to compare round by round; foes' saves against the transcripts (Lantern rolls them without saying the number needed); hiding squares by fight (only the Dragon has a table, and its long grass cell is wrong); a whole recorded mission replayed, not only single fights.

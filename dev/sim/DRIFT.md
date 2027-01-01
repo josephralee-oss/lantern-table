@@ -102,3 +102,26 @@ Check on the method: the median size of a played main or climax fight was 1.55 t
 - **"Party chose its ground" still reads as harder, not easier** (0.65), on ten fights, most of them the Siege's set pieces. Not to be trusted as a multiplier.
 - **Maps differ by up to ten times in falls for the same size, but only about three times in hit points lost** (6% to 20%). Falls are lumpy; hit points lost is the steadier yardstick for pricing a variable.
 - **The Siege is the outlier:** the smallest fights by plain size and the most costly. Waves and townsfolk are not in a plain sum.
+
+## The sleeping foe, settled (14:19, 1 January 2027): the comparison was wrong, not the engine
+
+Joe asked for this to be settled before anything else. Every lone-foe fight in the records with a full ending: 31 (18 began with the foe asleep, 13 awake).
+
+| | Fights | Hit points lost (share of the party's) | Falls | Rounds | Hero turns before the foe first acted |
+|---|---|---|---|---|---|
+| Foe asleep | 18 | 13% | 0.61 | 3.4 | 3.2 |
+| Foe awake | 13 | 21% | 1.46 | 4.6 | 2.2 |
+
+That reads as 0.6, and on falls 0.4: the figure quoted earlier. But **7 of the 13 awake fights are one monster, Mossback the troll**, who is never asleep, hits for d6+7 twice, and includes the one total knock-out (84%, 8 falls). The sleeping foes are other monsters. Like for like:
+
+| Foe | Asleep | Awake |
+|---|---|---|
+| Old Slurp | 13%, 23%, 16%, 10% (mean 15.5%) | 22%, 18% (mean 20%) |
+| Marmalade the cat | 0%, 0%, 23%, 13% (mean 9%) | 4% |
+| Awake fights without Mossback (6) | | mean 11% |
+| All asleep fights (18) | mean 13% | |
+
+- **The one foe met both ways often enough, Old Slurp, gives 0.78.** The engine gives 0.8 to 0.9 on a lone boss. They agree.
+- **What sleep buys in the records is one extra hero turn before the foe acts** (3.2 against 2.2), taken with advantage: the opening arrow. That is what the engine's first strike does.
+- So the "0.3 to 0.5" and "a third of the falls" lines above are **withdrawn**: they compared sleeping beasts with a harder monster. Multiplier for a sleeping foe with its first strike: **about 0.8** on hit points lost, from both the records (thin: four fights against two) and the engine. Nothing in the engine was changed.
+- The same caution applies to the ambush figure (1.5): it is size-corrected and the engine agrees, but it too is an average across different monsters.
