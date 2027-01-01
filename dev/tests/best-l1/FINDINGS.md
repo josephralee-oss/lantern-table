@@ -148,3 +148,6 @@ Reading it (provisional, table play only):
 - **Tamsin's blades at -0.45 is too big to believe yet.** Check the engine's blades loadout against her page before anyone acts on it.
 - Mage Armor before the mission is a loss while Sereth has two slots.
 - Once-a-fight and once-a-mission picks are not in this table: they need best play (slower), next.
+
+### Bug check on Tamsin's twin blades (1 January, 10:10): no bug found
+Engine against her page: shortsword +5 to hit, 1d6+3; the off-hand strike is her bonus action, 1d6 with no modifier, so it cannot be combined with Hunter's Mark. All as the page and SRD have it. The 0.45 fewer falls comes with only 1.8 fewer hit points lost (35.0 to 33.2): the party takes nearly the same damage, but a fourth body in the line (armour class 14, 12 hit points) shares it, so fewer heroes reach 0. A real effect of who stands where, not a damage fault. Joe, 1 January: no balance changes from these figures; likely short-lived past hero level 1.
