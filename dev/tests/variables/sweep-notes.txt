@@ -1,0 +1,5 @@
+Sweep of 1 January 2027 (scheduled run). 1,714 cells: 920 in sweep-0of2.jsonl, 794 in sweep-1of2.jsonl. Both shards printed ALL DONE. No Python errors.
+Settings: CAL=cal2.json CUR=curves2.json N=1200, two shards.
+Simulator version: every cell was run with dev/sim as it stood at commit dc5c853 (the same dev/sim as ea4c60a).
+Commit 41f220d (hero level 2 work, Rally guard restored) changed best.py while the sweep was under way, after 1,133 cells. So that the sweep is not a mix of two simulators,
+the remaining 581 cells were run from a separate checkout of the older dev/sim. No cell in these files uses the best.py of 41f220d or later.
