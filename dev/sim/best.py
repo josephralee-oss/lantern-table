@@ -780,14 +780,25 @@ def table_pick(s, h, O=None):
         if fit and min(fit, key=key) is h and pick('go for the receipt'): return pick('go for the receipt')      # heal a friend who is down or at two fifths or less (new-heroes game, 30 Dec: both healers did)
     # One-use cards are not a table habit: one recorded use (flash powder, the new-heroes road fight) is too little to fit one, and as a fixed
     # round 1 habit it made table play worse (falls 1.98 to 2.29). Best play chooses them.
-    if nm == 'Hilda': o = (at('a', 'Second Wind') if h.hp * 2 <= h.max else None) or at('hammer') or at('axe')
+    # Habits fitted to the 33 recorded natural-play hero level 1 fights (dev/tests/l1-records, replay_best.py, 1 Jan). HABIT=old gives the 31 Dec habits.
+    fit = os.environ.get('HABIT') != 'old'; rr = R.random()
+    if nm == 'Hilda':
+        o = at('a', 'Second Wind') if h.hp * 2 <= h.max else None
+        if not o and fit and rr < 0.38: o = pick('Dodge')      # recorded Hildas Dodge on 28 of 91 turns with no Second Wind: she walks up and holds the line
+        o = o or at('hammer') or at('axe')
     elif nm == 'Pip':
         if down: o = at('Sacred Flame', 'Healing Word')
-        if not o and s.round == 1 and s.slots['Pip'] >= 2 and len(F) >= 2 and not s.bless: o = pick('Bless')
+        if not o and s.round == 1 and s.slots['Pip'] >= 2 and len(F) >= 2 and not s.bless and (not fit or rr < 0.15): o = pick('Bless')      # recorded: Bless in 4 of 33 fights
+        if not o and fit and 0.15 <= rr < 0.35: o = pick('Dodge')      # recorded Pips Dodge on about a fifth of turns
+        if not o and fit and 'firebolt' in s.flags.get('Pip', ()) and rr > 0.75: o = at('Fire Bolt')
         o = o or at('Sacred Flame')
-    elif nm == 'Tamsin': o = at('longbow', "Hunter's Mark") or at('twin blades', "Hunter's Mark") or at('longbow') or at('twin blades')
+    elif nm == 'Tamsin':
+        if not fit: o = at('longbow', "Hunter's Mark") or at('twin blades', "Hunter's Mark")
+        elif s.round == 1 and rr < 0.5: o = at('longbow', "Hunter's Mark") or at('twin blades', "Hunter's Mark")      # recorded: marked in round 1 in half the fights, rarely after
+        elif s.round == 1 and rr < 0.75: o = at('longbow', 'Ensnaring Strike')
+        o = o or at('longbow') or at('twin blades')
     elif nm == 'Sereth':
-        if s.slots['Sereth'] and len(s.sleep_block(h)) >= 2 and s.round <= 2: o = pick('Sleep')
+        if not fit and s.slots['Sereth'] and len(s.sleep_block(h)) >= 2 and s.round <= 2: o = pick('Sleep')      # recorded Sereths never cast Sleep in 12 fights: Fire Bolt, with Shield kept for a hit
         o = o or at('Fire Bolt')
     elif nm == 'Brannoc':
         # Recorded Brannocs (23 road fights, 9 vault fights) never fell: they stab a foe a friend is already fighting, for Sneak Attack,
@@ -803,7 +814,9 @@ def table_pick(s, h, O=None):
         o = o or at('shortbow') or at('light crossbow') or pick('Dodge') or at('shortsword')
     elif nm == 'Corin':
         if down: o = at('Vicious Mockery', 'Healing Word')
-        o = o or (at('Vicious Mockery', 'Bardic Inspiration') if s.round == 1 else None) or at('Vicious Mockery')
+        if not o and fit and s.round == 1 and s.fi == 1 and s.slots['Corin'] and rr < 0.55:      # recorded: Dissonant Whispers at the leader to open the vault fight, 6 of 11
+            c = [x for x in O if 'Dissonant' in x[0][0] and len(x[0]) == 1]; o = c[0] if c else None
+        o = o or (at('Vicious Mockery', 'Bardic Inspiration') if s.round == 1 and (not fit or rr < 0.4) else None) or at('Vicious Mockery')
     return o or O[0]
 def result(s):
     """The map's Exits table: lose if the party was beaten; partial if the receipt burned; else win."""

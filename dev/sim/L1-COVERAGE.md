@@ -115,6 +115,33 @@ No Lantern fault found in the numbers. Saves, conditions and once-a-fight uses a
 
 **Pip's slots (the new-heroes game): a recorder fault, not Lantern's.** Lantern's own lines run 2, 1, 0 and "slots 0 of 2" into the vault. The record's second fight says he starts with 2. The recorder wrote his maximum. Its page (`v12/app/recorder.md`) needs the line tightened when no test is running.
 
+## Replayed against the recorded fights (1 January, 15:00)
+
+`replay_best.py` (new: the older replay tools only drive the older engine). 33 recorded natural-play hero level 1 fights in `dev/tests/l1-records` (no test brief told the players what to do), each started in the engine from its own recorded squares, hit points, slots, cards, loadout, foe numbers and turn order, and played 400 times.
+
+| Fight, party | Fights | Damage taken: real, engine | Rounds: real, engine | Falls: real, engine | Where the real fights sit in the engine's spread |
+|---|---|---|---|---|---|
+| Road, new heroes | 10 | 13.8, 12.2 | 3.10, 3.18 | 0.50, 0.36 | 58% |
+| Road, old heroes | 12 | 12.3, 11.9 | 3.33, 3.34 | 0.67, 0.59 | 53% |
+| Vault, new heroes | 11 | 15.4, 15.2 | 3.55, 4.18 | 0.64, 0.64 | 53% |
+
+50% would be dead centre. Before the habits were refitted the road fight with the new heroes read 13.8 against 10.3 and sat at 66%.
+
+**The habits were the gap, not the rules.** Move by move, real tables and the engine's old habits differed widely:
+
+| Hero | Real tables (33 fights) | The old habit | Now |
+|---|---|---|---|
+| Hilda | Dodges on 28 of 91 turns: walks up and holds the line | Never dodged | Dodge 38% of turns |
+| Sereth | Never cast Sleep in 12 fights; Fire Bolt, Shield when hit | Sleep in rounds 1 and 2 | No Sleep |
+| Pip | Bless in 4 of 33 fights; Dodge about a fifth of turns; Healing Word when a friend is hurt | Bless every fight | Bless 15%, Dodge 20% |
+| Tamsin | Hunter's Mark in round 1 in half the fights, rarely after; Ensnaring Strike a quarter | Marked every turn she could | As recorded |
+| Corin | Dissonant Whispers to open the vault fight (6 of 11); Bardic Inspiration under half the time | Inspiration every round 1, no Whispers | As recorded |
+| Brannoc | Blade in round 1, then often his bow | Blade throughout | Not yet refitted: the blades loadout has no bow move in the engine |
+
+`HABIT=old` gives the 31 December habits back. Effect on the whole Dragon mission (table play, 2000): old heroes 2.07 to 1.87 falls, new heroes 2.30 to 2.37; the Mill 1.14 to 1.10 and 1.10 to 1.02.
+
+Still different after refitting: the vault fight runs half a round longer in the engine (4.18 against 3.55).
+
 ## Still to do
 
 1. (Done.)
@@ -122,4 +149,5 @@ No Lantern fault found in the numbers. Saves, conditions and once-a-fight uses a
 3. Each move checked against how Lantern ran it in the recorded AI-to-AI tests (dev/tests/scenarios), and recorded fights replayed through the engine.
 4. Whether the replay tools (`lockstep.py`, `dicereplay.py`, `replay.py`, `rounds_compare.py`, `mirror_v12.py`) work with this engine.
 5. (Done: a recorder fault.)
-6. The replay tools are all tied to the older engine (`mapsim`): a replay for `best.py` has to be written. It takes a recorded fight's start and dice and reports the first turn where the engine differs.
+6. (Done: `replay_best.py`.)
+7. Brannoc's switch to his bow after round 1; the vault's extra half round; the sleeping-foe figure on a lone boss; saves and once-a-fight uses against the transcripts; hiding squares by fight.
