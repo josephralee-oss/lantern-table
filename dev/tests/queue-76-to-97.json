@@ -1,0 +1,90 @@
+[
+ {
+  "file": "76-l2-shield-wall.fjob",
+  "content": "{\"fight\": \"dragon-f1-new\", \"scenario\": \"l2-shield-wall\", \"brief\": \"newheroes\", \"repeats\": 3}"
+ },
+ {
+  "file": "77-l2-battle-cry.fjob",
+  "content": "{\"fight\": \"dragon-f1-new\", \"scenario\": \"l2-battle-cry\", \"brief\": \"newheroes\", \"repeats\": 3}"
+ },
+ {
+  "file": "78-l2-hammer-blow.fjob",
+  "content": "{\"fight\": \"dragon-f1-new\", \"scenario\": \"l2-hammer-blow\", \"brief\": \"newheroes\", \"repeats\": 3}"
+ },
+ {
+  "file": "79-l2-watchful.fjob",
+  "content": "{\"fight\": \"dragon-f1-old-first\", \"scenario\": \"l2-watchful\", \"repeats\": 3}"
+ },
+ {
+  "file": "80-l2-taunt.fjob",
+  "content": "{\"fight\": \"dragon-f1-new\", \"scenario\": \"l2-taunt\", \"brief\": \"newheroes\", \"repeats\": 3}"
+ },
+ {
+  "file": "81-l2-vanish.fjob",
+  "content": "{\"fight\": \"dragon-f1-new-fast\", \"scenario\": \"l2-vanish\", \"brief\": \"newheroes\", \"repeats\": 3}"
+ },
+ {
+  "file": "82-l2-poisoner.fjob",
+  "content": "{\"fight\": \"dragon-f1-new-fast\", \"scenario\": \"l2-poisoner\", \"brief\": \"newheroes\", \"repeats\": 3}"
+ },
+ {
+  "file": "83-l2-dirty-trick.fjob",
+  "content": "{\"fight\": \"dragon-f1-new-fast\", \"scenario\": \"l2-dirty-trick\", \"brief\": \"newheroes\", \"repeats\": 3}"
+ },
+ {
+  "file": "84-l2-slippery.fjob",
+  "content": "{\"fight\": \"dragon-f2-new\", \"scenario\": \"l2-slippery\", \"brief\": \"newheroes\", \"repeats\": 3}"
+ },
+ {
+  "file": "85-l2-fast-talk.fjob",
+  "content": "{\"fight\": \"dragon-house-new\", \"scenario\": \"l2-fast-talk\", \"brief\": \"newheroes\", \"repeats\": 3}"
+ },
+ {
+  "file": "86-l2-sanctuary.fjob",
+  "content": "{\"fight\": \"dragon-f1-new-fast\", \"scenario\": \"l2-sanctuary\", \"brief\": \"newheroes\", \"repeats\": 3}"
+ },
+ {
+  "file": "87-l2-pip-faith.fjob",
+  "content": "{\"fight\": \"dragon-f1-new\", \"scenario\": \"l2-pip-faith\", \"brief\": \"newheroes\", \"repeats\": 3}"
+ },
+ {
+  "file": "88-l2-free-blessing.fjob",
+  "content": "{\"fight\": \"dragon-f1-new\", \"scenario\": \"l2-free-blessing\", \"brief\": \"newheroes\", \"repeats\": 3}"
+ },
+ {
+  "file": "89-l2-rest-picks.fjob",
+  "content": "{\"fight\": \"dragon-farm-new\", \"scenario\": \"l2-rest-picks\", \"brief\": \"newheroes\", \"repeats\": 3}"
+ },
+ {
+  "file": "90-l2-disguise.fjob",
+  "content": "{\"fight\": \"dragon-house-new\", \"scenario\": \"l2-disguise\", \"brief\": \"newheroes\", \"repeats\": 3}"
+ },
+ {
+  "file": "91-l2-potent-cantrip.fjob",
+  "content": "{\"fight\": \"dragon-f1-old-first\", \"scenario\": \"l2-potent-cantrip\", \"repeats\": 3}"
+ },
+ {
+  "file": "92-l2-blink-step.fjob",
+  "content": "{\"fight\": \"dragon-f1-old-first\", \"scenario\": \"l2-blink-step\", \"repeats\": 3}"
+ },
+ {
+  "file": "93-l2-tamsin-shots.fjob",
+  "content": "{\"fight\": \"dragon-f1-old-first\", \"scenario\": \"l2-tamsin-shots\", \"repeats\": 3}"
+ },
+ {
+  "file": "94-caltrops-damage-v2.fjob",
+  "content": "{\"fight\": \"dragon-f1-old-first\", \"scenario\": \"caltrops-damage-v2\", \"repeats\": 3}"
+ },
+ {
+  "file": "95-spells-on-sheet.fjob",
+  "content": "{\"fight\": \"mapshop-f1\", \"scenario\": \"spells-on-sheet\", \"repeats\": 3}"
+ },
+ {
+  "file": "96-disarm-hero-on-foe.fjob",
+  "content": "{\"fight\": \"dragon-f1-new-fast\", \"scenario\": \"disarm-hero-on-foe\", \"brief\": \"newheroes\", \"repeats\": 3}"
+ },
+ {
+  "file": "97-disarm-foe-on-hero.fjob",
+  "content": "{\"fight\": \"dragon-f1-new-fast\", \"scenario\": \"disarm-foe-on-hero\", \"brief\": \"newheroes\", \"repeats\": 3}"
+ }
+]
