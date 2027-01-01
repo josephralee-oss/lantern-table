@@ -1,0 +1,44 @@
+# How far the simulator's fight sizes sit from the plain monster sums (1 January 2027)
+
+Source: `cal2.json`. For each map and hero level the sizing search (`resize.py`) found three factors: how many times the plain anchor size a fight must be for the simulator to give its target (main fight 0.5 falls, climax 1.0, the two together 1.5 at rating 1000 on Normal; the optional fight 2.5 where it guards a reward). The plain size is the foes' total hit points times their total damage a round, halved (`plainmap.py`), against an anchor for each hero (`ANCH_ALL`: 65 and 75 at hero level 1, 130 and 150, 195 and 270, 325 and 380). A factor of 1.00 means the plain sum was right. Four heroes unless said.
+
+| Hero level | Map | Main | Climax | Optional | What the engine knows about its fights |
+|---|---|---|---|---|---|
+| 1 | cake | 1.66 | 1.00 | 2.31 | two follower kinds |
+| 1 | crowfoot | 1.15 | 1.35 | 3.13 | pack followers; climax can be talked down |
+| 1 | dragon | 1.15 | 1.17 | 3.69 | climax: reach-the-box challenge, a hazard, two ways in |
+| 1 | goblin | 1.76 | 1.23 | 3.69 | two follower kinds; climax can be talked down |
+| 1 | pirates | 1.77 | 1.24 | 1.63 | two follower kinds |
+| 1 | thornwick | 2.15 | 1.87 | 3.69 | climax can be talked down, two ways in |
+| 2 | mine | 4.88 | 1.89 | 3.75 | climax foes spread out |
+| 2 | pantrymap | 3.56 | 2.29 | 3.71 | plain |
+| 2 | ridge | 3.58 | 2.30 | 2.02 | ranged followers, four hazards and four traps before the main fight; climax can be talked down |
+| 2 | valley | 2.94 | 1.57 | 3.46 | plain |
+| 3 | library | 4.03 | 2.61 | 4.08 | four traps before the main fight |
+| 3 | mapshop | 4.37 | 2.05 | 3.77 | four traps before the main fight |
+| 3 | mine | 5.50 | 1.84 | 3.81 | climax foes spread out |
+| 3 | pantrymap | 4.03 | 2.03 | 3.85 | plain |
+| 4 | circus | 2.99 | 2.60 | 3.15 | pack followers; a challenge in the climax |
+| 4 | clockwork | 3.60 | 1.75 | 3.53 | pack followers and a remote challenge in the climax |
+| 4 | library | 3.45 | 2.95 | 3.53 | four traps before the main fight |
+| 4 | mapshop | 4.13 | 2.62 | 3.46 | four traps before the main fight |
+| 4 | mine | 5.46 | 2.60 | 3.29 | climax foes spread out |
+| 4 | pantrymap | 4.16 | 2.96 | 3.45 | plain |
+| 4 | stargazer | 4.14 | 1.81 | 3.14 | pack followers and a remote challenge in the climax |
+
+| Hero level | Maps | Main: mean (range) | Climax: mean (range) |
+|---|---|---|---|
+| 1 | 6 | 1.61 (1.15 to 2.15) | 1.31 (1.00 to 1.87) |
+| 2 | 4 | 3.74 (2.94 to 4.88) | 2.01 (1.57 to 2.30) |
+| 3 | 4 | 4.48 (4.03 to 5.50) | 2.13 (1.84 to 2.61) |
+| 4 | 7 | 3.99 (2.99 to 5.46) | 2.47 (1.75 to 2.96) |
+
+## Reading it
+
+- **The hero level moves the factor far more than any map does.** Main fights need about 1.6 times the plain sum at hero level 1 and about 4 times from hero level 2. The plain anchors undersell heroes once they have level-up picks, upgrades and more slots. Any chart of multipliers needs a hero level term first.
+- **Within one hero level the map moves it by up to about two times.** Hero level 1 main fights run 1.15 to 2.15; climaxes 1.00 to 1.87. That spread is the map's shape and extras: what the chart of variables has to explain.
+- **Main fights drift more than climaxes** at every hero level from 2. The party is fresh for the main fight and spent for the climax; the plain sum knows neither.
+- **Too few maps to price one variable.** Six at hero level 1, four at 2, three at 3, seven at 4, and a map with one extra usually has two. Hints only: the Dragon (challenge and hazard in the climax) has the lowest hero level 1 factors, so those extras make its foes count for more; Thornwick (talk the climax down, two ways in) the highest.
+- **What this cannot show:** cover, difficult ground and hiding are not in this engine, so they are inside the factor only as far as the board's walls and heights carry them.
+
+Next: tag the 52 played fights (26 `mirror_*.json` files: real falls beside the engine's) with their map variables, for the gap this table cannot see.
