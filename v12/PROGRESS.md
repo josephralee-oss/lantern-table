@@ -1135,3 +1135,23 @@ Tried and NOT the cause: potions in the fight (real tables drank or handed over 
 No cause proven. Unexplained: the engine's heroes do about half the real damage a round once round 1 is over. Records: `dev/tests/l2-records/`.
 
 Joe's rulings of 21:04 written in (clashes 203 and 204) at 21:55, runner waiting: a foe's numbers are not a secret; held by a snare is movement only.
+
+### Overnight, 1 to 2 January: the other hero level 2 fights (jobs 120 to 124)
+
+Question: does the engine, after the evening's fixes (targeting, bonus pairing, scrolls), forecast the hero level 2 fights it has never been fitted to? Only the Mine's first fight was used in fitting. These are the Ridge's two fights (campaign step 1.3, rating 1126) and the Mine's hall (step 2.1, rating 1151).
+
+Cards cut with `make_card.py` from the 29 December campaign (`ridge-f1`, `ridge-f2`, `mine-f2`); `ridge-f1-new` and `ridge-f2-new` have heroes 3 and 4 rewritten by hand as Brannoc (17 hit points, Cunning Action, Vanish) and Corin (15, three slots, Faerie Fire, Mocking wit, Rally). No new-heroes card for the Mine's hall: its story so far leans on Tamsin's bowstring and Sereth's spent slots.
+
+Forecast, table play, 800 fights each, from the page's own row (`load(page=True, traits=True)`), heroes fresh, traps off:
+
+| Job | Card | Runs | Hit points lost | Falls | Rounds | Lost |
+|---|---|---|---|---|---|---|
+| 120 | ridge-f1-new | 6 | 71 | 3.0 | 7.6 | 5% |
+| 121 | ridge-f2-new | 6 | 46 | 0.9 | 5.4 | 1% |
+| 122 | mine-f2 (old heroes) | 6 | 25 | 0.8 | 4.2 | 0% |
+| 123 | ridge-f1 (old heroes) | 3 | 50 | 1.8 | 6.6 | 4% |
+| 124 | ridge-f2 (old heroes) | 3 | 32 | 0.7 | 5.0 | 1% |
+
+Known before the runs: the cards start the heroes as the campaign left them (Ridge F2: Hilda 11 of 20, Second Wind used; Mine hall: Sereth no slots, Action Surge and Channel Divinity used), the forecast starts them fresh, so the review replays each record from its own start (`replay_l2.py`) before comparing. The engine's Ridge rows give every foe 2d4+1 hand to hand with `traits` deciding who shoots; check against the records' foe lines.
+
+24 runs, 8 adventures of the 12 left. Joe's go: 22:35, "schedule a few more level 2 AI to AI over the maps with parties (prioritising the new ones)".
