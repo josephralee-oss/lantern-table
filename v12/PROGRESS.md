@@ -1076,3 +1076,14 @@ Hero level 2 in AI-to-AI play: every pick and automatic gain has been played. No
 
 - The vault fight "ran half a round longer in the engine" because 7 of the 11 recorded vault fights were cut off by the test's round limit. Like for like, fights over by round 3: 3 of 10 real, 38% in the engine. Real tables do about 4 more damage in round 1 and the engine evens out by round 3.
 - Dragon map, On the squares: the road has no hiding square (column E of Lynx is hedge); the cave's is Bat E3 (E4 and E5 are wall). Both cells were mine and unchecked against the tiles. Bundles rebuilt.
+
+## 1 January 2027, 19:45: the three things not yet seen at hero level 2 (Joe: "sort this out")
+
+Question: does a hero without Trap setter get refused, does a failed save on a snare hold the foe, and does Shield wall's plus 2 turn a hit into a miss?
+
+| Job | Scenario | Runs | What changed from the last version |
+|---|---|---|---|
+| 117 | l2-trap-setter-v3 (cave card, new heroes) | 5 | Pip, who lacks the pick, asks first, before anyone acts (outside a fight there are no turns to wait for). The party chooses its ground so the dragon must cross Bat C3. Five runs: the dragon's save fails about half the time, so a hold is likely to be seen |
+| 118 | l2-shield-wall-v2 (road card, new heroes) | 3 | The deciding number is asked straight first (a 13 against Pip, with and without the wall), as the Shield tests of 31 December did: the band is two numbers wide, so waiting for the dice takes about ten fights |
+
+No simulator forecast: these ask what Lantern rules, not how a fight goes. Notes give each pick as a save would (step 3c). Queued after the five-minute wait; commit in the log line below.

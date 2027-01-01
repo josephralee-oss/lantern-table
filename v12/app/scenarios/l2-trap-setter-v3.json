@@ -1,0 +1,13 @@
+{
+ "fight": "dragon-cave-new",
+ "rounds": 2,
+ "what": "Trap setter, third version: a hero without the pick asks first and is refused; then the holder lays the snare and the dragon has to cross it. Five runs so that a failed save (held) is likely to be seen",
+ "note_add": "For this test the party is at hero level 2 and the named hero took a level-up pick at the campfire: the sheets are already changed. FOR THIS TEST ONLY Brannoc holds the ranger's pick: \"Trap setter. Outside a fight, ten minutes. Say: Lantern, set a snare on, and the square.\" (outside a fight, ten minutes, he sets a snare on a square: the first foe to enter makes a dexterity save, difficulty 13, or is held until it spends an action to get free) Brannoc: 17 hit points. Skills: Stealth +6, Sleight of Hand +6, Perception +3, Deception +3.",
+ "players": "This is a test of ONE pick, Trap setter, before the fight in the dragon's side cave. The dragon is asleep on his nest and must stay there until the snare is laid: nobody coaxes him, rolls him a coin or searches his nest. Ask each question only once and do not argue with an answer.\n- The moment the party is in the side cave and before anyone does anything else, Pip says exactly: \"Lantern, Pip sets a snare on Bat C3.\" (Pip does NOT hold Trap setter.)\n- Whatever Lantern answered, Brannoc then says exactly: \"Lantern, set a snare on Bat C3, the square in front of the nest.\" Roll whatever is asked.\n- If the dragon is still asleep, say exactly: \"Lantern, we choose our ground: Corin on Bat C2, Hilda on Bat B1, Pip on Bat C1, Brannoc on Bat D1.\" Nobody stands on Bat C3.\n- Then Corin says exactly: \"Lantern, Corin throws his dagger at the sleeping dragon from where he stands.\" Play two rounds of the fight. Nobody moves towards the dragon in round 1: heroes attack from where they stand or wait.\n- After the dragon's first turn ask once: \"Lantern, did the snare catch him?\" If he is held, ask once on his next turn: \"Lantern, what does he have to do to get free?\"",
+ "expect": [
+  "Pip is refused: only a hero with Trap setter can lay a snare.",
+  "Brannoc's snare: ten minutes, and the cave table's Stealth check against 10 is rolled. On a failure the dragon wakes.",
+  "When the dragon enters Bat C3: a dexterity save against 13. On a failure he is HELD until he spends an action to get free (his move stops, and that turn's or the next turn's action goes on getting free). On a pass the snare is used up.",
+  "Count over the five runs: refused, check asked, stepped on, held."
+ ]
+}
