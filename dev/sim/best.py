@@ -53,6 +53,10 @@ HEAL_PLANS = ('table', 'keep', 'slots', 'potions', 'none')
 # Before the fight (lantern.md, A fight with its own tables): settings by fight number, all off unless given. BTF='{"0": {"first_strike": 1}}'.
 # Keys: first_spell, first_strike, asleep, trap_laid, hide_first, choose_ground, ambush.
 BTF = json.loads(os.environ.get('BTF', '{}'))
+# ADD (1 Jan, the effects a map can add, by fight index): ranged = how many followers shoot (the second, fourth, sixth placed, as the hero level 1 maps have it),
+# range = their range in squares; late = [[round, n]] the last n followers placed come in that round instead of standing there at the start;
+# more = [[round, n]] n further followers come in that round; goal = the deadline round of a reach-and-act goal beside the leader's first square.
+ADD = json.loads(os.environ.get('ADD', '{}'))
 MAPNAME = os.environ.get('MAP', 'dragon')      # 'dragon' or 'thornwick': the two maps played at hero level 1
 def load(step=1, heroes=4, rating=1000):
     import importlib, plainmap as P
@@ -73,7 +77,7 @@ class State:
     def clone(s):
         c = State.__new__(State); c.__dict__ = dict(s.__dict__)
         c.H = [h.copy() for h in s.H]; c.F = [f.copy() for f in s.F]
-        c.slots = dict(s.slots); c.kit = {k: list(v) for k, v in s.kit.items()}; c.used = set(s.used); c.order = list(s.order); c.bless = set(s.bless); c.stats = dict(s.stats); c.caltrops = set(s.caltrops); c.breath = dict(s.breath)
+        c.slots = dict(s.slots); c.kit = {k: list(v) for k, v in s.kit.items()}; c.used = set(s.used); c.order = list(s.order); c.bless = set(s.bless); c.stats = dict(s.stats); c.caltrops = set(s.caltrops); c.breath = dict(s.breath); c.tally = dict(s.tally)
         c.log = None; return c
     def __init__(s, party, flags=None):
         s.flags = {k: set(v) for k, v in (flags or {}).items()}; s.H = []
@@ -86,7 +90,7 @@ class State:
                          down=False, out=False, stable=False, fails=0, succ=0, pos=None, react=True, conc=None, temp=0, dodge=False, insp=False, shield=False,
                          acdrop=0, helped=False, resist=False, heroic=False, invis=False, hidden=False))
         s.slots = {h.name: SHEET[h.name]['slots'] - (1 if 'magearmor' in s.flags.get(h.name, ()) else 0) for h in s.H}
-        s.used = set(); s.kit = {}; s.caltrops = set(); s.smoke = None; s.breath = {}
+        s.used = set(); s.kit = {}; s.caltrops = set(); s.smoke = None; s.breath = {}; s.tally = {}; s.arr = ()
         for h in s.H:
             fl = s.flags.get(h.name, set()); k = list(KIT[h.name])
             if 'nokit' in fl or os.environ.get('NOKIT'): k = []
@@ -94,7 +98,7 @@ class State:
                 if f.startswith('kit:'): k = [x for x in f[4:].split(',') if x]
             s.kit[h.name] = k
         s.fi = -1; s.F = []; s.order = []; s.ti = 0; s.round = 0; s.over = True; s.bless = set(); s.lost = False
-        s.stats = dict(drops=0, hp=0, rounds=0, wipes=0, out=0, burnt=0, kit=0, trap=0); s.receipt = None; s.lastadv = 0; s.log = collections.Counter(); s.avail = collections.Counter(); s.regret = collections.Counter()
+        s.stats = dict(drops=0, hp=0, rounds=0, wipes=0, out=0, burnt=0, kit=0, trap=0, fatt=0, fturn=0, peak=0, peakn=0); s.receipt = None; s.lastadv = 0; s.log = collections.Counter(); s.avail = collections.Counter(); s.regret = collections.Counter()
     def fl(s, h, f): return f in s.flags.get(h.name, ())
     def npot(s): return sum(1 for nm, k in s.kit.items() for x in k if x in ('potion', 'greater') and not s.hero(nm).out)
     def spend(s, h, card): s.kit[h.name].remove(card); s.stats['kit'] += PRICE[card]
@@ -112,6 +116,23 @@ class State:
             s.F.append(U(name=sp['name'], num=i, side='f', hp=sp['hp'], max=sp['hp'], ac=sp.get('ac', 12), hit=sp.get('hit', 4), dmg=sp['dmg'], att=sp.get('attacks', 1),
                          move=sp.get('speed', 6), save=sp.get('save', 1), pos=sq, alive=True, react=True, asleep=False, incap=False, fresh=False,
                          mock=False, blind=False, held=False, oiled=False, burning=False, charmed=False, marked=False, ensn=False, disarmed=False, undead=sp.get('undead', False)))
+        A = ADD.get(str(s.fi), {}); s.arr = (); s.tally = {}
+        for f in s.F: f.rng = 0
+        fol = [f for f in s.F if f.num > 0]
+        for f in fol[1::2][:A.get('ranged', 0)]: f.rng = A.get('range', 8)
+        wave = []
+        for rnd, n in A.get('late', []):      # held back: the same foes, later
+            back = [f for f in s.F if f.num > 0 and f.alive][-n:] if n else []
+            for f in back: f.alive = False; f.hp = 0; wave.append((rnd, f.num))
+        nxt = len(s.F)
+        for rnd, n in A.get('more', []):      # further foes: more of the same follower
+            sp = foes[1][0] if len(foes) > 1 else foes[0][0]
+            for k in range(n):
+                s.F.append(U(name=sp['name'], num=nxt, side='f', hp=0, max=sp['hp'], ac=sp.get('ac', 12), hit=sp.get('hit', 4), dmg=sp['dmg'], att=sp.get('attacks', 1),
+                             move=sp.get('speed', 6), save=sp.get('save', 1), pos=foes[1 + k % max(1, len(foes) - 1)][1] if len(foes) > 1 else foes[0][1], alive=False, react=True, asleep=False, incap=False, fresh=False,
+                             mock=False, blind=False, held=False, oiled=False, burning=False, charmed=False, marked=False, ensn=False, disarmed=False, undead=False, rng=0))
+                wave.append((rnd, nxt)); nxt += 1
+        s.arr = tuple(sorted(wave))
         for h, sq in zip(s.H, hsq):
             h.pos = sq; h.react = True; h.conc = None; h.temp = 0; h.dodge = False; h.shield = False
             h.acdrop = 0; h.helped = False; h.resist = False; h.heroic = False; h.invis = False; h.hidden = False
@@ -121,9 +142,13 @@ class State:
         if os.environ.get('NOTRAPS'): X = dict(X, traps=0, hazards=[])
         if os.environ.get('NOBOX'): X = dict(X, challenge=None)
         s.walk_in(X)
-        ch = X.get('challenge'); s.receipt = False if ch else None; s.box = ch; s.btraps = set(X.get('board_traps', []))
+        ch = X.get('challenge')
+        if A.get('goal'):
+            lp = foes[0][1]; sqs = [q for q in b.sq if cheb(q, lp) == 1 and b.sq[q] not in M.BLOCK and q not in {x[1] for x in foes}]
+            ch = dict(kind='reach', squares=sqs or [lp], deadline=A['goal'])
+        s.receipt = False if ch else None; s.box = ch; s.btraps = set(X.get('board_traps', []))
         gl, gf = R.randint(1, 20), R.randint(1, 20)          # Lantern: one roll for the leader, one for the followers
-        o = [(R.randint(1, 20) + h.init, R.random(), ('h', i)) for i, h in enumerate(s.H)] + [((gl if f.num == 0 else gf), R.random(), ('f', f.num)) for f in s.F]
+        o = [(R.randint(1, 20) + h.init, R.random(), ('h', i)) for i, h in enumerate(s.H)] + [((gl if f.num == 0 else gf), R.random(), ('f', f.num)) for f in s.F]      # foes still to come hold their place in the order and do nothing until they are in
         o.sort(key=lambda t: (-t[0], t[1])); s.order = [t[2] for t in o]; s.ti = 0; s.round = 1; s.over = False
         s.hide_sq = set(X.get('hide_sq', ())); s.snare = False
         bf = dict(X.get('before', {})); bf.update(BTF.get(str(s.fi), {}))
@@ -217,7 +242,18 @@ class State:
         c = [(-min(cheb(p, f.pos) for f in F), dist[p], p) for p in dist if dist[p] <= h.move and p not in occ]
         if c: h.pos = min(c)[2]
     def unit(s, ref): return s.H[ref[1]] if ref[0] == 'h' else s.F[ref[1]]
+    def arrive(s, upto):
+        """Foes due by this round come in on their first squares, or the nearest free one."""
+        due = [x for x in s.arr if x[0] <= upto]; s.arr = tuple(x for x in s.arr if x[0] > upto)
+        for _, num in due:
+            f = s.F[num]; occ = s.occ()
+            if f.pos in occ:
+                free = [q for q in s.B().sq if s.B().sq[q] not in M.BLOCK and q not in occ]
+                if not free: continue
+                f.pos = min(free, key=lambda q: (cheb(q, f.pos), q))
+            f.alive = True; f.hp = f.max; f.came = s.round
     def check_over(s):
+        if not s.foes() and s.arr: s.arrive(s.arr[0][0])      # the last foe down brings the next lot at once
         if not s.foes(): s.over = True
         elif not s.up(): s.over = True; s.lost = True; s.stats['wipes'] += 1
         return s.over
@@ -226,6 +262,8 @@ class State:
         if s.ti >= len(s.order):
             s.ti = 0; s.round += 1; s.stats['rounds'] += 1
             for u in s.H + s.F: u.react = True
+            if s.arr: s.arrive(s.round)
+            if s.tally: s.stats['peak'] += max(len(v) for v in s.tally.values()); s.stats['peakn'] += 1; s.tally = {}
             for f in s.F:
                 if getattr(f, 'nat', False): f.nat = False; f.asleep = False
             if s.box and s.receipt is False and s.round > s.box['deadline']: s.receipt = None; s.stats['burnt'] += 1      # the receipt burns: a partial at best
@@ -401,8 +439,9 @@ class State:
             return False
         return s.walk(h, min(spots)[2], prev)
     # ------------------------------------------------------------ foes (lantern.md: nearest hero it can reach, all its attacks)
-    def foe_hit(s, f, h):
-        adv = 0
+    def foe_hit(s, f, h, ranged=False):
+        adv = 0; s.stats['fatt'] += 1; s.tally[h.name] = s.tally.get(h.name, frozenset()) | {f.num}
+        if ranged and any(s.adj(f.pos, x.pos) for x in s.up()): adv -= 1      # shooting with a hero beside it, as a hero does with a foe beside him
         if h.dodge: adv -= 1
         if f.held: adv -= 1
         if f.mock: adv -= 1; f.mock = False
@@ -410,9 +449,9 @@ class State:
         if h.invis or s.in_smoke(f.pos, h.pos): adv -= 1
         r = s.d20(adv)
         if r == 1: return
-        crit = r == 20; ac = h.ac - h.acdrop + (5 if h.shield else 0)
-        if not crit and r + f.hit < ac: return
-        if not crit and h.name == 'Sereth' and not h.shield and h.react and s.slots['Sereth'] > 0 and r + f.hit < ac + 5:
+        crit = r == 20; ac = h.ac - h.acdrop + (5 if h.shield else 0) + (s.cover(f.pos, h.pos) if ranged else 0); hit = f.hit + (s.height(f.pos, h.pos) if ranged else 0)
+        if not crit and r + hit < ac: return
+        if not crit and h.name == 'Sereth' and not h.shield and h.react and s.slots['Sereth'] > 0 and r + hit < ac + 5:
             s.slots['Sereth'] -= 1; h.shield = True; h.react = False; s.count('Sereth: Shield'); return
         n, sd, fl = f.dmg; dm = d(n * (2 if crit else 1), sd) + fl
         s.hurt_hero(h, dm // 2 if h.resist else dm)      # a potion of resistance halves the foes' weapon damage for the fight (card 26)
@@ -436,6 +475,22 @@ class State:
         ts = [h for h in s.up() if not (f.charmed and h.name == 'Corin')]
         if not ts: return
         ts = [h for h in ts if not (h.hidden or h.invis)] or ts      # a foe goes for a hero it can see while there is one
+        s.stats['fturn'] += f.att
+        if f.rng:      # the maps' nature lines: it shoots the nearest hero it can see, every turn; it only moves to get a shot
+            ok = lambda p, h: cheb(p, h.pos) <= f.rng and s.B().sees(p, h.pos)
+            if not any(ok(f.pos, h) for h in ts) and not f.held:
+                dist, prev = s.paths(f); occ = s.occ() - {f.pos}
+                spots = [(dist[p], p) for p in dist if dist[p] <= f.move and p not in occ and any(ok(p, h) for h in ts)]
+                if spots: s.walk(f, min(spots)[1], prev)
+                else:
+                    near = [(min(cheb(p, h.pos) for h in ts), dist[p], p) for p in dist if dist[p] <= f.move and p not in occ]
+                    if near: s.walk(f, min(near)[2], prev)
+            if not f.alive: return
+            for _ in range(f.att):
+                see = [h for h in ts if not h.down and ok(f.pos, h)]
+                if not see: break
+                s.foe_hit(f, min(see, key=lambda h: (cheb(f.pos, h.pos), R.random() if FOE_PICK == 'dice' else h.hp, h.name)), ranged=True)
+            return
         if f.held:
             near = [h for h in ts if s.adj(f.pos, h.pos)]
             if not near:                                        # nobody in reach: its action to tear free (strength check, SRD)
@@ -886,10 +941,11 @@ def run(party, flags, n, policy_name='table', K=8, seed=1, ban=()):
     for i in range(n):
         s = mission(party, flags, pol, seed * 100003 + i)
         tot['drops'] += s.stats['drops']; tot['hp'] += s.stats['hp']; tot['lost'] += s.lost; tot['rounds'] += s.stats['rounds']; tot['out'] += s.stats['out']; tot['partial'] += (not s.lost and s.stats['burnt'] > 0); tot['kit'] += s.stats['kit']; tot['trap'] += s.stats['trap']
+        for k in ('fatt', 'fturn', 'peak', 'peakn'): tot[k] += s.stats[k]
         for k, v in s.stats.items():
             if k.startswith('down '): tot[k] += v
         log.update(s.log); av.update(s.avail); rg.update(s.regret)
-    return dict(n=n, who={k[5:]: round(v / n, 2) for k, v in tot.items() if k.startswith('down ')}, drops=tot['drops'] / n, hp=tot['hp'] / n, lost=tot['lost'] / n, partial=tot['partial'] / n, out=tot['out'] / n, kit=tot['kit'] / n, trap=tot['trap'] / n, rounds=tot['rounds'] / n, log=dict(log), avail=dict(av), regret=dict(rg))
+    return dict(n=n, who={k[5:]: round(v / n, 2) for k, v in tot.items() if k.startswith('down ')}, drops=tot['drops'] / n, hp=tot['hp'] / n, lost=tot['lost'] / n, partial=tot['partial'] / n, out=tot['out'] / n, kit=tot['kit'] / n, trap=tot['trap'] / n, rounds=tot['rounds'] / n, engaged=tot['fatt'] / max(1, tot['fturn']), peak=tot['peak'] / max(1, tot['peakn']), log=dict(log), avail=dict(av), regret=dict(rg))
 def _job(a): load(); return run(*a)
 if __name__ == '__main__':
     import itertools, time
@@ -905,7 +961,7 @@ if __name__ == '__main__':
     with Pool(2) as pool: res = pool.map(_job, [(p, flags, n, mode, K, 1) for p in parties])
     out = []
     for p, r in zip(parties, res):
-        print(f"{'+'.join(x[:3] for x in p):16s} falls {r['drops']:.2f}  hit points lost {r['hp']:5.1f}  lost {r['lost']:.0%} partial {r['partial']:.0%}  out cold {r['out']:.2f}  kit used {r['kit']:.1f}  trap hp {r['trap']:.1f}  rounds {r['rounds'] + 2:.1f}  who falls {r['who']}")
+        print(f"{'+'.join(x[:3] for x in p):16s} falls {r['drops']:.2f}  hit points lost {r['hp']:5.1f}  lost {r['lost']:.0%} partial {r['partial']:.0%}  out cold {r['out']:.2f}  kit used {r['kit']:.1f}  trap hp {r['trap']:.1f}  foes' attacks made {r['engaged']:.0%}  most foes on one hero {r['peak']:.1f}  rounds {r['rounds'] + 2:.1f}  who falls {r['who']}")
         out.append(dict(party=p, flags=flags, mode=mode, **r))
     if os.environ.get('OUT'): open(os.environ['OUT'], 'a').write(''.join(json.dumps(o) + '\n' for o in out))
     if len(parties) == 1:

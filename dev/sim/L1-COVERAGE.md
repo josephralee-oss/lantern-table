@@ -185,3 +185,22 @@ Not an engine fault: the recorded fights were cut short. Seven of the eleven rec
 5. (Done: a recorder fault.)
 6. (Done: `replay_best.py`.)
 7. (Settled: the sleeping foe. The records, like for like, give 0.78; the engine 0.8 to 0.9. See DRIFT.md.) (Settled: the vault's half round was cut-off records.) Open: foes' saves against the transcripts (Lantern rolls them without saying the number needed); hiding squares by fight (the Dragon's table corrected, clash 202: none on the road, Bat E3 in the cave); a whole recorded mission replayed, not only single fights.
+
+## Effects a map can add (built 1 January 2027, evening)
+
+Joe's frame: measure what a variable causes, not what it is. Seven effects plus a deadline. State in `best.py`:
+
+| Effect | In the simulator | Checked against recorded play |
+|---|---|---|
+| Turns to reach a target | Yes (path costs) | Yes |
+| Foes that can attack one hero at once | Yes, now reported ("most foes on one hero") | No |
+| Bonus or penalty on attacks (cover, height) | Yes, now for foes that shoot too | Partly |
+| Free turns before round 1 | Yes (`BTF`) | Yes |
+| Hit points lost outside the blows | Yes (traps on the way and on the squares) | Partly |
+| Foes arriving later | Yes, new (`ADD` late and more) | No |
+| Hero actions not attacking, and a deadline | Yes, new on any fight (`ADD` goal) | Vault only |
+| Foes that shoot | Yes, new (`ADD` ranged, range) | No |
+
+Not built: someone to protect; a thing to use other than a goal; foes with their own movement costs (the Pirates swim); reading a generated map. Only the Dragon and the Mill are loaded.
+
+`effects_alone.py` plays each effect alone on the four fights; results in `dev/tests/variables/effects-alone-*.json`. With no `ADD` and no `BTF` the engine gives the same numbers as before (checked on 600 missions, same seeds).
