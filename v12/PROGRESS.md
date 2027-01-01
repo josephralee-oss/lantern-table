@@ -1155,3 +1155,5 @@ Forecast, table play, 800 fights each, from the page's own row (`load(page=True,
 Known before the runs: the cards start the heroes as the campaign left them (Ridge F2: Hilda 11 of 20, Second Wind used; Mine hall: Sereth no slots, Action Surge and Channel Divinity used), the forecast starts them fresh, so the review replays each record from its own start (`replay_l2.py`) before comparing. The engine's Ridge rows give every foe 2d4+1 hand to hand with `traits` deciding who shoots; check against the records' foe lines.
 
 24 runs, 8 adventures of the 12 left. Joe's go: 22:35, "schedule a few more level 2 AI to AI over the maps with parties (prioritising the new ones)".
+
+Job 120 started 22:38:14 (runner was waiting; cards pushed 22:32, queued after five minutes). First record read at 22:41: Brannoc and Corin in the order, Faerie Fire cast, no Tamsin or Sereth anywhere. The table's row for the Ridge's first fight: Old Flint 35 hit points, five hurlers 15, armour class 13, +4 (+6 from the outcrop), 1d6+3, range 12, four raised squares. The forecast above used Flint 29 and 2d4+1 hand to hand: replay from the record before comparing.
