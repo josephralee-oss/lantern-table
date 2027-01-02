@@ -1244,3 +1244,24 @@ Reading: at hero level 1 best play is no better than table play, which says the 
 - Changed in `best.py`: Brannoc's shortbow habit from hero level 2 (0.55 to 0.15), his slip-away habit off; switches NEARP, BLESSP, FFHABIT added, all off. Neither change moved the Ridge result. Hero level 1 and the old party's hero level 2 unchanged checks as before.
 - Hero level 3 rulings pencilled by Joe (`dev/sim/L3-RULINGS.md`, section 4); nothing written to the pages or the engine for them.
 - Not done: the port from the earlier engine, piece by piece, each proven on the gate.
+
+### 2 January 2027, 12:50. Three more maps at hero level 2: first fights (jobs 125 to 130)
+
+Question: do the two simulators hold on hero level 2 maps neither has ever been compared with? Only the Ridge and the Mine have real fights at this level; the Valley Road, the Giant's Pantry and the Hollow Moon Circus have sizing pages and none. Joe's go at 12:20 and 12:21 (runner restarted by him at 12:19: 0 of 30 used). Both parties on every fight.
+
+Cards, **written by hand** (`v12/app/fights/valley-f1`, `pantry-f1`, `circus-f1`, each with `-new`): none of these maps has a played run at hero level 2 to cut from. Each takes the save, party and kit of a cut card at the same campaign step (Valley Road: `ridge-f1`, step 1.3, rating 1126; Pantry and Circus: `mine-f1`, step 2.1, rating 1151) and a short note that puts the party, fresh, at the moment the first fight starts. So nothing on the way in was played: no traps, no searches. The builder is `dev/sim/mkcards.py`.
+
+Simulator map files checked against the pages before the run (start squares, order of foes, printed squares): `valley.py`, `pantrymap.py`, `circus.py` all match for F1 and F2. Found on the way: `best.load(page=True)` rebuilds a row from the sizing formula and does not add the page's step raise (Valley Road "70 more"), so it set up four moths where the page prints five; and `cal2.json` has no Circus entry for hero level 2. `dev/sim/forecast.py` now reads the row from the rating page itself.
+
+Forecast, moves engine (not through the gate at this hero level), table play, 400 fights, the page's own row, heroes fresh, traps off:
+
+| Job | Card | Runs | Row | Hit points lost | Falls | Rounds | Lost |
+|---|---|---|---|---|---|---|---|
+| 125 | valley-f1 | 3 | 1125: Old Dusk 29, 5 moths 15, 2d4+1 | 57 | 1.9 | 8.1 | 12% |
+| 126 | valley-f1-new | 2 | same | 81 | 3.0 | 8.6 | 19% |
+| 127 | pantry-f1 | 3 | 1125: Old Gnash 31, 5 rats 15, 2d4+1 | 61 | 1.7 | 8.3 | 11% |
+| 128 | pantry-f1-new | 2 | same | 82 | 2.8 | 9.0 | 7% |
+| 129 | circus-f1 | 3 | 1125: Maestro 33, 4 monkeys 15, 2d4+1 | 49 | 1.3 | 6.8 | 4% |
+| 130 | circus-f1-new | 2 | same | 75 | 2.7 | 8.1 | 11% |
+
+These read high beside the pages' own target (about half a fall in a main fight at this rating), as the engine did at the Ridge's first fight. No earlier-engine forecast was made; both engines are replayed from each record's own start in the review. The second fights (15 runs) are to be cut from these runs' real end states.
