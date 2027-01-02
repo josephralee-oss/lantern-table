@@ -1265,3 +1265,17 @@ Forecast, moves engine (not through the gate at this hero level), table play, 40
 | 130 | circus-f1-new | 2 | same | 75 | 2.7 | 8.1 | 11% |
 
 These read high beside the pages' own target (about half a fall in a main fight at this rating), as the engine did at the Ridge's first fight. No earlier-engine forecast was made; both engines are replayed from each record's own start in the review. The second fights (15 runs) are to be cut from these runs' real end states.
+
+**Job 125 (valley-f1, old heroes), finished 12:59, reviewed 13:30.** Three fights, all won. Lantern set the page's row up each time (Old Dusk 29, five moths 15, the fight's own squares).
+
+| | Real | Forecast | Earlier engine from each record's start | Moves engine from each record's start |
+|---|---|---|---|---|
+| Hit points lost | 32, 31, 40 (34.3) | 57 | 36.6 (110%) | 39.8 (120%) |
+| Falls | 0, 0, 2 | 1.9 | 0.70 | 0.92 |
+| Rounds | 7, 5, 4 | 8.1 | 4.6 | 5.4 |
+
+Both engines inside the line on a map neither had been compared with. The forecast read far higher than the replay of the same fights: `forecast.py` starts a bare party (no kit, rolled order), the replay starts each hero with what the record says they carry. So a forecast from a bare party is not a fair forecast; the ones above for jobs 126 to 130 carry the same fault.
+
+Recorder's problems, checked against the transcript: a STATE line left with a self-correction; an option D offered with no PICK line; levelled-up hit points announced before the boxes were written; Bless dice for attacks not in a DICE line; Wenna's token put back on a square Hilda stood on; foes' initiative given with no DICE line. None changes a fight's numbers.
+
+`valley-f2` written by hand from the real end of the second run (the middle one): Hilda 18 of 20, Pip 11 of 17 with one slot, Tamsin 13 of 20 with one free mark, Sereth 12 of 12 with one slot, cards 41 and 42 used, Wenna's cordial with Pip. The map says the nights restore nothing, and the card has the party use nothing on the road. Queued as job 131 (3 runs) behind job 130.

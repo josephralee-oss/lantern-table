@@ -12,6 +12,7 @@ SETS = [  # label, hero level, records, step, module, fight, moves-engine enviro
     ('Map Shop F1, old heroes', 3, T + 'fight-tests/mapshop-f1/data.jsonl', '2.2', 'mapshop', 'F1', dict(RMAP='mapshop', RSTEP='2.2', RLEVEL='3')),
     ('Pantry F1, old heroes', 4, T + 'fight-tests/pantry-f1/data.jsonl', '2.3', 'pantrymap', 'F1', None),
     ('Circus F2, old heroes', 4, T + 'fight-tests/circus-f2/data.jsonl', '2.6', 'circus', 'F2', None),
+    ('Valley Road F1, old heroes', 2, T + 'l2-records/valley-f1-2jan-data.jsonl', '1.3', 'valley', 'F1', dict(RMAP='valley', RSTEP='1.3')),
     ('Ridge F1, new heroes', 2, T + 'l2-records/ridge-f1-new-2jan-data.jsonl', None, None, None, dict(RMAP='ridge', RSTEP='1.3')),
     ('Ridge F2, new heroes', 2, T + 'l2-records/ridge-f2-new-2jan-data.jsonl', None, None, None, dict(RMAP='ridge', RSTEP='1.3')),
     ('Mine F1, new heroes', 2, T + 'l2-records/mine-f1-new-1jan-data.jsonl', None, None, None, dict(RMAP='mine', RSTEP='2.1'))]

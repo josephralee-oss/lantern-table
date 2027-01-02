@@ -1,0 +1,32 @@
+# Second-fight cards for maps with no played run to cut from: the party as a real first-fight run left it (2 Jan 2027).
+import json, os, sys
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../v12/app/fights'))
+def make(name, base, made, step, rating, mapf, rat, note, say):
+    b = json.load(open(base + '.json', encoding='utf8'))
+    card = dict(name=name, made_from=made, fight_reply=0, step=step, rating=str(rating), map=mapf, rating_page=rat, pages=b['pages'], save=b['save'], note=note,
+                since='(Nothing more has been said since the note.)', say=say)
+    json.dump(card, open(name + '.json', 'w', encoding='utf8'), indent=1, ensure_ascii=False); print(name, len(note))
+VALLEY_OLD = """FIGHT ENDED: F1
+RATING PLAYED: 1126
+STEP: 1.3
+
+**Just now, not yet answered:** on the third day the party has walked into Lamp Lane (A5, on Lynx), the last lane before the town. F2 (the hounds in Lamp Lane) starts NOW: the hound-keeper and her shadow hounds step out of the hedges ahead. Clear the board, lay Lynx, set the fight up from its own table, let her ask for the bundle once, then roll initiative whatever the answer.
+
+**Game:** The Valley Road (maps/valley-road.md), Challenge, Normal. Adults and older children. Players roll their heroes, Lantern rolls foes. Kit 10. Level-up to hero level 2 is applied. Player 1 Hilda, Player 2 Pip, Player 3 Tamsin, Player 4 Sereth. No game name. Lantern Tavern not yet introduced. All tips are finished: give no more. Rating page maps/valley-road-rating-2-4.md, already read. At 1126: F2 row 1125, the hound-keeper +0 hit points (27), 4 shadow hounds. F3 row 1125, Mossback +0 (135), not fought.
+
+**Heroes** (no injuries; all have 3 Fate tokens, none spent; the two nights on the road restored nothing, and nothing was used or healed on the way)
+- **Hilda:** hit points 18 of 20. Gold 63. Carry 14. In use 6, 7, 8. Carried 9, 9, 14, 21. Card 41 (Alchemist's fire) **used**. From level-up: Action Surge (once a mission), unused. Cleave (once a fight). Second Wind unused. Shield bash (once a fight).
+- **Pip:** 11 of 17. Gold 38. Carry 12. Level 1 slots **1 of 4**. Channel Divinity (once a mission: Turn Undead, or Divine Spark, heal or harm 1d8+3 within 6), unused. Card 12 reads "Sacred Flame plus 1 damage, range 18". Cards as the save, and one more card 14, Healing potion (Wenna's honey cordial).
+- **Tamsin:** 13 of 20. Gold 25. Carry 12. Slots 2 of 2. Free Hunter's Mark **1 left**. Archer's eye (+2 to hit with bows). Lucky break (once a mission), unused. Spell card S47, Goodberry. Cards as save.
+- **Sereth:** 12 of 12. Gold 14. Carry 10. Slots **1 of 3**. Scholar. Warding (once a mission, Shield with no slot), unused. Card 15 reads "Fire Bolt plus 1 damage". Card 49, Spectacles, worn (unused). Card 16, Robes, carried. Armour class 12. Lucky unused. Card 42 **used**; carried 19, 43, 47, 48.
+
+**Table now:** nothing laid yet for Lamp Lane: lay Lynx on its own, Ground level, and place everyone from the fight's table.
+
+**Clock:** the third day, late afternoon, before dusk. Extra time used 10 minutes of 240.
+
+**Story so far:** the party carries shard 1 wrapped in cloth; Hilda has the bundle. F1 (Old Dusk and the dusk moths at Brackwater) was won on the first morning: nobody went down, and Wenna gave 8 gold and the honey cordial. The party then walked the road without stopping to search or talk: they camped twice, crossed the Weir Bridge by paying no heed to anything but the road (the pilgrim was not followed, and Mossback's toll was settled with no fight and no cost), met no trap, and found nothing.
+
+**Secret, never said**
+- Kit finds: none found. Mission information bought: none.
+- Next free blank card: 50."""
+make('valley-f2', 'ridge-f1', "written by hand, 2 January 2027, from the real end of the second run of job 125 (valley-f1, host-valley-f1-handler-2027-01-02T12-29-52): the party's hit points, slots, used cards and gold as that fight left them. The road between the two fights was not played", '1.3', 1126, 'maps/valley-road.md', 'maps/valley-road-rating-2-4.md', VALLEY_OLD, 'Lantern, continue.')
