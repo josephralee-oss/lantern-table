@@ -62,7 +62,7 @@ In the order of Pip's Level-up pool (`stage-levelup.md`). Entries 11 to 15 only 
 | Entry | Pick | Box | Does | Card line |
 |---|---|---|---|---|
 | 1 | Extra slot | Traits | One more level 1 spell slot every mission. | "Extra slot. Always on. One more spell slot a mission." Also rewrite Spell slots. |
-| 2 | Prayer of mending | Abilities | Once a mission, outside a fight, every friend heals 1d8. | "Prayer of mending. Once a mission, outside a fight. Say: Lantern, Prayer of mending." |
+| 2 | Prayer of mending | Abilities | Once a mission, outside a fight, every friend heals 1d8. Not healing: Life Domain adds nothing. | "Prayer of mending. Once a mission, outside a fight. Not healing. Say: Lantern, Prayer of mending." |
 | 3 | Shield of faith | Abilities | Once a fight, a friend gains plus 2 armour for the rest of the fight. | "Shield of faith. Once a fight, bonus action. Say: Lantern, Shield of faith on, and the friend." |
 | 4 | Hearty | Traits | Plus 4 max hit points. | "Hearty. Always on. Plus 4 max hit points." |
 | 5 | Blessed strikes | Abilities | Once a fight, a mace hit does 1d8 more radiant damage. | "Blessed strikes. Once a fight, when your mace hits. Say: Lantern, Blessed strike." |

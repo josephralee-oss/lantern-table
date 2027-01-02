@@ -374,6 +374,18 @@ async function playChat(saveText) {
       if (L && picks[L] && !queue.length && PICKROLL && opt.dice === 'handler' && picks._blocks[L]) {
         handled.pick = (handled.pick || 0) + 1; log('Table hears at once', picks[L]);
         armed = { L, line: picks[L], block: picks._blocks[L], said }; heard = picks[L]; lastHeard = heard;
+        // 2 Jan 2027: the players often give their d20 with the choice ("Lantern, A. I rolled 14."). Until now the table was still asked to roll and the
+        // SECOND roll was used (at least five times in one fight of job 131). If the choice already holds a roll the handler can settle, settle it now.
+        if (/\broll(ed|s)?\b[^.\n]*\d|\b\d{1,2}\b[^.\n]*\bon the d(ie|ice|20)\b/i.test(said)) {
+          const h0 = askHandler([armed.block], said);
+          if (!h0.pass) {
+            handled.dice += 1; handled.pick_roll = (handled.pick_roll || 0) + 1; handled.roll_with_pick = (handled.roll_with_pick || 0) + 1;
+            fs.appendFileSync(T, `\n[handler] choice ${L} came with its roll: settled at once\n[handler] said: ${h0.say}\n[handler] told Lantern: ${h0.tell}\n`); log('Table hears at once', h0.say);
+            reply = await sendPlay(said, `\n\n[The app: the player chose ${L} ("${picks[L]}") and gave the roll with it, and the app settled it: ${h0.tell} The table has heard the result. Carry on from there: do not ask for this roll, and do not tell it again.]`, 'after pick and roll', saveText, reply); pending = h0.say; lastHeard = h0.say;
+            queue = []; if (replies - startReplies >= MAX) done = 'reply limit reached';
+            continue outer;
+          }
+        }
         fs.appendFileSync(T, `\n[handler] choice ${L} carries its roll: Lantern not called yet\n`); continue;
       }
       if (L && picks[L] && !queue.length) {

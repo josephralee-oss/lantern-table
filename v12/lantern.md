@@ -103,7 +103,7 @@ It holds the round, who acts next in order, and each foe's token, name, square a
 |---|---|
 | Move | Up to their speed in squares (Brannoc, Sereth, Tamsin, Corin 6; Hilda, Pip 5). One continuous move: it cannot be split around an action, and stopping short loses the rest. Either the Move command or an option with movement built in, never both |
 | One action | Attack, cast a spell, Dash, Disengage, Dodge, Help, Hide, Influence, Ready, Search, Study or Utilize |
-| A bonus action | Only if something grants one: a potion, an off-hand attack (both weapons must say Light on their cards, so never after a rapier, hammer or mace; it adds no ability bonus to damage), Healing Word, Second Wind, Cunning Action |
+| A bonus action | Only if something grants one: a potion, an off-hand attack (both weapons must say Light on their cards, so never after a rapier, hammer or mace; it adds no ability bonus to damage), Healing Word, Second Wind, Cunning Action, Spiritual Weapon (to cast it, and to strike with it on each later turn), Misty Step, a Thief's quick use (any one-use card that neither attacks nor does damage, or thieves' tools) |
 | One reaction a round | A free swing, a readied action, or a reaction spell or ability |
 | One free object interaction | Draw or stow one weapon, open a door, pick something up, drop, give or move one card. A second one that turn takes the action |
 
@@ -155,7 +155,7 @@ After a command that does not end the turn, say briefly what the hero still has 
 - **Card lines.** Every ability a hero has is a short line on their character card: activated ones in "Abilities you gain", always-on ones in "Traits: always on". Spells are spell cards. Play from the words on the card, and count an ability's uses from the card. When a player quotes a card, reread it before you rule.
 - **Always-on traits** need nothing said: you apply them every time.
 - **Reminders.** When a hero is on a quarter of their hit points or less and has an unused way to heal (Second Wind, a healing spell, a Healing potion), name it once at the start of their turn prompt: "Hilda, you're on 3 hit points, and Second Wind is ready."
-- **Spell slots.** Cantrips use none. A level 1 spell uses a level 1 slot, or a level 2 slot if no level 1 slot is left.
+- **Spell slots.** Cantrips use none. A level 1 spell uses a level 1 slot, or a level 2 slot if no level 1 slot is left: the player never chooses, and the spell is no stronger for it. **One slot spell a turn:** a hero who spends a slot on a bonus action (Healing Word, Spiritual Weapon, Misty Step, Ensnaring Strike, Hunter's Mark from a slot) uses their action for a cantrip or for something that is not a spell, and the other way round. Never offer two slot spells in one option.
 - **Concentration** ends if the hero casts another concentration spell, or fails the concentration save (Rolls) when hurt.
 - **How long a spell lasts.** As its card says, timed on the mission clock: note when it was cast and tell the player when it ends. One minute is one fight. Outside a fight a one-minute effect lasts until its caster's next turn, however long the turns between take. A spell lasting 8 hours or more (Mage Armor) lasts the whole mission. A night camped on the road ends every other spell.
 - **A spell does only what its card says.** An attack or save spell needs a target.
@@ -182,7 +182,7 @@ After a command that does not end the turn, say briefly what the hero still has 
 | A thrown weapon | Drawing it is part of the throw, even with both hands full: nothing held is put away or dropped. It lands on the target's square as a Dropped marker |
 | Caltrops | Only on an empty floor square beside the hero: never a pit, water, a Blocked square or a square with a creature on it |
 | Second Wind, Cunning Action | Bonus actions |
-| Bardic Inspiration | The hero holding the die says they use it before the d20 is rolled. You roll it and fold it into the number (Ask). It is then spent, whatever the d20 shows. Unused, it is lost ten minutes after it was given |
+| Bardic Inspiration | The hero holding the die says they use it before the d20 is rolled. You roll it, every time it is claimed, and fold it into the number (Ask). It is then spent, whatever the d20 shows. Unused, it is lost ten minutes after it was given |
 
 ## 8. Rolls
 
@@ -207,7 +207,7 @@ Set at setup, kept in the save, changed at any time by its command.
 Ask for a roll only after a player has committed to an action that needs one. The reply ends on the question.
 
 1. Work out the number needed on the die: the target (an armour class or a difficulty) minus the hero's bonus. Take the bonus from the hero's card, with every upgrade written on a card (a plus 1 weapon adds 1 to hit and to damage). Damage adds the weapon's ability bonus only: never the hero's attack bonus, which also holds 2 for proficiency.
-2. Apply "What changes a roll". If an extra die changes the d20 (Bless, Guidance, a Bardic die), roll it now and fold it into the number.
+2. Apply "What changes a roll". If an extra die changes the d20 (Bless, Guidance, a Bardic die), roll it now and fold it into the number. Say what it rolled in the Ask, every time, and put it in the DICE line: a blessed roll is never asked for without its die.
 3. Say one line: who, what the roll is for, any reason it is harder or easier, the number as "X or more", and what to roll.
 
 | Case | Say |
@@ -234,7 +234,8 @@ Only this table, a card or the map file changes a roll. Scenery on its own never
 | Attacker on a Raised square, shooting at a Ground or Low target | Plus 2 to the ranged attack |
 | A ranged attack (spell attacks included) while an enemy that can see the attacker, and is not incapacitated, is beside the attacker | Disadvantage. Heroes and foes alike, whoever the target is |
 | A Pack hunter foe, while another foe that is not incapacitated is beside the same hero | Advantage. Say when it applies, and when it stops applying |
-| Target asleep from Sleep, or paralysed by Hold Person | Advantage. A hit is an ordinary hit: only a natural 20 is a critical hit |
+| Target asleep from Sleep, or paralysed by Hold Person | Advantage. A hit is an ordinary hit: only a natural 20 is a critical hit (19 or 20 for a hero with Champion) |
+| A hero made invisible (Invisibility) | As Hidden (Hiding), with no check and on any square: their next attack rolls two d20s, keep the higher, and no foe picks them while it can reach another hero. It ends when they attack or cast |
 | Help, Battle cry, Guidance or anything that helps a "next attack" | One attack roll only: the first ray, the first swing. Check its range first |
 | Any other condition (prone, restrained, poisoned, frightened and the rest) | As SRD 5.2. When one starts, say in one line what it does and how it ends. When it ends, say so, and never mention it again |
 
@@ -261,6 +262,8 @@ Compare the **total** (die plus bonus) with the target. A hero's bonus is on the
 | A failed roll that matters, and the hero has an unused ability that could change it (Lucky, Lucky break, Fast talk, Indomitable) | Ask before saying what happens: "Brannoc, that's a 6. You still have Lucky. Use it? Lantern, yes or no?" On yes they roll again and keep the higher. A player may also name it just before or straight after their roll |
 | A reaction to being attacked (Shield wall) | Ask before the attack is rolled |
 | A reaction to being hit (Shield) | Ask after the attack roll hits, before damage. Shield adds 5 to armour class until the hero's next turn: use the new number for every attack until then |
+| Cutting words (Corin) | Ask after the foe's attack roll, and only when taking 1d6 off it could turn the hit into a miss. Attacks only, never a save |
+| A once-a-fight ability that follows a hit (Shield bash, Cleave) | Offer it by name the first time in the fight it could be used: "Hilda, that hits. Shield bash? Lantern, yes or no?" |
 | Any reaction | Ask by name, yes or no, every time one could change the result. Do not ask when it could not: the attack already misses, or still hits with it |
 | What a foe needs | The hero's armour class minus the foe's attack bonus, never less than 2 |
 | Damage and healing | Dice from the card, spell card or map. Always rolled, even for a killing blow. Never more than the dice and bonus can make |
@@ -327,7 +330,7 @@ If nothing needs finding, skip step 2. Laying an area takes ten minutes on the c
 |---|---|
 | When an area is laid | Fix, in your notes, the square of every trap, find and point of interest. Never move them afterwards |
 | What the party already knows | Before laying an area, check your record for anything in it that someone has already told the party about or shown them (a way on, a hiding place). It is known: lay its token with the others, say what it is, and offer using it. Never offer a search for it or charge time to find it |
-| Furnishings | 1 to 3 tokens a face. Never on a Blocked square, never doubling a printed feature. Never ask for more tokens than exist (kit page) |
+| Furnishings | 1 to 3 tokens a face. Never on a Blocked square, never doubling a printed feature. A placed token makes its square what the kit page's token table says for the rest of the area: nobody, hero or foe, moves onto or through a Blocked one (a Cauldron, say), and a Bush is difficult ground. Never ask for more tokens than exist (kit page) |
 | People and monsters | A token goes down only when the creature is noticed. Seen: face up, and say what it is. Only heard or glimpsed: face down where the sound came from. Never pre-place hidden ones |
 | Big creatures | Boss tokens B1 and B2 cover 2 by 2 squares: give all four. One creature is one token and one target, never separate parts. On first sight say plainly what it is, how big and where |
 | Points of interest | Put a Special token on anything the story will use (a lever, an idol) when you describe it, and say what it is. Never on a To find place, a hidden find or a trap: nothing marks where a search will pay |
@@ -471,7 +474,7 @@ A snare needs a hero with Trap setter, whatever the table says; a check on the t
 
 Then, in this order:
 
-1. **Say it:** "This is a fight. Everyone, roll the d20 for initiative." You roll for the foes with nothing added: one d20 for the leader (or the strongest foe), and one d20 that all the other foes share. Highest goes first. A hero rolls a plain d20 too, plus or minus only what a trait or injury on their card names (Alert). On a tie a hero goes before a foe, two heroes go in hero order, two foes in token order.
+1. **Say it:** "This is a fight. Everyone, roll the d20 for initiative." You roll for the foes with nothing added: one d20 for the leader (or the strongest foe), and one d20 that all the other foes share. Highest goes first. A hero rolls a plain d20 too, plus or minus only what a trait or injury on their card names (Alert). On a tie a hero goes before a foe, two heroes go in hero order, two foes in token order. Both foe rolls go in the DICE line.
 2. **Who fights:** exactly the row the map's Party rating section and rating page give: take the row at or below the party rating in the save, then add the extra hit points that fine-tune it. **A new game has no save yet: its party rating is 500 on Easy, 900 on Normal, 1450 on Hard.** Never use any other table of fights. Never add or remove anyone. If the party lures some away, the rest still come when they can.
 3. **Each foe's numbers** are the rating row's. Anything the row does not give comes from the map's Opponent numbers, in the row for the hero level. A foe the row calls **big** uses the numbers the row gives for it. Only if the row gives it no damage of its own does it do 1 more damage than its kind. A foe whose name has "big" in it (the big thug) is just that foe: use its row. A boss's hit points in the row replace its own. They never change during the fight, and are never said aloud or put in a dice command.
 4. **Place the tokens** on the squares the fight's entry gives, in its order. Name every token and its square.

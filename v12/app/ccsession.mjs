@@ -38,8 +38,17 @@ let used = Math.max(0, parseInt(process.env.LANTERN_SESSION_USED, 10) || 0), don
 const status = (state, extra = {}) => { try { fs.writeFileSync(path.join(Q, 'session-status.json'), JSON.stringify({ time: now(), state, adventures_used: used, adventures_limit: MAX, jobs_done: done, jobs_failed: failed, last_job: last, ...extra }, null, 1)); } catch {} };
 const log = (s) => { console.log(`[${now()}] ${s}`); try { fs.appendFileSync(path.join(Q, 'session-log.txt'), `[${now()}] ${s}\n`); } catch {} };
 
-// returns { args, adventures } or a string saying what is wrong
+// 2 Jan 2027: a job may name the exact commit whose pages the test reads ("commit": 40 hex digits, a commit of this same repository). GitHub serves a
+// branch's files up to five minutes late after a push; a commit's files at once. It only changes which copy of v12/ cchost.mjs reads: nothing else.
 function check(j) {
+  if (!j || typeof j !== 'object' || Array.isArray(j) || j.commit === undefined) return check0(j);
+  if (typeof j.commit !== 'string' || !/^[0-9a-f]{40}$/.test(j.commit)) return 'bad commit';
+  const { commit, ...rest } = j, r = check0(rest);
+  if (typeof r === 'string' || r.args[0] === 'recorder') return r;
+  return { ...r, args: [...r.args.filter(a => !/^branch=/.test(a)), 'branch=' + commit] };
+}
+// returns { args, adventures } or a string saying what is wrong
+function check0(j) {
   if (!j || typeof j !== 'object' || Array.isArray(j)) return 'not a job';
   for (const k of Object.keys(j)) if (!['label', 'missions', 'save', 'max', 'seed', 'record', 'fight', 'repeats', 'brief', 'moves', 'scenario', ...Object.keys(ONE_OF)].includes(k)) return 'unknown option: ' + k;
   for (const k of Object.keys(ONE_OF)) if (j[k] !== undefined && !ONE_OF[k].includes(j[k])) return `bad ${k}`;

@@ -1328,3 +1328,34 @@ Recorder's problems. A fault of the test handler, not of Lantern, in the third r
 **The first lost fight of the day:** the first new-heroes run ended with all four heroes down and three foes standing. In the second new-heroes run the recorder reports that every foe took a second full turn before round 2 was called, and that foe damage was rolled as d8s halved where the row says 2d4+1: both need reading in the transcript before this set is used. The moves engine is well under the table on the old-heroes set (56%), the widest miss on an old-heroes set today.
 
 Recorder's other problems: the fight opened at 2:25 where the note said 2:15; a foe dropped by Sacred Flame with no damage die shown; a dazed leader narrated as waking and acting in the same turn; garbled death-save and Cleave prompts; Lantern put words in a hero's mouth.
+
+**Jobs 135 and 136 (circus-f2-l2, old then new heroes), finished 17:39 and 18:03.** All five fights won, the brake thrown in time. Old heroes: 45, 39 and 4 hit points lost; falls 2, 0, 0. New heroes: 47 and 75; falls 1, 2. From each record's start: earlier engine 64.7 on the old-heroes set (221%: it has the fight far too hard, not looked into), moves engine 30.9 (105%) and 55.5 on the new heroes (91%). The runner finished all twelve jobs (30 runs) with none failed, and was idle from 18:03.
+
+### The gate after the day's 30 runs (2 January 18:30, 300 plays a set)
+
+Hero level 2, hit points lost as a share of the table. Old heroes: earlier engine, then moves engine. New heroes: moves engine only.
+
+| Map and fight | Old heroes (fights): earlier, moves | New heroes (fights): moves |
+|---|---|---|
+| Ridge F1 | (3) 126%, 153% | (6) 144% |
+| Ridge F2 | (3) 110%, 97% | (6) 70% |
+| Mine F1 | (5) 112%, 98% | (5) 92% |
+| Mine F2 | (5) 113%, 140% | none |
+| Valley Road F1 | (3) 111%, 120% | (2) 71% |
+| Valley Road F2 | (3) 99%, 76% | (2) 201% |
+| Pantry F1 | (3) 82%, 94% | (2) 106% |
+| Pantry F2 | (3) 76%, 56% | (2) 93% |
+| Circus F1 | (3) 94%, 79% | (2) 100% |
+| Circus F2 | (3) 221%, 105% | (2) 91% |
+
+Weighted by fights over every set each engine can play (hero levels 3 and 4 included): earlier engine 103% of the table, moves engine 95%. Sets of five or more fights outside 30%: moves engine Mine F2 old heroes (140%, mostly Bless and dice: see RULEWALK-FINDINGS) and Ridge F1 new heroes (144%, the real shortfall). Not through the gate. First fights on the three new maps: every set within 30% in both engines. Second fights, where the party starts worn: the moves engine runs from 56% to 201%, the earlier engine from 76% to 221%.
+
+### Page edits, 2 January 18:50 (runner idle; Joe's go of 16:13, 17:30, 17:36 and 17:47)
+
+Clashes 206 to 215. `lantern.md`: bonus actions (Spiritual Weapon, Misty Step, Thief's quick use); spell slots (no choice, no stronger, one slot spell a turn); Champion's 19 against a sleeper; invisible as Hidden; Cutting words asked after the roll; a once-a-fight ability that follows a hit is offered by name (Shield bash); a placed token keeps what the token table says (Blocked); the extra die said and logged every time, a claimed Bardic die always rolled, foes' initiative in the DICE line. `kit-10.md`: Hold Person as ruled at 17:36, Aid, Spiritual Weapon, the weapon ladder. `stage-levelup.md`: Thief, Life Domain, Hunter, Cutting words, Divine Spark "Not healing". `heroes/pip.md`: Prayer of mending "Not healing". `campaign.md` and `stage-base.md`: masterwork 70, a plus 1 upgrade 70 (new trader line), a plus 1 weapon outright 100, the level 2 scroll. Bundles rebuilt; link check 76.
+
+**From this commit Lantern plays these at every hero level:** one slot spell a turn, Shield bash offered, placed tokens blocking, the extra die always said. The 30 runs of 2 January and everything before were played without them on the page.
+
+Print pack, the kit 11 draft canvas (Cards4, Cards5, TraderBack): Hold Person, Aid and Spiritual Weapon reworded to match; Cure Wounds retitled Healing Touch (both copies); the trader card's masterwork upgrade 70 and a new plus 1 upgrade line at 70. Not looked at on screen after the change: the trader card has one more row than before.
+
+Test script: `cchost.mjs` settles a roll given with the choice at once (it used to ask again and use the second roll); `ccsession.mjs` takes `"commit": "<40 hex>"` in a job so a test reads that commit's pages with no five-minute wait. Both pass a syntax check; neither has been run yet.

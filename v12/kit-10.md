@@ -400,7 +400,7 @@ Identical items share a number and are printed as several copies: two card 9s ar
 | Breastplate | Armour class 14 + DEX (at most 2) | 20 |
 | Plate armour | Armour class 18. Needs STR 15, or move 2 fewer squares. Disadvantage on Stealth | 40 |
 | A masterwork weapon (not magic) | Plus 1 to hit | 20 more than the plain one |
-| A plus 1 weapon (magic) | Plus 1 to hit and damage | 20 |
+| A plus 1 weapon (magic) | Plus 1 to hit and damage. The next step up from masterwork: a weapon holds one step, so this replaces "plus 1 to hit", never adds to it | 20 |
 | A plus 1 shield (magic) | | 20 |
 | Plus 1 armour (magic) | | 30 |
 | Ring of Protection (worn, magic) | Plus 1 armour class and saves | 20 |
@@ -441,10 +441,10 @@ Every spell a hero can cast is a numbered **spell card**. Every spell the six he
 | S11 | Magic Missile | Level 1, action | Sereth | Three darts at targets within 24 squares, each 1d4 + 1 force. They never miss. One target or several |
 | S12 | Shield | Level 1, reaction when hit | Sereth | Plus 5 armour class until the start of his next turn, including against the attack that hit him |
 | S13 | Sleep | Level 1, action, concentration | Sereth | Pick a corner where four squares meet, within 12 squares; creatures you choose in those 4 squares make a wisdom save or are incapacitated. At the end of their next turn they save again, or fall asleep for up to 1 minute (attacks on a sleeper have advantage; damage, or a shake from next to it, wakes it) |
-| S14 | Aid | Level 2, action | Pip, hero level 3 | Up to 3 creatures within 6 squares gain 5 hit points and 5 maximum hit points for 8 hours |
+| S14 | Aid | Level 2, action | Pip, hero level 3 | Up to 3 creatures within 6 squares gain 5 hit points and 5 maximum hit points for 8 hours. It may be cast before the mission, and it stands up a hero who is down. Not healing |
 | S15 | Misty Step | Level 2, bonus action | Sereth, hero level 3 | He teleports up to 6 squares to a space he can see |
 | S16 | Scorching Ray | Level 2, action | Sereth, hero level 3 | Three rays at targets within 24 squares. A spell attack for each one: 2d6 fire on a hit |
-| S17 | Spiritual Weapon | Level 2, bonus action, concentration | Pip, hero level 3 | A floating weapon within 12 squares strikes: spell attack, 1d8 plus his wisdom modifier, force. Bonus action on later turns: move it 4 squares and attack again. Lasts 1 minute |
+| S17 | Spiritual Weapon | Level 2, bonus action, concentration | Pip, hero level 3 | A floating weapon within 12 squares strikes: spell attack, 1d8 plus his wisdom modifier, force. Bonus action on later turns: move it 4 squares and attack again. Lasts 1 minute. It is not a friend beside the target for Sneak Attack, and Blessed strikes adds nothing to it |
 | S18 | Hunter's Mark | Level 1, bonus action, concentration | Tamsin | Mark a foe within 18 squares; your weapon hits on it do 1d6 more |
 | S19 | Vicious Mockery | Cantrip | Corin | A creature within 12 squares makes a wisdom save or takes 1d6 psychic and has disadvantage on its next attack |
 | S40 | Prayer of Healing | Level 2, takes 10 minutes | Pip, hero level 4 | Up to 6 friends heal 2d8 plus his wisdom bonus, outside a fight |
@@ -458,7 +458,7 @@ Every spell a hero can cast is a numbered **spell card**. Every spell the six he
 | S48 | Dissonant Whispers | Level 1 | Corin | A creature within 12 squares makes a wisdom save or takes 3d6 psychic and runs from him; half and no running on a pass. Running is at once, with its reaction, as far from Corin as its move allows: every hero whose reach it leaves may take a free swing. With no reaction left it does not run |
 | S49 | Charm Person | Level 1 | Corin | A humanoid within 6 squares, never a leader or boss, makes a wisdom save or treats Corin as a friendly acquaintance for an hour. It ends the moment any hero harms it, and afterwards the target knows it was charmed. Not a fight spell: once a fight has started it does nothing |
 | S50 | Faerie Fire | Level 1, concentration | Corin, hero level 2 | Everything in a 4-square block makes a dexterity save or glows; attacks against it have advantage |
-| S51 | Hold Person | Level 2, concentration | Corin, hero level 3 | A humanoid within 12 squares makes a wisdom save or is paralysed (attacks on it have advantage); it saves again at the end of each of its turns |
+| S51 | Hold Person | Level 2, concentration | Corin, hero level 3 | A humanoid follower or leader within 12 squares, never a boss (you judge humanoid from what it is), makes a wisdom save against Corin's spell difficulty: a follower at minus 2, a leader at plus 4. On a failure it is paralysed: it loses its turns, and attacks on it have advantage. It stays held while Corin concentrates, or until it takes damage. It does not save again |
 | S52 | Hypnotic Pattern | Level 3, concentration | Corin, hero level 5 | Everything in a 6-square block makes a wisdom save or stands dazed until hurt or shaken |
 | S53 | Pass without Trace | Level 2, concentration | Tamsin, hero level 5 | For an hour, friends within 6 squares get plus 10 to Stealth and leave no tracks |
 | S54 | Revivify | Level 3, action | Pip, hero level 5 | Touch a friend who is out cold; they get up on 1 hit point. Their injuries stay |

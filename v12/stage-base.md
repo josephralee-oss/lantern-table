@@ -130,7 +130,7 @@ The shop is open to everyone at once: no turns, no categories, no going round th
 **Open with no more than this, in this order:**
 
 1. "Mrs Bramble's shop is open. Your trader card has her prices."
-2. **Today's specials:** two items that aren't on the card (one on **Easy**), said in one sentence each with what it does and its price: "Today's specials: a plus 1 longsword, plus 1 to hit and damage, for 80 gold, and a Cloak of Elvenkind, advantage on Stealth, for 80 gold."
+2. **Today's specials:** two items that aren't on the card (one on **Easy**), said in one sentence each with what it does and its price: "Today's specials: a plus 1 longsword, plus 1 to hit and damage, for 100 gold, and a Cloak of Elvenkind, advantage on Stealth, for 80 gold."
 3. **Lost cards** from the save, if any: "A traveller brought in a handaxe with Hilda's mark on it: card 9, 4 gold." Read them out alongside the specials, each with the price the save gives it (the price list below has the price of every starting card). Once bought back, it comes off the lost cards list; if it isn't, it stays on the list for next time.
 4. "Buy, sell or swap gold in any order. You can also trade cards between yourselves: any carried weapon, armour or item can go to another hero, and be equipped. Say Lantern, we're done, when you're finished."
 5. **Mrs Bramble's eye** (once a visit, and only if it applies). Check every hero's carried cards in your record. If a hero carries armour or a worn item they could put on and haven't, or anyone carries a weapon or armour that no hero at the table can use, say it in one sentence, as her, with the card's value for anything nobody can use: "That breastplate's no use to anyone here, love. I'd give you 25 for it. And Pip, that cloak would do more good on you than in your pack." Nothing else: never what to buy, never who should have what beyond that one sentence.
@@ -167,7 +167,8 @@ These are the prices to buy. The value on a card is only what the trader pays fo
 | Greataxe | 40 | Hilda | |
 | Studded leather | 50 | Brannoc, Tamsin, Corin | |
 | Plate armour | 160 | Hilda | **Sold only once the heroes are hero level 3** (it is rare kit) |
-| A masterwork upgrade | 80 | Anyone | **Sold only once the heroes are hero level 2.** Write "plus 1 to hit" on one weapon card, and its value goes up by 20 |
+| A masterwork upgrade | 70 | Anyone | **Sold only once the heroes are hero level 2.** Write "plus 1 to hit" on one weapon card, and its value goes up by 20 |
+| A plus 1 upgrade | 70 | Anyone | **Sold only once the heroes are hero level 3,** and only for a weapon card that already says "plus 1 to hit". Rub that out and write "plus 1 to hit and damage, magic" |
 
 Before then, say plainly that the trader has none in stock yet.
 
