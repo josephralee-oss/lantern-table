@@ -1302,3 +1302,16 @@ Two faults of mine found and fixed on the way. (1) `cal2.json` and `curves2.json
 Recorder's problems: a monkey moved onto the downed Hilda's square; Hilda's token moved when healed with no move of her own; Bless dice not reported on two misses that a d4 could have turned; a sixth round not announced; a d20 given with the choice and asked for again; Vicious Mockery dropping a foe with no damage roll shown.
 
 `circus-f2-l2` from the third run of job 129 (Hilda 7 of 20 with Second Wind and Action Surge used, Pip one slot, Tamsin Lucky break used, Sereth one slot); `circus-f2-l2-new` from the second run of job 130 (Hilda 13 of 20, Pip two slots, Brannoc 13 of 17, Corin one slot). Jobs 135 (3 runs) and 136 (2 runs): 30 of 30.
+
+**Jobs 131 and 132 (valley-f2, old then new heroes), finished 15:50 and 16:08, reviewed 16:40.** All five fights won. Lantern set the page's row up each time (the hound-keeper 27, four hounds 14). These start from the real end of a first fight, so the parties are worn (old: Pip 11 of 17 with one slot, Sereth one slot; new: Pip and Corin with no slots at all).
+
+| | Real | Earlier engine from each record's start | Moves engine from each record's start |
+|---|---|---|---|
+| Old heroes (3): hit points lost | 49, 30, 44 | 45.5 (100%) | 34.4 (76%) |
+| Old heroes: falls | 2, 2, 2 (Sereth twice, every time) | 2.26 | 1.97 |
+| New heroes (2): hit points lost | 29, 23 | cannot play them | 52.3 (201%) |
+| New heroes: falls, rounds | 2 and 1; 5 and 4 | | 2.79; 7.1 |
+
+The new-heroes set is the widest miss of the day: the table won in four or five rounds with no spell slots, drinking four and three potions; the engine takes seven rounds and loses twice as much. Not yet looked into.
+
+Recorder's problems. A fault of the test handler, not of Lantern, in the third run of job 131: players gave their roll with their choice, were asked to roll again, and the later roll was used, at least five times, turning hits into misses and misses into hits (and once spending Lucky on a roll that had already hit). It was seen twice earlier today (Pantry, Circus). A fault of my card: `valley-f2-new` marked Corin's Rally as used going in, though it is once a fight. Lantern: Sereth stood up on a square he had not fallen on; no concentration save asked of Tamsin on one hit; the hound-keeper moved onto a placed Bush's square; Pip offered a move into hedge.
