@@ -1228,3 +1228,19 @@ Falls a fight at rating 1000 (range across maps):
 | 3 | 2.36 (1.48 to 3.19) | 1.31 (0.67 to 1.90) | 3.86 (3.41 to 4.59) |
 
 Read with care: at hero level 2 the engine read too hard on four of the five fights tested against real play last night (the Ridge's main fight: 4.34 falls here, 0.83 and 0.33 at the table with picks and kit), the heroes here have no picks or kit, and hero level 3's habits are guessed. Best play for the same cells is started in a separate chat (main and climax fights, 30 plays a cell, rating 1000): `picture-best-*.jsonl`.
+
+### Best-play base picture: collected 11:06, 2 January (simulator only)
+
+20 of 28 cells (all of hero level 1 and hero level 2; none at hero level 3), 30 plays a cell, rating 1000, main and climax fights. Last push 10:13; the task ended by its 11:00 limit. Falls a fight, table play then best play: hero level 1 main 1.28, 1.29; climax 1.24, 1.18. Hero level 2 main 2.83, 2.38; climax 1.35, 1.52. Two cells differ by more than 0.5: the Ridge's main fight (4.34, 3.37) and the Mine's (2.68, 2.00).
+
+Reading: at hero level 1 best play is no better than table play, which says the one-move look-ahead seldom overrides the habit, not that the habits are the best there is. The hero level 2 rows are from an engine that is not through the gate at hero level 2 (see `dev/sim/RULEWALK-FINDINGS.md`), so they are not to be used. Not continued.
+
+### 2 January, morning: the engine put to the test (summary; detail in `dev/sim/RULEWALK-FINDINGS.md`)
+
+- Rules walk and habit walk over 67 recorded fights (`rulewalk.py`, `habitwalk.py`, `fromround.py`): the rules agree; turn by turn from the table's own board the moves engine is within 10 to 20%; four of last night's five "misses" were mostly dice on three to six fights.
+- One true miss: the Ridge's first fight, where the moves engine's heroes take nearly two rounds longer to beat the same foes and fall into a down-and-revive spiral.
+- On Joe's prompt the earlier engine was run on the same record: 31 hit points lost against a real 26; the moves engine 47. The pages were sized with the earlier engine and the table's falls (0.33, 0.83) sit on their 0.5 target.
+- The gate (`regress.py`) and its rule are in `v12/author/test-routine.md`. First run: earlier engine 97% of the table over seven sets (81 to 127%); moves engine 104 to 113% overall but 70 to 180% set by set.
+- Changed in `best.py`: Brannoc's shortbow habit from hero level 2 (0.55 to 0.15), his slip-away habit off; switches NEARP, BLESSP, FFHABIT added, all off. Neither change moved the Ridge result. Hero level 1 and the old party's hero level 2 unchanged checks as before.
+- Hero level 3 rulings pencilled by Joe (`dev/sim/L3-RULINGS.md`, section 4); nothing written to the pages or the engine for them.
+- Not done: the port from the earlier engine, piece by piece, each proven on the gate.
