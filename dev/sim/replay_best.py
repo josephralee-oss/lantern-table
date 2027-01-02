@@ -61,6 +61,7 @@ def one(e, su, seed):
     finally: B.FIGHTS[fi], B.EXTRA[fi] = keepF, keepX
     for h, r in zip(s.H, e['heroes']):
         h.hp = min(h.max, int(r.get('hp') or h.max))
+        if r.get('ac') and not os.environ.get('NORECAC'): h.ac = int(r['ac'])      # 2 Jan (rules walk): the old heroes' Tamsin was on 16 at the table, 14 here, in all 13 of her fights
         sl = r.get('slots') or {}
         if isinstance(sl, dict) and h.name in s.slots: s.slots[h.name] = int(sl.get('1', s.slots[h.name]) or 0)
         if 'second wind' not in ' '.join(r.get('unused') or []).lower() and h.name == 'Hilda': s.used.add('secondwind')

@@ -24,7 +24,7 @@ SLOT = ('bless', 'healing word', 'healing touch', 'cure wounds', 'magic missile'
 H = collections.defaultdict(collections.Counter); PAIR = collections.defaultdict(collections.Counter); FO = collections.Counter()
 def cat(a):
     c = RP.cat(a); return c
-def walk(e, su):
+def walk(e, su, stop=None):
     s, nf = RW.start(e, su); party = {h.name: h for h in s.H}; foes = sorted(e['foes'], key=lambda f: not f.get('leader', False)); tok = {f.get('token'): s.F[i] for i, f in enumerate(foes) if i < len(s.F)}
     for h, r in zip(s.H, e['heroes']):
         h.hp = min(h.max, int(r.get('hp') or h.max))
@@ -38,6 +38,7 @@ def walk(e, su):
         except Exception: return None
     turns = e.get('turns', []); i = 0; seen = set()
     while i < len(turns):
+        if stop and int(turns[i].get('round') or 1) >= stop: return s, party, tok      # the board as the table had it when that round began
         t = turns[i]; who = t.get('who'); u = party.get(who) or tok.get(who); key = (t.get('round'), who); i += 1
         if u is None: continue
         first = key not in seen and t.get('kind') != 'free_swing'; seen.add(key) if t.get('kind') != 'free_swing' else None
@@ -46,7 +47,7 @@ def walk(e, su):
         s.round = int(t.get('round') or 1); fr = sq(t.get('from')) if t.get('from') else None
         if t.get('kind') != 'free_swing' and fr is not None: u.pos = fr
         # ---- what the engine would do from here
-        if first and (u.side == 'f' and u.alive or u.side == 'h' and not u.down):
+        if first and not stop and (u.side == 'f' and u.alive or u.side == 'h' and not u.down):
             ref = ('h', s.H.index(u)) if u.side == 'h' else ('f', s.F.index(u))
             if ref in s.order: s.ti = s.order.index(ref)
             real_att = [x for x in grp if x.get('hit') is not None and (party.get(x.get('target')) or tok.get(x.get('target'))) is not None and (party.get(x.get('target')) or tok.get(x.get('target'))).side != u.side]
@@ -145,6 +146,7 @@ def walk(e, su):
                     if tg.hp <= 0: tg.alive = False
                 elif tg.hp <= 0: tg.hp = 0; tg.down = True
             if tg is not None and hl and tg.side == 'h': tg.hp = min(tg.max, tg.hp + hl); tg.down = False
+    return s, party, tok
 if __name__ == '__main__':
     n = 0
     for f in ARGS:

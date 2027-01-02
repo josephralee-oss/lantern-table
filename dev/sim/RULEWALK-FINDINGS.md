@@ -87,3 +87,36 @@ None is changed yet.
 ## Still to do
 
 The exact number Lantern asked for on each roll, from the transcripts (settles cover, H6 and ruling 16). Conditions turn by turn (asleep, hidden, Mockery's disadvantage) are only roughly kept in step. Hero level 3 not walked.
+
+# Third pass, 2 January: fixes tried against the Ridge's first fight (Joe's go, 10:26)
+
+| Item | What was done | Result |
+|---|---|---|
+| E1, off-hand damage | **Withdrawn.** The engine already leaves the ability bonus off an off-hand blow (`strike(..., offhand=True)`). The rules walk compared against the main-hand figure; that was the walk's error | No engine change |
+| E2, recorded armour class | `replay_best.py` now takes each hero's armour class from the record (NORECAC=1 for the old way) | Hero level 1 replay: old heroes' road fight 11.5 to 11.4 against a real 12.3. Negligible: Tamsin is seldom attacked |
+| H1, Brannoc shoots | Chance of the shortbow habit from hero level 2 cut from 0.55 to 0.15 (`BRANBOWP`); hero level 1 unchanged | Same kind of attack as the table: 54% to 71% of turns. Ridge F1, new heroes: 74.2 to 74.0 against a real 53.5. **Does not close the gap** |
+| H2, nearest or weakest | Switch `NEARP` (chance a shooter picks the nearest foe) tried at 0, 0.5, 1 | Same-target rate moves both ways (Tamsin +6 at the Ridge, -9 at the Mine; Corin +18 at the Mine). Not adopted: default 0 |
+| H3, foes lose turns | **Withdrawn as shown.** The walk does not keep asleep or held in step, so the engine's copy attacks with foes the table had asleep | |
+| H4, Sereth at the Mine | **Withdrawn.** The walk does not use up one-use cards, so the engine's copy fired the Magic Missile scroll on every turn | |
+| H5, H7 | Not changed | |
+
+Unchanged checks after: hero level 1 falls 1.8017, hero level 2 0.2433 (as before; that party has no Brannoc).
+
+## `fromround.py`: where the Ridge's first-fight gap is made
+
+The engine is started from the table's own board at the start of round N and plays on.
+
+| Starts from the table's board at | Ridge F1, new heroes: hit points lost from there, real against engine | Rounds from there |
+|---|---|---|
+| Round 1 | 54.3, 84.3 (155%) | 5.3, 8.3 |
+| Round 2 | 37.0, 73.1 (197%) | 4.3, 7.5 |
+| Round 3 | 18.0, 37.2 (207%) | 3.3, 5.2 |
+| Round 4 | 8.8, 14.8 (168%) | 2.3, 3.1 |
+
+The Mine's first fight by the same test: 86%, 107%, 117%, 106%. The Ridge's second: 70 to 84% (the dice streak).
+
+So at the Ridge's first fight the engine loses about twice what the table lost from ANY round's board: the gap is in how the engine plays on, not in the opening. Inside it (80 plays a record, from round 1): falls 3.5 against 0.8; heals 8.4 against 5.2, of which 2.9 stand a downed hero up (the table: none); Brannoc is up for 3.8 of 6.2 rounds. The engine's party falls into a down-and-revive spiral the table never entered. Turn by turn from the table's board the two sides are within 10 to 20%, so the spiral is made of small edges, and this fight sits near a tipping point (Brannoc on 17 hit points and armour class 13 among five foes).
+
+A correction: the "real heroes do half as much again a round" figures of last night counted rolled damage, overkill included (131 on foes with 110 hit points). Counted as hit points actually removed, the table does 20.7 a round and the engine 14.3.
+
+Not yet explained: what tips it. Healing when a friend is at two fifths is already in the engine. Still to try: the leader (Old Flint does 156% of his real damage a turn, on 16 turns), Faerie Fire as the table used it, and the transcript pass for the exact numbers.

@@ -1059,6 +1059,7 @@ def table(s, h):
     if o: do(s, h, o)
 def TARGET_MODE(): return os.environ.get('TARGET') or 'reach'      # from 22:00 on 1 Jan the default at every hero level (Joe's yes); TARGET=weakest is the old way
 def PAIR_MODE(): return os.environ.get('PAIR') != 'old'
+NEARP_DEFAULT = 0.0
 def table_pick(s, h, O=None):
     """Table play: one sensible habit per hero, partly fitted to the recorded Dragon fights (1 Jan). Returns the option, or None."""
     O = options(s, h) if O is None else O; F = s.foes()
@@ -1067,6 +1068,9 @@ def table_pick(s, h, O=None):
     def pick(*ws):
         c = [o for o in O if has(o, *ws)]; return c[0] if c else None
     tgt = min(F, key=lambda f: (f.asleep or f.incap, f.hp <= 0, 0 if f.marked else 1, f.hp, f.num))
+    # 2 Jan (habit walk): real shooters and casters pick the nearest foe more often than the weakest. NEARP: the chance the pick is the nearest (ties to the weakest).
+    NEARP = float(os.environ.get('NEARP', NEARP_DEFAULT if LEVEL >= 2 else 0))
+    if NEARP and R.random() < NEARP: tgt = min(F, key=lambda f: (f.asleep or f.incap, 0 if f.marked else 1, cheb(h.pos, f.pos), f.hp, f.num))
     ti = [i for i, f in enumerate(F) if f is tgt][0]
     # Who a hand-to-hand hero goes for (found 1 Jan on the twelve recorded hero level 2 Mine fights): the engine sent him at the weakest foe on the board, so with
     # six foes round a pit he walked off from the foe beside him, took its free swing and often arrived nowhere: about half of Hilda's and two thirds of Brannoc's
@@ -1141,7 +1145,9 @@ def table_pick(s, h, O=None):
     elif nm == 'Brannoc':
         # Recorded Brannocs (23 road fights, 9 vault fights) never fell: they stab a foe a friend is already fighting, for Sneak Attack,
         # and do not walk up to a fresh foe alone.
-        if fit and s.round > 1 and s.fi == 0 and rr < 0.55 and not any(s.adj(h.pos, f.pos) for f in F):
+        # 2 Jan (habit walk, 34 recorded hero level 2 fights): from hero level 2 the real Brannoc fights hand to hand (72 of 86 turns; 28 of 31 in the Ridge's first fight,
+        # where this habit had the engine shooting on 13 of them and standing beside 0.55 foes against the table's 1.39). BRANBOWP sets the chance; 0.55 stays at hero level 1.
+        if fit and s.round > 1 and s.fi == 0 and rr < float(os.environ.get('BRANBOWP', 0.55 if LEVEL < 2 else 0.15)) and not any(s.adj(h.pos, f.pos) for f in F):
             c = [x for x in O if 'shortbow' in x[0][0] and len(x[0]) == 1]; o = c[0] if c else None
         eng = [] if o else [f for f in F if any(x is not h and s.adj(x.pos, f.pos) for x in s.up())]
         if eng and TARGET_MODE() == 'reach':      # a foe a friend is on AND that he can hit this turn; else the foe he can hit
