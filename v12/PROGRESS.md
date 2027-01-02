@@ -1161,3 +1161,28 @@ Job 120 started 22:38:14 (runner was waiting; cards pushed 22:32, queued after f
 ### Second sweep (after the targeting and pairing fixes): collected 23:17 and 00:37
 
 Simulator only. Page-sized half (682 cells): every figure within 0.05 of the first sweep except six foes at once in main fights (1.69 to 1.63). Base falls at rating 1000: main 1.38 to 1.31, climax 1.34 to 1.27, optional 2.91 to 2.92; still above the pages' design targets (0.5 and 1.0). Plain-sized half (1,714 cells, all fifteen maps): one figure of 46 moved by 0.05 or more, six foes at once in main fights (2.43 to 2.51). The variable figures hold; the base gap is not explained by the fixes.
+
+### Jobs 120 and 121 (the Ridge's two fights, new heroes, six runs each): reviewed 01:50, 2 January
+
+Runner: 120 finished 23:56, 121 finished 01:10, none failed; 122 (mine-f2) running since 01:10. Adventures used 22 of 30.
+
+Records against the set-up: Brannoc 17 and Corin 15 in every fight, Vanish, Rally and Mocking wit held, no Tamsin or Sereth. First fight: Old Flint 35, five hurlers 15, armour class 13, +4, 1d6+3. Second: the Hunt-Warden 34, two bow hunters and two spear hunters 15, the same numbers; Hilda started on 19 (the honey first). All twelve won.
+
+| | Real | Forecast (page row, fresh) | Engine from each record's own start |
+|---|---|---|---|
+| F1 hit points lost | 53.5 (28 to 83) | 71 | 74.2 |
+| F1 falls | 0.83 (0, 0, 1, 1, 1, 2) | 3.0 | 3.07 |
+| F1 rounds | 5.3 | 7.6 | 7.7 |
+| F2 hit points lost | 78.2 (33 to 148) | 46 | 54.7 |
+| F2 falls | 3.83 (0, 1, 2, 3, 5, 12) | 0.9 | 1.47 |
+| F2 rounds | 6.8 | 5.4 | 5.9 |
+
+The engine missed both, in opposite directions: too hard on the first fight, too easy on the second. Neither fight was used in fitting.
+
+Round by round (`l2_rounds.py`, RMAP=ridge RSTEP=1.3). F1, first column to part: the heroes' damage, from round 1 (real 22.5 a round against the engine's 16.9, then 28.7 against 19.3, 28.0 against 16.6); the foes' damage agrees in rounds 1 and 2 (17.3 and 19.0 against 19.9 and 16.4). Real Brannoc does 41.7 damage a fight, Hilda 37.2. F2, first column to part: the foes' damage in round 1 (28.2 against 17.5) on about the same number of attack dice (6.0 against 6.5): the real foes hit with 23 of 35 round 1 attacks (66%), against 48% later in the same fights and 43% in F1 round 1. The real heroes also did less in round 1 (13.2 against 19.2).
+
+Tried and NOT the cause (F1): Corin opening with Faerie Fire, as he did in 6 of 6 real fights and never in the engine. Switch FFHABIT=1: engine 74.2 to 77.0, falls 3.07 to 3.38. Left in as a switch, off.
+
+No cause proven for either. To look at next: why the real heroes do half as much again a round on the traverse (the same gap the Mine showed before the targeting fix, so it may be a second case of heroes not reaching a foe: the outcrop is raised and costs 2 to climb); and whether F2's round 1 is dice (one fight had 12 falls) or a bonus the engine lacks. Other things the records flag for Joe: working notes read out to the table three times ("ROLL needed.", "(no tools)", "ROLL block."); foes moved without the table being told which square (four times in one fight); a downed hero stood up on a different square twice; the raised squares shrank in the hidden record once.
+
+Records: `dev/tests/l2-records/ridge-f1-new-2jan-*`, `ridge-f2-new-2jan-*`. `replay_l2.py` and `l2_rounds.py` now take RMAP, RSTEP, RGLOB (and RFIGHT); hurlers and bow hunters shoot at range 12.

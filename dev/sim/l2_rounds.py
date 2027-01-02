@@ -17,11 +17,11 @@ def foe_turn(s, f):
     c = cur['c'][s.round]; c['foe turns'] += 1; c['foes asleep or held'] += bool(f.asleep or f.incap); oft(s, f)
 B.State.foe_turn = foe_turn
 sets = collections.defaultdict(list)
-for f in sorted(glob.glob('../tests/fight-tests/mine-f1/*.jsonl') + glob.glob('../tests/campaign-29dec/**/*.jsonl', recursive=True) + glob.glob('../tests/l2-records/*data.jsonl')):
+for f in sorted(glob.glob('../tests/fight-tests/mine-f1/*.jsonl') + glob.glob('../tests/campaign-29dec/**/*.jsonl', recursive=True) + glob.glob('../tests/l2-records/*data.jsonl')) if not RL.RGLOB else sorted(glob.glob(RL.RGLOB)):
     for l in open(f):
         try: e = json.loads(l)
         except Exception: continue
-        if isinstance(e, dict) and e.get('type') == 'fight' and str(e.get('step')) == '2.1' and e.get('fight') == 'F1': sets['+'.join(h['name'][:3] for h in e['heroes'])].append(e)
+        if isinstance(e, dict) and e.get('type') == 'fight' and str(e.get('step')) == RL.RSTEP and e.get('fight') == __import__('os').environ.get('RFIGHT', 'F1'): sets[e.get('fight') + ' ' + '+'.join(h['name'][:3] for h in e['heroes'])].append(e)
 for party, es in sets.items():
     R = collections.defaultdict(collections.Counter); E = collections.defaultdict(collections.Counter); n = len(es); reach = collections.Counter(); ereach = collections.Counter()
     for e in es:

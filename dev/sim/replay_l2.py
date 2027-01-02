@@ -4,8 +4,9 @@ Only step 2.1 is hero level 2: steps 2.2 to 2.6 in the records are hero levels 3
 import os, sys, re, json, glob, collections, statistics as st
 os.environ['LEVEL'] = '2'
 import best as B
-B.MAPNAME = 'mine'; B.load(step=2)
-import mine as D
+RMAP = os.environ.get('RMAP', 'mine'); RSTEP = os.environ.get('RSTEP', '2.1'); RGLOB = os.environ.get('RGLOB')      # RMAP=ridge RSTEP=1.3: the Ridge's two fights (2 Jan)
+B.MAPNAME = RMAP; B.load(step=2)
+import importlib; D = importlib.import_module(RMAP)
 N = int(os.environ.get('N', 400)); NAMEFN = {0: D.n1, 1: D.n2}
 CAT = [('vanish', 'Vanish'), ('disengage', 'quick disengage'), ('faerie', 'Faerie Fire'), ('whisper', 'Dissonant Whispers'), ('mockery', 'Vicious Mockery'), ('inspir', 'Bardic Inspiration'), ('rally', 'Rally'), ('rapier', 'rapier'), ('shortsword', 'blade'), ('stab', 'blade'), ('sneak', 'blade'), ('blade', 'blade'), ('dagger', 'dagger'), ('action surge', 'Action Surge'), ('cleave', 'Cleave'), ('divine spark', 'Divine Spark'), ('channel', 'Divine Spark'), ('goodberr', 'goodberry'), ('shield bash', 'Shield bash'), ('bless', 'Bless'), ('healing word', 'Healing Word'), ('healing touch', 'Healing Touch'), ('cure wounds', 'Healing Touch'),
        ('sacred flame', 'Sacred Flame'), ('fire bolt', 'Fire Bolt'), ('magic missile', 'Magic Missile'), ('sleep', 'Sleep'), ('second wind', 'Second Wind'), ('handaxe', 'thrown handaxe'), ('hammer', 'hammer'), ('mace', 'mace'),
@@ -35,7 +36,7 @@ def setup(e):
         for word, card in (('scroll of magic missile', 'mmscroll'), ('scroll of burning hands', 'bhscroll'), ('flash powder', 'flash'), ('greater healing', 'greater'), ("alchemist's fire", 'fire'), ('flask of oil', 'oil'), ('caltrops', 'caltrops'), ('smoke', 'smoke')):
             if word in words(h, 'cards', 'usable_cards'): k.append(card)
         k += ['potion'] * max(0, int(h.get('potions') or 0) - k.count('greater')); fl.add('kit:' + ','.join(k)); flags[h['name']] = sorted(fl)
-    foes = [(dict(name=f.get('name', 'foe'), hp=int(f.get('hp') or 13), ac=int(f.get('ac') or 13), hit=int(f.get('to_hit') or 4), dmg=dice(f.get('damage')), attacks=int(f.get('attacks') or 1)), nf(f['square'])) for f in sorted(e['foes'], key=lambda f: not f.get('leader', False))]
+    foes = [(dict(name=f.get('name', 'foe'), hp=int(f.get('hp') or 13), ac=int(f.get('ac') or 13), hit=int(f.get('to_hit') or 4), dmg=dice(f.get('damage')), attacks=int(f.get('attacks') or 1), range=12 if any(w in str(f.get('name')).lower() for w in ('hurler', 'bow')) else 1), nf(f['square'])) for f in sorted(e['foes'], key=lambda f: not f.get('leader', False))]
     return fi, flags, foes, [nf(h['square']) for h in e['heroes']]
 def one(e, su, seed):
     fi, flags, foes, hsq = su; party = [h['name'] for h in e['heroes']]
@@ -83,11 +84,12 @@ def real_by_round(e):
     return res
 if __name__ == '__main__':
     files = sorted(glob.glob('../tests/campaign-29dec/**/*.jsonl', recursive=True) + glob.glob('../tests/fight-tests/**/*.jsonl', recursive=True) + glob.glob('../tests/l2-records/*data.jsonl')); rows = []; useR = collections.Counter(); useE = collections.Counter(); heroes = set()
+    if RGLOB: files = sorted(glob.glob(RGLOB))
     for f in files:
         for l in open(f):
             try: e = json.loads(l)
             except Exception: continue
-            if not (isinstance(e, dict) and e.get('type') == 'fight' and str(e.get('step')) == '2.1' and isinstance(e.get('end'), dict)): continue
+            if not (isinstance(e, dict) and e.get('type') == 'fight' and str(e.get('step')) == RSTEP and isinstance(e.get('end'), dict)): continue
             su = setup(e); en = e['end']; party = [h['name'] for h in e['heroes']]; heroes |= set(party)
             sims = [one(e, su, 1000 * len(rows) + k) for k in range(N)]
             hp = sorted(s.stats['hp'] for s, _ in sims); rb = real_by_round(e); realhp = e.get('hp_lost') if isinstance(e.get('hp_lost'), (int, float)) else (max(rb.values()) if rb else 0)

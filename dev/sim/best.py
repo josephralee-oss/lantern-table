@@ -1082,6 +1082,8 @@ def table_pick(s, h, O=None):
         o = o or at('shortbow') or at('light crossbow') or pick('Dodge') or at('shortsword', melee=True)
     elif nm == 'Corin':
         if down: o = at('Vicious Mockery', 'Healing Word')
+        if not o and os.environ.get('FFHABIT') and s.round == 1 and s.slots['Corin'] and s.fi == 0:      # switch under test (2 Jan): Faerie Fire to open, as in 6 of 6 Ridge F1 fights and 1 of 6 Ridge F2
+            c = [x for x in O if 'Faerie Fire' in x[0][0]]; o = c[0] if c else None
         if not o and fit and s.round == 1 and s.fi == 1 and s.slots['Corin'] and rr < 0.55:      # recorded: Dissonant Whispers at the leader to open the vault fight, 6 of 11
             c = [x for x in O if 'Dissonant' in x[0][0] and len(x[0]) == 1]; o = c[0] if c else None
         o = o or (at('Vicious Mockery', 'Bardic Inspiration') if s.round == 1 and (not fit or rr < 0.4) else None) or at('Vicious Mockery')
