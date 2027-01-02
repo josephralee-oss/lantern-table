@@ -120,3 +120,28 @@ So at the Ridge's first fight the engine loses about twice what the table lost f
 A correction: the "real heroes do half as much again a round" figures of last night counted rolled damage, overkill included (131 on foes with 110 hit points). Counted as hit points actually removed, the table does 20.7 a round and the engine 14.3.
 
 Not yet explained: what tips it. Healing when a friend is at two fifths is already in the engine. Still to try: the leader (Old Flint does 156% of his real damage a turn, on 16 turns), Faerie Fire as the table used it, and the transcript pass for the exact numbers.
+
+# Fourth pass, 2 January 11:00: the earlier simulator, on Joe's prompt
+
+Joe: "a lot of the simulator bugs were worked out on a previous version. If you are still stuck review the previous attempts."
+
+**The same hunt was made on 24 December** (chat "Android app pass 1 plan", turns 1187 to 1190) with the earlier engine (`mapsim.py`). Same symptom: hurt heroes go down far more in the simulator, each fall costs his turns and a healer's, and the fight drags. Tried then and found NOT to be the cause: foe numbers, foe targeting, Sleep, spent abilities, better weapons from the save, earlier healing by Pip (each moved the replays 1 to 3%). The reading then: single fights on four runs sat 0.57 to 1.49 times the simulator, but across 46 fights first fights were 13% harder and climaxes 13% softer than it said. The advice then was to stop hunting inside single fights and correct for the measured average.
+
+**The earlier engine reads last night's Ridge fight about right; the new one does not.** `fight_audit.py` (the earlier engine) on `ridge-f1-2jan-data.jsonl`, old heroes, three real fights:
+
+| | Real | Earlier engine (`mapsim`) | New engine (`best.py`) |
+|---|---|---|---|
+| Hit points lost | 26.0 | 31.3 | 46.7 |
+| Falls | 0.33 | 0.84 | 1.21 |
+| Rounds | 5.3 | 5.1 | 6.9 |
+| Foes' attacks | 10.7 | 15.2 | 19.2 |
+
+The rating pages were sized with the earlier engine (main fight: 0.5 falls). The table's 0.33 and 0.83 at the Ridge sit on that target. So the page is about right and the new engine is what drifted: its heroes take the same 110 hit points off the foes in 6.9 rounds where the earlier engine and the table take 5.1 and 5.3.
+
+Where the new engine's heroes lose it, per turn up, old heroes at the Ridge (real, new engine): Hilda 6.71, 6.08; Pip 2.43, 1.92; Sereth 5.13, 4.58; **Tamsin 8.33, 4.95**. Tamsin is two thirds of the gap: in the new engine 94% of her shots cross a printed cover square, 26% are at disadvantage with a foe beside her, and Bless is up in 43% of fights against the table's every fight; she hits 58% against the table's 87%.
+
+Also tried this pass and not the cause: the leader living longer (NEARP=1 takes Old Flint's turns from 2.95 to 2.35; hit points lost 86.7 to 85.5), Brannoc slipping away after a blow (removed as a habit: 3 uses in 17 real fights; no change in the result).
+
+Consequence: the new engine's figures from hero level 2 up (the sweeps' base values, the base picture) read too hard until this is ported across. Hero level 1 is not affected in the same way (replays within 15%).
+
+Next: set the two engines side by side on the same records, hero by hero, and carry across what the earlier one does that the new one lost (where shooters stand, the step away from a foe before shooting that was fixed on 24 December, Bless), each as a switch proven with `fromround.py`.

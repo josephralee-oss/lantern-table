@@ -1196,7 +1196,7 @@ def table_pick(s, h, O=None):
         if any(w in o[0][0] for w in ('shortsword', 'shortbow', 'crossbow', 'dagger')):
             if s.fi >= 1: o = with_bonus(o, 'Poisoner')
             o = with_bonus(o, 'Vanish')
-            if h.hp * 2 <= h.max: o = with_bonus(o, 'quick disengage')
+            if h.hp * 2 <= h.max and os.environ.get('QDHABIT'): o = with_bonus(o, 'quick disengage')      # 2 Jan: GUESSED on 1 Jan and wrong. The recorded Brannocs never slipped away after a blow (17 new-heroes fights, 0 uses); it took him off the foe and cost him the next turn's blade. QDHABIT=1 for the old way
     # Potions in the fight (hero level 2 records, 1 Jan: 2 to 5 drunk or handed over in every one of the five new-heroes fights, none by the engine).
     # Switch: NOPOTIONHABIT=1 turns it off. Hero level 1 tables did not drink in a fight, so it is off there.
     if LEVEL >= 2 and not os.environ.get('NOPOTIONHABIT'):
