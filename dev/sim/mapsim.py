@@ -447,6 +447,7 @@ class Mission:
             c = (int(round(x)), int(round(y)))
             if c != a and c != b: cells.add(c)
         bodies = {u.pos for u in s.H.values() if not getattr(u, 'out', False)} | {f.pos for f in s.alive_foes()}
+        if OPT.get('nobodycover'): bodies = set()      # 2 Jan 2027, Joe (v12 clash 205): no cover from creatures. A switch until shown on the gate
         best = 0
         for c in cells:
             ch = s.B.sq.get(c, '.')

@@ -247,4 +247,6 @@ What does differ on those three sets is how many attacks the foes get: Ridge F1 
 
 Found on the way: `replay_l2.py` read "Plus 1 to hit" from the record for Hilda and Pip only, so Tamsin's masterwork bowstring at the Mine was dropped. Now read for her too (`NOBOWHIT=1` for the old way). Mine F2: 36.4 to 35.4, inside the noise.
 
-Cover from creatures: Joe ruled on 21 December that a shot past another creature gets half cover and it went into the earlier engine. `lantern.md` (Fights) now says a fight's own table names its cover "and no others", Lantern plays it that way, and no CLASHES row records the change. Waiting on Joe.
+Cover from creatures: Joe ruled on 21 December that a shot past another creature gets half cover and it went into the earlier engine. `lantern.md` (Fights) now says a fight's own table names its cover "and no others", Lantern plays it that way, and no CLASHES row records the change. Joe, 12:43: no cover from creatures for now; it can be added later (clash 205). The earlier engine is to have it switched off.
+
+**Creature cover off in the earlier engine** (`OPTS='{"nobodycover":1}'`, 300 plays, with then without creature cover, as a share of the table): Ridge F1 122 to 134%, Ridge F2 106 to 115%, Mine F1 107 to 106%, Mine F2 112 to 107%, Map Shop 83 to 72%, Pantry 118 to 115%, Circus 88 to 87%. Small and mixed, no better overall. Left as a switch; the default stays until the pages are next sized, when it should go off with everything else that has changed.
