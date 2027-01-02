@@ -383,3 +383,14 @@ Still open: the old heroes read 84% (too easy); falls at this fight; the ledger'
 Joe: "push it backwards". The step-back rule is now on at every hero level (`NOSTEPBACK=1` for the old way). The 33 hero level 1 records are all the Dragon, which has no ranged foes: they replay exactly as before (11.9, 11.5, 14.9 hit points lost; Dragon check 1.8, 30.6783). The rating pages were sized with the earlier engine (mapsim), which this does not touch; whether mapsim steps back is not checked.
 
 Are the new heroes weaker, or read wrong? Both parties played nine of the same fights at hero level 2. Mean hit points lost a fight: table, old 37.5, new 65.8; with luck out, old 41.3, new 59.8; moves engine, old 34.5, new 61.7. Falls: old 0.9, new 2.0. So the new party is weaker at the table (about 45% more hit points lost once luck is out), the engine agrees on the size of that gap, reads the new party about right and the old party about 16% easy.
+
+## Every four-hero party from the six (2 Jan 2027, 20:50 to 21:10)
+
+Joe: "run simulator with different combinations of the 6 heroes... who is under performing in different combinations". `combos.py` (one map), `combos_run.py` (all five), `combos_report.py`; results in `combos-2jan.json`. Hero level 2, the ten recorded fights (five maps, both fights) from the records' own foes, squares and boards; the four heroes fresh with the sheets and kit they carried in the records, seated front to back (Hilda, Brannoc, Pip, Corin, Tamsin, Sereth); table play with tonight's habits and the step-back rule; 150 plays a fight, 15 parties.
+
+Mean hit points lost a fight, falls: Hilda Pip Tamsin Sereth 31.3, 0.47 (best) ... Hilda Brannoc Pip Corin 54.9, 1.44 (13th of 15) ... Brannoc Pip Corin Sereth 58.7, 2.30 (worst).
+
+Swapping one hero for another with the other three fixed (change in hit points lost, falls): Brannoc to Tamsin or Sereth -14.8, about -0.8; Corin to Tamsin or Sereth -10.7, about -0.4; Pip to Tamsin or Sereth -9.9, about -0.3; Hilda to Tamsin or Sereth +0.4, about +0.4; Pip to Corin +0.8; Brannoc to Pip -4.9; Brannoc to Corin -4.1; Hilda to Brannoc +15.2, +1.25.
+Each hero's own figures a fight: dealt, taken, falls: Tamsin 33.9, 5.4, 0.07; Sereth 29.0, 2.4, 0.08; Hilda 28.4, 18.7, 0.32; Brannoc 23.0, 22.8, 0.95; Corin 15.8, 8.5, 0.25; Pip 10.3, 7.8, 0.14.
+
+Cautions: the engine reads the old party about 16% easy against the table, cause not found, so Tamsin and Sereth may be flattered; only two of the 15 parties have ever been played at the table, and the habits were fitted to those two; second fights start fresh here.
