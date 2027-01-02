@@ -21,7 +21,7 @@ def real_one(r):
         if w not in H and tg in H:
             n = 2 if (w == lead and 'two' in str(t.get('action')).lower()) else 1
             if t.get('hit') is not None or d: L['att'][k] += n; L['atth'][(tg, k)] += n
-            L['lost'][(tg, k)] += d; b = hh[tg]; hh[tg] = max(0, b - d)
+            b = hh[tg]; L['lost'][(tg, k)] += d if os.environ.get('GROSSLOST') else min(d, b); hh[tg] = max(0, b - d)      # 2 Jan 2027: the real side counted damage past 0 (overkill) while both engines stop at 0; now like for like (GROSSLOST=1: the old count)
             if b > 0 and hh[tg] == 0: L['falls'][k] += 1
         elif w in H and tg in hp:
             x = min(d, max(hp[tg], 0)); L['dealt'][(w, k)] += x; L['lead'][k] += x * (tg == lead); hp[tg] -= d
