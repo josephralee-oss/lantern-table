@@ -359,3 +359,21 @@ Gate with the fuller correction (real divided by the foes' share and by 1 + 0.88
 
 So: the "8% easy across the board" was mostly the crude correction. The overall lean is about 4%. What is real is a split by party (too easy for the old heroes, a little hard for the new) and the Ridge's first fight with the new heroes.
 Per-set corrections rest on 9 to 137 rolls each and are noisy; trust the pooled figures. `gate_luck.py` still uses the first correction: not yet switched over.
+
+## The Ridge's first fight with the new heroes, round by round (2 Jan 2027, 20:20 to 21:00)
+
+The one set of five or more fights outside 30% with the fuller luck correction (139%: engine 76 hit points lost, 3.2 falls, 7.1 rounds; table 53.5, 0.83, 5.3).
+
+Round by round (`rounds_sides.py`): the engine's foes made 27.4 attacks a fight against the table's 16.8, because the fight ran 1.8 rounds longer; a foe attack did no more than at the table (2.76 against 3.23). The heroes took the foes down more slowly: about 17.5 hit points a round against 23.
+
+Found, in order of size:
+
+1. **A rule the engine did not play: ranged foes step back.** lantern.md, foe natures, Marked Ranged: "With a hero beside it at the start of its turn, it first steps back out of reach (that hero gets a free swing), then shoots. If it cannot step away, it shoots at disadvantage." The engine stood still and shot at disadvantage, so the heroes never got the free swing. Recorded at this fight: 3.3 hero free swings a fight, 16.8 hit points off the hurlers (15% of all the foes have); engine 0.0. All 63 fights: 0.97 a fight and 4.5 hit points at the table, 0.29 and 1.3 in the engine (`freeswings.py`). Now in best.py (foe_turn2), from hero level 2; `NOSTEPBACK=1` for the old way. Hero level 1 keeps the old way until Joe says (`STEPBACKL1=1`), since its habits and the rating pages were fitted without it; hero level 1 check unchanged at 1.8, 30.6783. Engine after: 4.9 free swings a fight here (a little over the table's 3.3).
+2. **The leader's dice, which the luck ledger cannot see.** Old Flint: 22 attacks in 11 turns, 4 hits, 31 damage; on the same boards the engine expects 6.39 a turn against his 2.82, about 6.5 hit points a fight. His two fists are recorded on one line ("two fists", d20 [7, 7]), and the ledger skips lines with several blows. So every leader with two attacks on one line is missing from the luck count.
+3. **Pip's holy symbol was never passed to the replay** ("Sacred Flame plus 1 damage, range 18" is on his sheet in nearly every hero level 2 record). Now read in replay_l2.py (flag symbol; `NOSYMBOL=1`). Worth about 1.5 hit points here.
+4. Faerie Fire is cast in 6 of 6 of these fights (engine habit 0.4 in a first fight); turning it on every time (`FFHABIT=1`) did not help (79.0 against 76.3), so not the cause.
+
+This set: 76.3 -> 74.7 (symbol) -> 68.3 (step back): raw 128%, luck out 125%; rounds 5.8 against 5.3; falls 2.80 against 0.83 (still high).
+
+Gate, all hero level 2 sets, habits and step-back in, fuller luck correction: all 94% (raw 93%); old heroes 84%, new heroes 101%; Ridge 109, Mine 82, Valley Road 91, Pantry 86, Circus 101. Sets of five or more: Mine F1 old 75, Mine F2 old 93, Ridge F1 new 125, Ridge F2 new 91, Mine F1 new 82: all inside 30%.
+Still open: the old heroes read 84% (too easy); falls at this fight; the ledger's blind spot for leaders; `gate_luck.py` still on the first correction.

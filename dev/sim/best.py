@@ -621,6 +621,15 @@ class State:
         s.stats['fturn'] += f.att
         if f.rng:      # the maps' nature lines: it shoots the nearest hero it can see, every turn; it only moves to get a shot
             ok = lambda p, h: cheb(p, h.pos) <= f.rng and s.B().sees(p, h.pos)
+            # lantern.md, foe natures, Marked Ranged: "With a hero beside it at the start of its turn, it first steps back out of reach (that hero gets a free swing),
+            # then shoots. If it cannot step away, it shoots at disadvantage." Found 2 Jan 2027 (20:40): the engine never stepped back; it stood and shot at disadvantage.
+            # Recorded: 3.3 hero free swings a fight at the Ridge's first fight with the new heroes (16.8 hit points off the hurlers), 0.0 here.
+            # NOSTEPBACK=1 for the old way. Hero level 1 keeps the old way until Joe says (its habits and rating pages were fitted without it); STEPBACKL1=1 turns it on there.
+            if (LEVEL >= 2 or os.environ.get('STEPBACKL1')) and not os.environ.get('NOSTEPBACK') and not f.held and not pinned and any(s.adj(f.pos, x.pos) for x in s.up()):
+                dist, prev = s.paths(f); occ = s.occ() - {f.pos}; up_ = s.up()
+                spots = [(dist[p], p) for p in dist if 0 < dist[p] <= f.move and p not in occ and not any(s.adj(p, x.pos) for x in up_) and any(ok(p, h) for h in ts)]
+                if spots: s.walk(f, min(spots)[1], prev)
+                if not f.alive: return
             if not any(ok(f.pos, h) for h in ts) and not f.held and not pinned:
                 dist, prev = s.paths(f); occ = s.occ() - {f.pos}
                 spots = [(dist[p], p) for p in dist if dist[p] <= f.move and p not in occ and any(ok(p, h) for h in ts)]

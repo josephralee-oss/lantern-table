@@ -35,6 +35,7 @@ def setup(e):
         if (h['name'] in ('Hilda', 'Pip') or (h['name'] == 'Tamsin' and not os.environ.get('NOBOWHIT'))) and any(x in w for x in ('plus 1 to hit', '+1 to hit', 'masterwork')): fl.add('masterwork')
         if h['name'] == 'Hilda' and 'card 6 has' in w: fl.add('masterwork')
         if h['name'] == 'Tamsin' and any(x in w for x in ('1d8+4', 'plus 1 damage', '+1 damage', 'barbed')): fl.add('barbed')
+        if h['name'] == 'Pip' and not os.environ.get('NOSYMBOL') and any(x in w for x in ('sacred flame plus 1', 'sacred flame +1', 'blessed holy symbol')): fl.add('symbol')      # 2 Jan 20:30: on his sheet in nearly every hero level 2 record and never passed on: Sacred Flame plus 1 damage, range 18
         if h['name'] == 'Corin': fl.add('mockingwit')      # on his card in the 1 Jan records (a trait, so not in the unused list)
         k = []
         for word, card in (('scroll of magic missile', 'mmscroll'), ('scroll of burning hands', 'bhscroll'), ('flash powder', 'flash'), ('greater healing', 'greater'), ("alchemist's fire", 'fire'), ('flask of oil', 'oil'), ('caltrops', 'caltrops'), ('smoke', 'smoke')):
