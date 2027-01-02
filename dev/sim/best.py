@@ -59,7 +59,7 @@ class U:
 FOE_PICK = os.environ.get('FOE_PICK', 'dice')      # 'dice': a foe choosing between equally near heroes rolls for it; 'weakest': it takes the one with fewest hit points
 FIGHTS = []      # [(board, hero squares, [(spec, square)])], set by load()
 EXTRA = []       # per fight: dict(traps=n, hazards=[...], challenge=dict(squares, deadline) or None)
-PRICE = dict(mmscroll=5, bhscroll=5, potion=5, greater=13, flash=3, fire=3, oil=1, caltrops=1, smoke=2, resist=6, heroism=8, breath=10, invis=5, revival=13, holy=3)      # kit-10.md, One-use cards, Price
+PRICE = dict(s2scroll=10, mmscroll=5, bhscroll=5, potion=5, greater=13, flash=3, fire=3, oil=1, caltrops=1, smoke=2, resist=6, heroism=8, breath=10, invis=5, revival=13, holy=3)      # kit-10.md, One-use cards, Price
 # One-use cards each hero sets out with, from the recorded hero level 1 sheets (new-heroes game for Hilda, Pip, Brannoc, Corin; CAMP2 and
 # the 31 Dec fight cards for Tamsin and Sereth). A flag 'kit:a,b' on a hero replaces it; 'nokit' empties it. Caltrops, smoke and antitoxin are not modelled.
 KIT = dict(Hilda=['flash'], Pip=['potion', 'potion'], Brannoc=['greater'], Corin=[], Tamsin=['potion', 'oil'], Sereth=['fire'])
@@ -461,6 +461,10 @@ class State:
         if not f.alive or n <= 0: return
         if fire and f.oiled: n += 5; f.oiled = False
         f.hp -= n; f.asleep = False; f.incap = False; f.charmed = False; f.turned = 0
+        if getattr(f, 'para', False) and not os.environ.get('OLDHOLD'):      # Hold Person ends when the held creature takes damage
+            f.para = False
+            for h in s.H:
+                if h.conc == ('hold', f.num): h.conc = None
         if f.hp <= 0:
             f.alive = False
             for h in s.H:
@@ -528,6 +532,10 @@ class State:
         return True
     def paths(s, u):
         blocked = ({f.pos for f in s.foes()} if u.side == 'h' else {h.pos for h in s.up()}) - {u.pos}
+        if LEVEL >= 3 and getattr(u, 'name', None) == 'Brannoc' and not os.environ.get('NOTHIEF'):      # Thief (hero level 3): climbing costs him nothing extra
+            b = s.B(); b.freeclimb = True
+            try: return b.paths(u.pos, blocked)
+            finally: b.freeclimb = False
         return s.B().paths(u.pos, blocked)
     def go_adjacent(s, u, t, move=None):
         """Walk to a free square next to t (or as near as the move allows). True if next to it at the end."""
@@ -585,8 +593,8 @@ class State:
         if f.burning: s.hurt_foe(f, d(1, 4), fire=True)
         if f.ensn and f.alive: s.hurt_foe(f, d(1, 6))
         if not f.alive: return
-        if getattr(f, 'para', False):      # Hold Person: no turn; it saves again at the end of it
-            if s.fsave(f, DC['Corin']):
+        if getattr(f, 'para', False):      # Hold Person: no turn. Joe, 2 Jan 17:36 (clash 209): no save again; held while Corin concentrates or until it takes damage. OLDHOLD=1: a save each turn
+            if os.environ.get('OLDHOLD') and s.fsave(f, DC['Corin']):
                 f.para = False
                 for x in s.H:
                     if x.conc == ('hold', f.num): x.conc = None
@@ -663,7 +671,10 @@ class State:
              ('Brannoc', 'melee'): (4 + mw, 1, 8 if 'rapier' in fl else 6, 2), ('Corin', 'throw'): (4, 1, 4, 2), ('Brannoc', 'bow'): (4, 1, 8 if 'crossbow' in fl else 6, 2), ('Brannoc', 'throw'): (4, 1, 4, 2),
              ('Corin', 'melee'): (4 + mw, 1, 8, 2)}
         w = T.get((h.name, kind)) or T[(h.name, 'melee')]
-        return (w[0] + 1, w[1], w[2], w[3] + 1) if 'plus1' in fl and kind in ('melee', 'bow') else w      # rare kit: a plus 1 weapon, the hero's main one
+        if 'plus1' in fl and kind in ('melee', 'bow'):      # rare kit: a plus 1 weapon, the hero's main one. Joe, 2 Jan (clash 211): a weapon holds one step, so plus 1 replaces masterwork's plus 1 to hit. OLDLADDER=1: they add
+            had = mw if (h.name, kind) in (('Hilda', 'melee'), ('Pip', 'melee'), ('Tamsin', 'bow'), ('Brannoc', 'melee'), ('Corin', 'melee')) and not os.environ.get('OLDLADDER') else 0
+            return (w[0] + 1 - had, w[1], w[2], w[3] + 1)
+        return w
     def stopped_action(s, h):
         """What recorded heroes did when a trap stopped their move: a cantrip or a shot, a blow at a foe beside them, else Dodge."""
         F = s.foes()
@@ -857,6 +868,16 @@ def options(s, h):
                     r = s.attack(h, t, 5, True)
                     if r: s.hurt_foe(t, d(2 * r, 6), fire=True)
             per_foe('Scorching Ray', rays)
+        if LEVEL >= 3 and 's2scroll' in s.kit.get(nm, ()):      # a level 2 spell scroll (campaign.md, Fine kit; Joe, 2 Jan: one of his own level 2 cards): Scorching Ray once, no slot
+            def sray(f):
+                if not s.get_sight(h, f, 24): return
+                s.spend(h, 's2scroll')
+                for _ in range(3):
+                    t = f if f.alive else min([g for g in s.foes() if s.B().sees(h.pos, g.pos)], key=lambda g: (g.hp, g.num), default=None)
+                    if t is None: break
+                    r = s.attack(h, t, 5, True)
+                    if r: s.hurt_foe(t, d(2 * r, 6), fire=True)
+            per_foe('scroll of Scorching Ray', sray)
         if s.wand: per_foe('wand of magic missiles', lambda f: s.get_sight(h, f, 24) and (setattr(s, 'wand', s.wand - 1), [s.hurt_foe(g, d(1, 4) + 1) for g in ([f] * 3 if f.hp > 7 or len(s.foes()) == 1 else [f, f] + [x for x in s.foes() if x is not f][:1])]))
         if s.slots[nm]:
             per_foe('Magic Missile', lambda f: s.get_sight(h, f, 24) and (s.slots.__setitem__(nm, s.slots[nm] - 1), [s.hurt_foe(g, d(1, 4) + 1) for g in ([f] * 3 if f.hp > 7 or len(s.foes()) == 1 else [f, f] + [x for x in s.foes() if x is not f][:1])]))
@@ -919,8 +940,10 @@ def options(s, h):
         if 'holdperson' in fl and s.has2(nm):      # Hold Person (S51): wisdom save or paralysed, saving again at the end of each of its turns; concentration. Leaders: Joe's ruling awaited
             def hold(f):
                 if not s.get_sight(h, f, 12): return
+                if len(s.F) == 1 and not os.environ.get('OLDHOLD'): return      # never a boss (a fight of one creature)
                 s.use2(nm); s.drop_conc(h)
-                if not s.fsave(f, DC[nm]): f.para = True; h.conc = ('hold', f.num)
+                mod = 0 if os.environ.get('OLDHOLD') else 4 if f.num == 0 else -2      # a wisdom save: a follower at minus 2, a leader at plus 4 (about 65% and 35% held)
+                if s.d20() + f.save + mod < DC[nm]: f.para = True; h.conc = ('hold', f.num)
             per_foe('Hold Person', hold)
         for x in hurt:
             if s.slots[nm] and cheb(h.pos, x.pos) <= 12:
@@ -1041,10 +1064,15 @@ def options(s, h):
                 best = min([p for _, p in near], key=lambda p: (cheb(p, q), dist[p]), default=None)
                 if best is not None and cheb(best, q) < cheb(h.pos, q): s.walk(h, best, prev)
         A.append((f'{nm}: go for the receipt', grab))
+    if LEVEL >= 3 and nm == 'Brannoc' and not os.environ.get('NOTHIEF'):      # Thief's quick use (Joe, 2 Jan, clash 208): a one-use card that neither attacks nor does damage, as a bonus action
+        for al, af in list(A):
+            if any(k in al for k in (': caltrops', ': smoke pellet', ': flash powder')): Bn.append((al.split(': ', 1)[1] + ' (quick use)', af))
     out = []
     for al, af in A:
         for bl, bf in Bn:
-            slot_action = any(k in al for k in ('Bless', 'Healing Touch', 'Magic Missile', 'Sleep', 'Burning Hands', 'Dissonant'))
+            if bl and bl.endswith(' (quick use)') and bl[:-12] in al: continue      # the same card cannot be both the action and the bonus action
+            slot_action = any(k in al for k in ('Bless', 'Healing Touch', 'Magic Missile', 'Sleep', 'Burning Hands', 'Dissonant')) or (': Scorching Ray' in al or ': Hold Person' in al or ': Faerie Fire' in al)
+            if bl in ('Spiritual Weapon', 'Misty Step') and slot_action: continue      # one slot spell a turn (lantern.md, Spell slots; clash 206): casting either is a slot spell; the weapon's later strikes are not
             if bl in ('Healing Word', 'Ensnaring Strike') and slot_action: continue          # one slot spell a turn (SRD 5.2)
             if bl == "Hunter's Mark" and slot_action: continue
             if bl and ('twin blades' in al or 'shortsword and dagger' in al or ('axe' in al and 'axes' in fl)): continue   # the off-hand strike is the bonus action
@@ -1148,6 +1176,7 @@ def table_pick(s, h, O=None):
         o = o or at('longbow') or at('twin blades')
     elif nm == 'Sereth':
         if not fit and s.slots['Sereth'] and len(s.sleep_block(h)) >= 2 and s.round <= 2: o = pick('Sleep')      # recorded Sereths never cast Sleep in 12 fights: Fire Bolt, with Shield kept for a hit
+        if not o and LEVEL >= 3 and 's2scroll' in s.kit.get('Sereth', ()) and s.round <= 2: o = at('scroll of Scorching Ray')      # GUESSED: as the other scroll, early
         if not o and 'mmscroll' in s.kit.get('Sereth', ()) and s.round <= 2: o = at('scroll of Magic Missile')      # recorded: the scroll in round 1 or 2, every fight he held it
         if not o and LEVEL >= 3 and s.has2('Sereth') and s.round <= 3 and not (s.round == 1 and len(s.sleep_block(h)) >= 2): o = at('Scorching Ray')      # GUESSED (hero level 3): the rays while a level 2 slot lasts, after Sleep's round
         if not o and s.wand and rr < 0.6: o = at('wand of magic missiles')

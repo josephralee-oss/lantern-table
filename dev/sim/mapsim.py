@@ -48,7 +48,7 @@ class Board:
         if s.owner[a] == s.owner[b]: return True
         if a[0] != b[0] and a[1] != b[1]: return False        # no diagonal through a tile join
         return s.open or frozenset((a, b)) in s.doors
-    def cost(s, b): return 2 if s.sq[b] in DIFF or s.sq[b] in CLIMB else 1
+    def cost(s, b): return 2 if s.sq[b] in DIFF or (s.sq[b] in CLIMB and not getattr(s, 'freeclimb', False)) else 1      # freeclimb: set by best.py for a Thief's move only (2 Jan 2027)
     def paths(s, start, blocked):
         dist = {start: 0}; prev = {}; q = [(0, start)]
         while q:
