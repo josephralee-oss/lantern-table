@@ -1315,3 +1315,16 @@ Recorder's problems: a monkey moved onto the downed Hilda's square; Hilda's toke
 The new-heroes set is the widest miss of the day: the table won in four or five rounds with no spell slots, drinking four and three potions; the engine takes seven rounds and loses twice as much. Not yet looked into.
 
 Recorder's problems. A fault of the test handler, not of Lantern, in the third run of job 131: players gave their roll with their choice, were asked to roll again, and the later roll was used, at least five times, turning hits into misses and misses into hits (and once spending Lucky on a roll that had already hit). It was seen twice earlier today (Pantry, Circus). A fault of my card: `valley-f2-new` marked Corin's Rally as used going in, though it is once a fight. Lantern: Sereth stood up on a square he had not fallen on; no concentration save asked of Tamsin on one hit; the hound-keeper moved onto a placed Bush's square; Pip offered a move into hedge.
+
+**Jobs 133 and 134 (pantry-f2, old then new heroes), finished 16:41 and 17:04, reviewed 17:45.** Lantern set the page's row up each time (Sister Gloam 33, four followers 15). The parties start as a real first fight left them.
+
+| | Real | Earlier engine from each record's start | Moves engine from each record's start |
+|---|---|---|---|
+| Old heroes (3): hit points lost | 53, 69, 35 | 43.3 (76%) | 31.5 (56%) |
+| Old heroes: falls | 1, 3, 2 | 1.73 | 0.81 |
+| New heroes (2): hit points lost | 82 (all four down: lost), 61 | cannot play them | 66.7 (93%) |
+| New heroes: falls | 6, 2 | | 2.79 |
+
+**The first lost fight of the day:** the first new-heroes run ended with all four heroes down and three foes standing. In the second new-heroes run the recorder reports that every foe took a second full turn before round 2 was called, and that foe damage was rolled as d8s halved where the row says 2d4+1: both need reading in the transcript before this set is used. The moves engine is well under the table on the old-heroes set (56%), the widest miss on an old-heroes set today.
+
+Recorder's other problems: the fight opened at 2:25 where the note said 2:15; a foe dropped by Sacred Flame with no damage die shown; a dazed leader narrated as waking and acting in the same turn; garbled death-save and Cleave prompts; Lantern put words in a hero's mouth.
