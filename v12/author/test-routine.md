@@ -77,3 +77,14 @@ Re-sizing pages is separate and comes last: only on Joe's go, only once the simu
 ## F. The report to Joe
 
 Short, in this order: what ran and whether it finished; real against forecast (one table); the round-by-round table for any fight that parted, with the first round that departs; the proven cause, or "unexplained"; what was changed in the simulator under part E and what it moved; what is next. Then log the same in `PROGRESS.md`.
+
+## The gate: before any simulator figure is used or reported (added 2 January 2027)
+
+Why this is here: on 30 December a second engine (`best.py`) was started for hero level 1, stretched to hero levels 2 and 3 over two evenings, fitted to one fight, and then used for sweeps and a base picture at every hero level. It was never run against the fights the earlier engine (`mapsim.py`) had already been proven on. It read some hero level 2 fights up to 80% too hard, and that was found only when Joe asked.
+
+1. **Run `dev/sim/regress.py` after any change to an engine, and before any sweep, sizing or picture.** It plays every recorded fight set through both engines beside the table's result.
+2. **An engine may be used at a hero level only where the gate shows it inside the line:** within 15% of the table over all that hero level's sets together, and no set with five or more real fights outside 30%. Say the gate's result in the report ("moves engine, hero level 2: 112% over 5 sets").
+3. **Count the dice before calling a miss.** `rulewalk.py` gives each set's luck (hits due against hits rolled). Three to six fights can sit 40% off an engine's average on dice alone.
+4. **A new record set goes into `regress.py` the day it is reviewed.**
+5. **No item on `dev/sim/ENGINE-INVENTORY.md` stays at "Check".** Each is "have", "not built" or "left out on purpose" before the engine is used at that hero level.
+6. **The "unchanged check" is not a test of being right.** It only shows a change did not move the engine. Only the gate compares with real play.

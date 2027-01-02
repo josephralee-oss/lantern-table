@@ -145,3 +145,24 @@ Also tried this pass and not the cause: the leader living longer (NEARP=1 takes 
 Consequence: the new engine's figures from hero level 2 up (the sweeps' base values, the base picture) read too hard until this is ported across. Hero level 1 is not affected in the same way (replays within 15%).
 
 Next: set the two engines side by side on the same records, hero by hero, and carry across what the earlier one does that the new one lost (where shooters stand, the step away from a foe before shooting that was fixed on 24 December, Bless), each as a switch proven with `fromround.py`.
+
+# The gate, 2 January 11:20 (`regress.py`, 300 plays a set)
+
+| Fight | Hero level | Real fights | Table: hit points lost, falls, rounds | Earlier engine | Moves engine | Earlier as a share | Moves as a share |
+|---|---|---|---|---|---|---|---|
+| Ridge F1, old heroes | 2 | 3 | 26.0, 0.33, 5.3 | 32.9, 0.93, 5.1 | 46.7, 1.21, 6.9 | 127% | 180% |
+| Ridge F2, old heroes | 2 | 3 | 21.3, 0.00, 5.0 | 22.5, 0.51, 3.9 | 26.0, 0.42, 5.5 | 106% | 122% |
+| Mine F1, old heroes | 2 | 5 | 45.8, 0.60, 6.8 | 47.4, 1.14, 5.9 | 50.8, 1.30, 6.2 | 103% | 111% |
+| Mine F2, old heroes | 2 | 5 | 25.2, 0.80, 4.0 | 26.5, 0.69, 4.7 | 37.4, 1.50, 5.2 | 105% | 148% |
+| Map Shop F1, old heroes | 3 | 5 | 70.4, 0.40, 7.8 | 57.3, 0.86, 6.8 | 57.4, 0.88, 6.7 | 81% | 82% |
+| Pantry F1, old heroes | 4 | 3 | 51.0, 0.33, 6.7 | 59.7, 0.21, 6.4 | not built | 117% | |
+| Circus F2, old heroes | 4 | 3 | 87.3, 1.00, 6.7 | 76.4, 0.21, 6.5 | not built | 88% | |
+| Ridge F1, new heroes | 2 | 6 | 53.5, 0.83, 5.3 | no Brannoc or Corin | 73.9, 3.05, 7.5 | | 138% |
+| Ridge F2, new heroes | 2 | 6 | 78.2, 3.83, 6.8 | no Brannoc or Corin | 54.7, 1.47, 5.9 | | 70% |
+| Mine F1, new heroes | 2 | 5 | 84.2, 3.00, 8.2 | no Brannoc or Corin | 84.7, 2.96, 7.7 | | 101% |
+
+Weighted by fights: the earlier engine 97% of the table over its seven sets, every set between 81% and 127%. The moves engine 113% over the five old-heroes sets and 104% with the new heroes, but set by set from 70% to 180%. The earlier engine cannot play Brannoc or Corin; the moves engine is not built at hero level 4.
+
+A caution on "carry it across": the earlier engine's Tamsin has advantage on any shot when she has not moved (its reading of Steady aim, with the reference party's kit), which the rewrite's card does not give. So some of its speed comes from an assumption, not a fix. Each piece carried over has to be proven against the records, not copied.
+
+The rule is now in `v12/author/test-routine.md`, "The gate".
