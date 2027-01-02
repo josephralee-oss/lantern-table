@@ -83,3 +83,18 @@ Joe wants to look at the simulator before its baseline changes. Nothing below is
 | R14 | Yes: his own cards only |
 | R15 | Yes: one slot spell a turn |
 | R16 | **Not a ruling after all (2 Jan, 11:40).** `lantern.md`, Fights, already says a fight's On the squares table "names its hiding squares, cover, height, traps and timers: use those and no others". Lantern was following the page; the engine was not. Engine fixed |
+
+## 5. Joe, 2 January 17:30 and 17:36 (to be written into the pages once the runner is idle)
+
+| Item | Ruling |
+|---|---|
+| Go | Write the hero level 3 rulings into the pages (16:13), and Lantern's fix list from the day's runs, when the runner is idle |
+| R9 Cutting words | Yes: asked after the roll when it could turn a hit. The app can handle it |
+| R10 Hold Person, replaces the 09:26 ruling | Any humanoid follower or leader; never a boss. A wisdom save against Corin's spell difficulty, like every other save in the game, set so that a follower fails about 65% of the time and a leader about 35%: with foes saving at plus 1 against 13 that is **a follower at minus 2 and a leader at plus 4**. No save again each turn: it stays held while Corin concentrates, or until the held creature takes damage. Held: it loses its turns, and attacks on it have advantage |
+| R12 prices | Plain to masterwork 70 (was 80). Masterwork to plus 1 weapon 70. A plus 1 weapon bought outright as a special 100 (was 80): Joe does not mind it undercutting the ladder |
+| Cover from creatures | None for now (clash 205) |
+| On the squares tables for the other 15 maps | Not needed: leave the maps as they are |
+| The Dragon cave's hiding square | Bat E3, confirmed from a drawing of the two tiles |
+| Cards and rules | Mirror each other: every card change goes into the rules page and the print pack together. Card changes go into the kit 11 draft print canvas; kit 10 stays as printed |
+| Test handler | Go to fix the repeated roll (a roll given with the choice is asked for again and the second one used) |
+| Another runner window | Not for now |
