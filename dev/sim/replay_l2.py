@@ -31,7 +31,7 @@ def setup(e):
         fl = set(); w = words(h, 'unused', 'once_unused', 'gear', 'cards', 'usable_cards', 'effects') + acts[h['name']]
         for word, flag in (('shield bash', 'bash'), ('cleave', 'cleave'), ('lucky', 'lucky'), ('warding', 'warding'), ('wand', 'wand'), ('barbed', 'barbed'), ('vanish', 'vanish'), ('rally', 'rally')):
             if word in w: fl.add(flag)
-        if h['name'] in ('Hilda', 'Pip') and any(x in w for x in ('plus 1 to hit', '+1 to hit', 'masterwork')): fl.add('masterwork')
+        if (h['name'] in ('Hilda', 'Pip') or (h['name'] == 'Tamsin' and not os.environ.get('NOBOWHIT'))) and any(x in w for x in ('plus 1 to hit', '+1 to hit', 'masterwork')): fl.add('masterwork')
         if h['name'] == 'Hilda' and 'card 6 has' in w: fl.add('masterwork')
         if h['name'] == 'Tamsin' and any(x in w for x in ('1d8+4', 'plus 1 damage', '+1 damage', 'barbed')): fl.add('barbed')
         if h['name'] == 'Corin': fl.add('mockingwit')      # on his card in the 1 Jan records (a trait, so not in the unused list)

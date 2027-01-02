@@ -231,3 +231,20 @@ Weighted over all eight: 99% of the table (104% at 11:20). Old heroes at hero le
 Unchanged checks: hero level 1 as before (1.8000); hero level 2 moves with leader-first, as it should.
 
 Next to look at: the Mine's hall (144% here, 109% in the earlier engine: the cleanest side-by-side left), then the new heroes at the Ridge (Corin's support: Bardic Inspiration 1.3 a fight at the table, 0.3 here; Faerie Fire's block).
+
+# December's findings set against the moves engine, 2 January 12:55
+
+Joe asked for the problems found in the December chat to be listed and the unchecked ones looked at. Checked here:
+
+| December finding | Moves engine |
+|---|---|
+| Tamsin had Steady aim at hero level 1 | Not here: Steady aim is a pick (`steadyaim`), never given by itself |
+| Hunter's Mark never recast from a slot | Recast from a slot: yes. Carried into the next fight: only as a before-the-fight setting, so a whole-mission run loses it; replays start from the record, so the gate is not affected |
+| Tamsin swapped to a dagger beside a foe | Keeps the longbow |
+| Pip too far forward; Hilda steps out | **Who the foes attack matches the table.** Share of foe attack rolls, real then engine (`whohit.py`, `/tmp/fr5.py`): Ridge F1 old heroes Hilda 76, 75; Tamsin 21, 24; Pip 0, 1. Ridge F1 new heroes Hilda 55, 62; Brannoc 39, 34. Mine F2 Hilda 51, 47; Sereth 35, 38; Pip 9, 7; Tamsin 6, 8. So where heroes stand is not the cause of the three sets outside the line |
+
+What does differ on those three sets is how many attacks the foes get: Ridge F1 old 11.3 real, 16.9 engine; Ridge F1 new 19.7, 28.4; Mine F2 13.8, 16.7. Same targets, more attacks: the engine's heroes clear the foes more slowly from round 2 on. This is the same shape as the 24 December finding for the climaxes (real heroes took 18 to 20 foe hit points a round, the earlier engine 12 to 15), which was traced then to Tamsin.
+
+Found on the way: `replay_l2.py` read "Plus 1 to hit" from the record for Hilda and Pip only, so Tamsin's masterwork bowstring at the Mine was dropped. Now read for her too (`NOBOWHIT=1` for the old way). Mine F2: 36.4 to 35.4, inside the noise.
+
+Cover from creatures: Joe ruled on 21 December that a shot past another creature gets half cover and it went into the earlier engine. `lantern.md` (Fights) now says a fight's own table names its cover "and no others", Lantern plays it that way, and no CLASHES row records the change. Waiting on Joe.
