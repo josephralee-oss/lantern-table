@@ -1186,3 +1186,7 @@ Tried and NOT the cause (F1): Corin opening with Faerie Fire, as he did in 6 of 
 No cause proven for either. To look at next: why the real heroes do half as much again a round on the traverse (the same gap the Mine showed before the targeting fix, so it may be a second case of heroes not reaching a foe: the outcrop is raised and costs 2 to climb); and whether F2's round 1 is dice (one fight had 12 falls) or a bonus the engine lacks. Other things the records flag for Joe: working notes read out to the table three times ("ROLL needed.", "(no tools)", "ROLL block."); foes moved without the table being told which square (four times in one fight); a downed hero stood up on a different square twice; the raised squares shrank in the hidden record once.
 
 Records: `dev/tests/l2-records/ridge-f1-new-2jan-*`, `ridge-f2-new-2jan-*`. `replay_l2.py` and `l2_rounds.py` now take RMAP, RSTEP, RGLOB (and RFIGHT); hurlers and bow hunters shoot at range 12.
+
+### Hero level 3 in the simulator: built 01:30, 2 January (simulator only)
+
+Every hero level 3 move read against its card and the pages: `dev/sim/L3-RULINGS.md` (the table of moves, 15 rulings wanted, four page edits waiting). Built in `best.py` at `LEVEL=3`; hero levels 1 and 2 unchanged (same figures before and after). Replay of the 8 recorded hero level 3 fights (the Map Shop, step 2.2): real 68.1 hit points lost, 7.9 rounds, 1.12 falls; engine 61.3, 7.1, 1.22, with guessed habits. Status and what is not built: `dev/sim/L3-STATUS.md`. No hero level 3 AI-to-AI run has been made or queued.

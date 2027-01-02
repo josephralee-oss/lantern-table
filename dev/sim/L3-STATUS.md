@@ -1,6 +1,6 @@
 # Hero level 3 in the simulator: status
 
-2 January 2027, 02:15. Simulator only. Nothing at hero level 3 has been tested AI to AI.
+2 January 2027, 01:30. Simulator only. Nothing at hero level 3 has been tested AI to AI.
 
 **Built** (`best.py`, `LEVEL=3`): hit points; Champion; Sneak Attack 2d6; Life Domain; slots (level 1: Pip 4, Sereth 4, Corin 4, Tamsin 3; level 2: Pip, Sereth and Corin 2, used for a level 1 spell only when no level 1 slot is left); Spiritual Weapon; Misty Step; Scorching Ray; Evoker; Hunter; Tamsin's Healing Touch; Cutting words. As flags: Pip `aid`; Corin `holdperson`, `invisibility`; kit `plus1`, `shield1`, `ring`, `plate`, `mmwand`. Switches for before and after: `NOCHAMPION`, `NOHUNTER`, `NOCUTTING`.
 
