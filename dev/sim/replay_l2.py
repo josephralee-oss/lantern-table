@@ -2,13 +2,13 @@
 Only step 2.1 is hero level 2: steps 2.2 to 2.6 in the records are hero levels 3 and 4 (Champion, Spiritual Weapon, Scorching Ray), which the engine does not have.
     cd dev/sim; PYTHONPATH=. CAL=cal2.json CUR=curves2.json N=400 python3 replay_l2.py"""
 import os, sys, re, json, glob, collections, statistics as st
-os.environ['LEVEL'] = '2'
+os.environ['LEVEL'] = os.environ.get('RLEVEL', '2')      # RLEVEL=3 RMAP=mapshop RSTEP=2.2: the recorded hero level 3 fights (2 Jan)
 import best as B
 RMAP = os.environ.get('RMAP', 'mine'); RSTEP = os.environ.get('RSTEP', '2.1'); RGLOB = os.environ.get('RGLOB')      # RMAP=ridge RSTEP=1.3: the Ridge's two fights (2 Jan)
 B.MAPNAME = RMAP; B.load(step=2)
 import importlib; D = importlib.import_module(RMAP)
 N = int(os.environ.get('N', 400)); NAMEFN = {0: D.n1, 1: D.n2}
-CAT = [('vanish', 'Vanish'), ('disengage', 'quick disengage'), ('faerie', 'Faerie Fire'), ('whisper', 'Dissonant Whispers'), ('mockery', 'Vicious Mockery'), ('inspir', 'Bardic Inspiration'), ('rally', 'Rally'), ('rapier', 'rapier'), ('shortsword', 'blade'), ('stab', 'blade'), ('sneak', 'blade'), ('blade', 'blade'), ('dagger', 'dagger'), ('action surge', 'Action Surge'), ('cleave', 'Cleave'), ('divine spark', 'Divine Spark'), ('channel', 'Divine Spark'), ('goodberr', 'goodberry'), ('shield bash', 'Shield bash'), ('bless', 'Bless'), ('healing word', 'Healing Word'), ('healing touch', 'Healing Touch'), ('cure wounds', 'Healing Touch'),
+CAT = [('scorching', 'Scorching Ray'), ('spiritual', 'Spiritual Weapon'), ('misty', 'Misty Step'), ('aid', 'Aid'), ('vanish', 'Vanish'), ('disengage', 'quick disengage'), ('faerie', 'Faerie Fire'), ('whisper', 'Dissonant Whispers'), ('mockery', 'Vicious Mockery'), ('inspir', 'Bardic Inspiration'), ('rally', 'Rally'), ('rapier', 'rapier'), ('shortsword', 'blade'), ('stab', 'blade'), ('sneak', 'blade'), ('blade', 'blade'), ('dagger', 'dagger'), ('action surge', 'Action Surge'), ('cleave', 'Cleave'), ('divine spark', 'Divine Spark'), ('channel', 'Divine Spark'), ('goodberr', 'goodberry'), ('shield bash', 'Shield bash'), ('bless', 'Bless'), ('healing word', 'Healing Word'), ('healing touch', 'Healing Touch'), ('cure wounds', 'Healing Touch'),
        ('sacred flame', 'Sacred Flame'), ('fire bolt', 'Fire Bolt'), ('magic missile', 'Magic Missile'), ('sleep', 'Sleep'), ('second wind', 'Second Wind'), ('handaxe', 'thrown handaxe'), ('hammer', 'hammer'), ('mace', 'mace'),
        ('hunter', "longbow with Hunter's Mark"), ('mark', "longbow with Hunter's Mark"), ('ensnar', 'Ensnaring Strike'), ('longbow', 'longbow'), ('bow', 'longbow'), ('alchemist', "alchemist's fire"), ('oil', 'flask of oil'), ('potion', 'healing potion'), ('dodge', 'Dodge'),
        ('shield', 'Shield'), ('disengage', 'Disengage'), ('slip', 'Disengage'), ('help', 'Help'), ('dash', 'Dash')]
@@ -48,6 +48,7 @@ def one(e, su, seed):
         h.max = int(r.get('max') or h.max); h.hp = min(h.max, int(r.get('hp') or h.max)); h.ac = int(r.get('ac') or h.ac); un = words(r, 'unused', 'once_unused')
         sl = r.get('slots') or {}
         if isinstance(sl, dict) and h.name in s.slots: s.slots[h.name] = int(sl.get('1', 0) or 0)
+        if isinstance(sl, dict) and h.name in s.s2: s.s2[h.name] = int(sl.get('2', 0) or 0) if B.LEVEL >= 3 else 0
         if h.name == 'Hilda':
             if 'second wind' not in un: s.used.add('secondwind')
             if 'action surge' not in un: s.used.add('surge')
