@@ -14,3 +14,5 @@ B1.traps = {B1.name({'Owl': (1, 1), 'Hawk': (6, 1)}, 'Hawk B3'): (1, 6, 2, 11)} 
 MAP['F1']['traps'] = 2; MAP['F2']['traps'] = 3; MAP['F3']['traps'] = 0
 # 23 Dec: F3 Marmalade asleep by the stove.
 MAP['F3']['asleep'] = True
+# 2 Jan 2027: square-name functions, as the other map files have them, so replay_l2.py can place a recorded fight (F1 on Owl and Hawk, F2 on Wren)
+n1 = lambda q: B1.name({'Owl': (1, 1), 'Hawk': (6, 1)}, q); n2 = lambda q: B2.name({'Wren': (1, 1)}, q)
