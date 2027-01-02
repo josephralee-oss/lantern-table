@@ -86,5 +86,5 @@ Why this is here: on 30 December a second engine (`best.py`) was started for her
 2. **An engine may be used at a hero level only where the gate shows it inside the line:** within 15% of the table over all that hero level's sets together, and no set with five or more real fights outside 30%. Say the gate's result in the report ("moves engine, hero level 2: 112% over 5 sets").
 3. **Count the dice before calling a miss.** `rulewalk.py` gives each set's luck (hits due against hits rolled). Three to six fights can sit 40% off an engine's average on dice alone.
 4. **A new record set goes into `regress.py` the day it is reviewed.**
-5. **No item on `dev/sim/ENGINE-INVENTORY.md` stays at "Check".** Each is "have", "not built" or "left out on purpose" before the engine is used at that hero level.
+5. **No item on the engine inventory (ENGINE-INVENTORY.md, beside the engines) stays at "Check".** Each is "have", "not built" or "left out on purpose" before the engine is used at that hero level.
 6. **The "unchanged check" is not a test of being right.** It only shows a change did not move the engine. Only the gate compares with real play.
