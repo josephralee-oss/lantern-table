@@ -901,6 +901,8 @@ def options(s, h):
         if 'bow' in fl or 'crossbow' in fl: per_foe('light crossbow' if 'crossbow' in fl else 'shortbow', lambda f: s.shoot(h, f, 'bow', 16))
         else:
             per_foe('shortsword and dagger', lambda f: (s.melee(h, f), 'rapier' not in fl and f.alive and not h.down and s.melee(h, f, True)))      # flag rapier: a found rapier in the main hand (1d8, not Light, so no off-hand strike), as the recorded new-heroes Brannoc carried
+            if H3('brandrink') and (h.hp * 2 <= h.max or any(x.down and not x.out and s.adj(h.pos, x.pos) for x in s.H)) and any(k_ in s.kit.get(nm, ()) for k_ in ('potion', 'greater')):
+                per_foe('one blade', lambda f: s.melee(h, f))      # H3: the main-hand blow alone, which leaves the bonus action for a potion (the off-hand blow is the bonus action)
             for f in F:      # the shortbow he carries in the blades loadout (card 4): recorded Brannocs shot it on 8 of 14 road turns after round 1. Stowing and drawing is let pass, as Lantern let it
                 if not s.adj(h.pos, f.pos): A.append((f'{nm}: shortbow', lambda f=f: s.shoot(h, f, 'bow', 16)))
             if 'fight:dagger' not in s.used:
@@ -1093,6 +1095,11 @@ def do(s, h, opt):
 def table(s, h):
     o = table_pick(s, h)
     if o: do(s, h, o)
+def H3(name):
+    """Habits fitted on 2 Jan 2027 (evening) to all 63 recorded hero level 2 fights, walked turn by turn (dev/sim/RULEWALK-FINDINGS.md, "All moves").
+    H3OFF=all turns them all off; H3OFF=rapier,vanish turns those off. Names: bash bless sereth branblade vanish brandrink disengage corin rally berry."""
+    v = os.environ.get('H3OFF', '')
+    return LEVEL >= 2 and v != 'all' and name not in v.split(',')
 def TARGET_MODE(): return os.environ.get('TARGET') or 'reach'      # from 22:00 on 1 Jan the default at every hero level (Joe's yes); TARGET=weakest is the old way
 def PAIR_MODE(): return os.environ.get('PAIR') != 'old'
 NEARP_DEFAULT = 0.0
@@ -1166,8 +1173,9 @@ def table_pick(s, h, O=None):
         if down: o = at('Sacred Flame', 'Healing Word')
         # 2 Jan (29 recorded second fights): Pip spends Divine Spark on a foe 0.24 times a fight with the old heroes and 0.58 with the new, mostly in rounds 1 and 2,
         # when nobody needs healing yet; this habit only ever healed with it. SPARKP is the chance on each such turn (0 for the old way).
+        # H3 bless: 25 Blesses in 63 round 1 turns (40%) against 20% here; it now comes before Divine Spark and is cast 9 times in 10 when it can be
+        if not o and s.round == 1 and s.slots['Pip'] >= 2 and len(F) >= 2 and not s.bless and not s.has2('Pip') and (not fit or rr < float(os.environ.get('BLESSP', (0.9 if H3('bless') else 0.55) if LEVEL >= 2 else 0.15))): o = pick('Bless')      # recorded: Bless in 4 of 33 fights
         if not o and LEVEL >= 2 and 'channel' not in s.used and s.round <= 2 and not any(x.hp * 2 <= x.max for x in s.H) and R.random() < float(os.environ.get('SPARKP', 0.3)): o = at('Divine Spark to harm')
-        if not o and s.round == 1 and s.slots['Pip'] >= 2 and len(F) >= 2 and not s.bless and not s.has2('Pip') and (not fit or rr < float(os.environ.get('BLESSP', 0.55 if LEVEL >= 2 else 0.15))): o = pick('Bless')      # recorded: Bless in 4 of 33 fights
         if not o and fit and LEVEL < 2 and 0.15 <= rr < 0.35: o = pick('Dodge')      # recorded Pips Dodge on about a fifth of turns
         if not o and LEVEL >= 2 and any(s.adj(h.pos, f.pos) for f in F) and rr < 0.7: o = at('mace', melee=True)      # hero level 2 records: the mace when a foe is on him (1.7 a fight against 2.7 Sacred Flames)
         if not o and fit and 'firebolt' in s.flags.get('Pip', ()) and rr > 0.75: o = at('Fire Bolt')
@@ -1185,7 +1193,17 @@ def table_pick(s, h, O=None):
         if not o and s.wand and rr < 0.6: o = at('wand of magic missiles')
         if not o and LEVEL >= 2 and s.slots['Sereth']:      # hero level 2 records: Sleep in most fights (0.9 a fight), Magic Missile while slots last (1.7 a fight)
             if s.round == 1 and len(s.sleep_block(h)) >= 2 and rr < 0.8: o = pick('Sleep')
-            elif rr < 0.6: o = at('Magic Missile')
+            elif H3('sereth') and s.round in (2, 3) and len(s.sleep_block(h)) >= 2 and rr < 0.2: o = pick('Sleep')      # recorded: 0.29 Sleeps in round 2 and 0.12 in round 3 of first fights
+            elif rr < ((1.0 if s.round == 1 else 0.85 if s.round == 2 else 0.6) if H3('sereth') else 0.6): o = at('Magic Missile')      # recorded: never Fire Bolt in round 1 (0 of 34), 9% in round 2
+        if H3('sereth'):
+            # 163 recorded turns: the Burning Hands scroll in round 1 (6 of 34) or with a foe on her; with a foe on her and no slot, the dagger (29%) not Fire Bolt at disadvantage (14%);
+            # alchemist's fire when the slots are gone (15% of those turns). None of these was ever played here.
+            adjs = any(s.awake(f) and s.adj(h.pos, f.pos) for f in F); r3 = R.random()
+            if 'bhscroll' in s.kit.get('Sereth', ()) and (s.round == 1 or adjs) and (not o or s.round > 1 or r3 < 0.5):
+                fs_, hs_ = s.cone(h)
+                if len(fs_) >= 2 and not hs_ and r3 < 0.6: o = pick('scroll of Burning Hands') or o
+            if not o and not s.slots['Sereth'] and adjs and r3 < 0.4: o = at('dagger', melee=True)
+            if not o and not s.slots['Sereth'] and not adjs and 'fire' in s.kit.get('Sereth', ()) and r3 < 0.25: o = at("alchemist's fire")
         o = o or at('Fire Bolt')
     elif nm == 'Brannoc':
         # Recorded Brannocs (23 road fights, 9 vault fights) never fell: they stab a foe a friend is already fighting, for Sneak Attack,
@@ -1198,6 +1216,8 @@ def table_pick(s, h, O=None):
         if eng and TARGET_MODE() == 'reach':      # a foe a friend is on AND that he can hit this turn; else the foe he can hit
             dist, _ = s.paths(h); occ = s.occ() - {h.pos}; can = [f for f in F if s.adj(h.pos, f.pos) or any(dist.get(p, 99) <= h.move and p not in occ and s.adj(p, f.pos) for p in dist)]
             eng = [f for f in eng if f in can] or can
+        if not o and not eng and H3('branblade') and R.random() < 0.5:      # recorded: with no foe beside him he still closes with the blade on 84% of turns (here 72%), thrown or bow 14% (here 28%)
+            dist, _ = s.paths(h); occ = s.occ() - {h.pos}; eng = [f for f in F if s.adj(h.pos, f.pos) or any(dist.get(p, 99) <= h.move and p not in occ and s.adj(p, f.pos) for p in dist)]
         if eng:
             t2 = min(eng, key=lambda f: (f.hp, f.num)); i2 = [i for i, f in enumerate(F) if f is t2][0]
             c = [x for x in O if 'shortsword' in x[0][0] and len(x[0]) == 1]
@@ -1212,8 +1232,20 @@ def table_pick(s, h, O=None):
             c = [x for x in O if 'Faerie Fire' in x[0][0]]; o = c[0] if c else None
         if not o and LEVEL >= 3 and s.round == 1 and pick('Hold Person'):      # GUESSED: on the leader, round 1
             c = [x for x in O if 'Hold Person' in x[0][0] and len(x[0]) == 1]; o = c[0] if c else None
-        if not o and fit and s.round == 1 and s.fi == 1 and s.slots['Corin'] and rr < 0.55:      # recorded: Dissonant Whispers at the leader to open the vault fight, 6 of 11
+        if not o and fit and not H3('corin') and s.round == 1 and s.fi == 1 and s.slots['Corin'] and rr < 0.55:      # recorded: Dissonant Whispers at the leader to open the vault fight, 6 of 11
             c = [x for x in O if 'Dissonant' in x[0][0] and len(x[0]) == 1]; o = c[0] if c else None
+        if H3('corin'):
+            # 171 recorded turns: the rapier on 40% of turns with a foe on him (never here); Faerie Fire to open a first fight (7 of 17); Dissonant Whispers in rounds 1 to 3
+            # (14%, 17%, 7% of turns); Bardic Inspiration mostly from round 3 (7% of turns before, about 20% after; here it was round 1 only).
+            adjc = any(s.awake(f) and s.adj(h.pos, f.pos) for f in F); r3 = R.random(); r4 = R.random()
+            if not o and s.round == 1 and s.fi == 0 and s.slots['Corin'] and r3 < 0.4:
+                c = [x for x in O if 'Faerie Fire' in x[0][0] and len(x[0]) == 1]; o = c[0] if c else None
+            if not o and s.round <= 3 and s.slots['Corin'] and 0.4 <= r3 < 0.55:
+                c = [x for x in O if 'Dissonant' in x[0][0] and len(x[0]) == 1]; o = c[tim if len(c) == len(F) and adjc else ti if len(c) == len(F) else 0] if c else None
+            if not o:
+                melee_ = (adjc and r3 >= 0.58) or (not adjc and r3 >= 0.91);      # and he walks in with it on 9% of turns with no foe beside him
+                word = 'rapier' if melee_ else 'Vicious Mockery'
+                o = (at(word, 'Bardic Inspiration', melee=melee_) if r4 < (0.07 if s.round <= 2 else 0.2) else None) or at(word, melee=melee_)
         o = o or (at('Vicious Mockery', 'Bardic Inspiration') if s.round == 1 and (not fit or rr < 0.4) else None) or at('Vicious Mockery')
     o = o or O[0]
     # Hero level 2 and its picks: GUESSED habits (1 Jan), to be fitted to recorded play as the hero level 1 ones were. Each only adds to the turn already chosen.
@@ -1227,6 +1259,8 @@ def table_pick(s, h, O=None):
     if nm == 'Hilda':
         if LEVEL >= 2 and 'surge' not in s.used and len(o[0]) == 1 and ('hammer' in o[0][0] or 'axe' in o[0][0]) and 'thrown' not in o[0][0]:
             c = [x for x in O if 'Action Surge' in x[0][0] and len(x[0]) == 1]; o = c[tim] if len(c) == len(F) and any(s.adj(h.pos, f.pos) for f in F) else o      # Action Surge: her first blow with a foe already on her (recorded: used in the first fight, early)
+        if H3('bash') and s.round <= 2 and len(o[0]) == 1 and o[0][0].endswith('hammer'):
+            if R.random() < 0.08: o = at('Shield bash', melee=True) or o      # recorded: 0.15 Shield bashes a fight, in rounds 1 and 2 (never here). Lantern offers it by name from 2 Jan 18:50, so expect more
         if s.round <= 2: o = with_bonus(o, 'Battle cry', 'Taunt')
     elif nm == 'Pip':
         if LEVEL >= 2 and down and len(o[0]) == 1 and pick('Divine Spark to heal'): o = pick('Divine Spark to heal')      # a friend down or low and no slot left for Healing Word
@@ -1235,13 +1269,24 @@ def table_pick(s, h, O=None):
         if LEVEL >= 3 and not down and len(o[0]) == 1: o = with_bonus(o, 'Spiritual Weapon')      # GUESSED (hero level 3): cast it on the first free bonus action, then strike with it every turn
     elif nm == 'Sereth': o = with_bonus(o, 'Blink step', 'Misty Step')
     elif nm == 'Tamsin':
+        if H3('berry') and any(x.down and not x.out and s.adj(h.pos, x.pos) for x in s.H): o = with_bonus(o, 'goodberry to a friend')      # recorded: a berry to a fallen friend on 3 of 8 such turns
         if h.hp * 2 <= h.max: o = with_bonus(o, 'goodberry')
         if 'longbow' in o[0][0]: o = with_bonus(o, 'Steady aim')
     elif nm == 'Brannoc':
         if any(w in o[0][0] for w in ('shortsword', 'shortbow', 'crossbow', 'dagger')):
             if s.fi >= 1: o = with_bonus(o, 'Poisoner')
-            o = with_bonus(o, 'Vanish')
+            if not H3('vanish'): o = with_bonus(o, 'Vanish')
+            elif not (H3('brandrink') and (h.hp * 2 <= h.max or any(x.down and not x.out and s.adj(h.pos, x.pos) for x in s.H)) and any(k_ in s.kit.get(nm, ()) for k_ in ('potion', 'greater'))):
+                # recorded (156 turns): Vanish on 39% of round 1 turns, 15% of round 2, about 4% after: 0.66 a fight, not every fight. And his bonus action goes on a potion
+                # first when he is at half or less or a friend is down beside him (12 drinks in 12 turns at a quarter or less, 9 of them his own): Vanish used to take the bonus action every time
+                if R.random() < (0.4 if s.round == 1 else 0.15 if s.round == 2 else 0.04): o = with_bonus(o, 'Vanish')
+            if H3('disengage') and len(o[0]) == 1 and s.round >= 3 and any(s.adj(h.pos, f.pos) for f in F) and R.random() < 0.06: o = with_bonus(o, 'quick disengage')      # recorded: 6 uses in 29 fights, round 3 on
             if h.hp * 2 <= h.max and os.environ.get('QDHABIT'): o = with_bonus(o, 'quick disengage')      # 2 Jan: GUESSED on 1 Jan and wrong. The recorded Brannocs never slipped away after a blow (17 new-heroes fights, 0 uses); it took him off the foe and cost him the next turn's blade. QDHABIT=1 for the old way
+    if nm == 'Brannoc' and H3('brandrink') and len(o[0]) == 1 and 'shortsword and dagger' in o[0][0]:
+        # recorded: at a quarter of his hit points or less he drank on 9 of 12 turns, and still struck; between a quarter and a half, 5 of 35; a friend down beside him, 6 of 9 turns a potion
+        fd_ = any(x.down and not x.out and s.adj(h.pos, x.pos) for x in s.H); one = [x for x in O if 'one blade' in x[0][0] and len(x[0]) == 1]; two = [x for x in O if 'shortsword and dagger' in x[0][0] and len(x[0]) == 1]
+        if one and len(one) == len(two) and R.random() < (0.75 if h.hp * 4 <= h.max else 0.67 if fd_ else 0.15 if h.hp * 2 <= h.max else 0): o = one[[i_ for i_, x in enumerate(two) if x is o][0]] if any(x is o for x in two) else o
+    if nm == 'Corin' and H3('rally') and s.round >= 3 and R.random() < 0.25: o = with_bonus(o, 'Rally')      # recorded: 0.62 Rallies a fight, from round 3 (never here)
     # Potions in the fight (hero level 2 records, 1 Jan: 2 to 5 drunk or handed over in every one of the five new-heroes fights, none by the engine).
     # Switch: NOPOTIONHABIT=1 turns it off. Hero level 1 tables did not drink in a fight, so it is off there.
     if LEVEL >= 2 and not os.environ.get('NOPOTIONHABIT'):

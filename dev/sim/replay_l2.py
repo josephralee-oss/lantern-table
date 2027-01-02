@@ -30,7 +30,7 @@ def setup(e):
         if isinstance(t, dict): acts[t.get('who')] += ' ' + str(t.get('action')).lower()
     for h in e['heroes']:
         fl = set(); w = words(h, 'unused', 'once_unused', 'gear', 'cards', 'usable_cards', 'effects') + acts[h['name']]
-        for word, flag in (('shield bash', 'bash'), ('cleave', 'cleave'), ('lucky', 'lucky'), ('warding', 'warding'), ('wand', 'wand'), ('barbed', 'barbed'), ('vanish', 'vanish'), ('rally', 'rally')):
+        for word, flag in (('shield bash', 'bash'), ('cleave', 'cleave'), ('lucky', 'lucky'), ('warding', 'warding'), ('wand', 'wand'), ('barbed', 'barbed'), ('vanish', 'vanish'), ('rally', 'rally'), ('goodberr', 'goodberry')):
             if word in w: fl.add(flag)
         if (h['name'] in ('Hilda', 'Pip') or (h['name'] == 'Tamsin' and not os.environ.get('NOBOWHIT'))) and any(x in w for x in ('plus 1 to hit', '+1 to hit', 'masterwork')): fl.add('masterwork')
         if h['name'] == 'Hilda' and 'card 6 has' in w: fl.add('masterwork')

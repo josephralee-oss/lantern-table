@@ -310,3 +310,29 @@ Not a habit after all: "a worn Hilda holds back". She moved up and attacked in r
 In `best.py`, each behind a switch, hero level 2 and up: Vanish is free, as its card says, so it goes with both blades (`NOFREEVANISH=1`); Pip uses Divine Spark on a foe in rounds 1 and 2 when nobody is at half or less (`SPARKP`, 0.3 a turn; 0 for the old way); a potion goes to the friend beside you in most need, the fallen first, else one at a third or less (`OLDPOTION=1`). Counts after: Vanish 1.00; Divine Spark to harm 0.19 and 0.27, to heal 0.32 and 0.45; potions to a friend 1.08 and 1.07. Unchanged check: hero level 1 the same (1.8, 30.6783); hero level 2 moves, as it should (0.2117, 22.92 to 0.2083, 22.385).
 
 **The gate barely moved.** Raw shares before and after: Valley Road F2 new heroes 201 to 184%; Ridge F1 new heroes 144 to 141%; Mine F2 old 150 to 148%; and the sets that read easy a little easier (Ridge F2 new 70 to 67%, Mine F1 new 92 to 88%, Pantry F2 new 93 to 89%). So these habits are real and now matched, and they are not what separates the engine from the table on the sets that miss.
+
+## All moves, real against the moves engine (2 Jan 2027, evening)
+
+Joe, 19:13: "check all the moves that the AI used (with quantity) and measure against the simulator"; 19:21: "put all the habits in... Not just these".
+All 63 recorded hero level 2 fights (34 old heroes, 29 new heroes). Tools: `movecount.py`, `movecount2.py` (whole fights), `habitctx_*.py` (turn by turn, board in step with the record; run with `habitctx_run.py <script>`), `gate_luck.py` (moves engine, hero level 2 sets, foes' luck out).
+
+Every move was on offer to the engine; the gaps were habits. Caution on the turn-by-turn walk: it does not mark once-a-fight abilities, kit or every slot as spent, so Vanish, Action Surge, potions and late-fight slot spells are judged from whole-fight counts.
+
+Habits put in (`H3(name)` in best.py; `H3OFF=all` or `H3OFF=name,name` turns them off; hero level 2 and up only; hero level 1 check unchanged at 1.8, 30.6783):
+
+| Name | Hero | Recorded | Engine before | Engine after |
+|---|---|---|---|---|
+| bless | Pip | Bless cast 0.62 (old), 0.38 (new) a fight; 40% of round 1 turns | 0.24, 0.20 | 0.48, 0.50 |
+| sereth | Sereth | never Fire Bolt in round 1 (0 of 34); Burning Hands scroll 0.32; dagger 0.26; alchemist's fire 0.20; Sleep 0.89; Fire Bolt 2.20 | scroll 0, dagger 0, fire 0, Sleep 0.55, Fire Bolt 3.03 | scroll 0.33, dagger 0.32, fire 0.23, Sleep 0.58, Fire Bolt 1.87 |
+| corin | Corin | rapier 1.66 (40% of turns with a foe on him); Vicious Mockery 3.31; Faerie Fire 0.41; Dissonant Whispers 0.45; Bardic Inspiration 0.90 (mostly from round 3) | 0; 5.78; 0; 0.12; 0.20 | 0.94; 4.36; 0.18; 0.25; 0.61 |
+| rally | Corin | 0.62, from round 3 | 0 | 0.46 |
+| vanish | Brannoc | 0.66 a fight (39% of round 1 turns, 15% of round 2) | 1.00 | 0.47 |
+| brandrink | Brannoc | potions 0.83 a fight; 9 of 12 turns at a quarter or less | 0.19 (the off-hand blow and Vanish took the bonus action) | 0.55 (new option "one blade": the main-hand blow, bonus action free) |
+| branblade | Brannoc | thrown or bow 0.28; blade on 84% of turns with no foe beside him | 0.71 | 0.39 |
+| disengage | Brannoc | quick disengage 0.21, round 3 on | 0 | small |
+| bash | Hilda | Shield bash 0.15, rounds 1 and 2 | 0 | 0.08 |
+| berry | Tamsin | goodberry 0.20 (3 of 8 turns with a friend down) | 0 (replays never gave her the flag) | 0.04 |
+
+Still short after fitting: Corin's rapier (0.94 against 1.66: the engine's Corin has a foe beside him less often than the table's, a matter of where he stands, not of the choice), Faerie Fire, Sleep, goodberry.
+
+Gate, moves engine, foes' luck out (N=300): before these habits 93% overall (Ridge 99, Mine 93, Valley Road 89, Pantry 86, Circus 91); after 91% (Ridge 101, Mine 87, Valley Road 89, Pantry 84, Circus 92). Sets of five or more: 79, 98, 119, 83, 87, all inside 30%. So the habits are closer to the table move by move and the lean is unchanged or a little wider (old heroes: more Bless and the scroll help them). The lean is not in which moves the heroes pick.
