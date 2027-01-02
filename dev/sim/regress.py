@@ -22,6 +22,8 @@ SETS = [  # label, hero level, records, step, module, fight, moves-engine enviro
     ('Valley Road F2, new heroes', 2, T + 'l2-records/valley-f2-new-2jan-data.jsonl', None, None, None, dict(RMAP='valley', RSTEP='1.3')),
     ('Pantry F2, old heroes, hero level 2', 2, T + 'l2-records/pantry-f2-2jan-data.jsonl', '2.1', 'pantrymap', 'F2', dict(RMAP='pantrymap', RSTEP='2.1')),
     ('Pantry F2, new heroes', 2, T + 'l2-records/pantry-f2-new-2jan-data.jsonl', None, None, None, dict(RMAP='pantrymap', RSTEP='2.1')),
+    ('Circus F2, old heroes, hero level 2', 2, T + 'l2-records/circus-f2-l2-2jan-data.jsonl', '2.1', 'circus', 'F2', dict(RMAP='circus', RSTEP='2.1')),
+    ('Circus F2, new heroes, hero level 2', 2, T + 'l2-records/circus-f2-l2-new-2jan-data.jsonl', None, None, None, dict(RMAP='circus', RSTEP='2.1')),
     ('Ridge F1, new heroes', 2, T + 'l2-records/ridge-f1-new-2jan-data.jsonl', None, None, None, dict(RMAP='ridge', RSTEP='1.3')),
     ('Ridge F2, new heroes', 2, T + 'l2-records/ridge-f2-new-2jan-data.jsonl', None, None, None, dict(RMAP='ridge', RSTEP='1.3')),
     ('Mine F1, new heroes', 2, T + 'l2-records/mine-f1-new-1jan-data.jsonl', None, None, None, dict(RMAP='mine', RSTEP='2.1'))]
