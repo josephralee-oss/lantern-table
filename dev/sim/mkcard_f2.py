@@ -91,3 +91,38 @@ STEP: 2.1
 - Next free blank card: 55.
 - Loud rounds so far: 0."""
 make('pantry-f2', 'mine-f1', "written by hand, 2 January 2027, from the real end of the first run of job 127 (pantry-f1, host-pantry-f1-handler-2027-01-02T13-28-56; the middle of the three by hit points lost): the party's hit points, slots, used abilities and gold as that fight left them. The way from the scullery to the bedroom was not played", '2.1', 1151, 'maps/giants-pantry.md', 'maps/giants-pantry-rating-2-4.md', PANTRY_OLD, 'Lantern, continue.')
+
+PANTRY_NEW = """FIGHT ENDED: F1
+RATING PLAYED: 1151
+STEP: 2.1
+
+**Just now, not yet answered:** the first hero is coming through the door crack from the kitchen into Grumbold's bedroom (A5, on Wren), which starts F2 (the hooded ones at the bedside) NOW. Clear the board, lay Wren, set the fight up from its own table (the shard on the stool, Sister Gloam, her followers, the heroes), let her say her line, roll initiative. Keep the count of loud rounds from zero.
+
+**Mode and table**
+- Challenge, Normal. Groups including younger children. Players roll their heroes.
+- Player 1 Hilda (Hero 1), Player 2 Pip, Player 3 Brannoc, Player 4 Corin.
+- Tips: all three rounds are finished. Give no more.
+- Mission: The Giant's Pantry (maps/giants-pantry.md). Week 4. Rating page maps/giants-pantry-rating-2-4.md, already read. At 1151: F2 row 1092, Sister Gloam +4 hit points (33), 4 hooded followers. F3 row 1125, Marmalade +2 (128), not fought.
+
+**Heroes now** (3 Fate tokens each, none spent; no conditions; nothing was used or healed between the fights)
+- **Hilda:** 14/20 hit points, 3 gold. Action Surge **used**. Cleave (once a fight). Second Wind unused. Shield bash (once a fight).
+  - Cards: 6, 7, 8 equipped. Carried: 9 (one only), 14, 21, 41, 50.
+  - Card 6 has "Plus 1 to hit" written on it (masterwork), value now 24.
+- **Pip:** 17/17 hit points, 35 gold, level 1 slots **1/4**. Channel Divinity unused.
+  - Cards unchanged from the save.
+- **Brannoc:** 13/17 hit points, 63 gold. Cunning Action. Vanish (once a fight).
+  - Cards unchanged from the save, but card 17 is **used**.
+- **Corin:** 10/15 hit points, 47 gold, level 1 slots **1/3**. Bardic Inspiration 3 of 3. Rally (once a fight).
+  - Cards unchanged from the save.
+
+**Table now:** nothing laid yet for the bedroom: lay Wren on its own and place everyone from the fight's table.
+
+**Clock:** now 2:15 am. The cock crows at 4:50 am (2 hours 35 minutes left).
+
+**Story so far:** at the Tavern, Mrs Bramble pointed them to Grumbold the giant's house for shard 2. F1 (Old Gnash and the rats in the scullery) was won in seven rounds with nobody down, and the thimble crown's 12 gold was shared. The mice showed them the mouse-hole in the pantry. The party went straight on: down the mouse-hole, across the kitchen without waking Marmalade the cat (she is asleep by the stove and was left alone), and to the bedroom door. Nothing was searched, no trap was met, Crumb did not come, and the mouse court was not visited.
+
+**Secret**
+- Kit finds: none found. Mission information bought: none.
+- Next free blank card: 55.
+- Loud rounds so far: 0."""
+make('pantry-f2-new', 'mine-f1-new', "written by hand, 2 January 2027, from the real end of the first run of job 128 (pantry-f1-new, host-pantry-f1-new-handler-2027-01-02T14-02-22): the party as that fight left it (the other run had Lantern's dice averaging 14.8 and two falls). The way from the scullery to the bedroom was not played", '2.1', 1151, 'maps/giants-pantry.md', 'maps/giants-pantry-rating-2-4.md', PANTRY_NEW, 'Lantern, continue.')
