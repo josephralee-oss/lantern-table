@@ -1075,7 +1075,7 @@ def options(s, h):
             if bl in ('Spiritual Weapon', 'Misty Step') and slot_action: continue      # one slot spell a turn (lantern.md, Spell slots; clash 206): casting either is a slot spell; the weapon's later strikes are not
             if bl in ('Healing Word', 'Ensnaring Strike') and slot_action: continue          # one slot spell a turn (SRD 5.2)
             if bl == "Hunter's Mark" and slot_action: continue
-            if bl and ('twin blades' in al or 'shortsword and dagger' in al or ('axe' in al and 'axes' in fl)): continue   # the off-hand strike is the bonus action
+            if bl and not (bl == 'Vanish' and LEVEL >= 2 and not os.environ.get('NOFREEVANISH')) and ('twin blades' in al or 'shortsword and dagger' in al or ('axe' in al and 'axes' in fl)): continue   # the off-hand strike is the bonus action. 2 Jan: Vanish is free on its card, not a bonus action, so it goes with both blades (29 second fights: Vanish 0.83 a fight at the table, 0.40 here); NOFREEVANISH=1 the old way
             out.append(((al,) + ((f'{nm}: {bl}',) if bl else ()), af, bf))
     return out
 def do(s, h, opt):
@@ -1164,6 +1164,9 @@ def table_pick(s, h, O=None):
         o = o or at('hammer', melee=True) or at('axe', melee=True)
     elif nm == 'Pip':
         if down: o = at('Sacred Flame', 'Healing Word')
+        # 2 Jan (29 recorded second fights): Pip spends Divine Spark on a foe 0.24 times a fight with the old heroes and 0.58 with the new, mostly in rounds 1 and 2,
+        # when nobody needs healing yet; this habit only ever healed with it. SPARKP is the chance on each such turn (0 for the old way).
+        if not o and LEVEL >= 2 and 'channel' not in s.used and s.round <= 2 and not any(x.hp * 2 <= x.max for x in s.H) and R.random() < float(os.environ.get('SPARKP', 0.3)): o = at('Divine Spark to harm')
         if not o and s.round == 1 and s.slots['Pip'] >= 2 and len(F) >= 2 and not s.bless and not s.has2('Pip') and (not fit or rr < float(os.environ.get('BLESSP', 0.55 if LEVEL >= 2 else 0.15))): o = pick('Bless')      # recorded: Bless in 4 of 33 fights
         if not o and fit and LEVEL < 2 and 0.15 <= rr < 0.35: o = pick('Dodge')      # recorded Pips Dodge on about a fifth of turns
         if not o and LEVEL >= 2 and any(s.adj(h.pos, f.pos) for f in F) and rr < 0.7: o = at('mace', melee=True)      # hero level 2 records: the mace when a foe is on him (1.7 a fight against 2.7 Sacred Flames)
@@ -1242,7 +1245,12 @@ def table_pick(s, h, O=None):
     # Potions in the fight (hero level 2 records, 1 Jan: 2 to 5 drunk or handed over in every one of the five new-heroes fights, none by the engine).
     # Switch: NOPOTIONHABIT=1 turns it off. Hero level 1 tables did not drink in a fight, so it is off there.
     if LEVEL >= 2 and not os.environ.get('NOPOTIONHABIT'):
-        if any(x.down and not x.out and s.adj(h.pos, x.pos) for x in s.H): o = with_bonus(o, 'potion to a friend')
+        if os.environ.get('OLDPOTION'):
+            if any(x.down and not x.out and s.adj(h.pos, x.pos) for x in s.H): o = with_bonus(o, 'potion to a friend')
+        elif len(o[0]) == 1:      # 2 Jan (29 second fights): 1.75 potions a fight handed to a friend by the new heroes against 0.73 here, and 90% of the fallen up again the same round.
+            # So: to a friend beside you who is down, else one at a third of their hit points or less; the one in most need first (it used to take the first in hero order, and only the fallen)
+            c = [x for x in O if x[1] is o[1] and len(x[0]) == 2 and 'potion to a friend' in x[0][1] and x[2].__defaults__ and (x[2].__defaults__[0].down or x[2].__defaults__[0].hp * 3 <= x[2].__defaults__[0].max)]
+            if c: o = min(c, key=lambda x: (not x[2].__defaults__[0].down, x[2].__defaults__[0].hp))
         if h.hp * 2 <= h.max: o = with_bonus(o, 'healing potion')
     return o
 def result(s):
