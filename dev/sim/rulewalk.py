@@ -57,7 +57,7 @@ def walk(e, su):
     def sq(name):
         try: return nf(name)
         except Exception: return None
-    for t in e.get('turns', []):
+    for ti_, t in enumerate(e.get('turns', [])):
         who = t.get('who'); u = party.get(who) or tok.get(who); tg = party.get(t.get('target')) or tok.get(t.get('target')); a = str(t.get('action', '')); al = a.lower(); free = t.get('kind') == 'free_swing'
         if u is None: OUT['turns by a unit the walk cannot place'] += 1; continue
         fr, to = sq(t.get('from')) if t.get('from') else None, sq(t.get('to')) if t.get('to') else None
@@ -84,6 +84,12 @@ def walk(e, su):
                 bonus = 5 if kd == 'spell' else s.wstats(u, kd if kd != '?' else 'melee')[0]
                 cov = s.cover(u.pos, tg.pos) if rng else 0; hgt = s.height(u.pos, tg.pos) if rng else 0; need = tg.ac + cov - bonus - hgt
                 slack = (4 if who in blessed else 0) + (6 if 'inspir' in al or 'bardic' in al else 0)
+                sd_ = e.get('_stated', {}).get(ti_)
+                if sd_ and kd != '?':
+                    N_ = sd_[2]; base = tg.ac - bonus - hgt; bl = who in blessed or 'bless' in sd_[3].lower(); key_ = ('shot' if rng else 'hand to hand', 'cover +%d' % cov if cov else 'open', 'Bless up' if bl else 'no Bless')
+                    ST[key_][N_ - base] += 1
+                    if len(STX[key_ + (N_ - base,)]) < 4: STX[key_ + (N_ - base,)].append(f"{e['_id']} r{t.get('round')} {who} {kd} at {t.get('target')} ({tg.name}): Lantern {N_}, engine open {base}" + (f", with cover {base + cov}" if cov else '') + f" | {t.get('to')}")
+                    ST[('by hero', who + ' ' + kd, 'Bless up' if bl else 'no Bless')][N_ - base] += 1
                 if not rng and not s.adj(u.pos, tg.pos): note('reach: a hand-to-hand blow from a square not beside the foe', e, t, f"{t.get('to')} at {B.cheb(u.pos, tg.pos)} squares")
                 eadv = -1 if rng and any(g.alive and g.hp > 0 and s.adj(u.pos, g.pos) for g in s.F) else 0
                 if adv != 9 and eadv < 0: OUT['shots with a foe beside the shooter (engine: disadvantage)'] += 1; OUT['  of those, the table rolled with disadvantage'] += adv < 0
@@ -120,6 +126,26 @@ def walk(e, su):
             if tg.side == 'f' and tg.hp <= 0: tg.alive = False
             if tg.side == 'h' and tg.hp <= 0: tg.hp = 0; tg.down = True
         if tg is not None and hl and tg.side == 'h': tg.hp = min(tg.max, tg.hp + hl); tg.down = False
+def stated(path, e):
+    """The number Lantern asked for on each of the heroes' attack rolls, from the transcript beside the record: {turn index: (number, the ROLL line, two dice?)}."""
+    tp = path.replace('-data.jsonl', '-transcript.md')
+    if not os.path.exists(tp): return {}
+    txt = open(tp, encoding='utf8').read(); parts = re.split(r'(?m)^# Adventure (\d+)\s*$', txt); sec = None
+    for i in range(1, len(parts) - 1, 2):
+        if int(parts[i]) == int(e.get('adventure_no') or -1): sec = parts[i + 1]
+    if sec is None: return {}
+    rolls = []
+    for m in re.finditer(r'(?m)^ROLL (\w+) \(player rolls\) \| ([^|]*) \| ([^|]*) \| (\d+) or more hits', sec):
+        tk = re.search(r'\bM\d+\b', m.group(2)); row = (m.group(1), tk.group(0) if tk else None, int(m.group(4)), m.group(0), 'two' in m.group(3).lower(), m.start())
+        if rolls and rolls[-1][:4] == row[:4] and m.start() - rolls[-1][5] < 1500: continue      # the same line shown twice
+        rolls.append(row)
+    out = {}; used = set(); party = {h['name'] for h in e['heroes']}; pos = 0
+    for i, t in enumerate(e.get('turns', [])):
+        if t.get('who') not in party or t.get('hit') is None or not str(t.get('target')).startswith('M') or not (t.get('d20') or []): continue
+        for j in range(pos, len(rolls)):
+            if j not in used and rolls[j][0] == t['who'] and rolls[j][1] == t['target']: out[i] = rolls[j]; used.add(j); pos = max(pos, j - 6); break
+    e['_rolls'] = len(rolls); return out
+ST = collections.defaultdict(collections.Counter); STX = collections.defaultdict(list)
 if __name__ == '__main__':
     n = 0; skipped = 0
     for f in ARGS:
@@ -132,6 +158,7 @@ if __name__ == '__main__':
             try: su = RP.setup(e)
             except Exception as x: su = None
             if su is None: skipped += 1; continue
+            e['_stated'] = stated(f, e) if os.environ.get('TRANS') else {}; OUT['roll lines in the transcripts'] += e.get('_rolls', 0); OUT['  matched to a recorded attack'] += len(e['_stated'])
             try: walk(e, su); n += 1
             except Exception as x: skipped += 1; print('walk failed', e['_id'], repr(x)[:160])
     print(f'fights walked {n}, skipped {skipped}\n')
@@ -142,6 +169,13 @@ if __name__ == '__main__':
         if I[2] >= 3: print(f"| {key[0]} | {key[1]} | {key[2]} | {I[2]} | {I[0] or '-'} | {I[1] if I[1] < 21 else '-'} | {', '.join(map(str, needs))} | {'DIFFERS' if bad else ''} |")
     print('\nDice luck: single-die rolls with no Bless or Bardic die, 1s and 20s left out (hits expected from the number needed, hits rolled)')
     for k_, v_ in LUCK.items(): print(f'  {k_}: {v_[0]} rolls, expected {v_[1]:.1f} hits, rolled {v_[2]} ({(v_[2] - v_[1]) / max(1e-9, v_[3] ** 0.5):+.1f} standard deviations)')
+    if ST:
+        print("\nThe number Lantern asked for, less the engine's number with no cover (0: they agree; a plus figure: Lantern asked for more)")
+        for k_ in sorted(ST, key=lambda k: (k[0] == 'by hero', k)):
+            c_ = ST[k_]; print(f"  {' | '.join(k_):52} rolls {sum(c_.values()):3}: " + ', '.join(f'{d_:+d}: {v_}' for d_, v_ in sorted(c_.items())))
+        if VERB:
+            for k_, v_ in sorted(STX.items()):
+                if k_[1] != 'open' or k_[3] not in (0,): print('   ', k_); [print('       ' + x) for x in v_[:3]]
     if VERB:
         for k, v in LIST.items():
             print(f'\n== {k} ({len(v)})')

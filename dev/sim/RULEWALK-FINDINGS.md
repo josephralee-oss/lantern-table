@@ -166,3 +166,41 @@ Weighted by fights: the earlier engine 97% of the table over its seven sets, eve
 A caution on "carry it across": the earlier engine's Tamsin has advantage on any shot when she has not moved (its reading of Steady aim, with the reference party's kit), which the rewrite's card does not give. So some of its speed comes from an assumption, not a fix. Each piece carried over has to be proven against the records, not copied.
 
 The rule is now in `v12/author/test-routine.md`, "The gate".
+
+# Step 1, 2 January 11:45: cover settled from the transcripts
+
+`rulewalk.py` with `TRANS=1` reads the number Lantern asked for on each hero's attack roll from the transcript beside the record and sets it against the engine's number on the same board. 470 of the 1,163 roll lines could be tied to a recorded attack (the rest are repeats of a line, free swings and rolls the record files under another target).
+
+**The Ridge (199 rolls with a known weapon):**
+
+| Kind of roll | Rolls | Lantern's number equals the engine's with no cover | Other |
+|---|---|---|---|
+| Hand to hand, no Bless | 109 | 98 | 8 higher by 1 or 2 (Hilda), 3 lower |
+| Hand to hand, Bless up | 55 | 47 | 8 lower by 1 to 4 (Bless folded into the number instead of a d4 added) |
+| Shot in the open | 19 | 18 | 1 |
+| Shot across a printed cover square (the engine gave plus 2 or plus 5) | 16 | 12 | 2 at plus 2, 2 at plus 1 |
+
+So the engine's armour classes and attack bonuses are right (163 of 183 exact), and Lantern does not give cover for printed squares.
+
+**And Lantern is right not to.** `lantern.md`, Fights: "The fight's On the squares table names its hiding squares, cover, height, traps and timers: use those and no others." The Ridge's tables name no cover; the Dragon's say "Cover and height: None" for the road and the vault and name one boulder in the cave. The engine had carried over the earlier engine's rule of 17 December (cover from every printed rock, bush and wall square in the line), from before the rewrite put cover in the fight tables.
+
+**Engine fault E3, fixed:** `best.py` `cover()` now gives cover only from squares a fight names (`EXTRA[fi]['cover']`; the Dragon cave's boulder is in). `PRINTEDCOVER=1` gives the old way. Ruling 16 is withdrawn: it was already the rule.
+
+The gate after it (250 plays; moves engine before, after; table):
+
+| Set | Before | After | Table |
+|---|---|---|---|
+| Ridge F1, old heroes | 46.7, 6.9 rounds | 45.4, 5.8 rounds | 26.0, 5.3 rounds |
+| Ridge F2, old heroes | 26.0 | 22.7 | 21.3 |
+| Mine F1, old heroes | 50.8 | 49.1 | 45.8 |
+| Mine F2, old heroes | 37.4 | 37.7 | 25.2 |
+| Map Shop F1, old heroes (hero level 3) | 57.4 | 56.1 | 70.4 |
+| Ridge F1, new heroes | 73.9 | 78.1 | 53.5 |
+| Ridge F2, new heroes | 54.7 | 56.7 | 78.2 |
+| Mine F1, new heroes | 84.7 | 84.8 | 84.2 |
+
+Fight length at the Ridge is now right with the old heroes (5.8 against 5.3) and the Ridge's second fight is inside the line (107%). The hit points lost in the Ridge's first fight are not: cover had been shielding the engine's heroes from the hurlers' rocks as well as the hurlers from the heroes, so taking it away speeds both sides. What is left there is on the foes' side: 19 attacks a fight in the engine, 15 in the earlier engine, 10.7 at the table. The Mine's hall (150%) is also outside.
+
+Unchanged checks moved, as they should: hero level 1 falls 1.8017 to 1.8000; hero level 2 0.2433 to 0.2433 (hit points 23.3233 to 23.3217). The Dragon's road and vault have almost no printed cover.
+
+Also seen: the Mine's records show Lantern asking for a lower number than the engine on 22 of 60 unblessed hand-to-hand rolls (by 1 to 5). Not yet explained (a Bless or Bardic die the walk does not know about, or the foe's armour class); for step 2.

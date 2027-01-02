@@ -104,6 +104,7 @@ def load(step=1, heroes=4, rating=1000, optional=False, traits=False, page=False
     EXTRA[:] = [dict(traps=D.MAP[f].get('traps', 0), hazards=D.MAP[f].get('hazards', []), challenge=D.MAP[f].get('challenge'), sleeps=D.MAP[f].get('asleep', False)) for f in ids]
     if MAPNAME == 'dragon':
         EXTRA[1]['board_traps'] = [D.n2('Newt C1')]      # Silas's tripwire at the foot of the ladder (A5): on the north-wall way to the box. Sprung in round 1 in 8 of 8 recorded vault fights
+        if len(EXTRA) > 2 and hasattr(D, 'n3'): EXTRA[2]['cover'] = {D.n3('Bat D4')}      # the cave's fight table: "Cover and height: the boulder, Bat D4"
         # Traps a party actually passes (the Dragon map's areas, read 1 Jan): before F1 only the ledger tower on the records chest (the rake is in the
         # barn doorway, off the road); before F2 the loose rock, and only on the goat track. So one each, not the two each that sized the old pages.
         EXTRA[0]['traps'] = 1; EXTRA[1]['traps'] = 1
@@ -286,6 +287,13 @@ class State:
     def cover(s, a, b):
         """lantern.md, attack table: half cover plus 2, three-quarters plus 5, from the printed squares the shot passes (mapsim, 17 Dec). Creatures give none: the page does not say so."""
         if os.environ.get('NOCOVER') or cheb(a, b) <= 1: return 0
+        # 2 Jan 2027: cover comes only from the squares the fight's own "On the squares" table names (lantern.md, Fights: "use those and no others").
+        # Until now every printed rock, bush and wall square in the line gave it (carried over from mapsim, 17 Dec). The table never plays that: at the Ridge
+        # Lantern asked for the plain number on 12 of 16 shots that crossed such a square, and the Ridge's and the Dragon's fight tables name none ("Cover and height: None").
+        # It had the engine's Tamsin and Sereth hitting 58% where the table hits 87%. PRINTEDCOVER=1 gives the old way. A fight's named squares: EXTRA[fi]['cover'].
+        if not os.environ.get('PRINTEDCOVER'):
+            named = EXTRA[s.fi].get('cover') if 0 <= s.fi < len(EXTRA) else None
+            return 2 if named and any(c in named for c in s.line(a, b)) else 0
         best = 0
         for c in s.line(a, b):
             ch = s.B().sq.get(c, '.')

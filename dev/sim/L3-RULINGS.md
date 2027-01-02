@@ -82,4 +82,4 @@ Joe wants to look at the simulator before its baseline changes. Nothing below is
 | R13 | Removed: no ceiling and no kit limit. A high armour class is fine; other damage types come later |
 | R14 | Yes: his own cards only |
 | R15 | Yes: one slot spell a turn |
-| R16 | Yes: cover only where the map's fight table names the squares; none on the Ridge's outcrop |
+| R16 | **Not a ruling after all (2 Jan, 11:40).** `lantern.md`, Fights, already says a fight's On the squares table "names its hiding squares, cover, height, traps and timers: use those and no others". Lantern was following the page; the engine was not. Engine fixed |
