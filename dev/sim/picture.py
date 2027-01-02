@@ -32,6 +32,7 @@ if __name__ == '__main__':
             B.MAPNAME = m; B.LEVEL = lv; info = B.load(step=lv, rating=rating, optional=True, traits=True, page=True)
             for fi in range(len(B.FIGHTS)):
                 ci += 1
+                if fi >= int(os.environ.get('FIGHTS', 3)): continue      # FIGHTS=2: main and climax only
                 if ci % NSH != SH or (m, lv, rating, fi + 1) in done: continue
                 if time.time() - T0 > BUDGET: print(f'budget reached after {made} cells; run again to go on'); sys.exit(0)
                 try: r = play(fi, N, pol)
