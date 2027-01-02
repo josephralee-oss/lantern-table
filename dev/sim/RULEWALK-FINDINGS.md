@@ -377,3 +377,9 @@ This set: 76.3 -> 74.7 (symbol) -> 68.3 (step back): raw 128%, luck out 125%; ro
 
 Gate, all hero level 2 sets, habits and step-back in, fuller luck correction: all 94% (raw 93%); old heroes 84%, new heroes 101%; Ridge 109, Mine 82, Valley Road 91, Pantry 86, Circus 101. Sets of five or more: Mine F1 old 75, Mine F2 old 93, Ridge F1 new 125, Ridge F2 new 91, Mine F1 new 82: all inside 30%.
 Still open: the old heroes read 84% (too easy); falls at this fight; the ledger's blind spot for leaders; `gate_luck.py` still on the first correction.
+
+### Step-back at every hero level; the two parties side by side (2 Jan 2027, 20:35)
+
+Joe: "push it backwards". The step-back rule is now on at every hero level (`NOSTEPBACK=1` for the old way). The 33 hero level 1 records are all the Dragon, which has no ranged foes: they replay exactly as before (11.9, 11.5, 14.9 hit points lost; Dragon check 1.8, 30.6783). The rating pages were sized with the earlier engine (mapsim), which this does not touch; whether mapsim steps back is not checked.
+
+Are the new heroes weaker, or read wrong? Both parties played nine of the same fights at hero level 2. Mean hit points lost a fight: table, old 37.5, new 65.8; with luck out, old 41.3, new 59.8; moves engine, old 34.5, new 61.7. Falls: old 0.9, new 2.0. So the new party is weaker at the table (about 45% more hit points lost once luck is out), the engine agrees on the size of that gap, reads the new party about right and the old party about 16% easy.
