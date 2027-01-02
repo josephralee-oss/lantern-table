@@ -54,7 +54,7 @@ STEP: {m['step']}
 - Mission information bought: none.
 
 **Tips:** all finished. Give no more."""
-        name = f"{key}-f1" + ('-new' if kind == 'new' else '')
+        name = f"{key}-f1" + ('-l2' if key == 'pantry' and kind == 'old' else '') + ('-new' if kind == 'new' else '')      # pantry-f1 is an older card (29 Dec campaign, hero level 3): never overwrite it
         card = dict(name=name, made_from=f"written by hand, 2 January 2027: the party, save and kit of card {b['name']} (from {b['made_from'].split(' (')[0]}) put at the start of this map's first fight. This map has not been played to this point by a real run",
                     fight_reply=0, step=m['step'], rating=str(m['rating']), map=m['file'], rating_page=m['rat'], pages=b['pages'], save=b['save'], note=note,
                     since='(Nothing more has been said since the note.)', say=m['say'].format(*p))

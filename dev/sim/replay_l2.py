@@ -4,6 +4,7 @@ Only step 2.1 is hero level 2: steps 2.2 to 2.6 in the records are hero levels 3
 import os, sys, re, json, glob, collections, statistics as st
 os.environ['LEVEL'] = os.environ.get('RLEVEL', '2')      # RLEVEL=3 RMAP=mapshop RSTEP=2.2: the recorded hero level 3 fights (2 Jan)
 import best as B
+PACKNAMES = ('monkey',)      # 2 Jan 2027: Pack hunter foes by name, as ranged ones are (the Circus's monkeys: the map page's foe table). NOPACK=1 for the old way
 RMAP = os.environ.get('RMAP', 'mine'); RSTEP = os.environ.get('RSTEP', '2.1'); RGLOB = os.environ.get('RGLOB')      # RMAP=ridge RSTEP=1.3: the Ridge's two fights (2 Jan)
 B.MAPNAME = RMAP; B.load(step=2)
 import importlib; D = importlib.import_module(RMAP)
@@ -39,7 +40,7 @@ def setup(e):
         for word, card in (('scroll of magic missile', 'mmscroll'), ('scroll of burning hands', 'bhscroll'), ('flash powder', 'flash'), ('greater healing', 'greater'), ("alchemist's fire", 'fire'), ('flask of oil', 'oil'), ('caltrops', 'caltrops'), ('smoke', 'smoke')):
             if word in words(h, 'cards', 'usable_cards'): k.append(card)
         k += ['potion'] * max(0, int(h.get('potions') or 0) - k.count('greater')); fl.add('kit:' + ','.join(k)); flags[h['name']] = sorted(fl)
-    foes = [(dict(name=f.get('name', 'foe'), hp=int(f.get('hp') or 13), ac=int(f.get('ac') or 13), hit=int(f.get('to_hit') or 4), dmg=dice(f.get('damage')), attacks=int(f.get('attacks') or 1), range=12 if any(w in str(f.get('name')).lower() for w in ('hurler', 'bow')) else 1), nf(f['square'])) for f in sorted(e['foes'], key=lambda f: not f.get('leader', False))]
+    foes = [(dict(name=f.get('name', 'foe'), hp=int(f.get('hp') or 13), ac=int(f.get('ac') or 13), hit=int(f.get('to_hit') or 4), dmg=dice(f.get('damage')), attacks=int(f.get('attacks') or 1), range=12 if any(w in str(f.get('name')).lower() for w in ('hurler', 'bow', 'juggler')) else 1, pack=(not os.environ.get('NOPACK')) and any(w in str(f.get('name')).lower() for w in PACKNAMES)), nf(f['square'])) for f in sorted(e['foes'], key=lambda f: not f.get('leader', False))]
     return fi, flags, foes, [nf(h['square']) for h in e['heroes']]
 def one(e, su, seed):
     fi, flags, foes, hsq = su; party = [h['name'] for h in e['heroes']]

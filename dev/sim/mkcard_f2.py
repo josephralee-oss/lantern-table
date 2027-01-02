@@ -126,3 +126,71 @@ STEP: 2.1
 - Next free blank card: 55.
 - Loud rounds so far: 0."""
 make('pantry-f2-new', 'mine-f1-new', "written by hand, 2 January 2027, from the real end of the first run of job 128 (pantry-f1-new, host-pantry-f1-new-handler-2027-01-02T14-02-22): the party as that fight left it (the other run had Lantern's dice averaging 14.8 and two falls). The way from the scullery to the bedroom was not played", '2.1', 1151, 'maps/giants-pantry.md', 'maps/giants-pantry-rating-2-4.md', PANTRY_NEW, 'Lantern, continue.')
+
+CIRCUS_OLD = """FIGHT ENDED: F1
+RATING PLAYED: 1151
+STEP: 2.1
+
+**Just now, not yet answered:** the first hero is stepping out of the wings into the ring (A4, on Mole and Seal), which starts F2 (Ringmaster Lark in the ring) NOW. Clear the board, lay Mole with Seal to its east, set the fight up from its own table (Lark, his tumblers and which of them are jugglers, the brake lever, Player 1 in the ring entrance and the others behind in the wings), let Lark crack his whip and shout "The Grand Finale!", roll initiative. Run the Grand Finale table from round 1: the moon begins to rise now.
+
+**Mode and table**
+- Challenge, Normal. Groups including younger children. Players roll their heroes.
+- Player 1 Hilda (Hero 1), Player 2 Pip, Player 3 Tamsin, Player 4 Sereth.
+- Tips: all three rounds are finished. Give no more.
+- Mission: The Hollow Moon Circus (maps/hollow-moon-circus.md). Week 4. Rating page maps/hollow-moon-circus-rating-2-4.md, already read. At 1151: F2 row 1125, Ringmaster Lark +4 hit points (33), 4 tumblers (the second and fourth placed are jugglers). F3 row 1125, Bruno +5 (124), not fought.
+
+**Heroes now** (3 Fate tokens each, none spent; no conditions; nothing was used or healed between the fights)
+- **Hilda:** 7/20 hit points, 0 gold. Has the moon key. Second Wind **used**. Action Surge **used**. Cleave (once a fight). Shield bash (once a fight).
+  - Cards: 6, 7, 8 equipped. Carried: 9 (one only), 14, 21, 41, 50.
+  - Card 6 has "Plus 1 to hit" written on it (masterwork), value now 24.
+- **Pip:** 17/17 hit points, 32 gold, level 1 slots **1/4**. Channel Divinity unused.
+  - Cards unchanged from the save.
+- **Tamsin:** 20/20 hit points, 66 gold, level 1 slots 2/2. Free Hunter's Mark (Favoured enemy) **1 left**. Lucky break **used**.
+  - Carried: 1, 14, 46, 52.
+- **Sereth:** 12/12 hit points, 0 gold, level 1 slots **1/3**. Warding unused. Lucky unused.
+  - Armour class 13: card 16 has "Plus 1 armour" written on it (Fine robes) and is in the worn space.
+  - Carried: 14, 19, 42, 43, 47, 48, 49, 51, 54.
+
+**Table now:** nothing laid yet for the big top: lay Mole and Seal and place everyone from the fight's table.
+
+**Clock:** now 9:10 pm. The Grand Finale is at 11:50 pm, so the party is in time: the moon has not risen yet, and the brake can be thrown.
+
+**Story so far:** at the Tavern, Mrs Bramble pointed them to the circus for shard 2, which hangs inside the Hollow Moon over the ring. F1 (Maestro and the monkey band in the prop tent) was won: four rounds, Hilda down once and got up. Maestro handed over the moon key on its ribbon, and Hilda carries it. The party went straight from the prop tent to the wings of the big top. Nothing was searched (Maestro's coat pocket was left), no trap was met, Professor Pocket was not visited and Bruno's caravan was left alone.
+
+**Secret**
+- Kit finds: none found. Mission information bought: none.
+- Next free blank card: 55."""
+make('circus-f2-l2', 'mine-f1', "written by hand, 2 January 2027, from the real end of the third run of job 129 (circus-f1, host-circus-f1-handler-2027-01-02T14-25-32; the middle of the three by hit points lost): the party as that fight left it. The way from the prop tent to the ring was not played", '2.1', 1151, 'maps/hollow-moon-circus.md', 'maps/hollow-moon-circus-rating-2-4.md', CIRCUS_OLD, 'Lantern, continue.')
+CIRCUS_NEW = """FIGHT ENDED: F1
+RATING PLAYED: 1151
+STEP: 2.1
+
+**Just now, not yet answered:** the first hero is stepping out of the wings into the ring (A4, on Mole and Seal), which starts F2 (Ringmaster Lark in the ring) NOW. Clear the board, lay Mole with Seal to its east, set the fight up from its own table (Lark, his tumblers and which of them are jugglers, the brake lever, Player 1 in the ring entrance and the others behind in the wings), let Lark crack his whip and shout "The Grand Finale!", roll initiative. Run the Grand Finale table from round 1: the moon begins to rise now.
+
+**Mode and table**
+- Challenge, Normal. Groups including younger children. Players roll their heroes.
+- Player 1 Hilda (Hero 1), Player 2 Pip, Player 3 Brannoc, Player 4 Corin.
+- Tips: all three rounds are finished. Give no more.
+- Mission: The Hollow Moon Circus (maps/hollow-moon-circus.md). Week 4. Rating page maps/hollow-moon-circus-rating-2-4.md, already read. At 1151: F2 row 1125, Ringmaster Lark +4 hit points (33), 4 tumblers (the second and fourth placed are jugglers). F3 row 1125, Bruno +5 (124), not fought.
+
+**Heroes now** (3 Fate tokens each, none spent; no conditions; nothing was used or healed between the fights)
+- **Hilda:** 13/20 hit points, 0 gold. Has the moon key. Second Wind **used**. Action Surge **used**. Cleave (once a fight). Shield bash (once a fight).
+  - Cards: 6, 7, 8 equipped. Carried: 9 (one only), 14, 21, 41, 50.
+  - Card 6 has "Plus 1 to hit" written on it (masterwork), value now 24.
+- **Pip:** 17/17 hit points, 32 gold, level 1 slots **2/4**. Channel Divinity unused.
+  - Cards unchanged from the save.
+- **Brannoc:** 13/17 hit points, 60 gold. Cunning Action. Vanish (once a fight).
+  - Cards unchanged from the save.
+- **Corin:** 15/15 hit points, 44 gold, level 1 slots **1/3**. Bardic Inspiration 3 of 3. Rally (once a fight).
+  - Cards unchanged from the save.
+
+**Table now:** nothing laid yet for the big top: lay Mole and Seal and place everyone from the fight's table.
+
+**Clock:** now 9:10 pm. The Grand Finale is at 11:50 pm, so the party is in time: the moon has not risen yet, and the brake can be thrown.
+
+**Story so far:** at the Tavern, Mrs Bramble pointed them to the circus for shard 2, which hangs inside the Hollow Moon over the ring. F1 (Maestro and the monkey band in the prop tent) was won: five rounds, nobody down. Maestro handed over the moon key on its ribbon, and Hilda carries it. The party went straight from the prop tent to the wings of the big top. Nothing was searched (Maestro's coat pocket was left), no trap was met, Professor Pocket was not visited and Bruno's caravan was left alone.
+
+**Secret**
+- Kit finds: none found. Mission information bought: none.
+- Next free blank card: 55."""
+make('circus-f2-l2-new', 'mine-f1-new', "written by hand, 2 January 2027, from the real end of the second run of job 130 (circus-f1-new, host-circus-f1-new-handler-2027-01-02T14-57-16): the party as that fight left it (the other run lost 91 hit points with two falls). The way from the prop tent to the ring was not played", '2.1', 1151, 'maps/hollow-moon-circus.md', 'maps/hollow-moon-circus-rating-2-4.md', CIRCUS_NEW, 'Lantern, continue.')

@@ -1285,3 +1285,20 @@ Recorder's problems, checked against the transcript: a STATE line left with a se
 **Job 127 (pantry-f1, old heroes), finished 14:02, reviewed 14:25.** Three fights, all won: 49, 54, 36 hit points lost; falls 1, 0, 1; rounds 5, 5, 6. Lantern set the page's row up each time (Old Gnash 31, five rats 15). From each record's start: earlier engine 40.9 (86%), moves engine 44.6 (94%): both inside the line. `pantrymap.py` had no square-name functions, so the moves engine could not place the fight: added. Recorder's problems: Tamsin offered a step onto the Cauldron's square, and Old Gnash moved onto it and left there (a blocking token ignored, twice); a d20 given with the choice and asked for again (twice); Shield bash never offered though Hilda hit with a shield up several times (as at the Ridge); the Bless die's 3 credited to the dagger; Sereth "his" then "her". `pantry-f2` written from the first run's end (the middle one): job 133, 3 runs.
 
 **Job 128 (pantry-f1-new, new heroes), finished 14:25, reviewed 14:50.** Two fights, both won: 52 hit points lost, none down, 7 rounds; 75, Brannoc down twice, 6 rounds (Lantern's d20s averaged 14.8 in that one). Moves engine from each record's start: 67.0 hit points (106%), 2.16 falls against 1.0, 6.7 rounds. Recorder: a rat moved onto the Cauldron's square and left there (the third time today a blocking token was ignored on Hawk E5). `pantry-f2-new` written from the first run's end (Hilda 14 of 20 with Action Surge used, Pip one slot, Brannoc 13 of 17 with card 17 used, Corin 10 of 15 with one slot): job 134, 2 runs.
+
+**Jobs 129 and 130 (circus-f1, old then new heroes), finished 14:57 and 15:17, reviewed 15:45.** All five fights won. Lantern set the page's row up each time (Maestro 33, four monkeys 15).
+
+| | Real | Earlier engine from each record's start | Moves engine from each record's start |
+|---|---|---|---|
+| Old heroes (3): hit points lost | 61, 32, 38 | 45.3 (92%) | 38.9 (79%) |
+| Old heroes: falls | 2, 0, 1 | 1.34 | 1.05 |
+| New heroes (2): hit points lost | 91, 31 | cannot play them | 61.2 (100%) |
+| New heroes: falls | 2, 0 | | 1.68 |
+
+Two faults of mine found and fixed on the way. (1) `cal2.json` and `curves2.json` had no entry for the Circus at hero levels 2 and 3: the 30 December sizing saved them under `dev/sim/resize30/` and they were never merged, so the earlier engine could not replay the fight. Merged (backups `*_before_resize30merge.json`); the unchanged checks give the same figures. (2) `replay_l2.py` did not make the monkeys Pack hunters (the page's foe table; `lantern.md`, What changes a roll), so the moves engine read 55% of the table; with it, 79% (`NOPACK=1` for the old way). Jugglers now read as ranged too.
+
+**A card-name clash, mine, put right at 15:50.** `mkcards.py` at 12:24 wrote its hero level 2 Pantry card as `pantry-f1`, over the older card of that name (29 December campaign, step 2.3, hero level 3). Job 127 ran the new one, as intended, but the older card was gone from the branch. Restored from the commit before; the hero level 2 card is now `pantry-f1-l2`, and the Circus second-fight cards are `circus-f2-l2` and `circus-f2-l2-new` so that `circus-f2` (30 December, hero level 4) is untouched. Nothing read `pantry-f1` between 12:24 and now except job 127.
+
+Recorder's problems: a monkey moved onto the downed Hilda's square; Hilda's token moved when healed with no move of her own; Bless dice not reported on two misses that a d4 could have turned; a sixth round not announced; a d20 given with the choice and asked for again; Vicious Mockery dropping a foe with no damage roll shown.
+
+`circus-f2-l2` from the third run of job 129 (Hilda 7 of 20 with Second Wind and Action Surge used, Pip one slot, Tamsin Lucky break used, Sereth one slot); `circus-f2-l2-new` from the second run of job 130 (Hilda 13 of 20, Pip two slots, Brannoc 13 of 17, Corin one slot). Jobs 135 (3 runs) and 136 (2 runs): 30 of 30.
