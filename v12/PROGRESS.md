@@ -1191,7 +1191,7 @@ Records: `dev/tests/l2-records/ridge-f1-new-2jan-*`, `ridge-f2-new-2jan-*`. `rep
 
 Every hero level 3 move read against its card and the pages: `dev/sim/L3-RULINGS.md` (the table of moves, 15 rulings wanted, four page edits waiting). Built in `best.py` at `LEVEL=3`; hero levels 1 and 2 unchanged (same figures before and after). Replay of the 8 recorded hero level 3 fights (the Map Shop, step 2.2): real 68.1 hit points lost, 7.9 rounds, 1.12 falls; engine 61.3, 7.1, 1.22, with guessed habits. Status and what is not built: `dev/sim/L3-STATUS.md`. No hero level 3 AI-to-AI run has been made or queued.
 
-### Jobs 122 to 124 (old heroes: the Mine's hall, the Ridge's two fights): reviewed 04:50, 2 January
+### Jobs 122 to 124 (old heroes: the Mine's hall, the Ridge's two fights): reviewed 04:25, 2 January
 
 Runner: 122 finished 02:01, 123 at 02:32, 124 at 02:59; none failed; state waiting; adventures used 26 of 30. All twelve fights won.
 
@@ -1214,3 +1214,17 @@ What the Ridge's first fight shows, both parties (`/tmp` diagnostics, 100 plays 
 No change made to the engine's defaults: nothing tried closes the gap, and the cover question is a ruling. Added switches only: BLESSP (chance Pip opens with Bless), FFHABIT. Unchanged checks after: hero level 1 falls 1.8017, hero level 2 0.2433 (as before). `replay_l2.py` now goes by the tile when the recorder mislabels a fight (the hall was logged once as F1).
 
 Things the records flag for Joe (old heroes, three jobs): a player's roll given with the choice was asked for again and the second roll used (four times in one fight of job 122, each time turning a miss into a hit); Shield bash never offered in the Ridge fights; Bless die missed on a near miss twice; a natural 19 plus Bless 1 called a critical hit; working notes read out ("ROLL block. Need 8 with d4."); a foe placed on a downed hero's square.
+
+### The base picture, table play: run 04:40, 2 January (simulator only)
+
+`dev/sim/picture.py`: every map with a rating page at each hero level the simulator has built (six maps at hero level 1; Ridge, Valley, Mine, Pantry at 2; Map Shop, Library, Mine, Pantry at 3), each fight at its page size, nothing switched on, all fifteen parties, no picks and no kit, 1,500 plays a cell, ratings 1000 and 1450. 84 cells: `dev/tests/variables/picture-table-*.jsonl`. Hero level 4 rows are left out: hero level 4 is not built.
+
+Falls a fight at rating 1000 (range across maps):
+
+| Hero level | Main | Climax | Optional |
+|---|---|---|---|
+| 1 | 1.28 (1.00 to 1.57) | 1.24 (1.09 to 1.50) | 2.93 (1.55 to 3.64) |
+| 2 | 2.83 (2.13 to 4.34) | 1.35 (0.90 to 1.61) | 3.52 (2.30 to 4.34) |
+| 3 | 2.36 (1.48 to 3.19) | 1.31 (0.67 to 1.90) | 3.86 (3.41 to 4.59) |
+
+Read with care: at hero level 2 the engine read too hard on four of the five fights tested against real play last night (the Ridge's main fight: 4.34 falls here, 0.83 and 0.33 at the table with picks and kit), the heroes here have no picks or kit, and hero level 3's habits are guessed. Best play for the same cells is started in a separate chat (main and climax fights, 30 plays a cell, rating 1000): `picture-best-*.jsonl`.
