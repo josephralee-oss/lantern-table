@@ -38,3 +38,52 @@
 - **Hero level 1 foes' armour class and attack bonus:** the hero level 1 records have no `ac` or `to_hit` for foes, so the engine falls back to 12 and plus 4.
 - **Conditions** (asleep, hidden, glowing): not carried turn by turn in the record.
 - **Who was chosen and where they stood:** that is the habit check, not yet run.
+
+# Second pass, 2 January: the habit walk and the dice
+
+`dev/sim/habitwalk.py`: the same walk, but before each real turn the engine is asked, on a copy of that exact board, what table play would do there (20 dice streams a turn), and the real turn is then played so both stay in step. `rulewalk.py` now also counts dice luck: hits expected from the number needed against hits rolled.
+
+A fault of my own found and fixed on the way: the first version reused a handful of dice seeds for every copy, which made the engine's foes look as if they did twice the real damage. Every copy now has its own dice.
+
+## From the same board, turn by turn, the engine is close to the table
+
+Damage done in a turn, engine as a share of real:
+
+| Set | Fights | All heroes | Leader | Followers | Foes' hit rate: real, engine |
+|---|---|---|---|---|---|
+| Hero level 1, the Dragon | 33 | 101% | 96% | 130% | 43%, 42% |
+| Ridge, first fight | 9 | 89% | 156% (16 turns) | 101% | 44%, 44% |
+| Ridge, second fight | 9 | 121% | 80% | 89% | 48%, 39% |
+| The Mine | 16 | 112% | 107% | 115% | 42%, 41% |
+
+The recorded dice are fair overall (970 single-die rolls at hero level 2: mean 10.4 for foes, 10.75 for heroes; spread as fair dice give).
+
+## Last night's five "misses", re-read with the dice counted
+
+| Fight | Runs | Real against engine (hit points lost) | Dice | Reading |
+|---|---|---|---|---|
+| Ridge F1, new heroes | 6 | 53.5 against 74.2 | Even (heroes +0.0, foes +0.4 and -0.3 standard deviations) | A true miss: the engine is about 40% too hard here |
+| Ridge F2, new heroes | 6 | 78.2 against 54.7 | Foes in round 1: 20 hits where 11.8 were due (+3.2), cover left out of the sum | Mostly the dice. The engine's heroes also do 121% of real from the same board |
+| Mine, the hall, old heroes | 6 | 27.7 against 37.4 | Heroes +1.9 | Partly the dice |
+| Ridge F1, old heroes | 3 | 22.7 against 46.7 | Heroes +1.9, foes -0.5 and -1.1; two of four hurlers slept each time (1.2 due) | Three lucky fights on top of the same true miss as the new heroes |
+| Ridge F2, old heroes | 3 | 21.3 against 26.0 | Foes +1.1 then -1.5 | Close |
+
+So "the engine missed all five" was the wrong reading: I set single small samples against the engine's average without counting the dice. One fight is a true miss (the Ridge's first, about 40%), one was a streak, and three are within what three to six fights can show.
+
+## Habit differences the walk shows (engine against the real table, same board)
+
+| No. | Difference | Evidence |
+|---|---|---|
+| H1 | Brannoc hangs back and shoots; the real Brannoc fights hand to hand | Ridge F1: the table hand to hand on 28 of 31 turns, the engine from range on 13 of those. Foes beside his end square: real 1.39, engine 0.55 (Mine: 1.85, 1.15). The real Brannoc fell most |
+| H2 | Heroes pick the weakest foe; the table more often picks the nearest and the leader | Corin at the leader: real 33 to 57%, engine 11 to 33%. Pip, Tamsin the same way. Weakest: engine 85 to 100%, real 65 to 87% |
+| H3 | The foes attack on nearly every turn; real foes lose more turns | Ridge F1: turns with an attack real 92%, engine 99%; attack rolls a turn 1.04, 1.11 |
+| H4 | Sereth at the Mine does 190% of the real Sereth's damage | The engine: Magic Missile or its scroll nearly every turn. The table: Sleep, the Burning Hands scroll, flash powder, Disengage, going for the stone |
+| H5 | Pip at the Ridge does 62% and 81% of the real Pip's damage; at hero level 1, 155% | Not yet broken down |
+| H6 | Where shooters stand: the engine's run of play puts Tamsin and Sereth behind printed cover on the Ridge (94% of shots); from the real squares 40 to 73% of real shots also cross a cover square by the engine's board | Whether Lantern asked for the covered number on those is the transcript pass, not yet done |
+| H7 | Pip opens with Bless in every real old-heroes fight at the Ridge; the engine in 43% | Replay of 2 January |
+
+None is changed yet.
+
+## Still to do
+
+The exact number Lantern asked for on each roll, from the transcripts (settles cover, H6 and ruling 16). Conditions turn by turn (asleep, hidden, Mockery's disadvantage) are only roughly kept in step. Hero level 3 not walked.

@@ -44,7 +44,7 @@ def kept(t):
     if 'disadvantage' in a: return min(d), -1
     if 'advantage' in a or 'keep the higher' in a or 'sleeper' in a or 'sleeping' in a or 'hidden' in a: return max(d), 1
     return None, 9      # two dice and the record does not say which way
-OUT = collections.Counter(); LIST = collections.defaultdict(list); IMP = collections.defaultdict(lambda: [0, 21, 0])   # (max miss, min hit, n)
+LUCK = collections.defaultdict(lambda: [0, 0.0, 0, 0.0]); OUT = collections.Counter(); LIST = collections.defaultdict(list); IMP = collections.defaultdict(lambda: [0, 21, 0])   # (max miss, min hit, n)
 def note(cls, e, t, txt):
     OUT[cls] += 1; LIST[cls].append(f"{e['_id']} r{t.get('round')} {t.get('who')} -> {t.get('target')} | {str(t.get('action'))[:44]} | {txt}")
 def walk(e, su):
@@ -94,6 +94,7 @@ def walk(e, su):
                     key = (f"{who} {kd}", tg.name if tg.num else 'leader', f"cover +{cov}" if cov else 'open'); I = IMP[key]; I[2] += 1; I.append(need)
                     if hit: I[1] = min(I[1], k)
                     else: I[0] = max(I[0], k)
+                    if adv == 0 and not slack: p_ = min(19, max(1, 21 - need)) / 20; LUCK['heroes'][0] += 1; LUCK['heroes'][1] += p_; LUCK['heroes'][2] += bool(hit); LUCK['heroes'][3] += p_ * (1 - p_)
                     if hit and k + slack < need: note('number: the table hit, the engine says miss', e, t, f"die {k}, engine needs {need} (armour class {tg.ac}, cover +{cov}, bonus +{bonus}{', height +2' if hgt else ''})")
                     if not hit and k >= need: note('number: the table missed, the engine says hit', e, t, f"die {k}, engine needs {need} (armour class {tg.ac}, cover +{cov}, bonus +{bonus})")
                 dm = t.get('damage') or 0
@@ -109,6 +110,7 @@ def walk(e, su):
                     key = (u.name if u.num else 'leader', t.get('target'), f"cover +{cov}" if cov else 'open'); I = IMP[key]; I[2] += 1; I.append(need)
                     if hit: I[1] = min(I[1], k)
                     else: I[0] = max(I[0], k)
+                    if adv == 0: p_ = min(19, max(1, 21 - need)) / 20; kk_ = 'foes, round 1' if t.get('round') == 1 else 'foes, later rounds'; LUCK[kk_][0] += 1; LUCK[kk_][1] += p_; LUCK[kk_][2] += bool(hit); LUCK[kk_][3] += p_ * (1 - p_)
                     if hit and k < need: note('number: the foe hit, the engine says miss', e, t, f"die {k}, engine needs {need} (armour class {tg.ac}, cover +{cov}, foe's bonus +{u.hit})")
                     if not hit and k >= need: note('number: the foe missed, the engine says hit', e, t, f"die {k}, engine needs {need} (armour class {tg.ac}, cover +{cov}, foe's bonus +{u.hit})")
         # keep hit points in step
@@ -138,6 +140,8 @@ if __name__ == '__main__':
     for key, I in sorted(IMP.items(), key=lambda kv: -kv[1][2]):
         needs = sorted(set(I[3:])); bad = any(I[0] >= nd for nd in needs) and any(I[1] < nd for nd in needs) or all(I[1] < nd for nd in needs) or all(I[0] >= nd for nd in needs)
         if I[2] >= 3: print(f"| {key[0]} | {key[1]} | {key[2]} | {I[2]} | {I[0] or '-'} | {I[1] if I[1] < 21 else '-'} | {', '.join(map(str, needs))} | {'DIFFERS' if bad else ''} |")
+    print('\nDice luck: single-die rolls with no Bless or Bardic die, 1s and 20s left out (hits expected from the number needed, hits rolled)')
+    for k_, v_ in LUCK.items(): print(f'  {k_}: {v_[0]} rolls, expected {v_[1]:.1f} hits, rolled {v_[2]} ({(v_[2] - v_[1]) / max(1e-9, v_[3] ** 0.5):+.1f} standard deviations)')
     if VERB:
         for k, v in LIST.items():
             print(f'\n== {k} ({len(v)})')
