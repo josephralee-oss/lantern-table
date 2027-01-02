@@ -60,3 +60,26 @@ Each has the gap, the options, and what the simulator does today.
 - `lantern.md`, Spell slots: the answer to R3, R4 and R15.
 - `lantern.md`, What changes a roll: a line for "invisible" (R11) and Champion against a sleeper (R1).
 - `stage-levelup.md` section 6: Cutting words' card line ("I'll ask") to match R9.
+
+## 4. Pencilled by Joe, 2 January 09:26 (NOT yet written into the pages or the simulator)
+
+Joe wants to look at the simulator before its baseline changes. Nothing below is in `v12/` or `best.py` yet.
+
+| No. | Pencilled |
+|---|---|
+| R1 | Yes: a 19 always crits |
+| R2 | Yes: any one-use card except those that attack or do damage |
+| R3 | Yes: no stronger |
+| R4 | Open: Joe asked for more detail |
+| R5 | Open: Joe asked for more detail |
+| R6 | Yes: before the mission, and it stands up a downed hero |
+| R7 | Yes: not a friend for Sneak Attack, no Blessed strikes, stays concentration |
+| R8 | Yes: once in each turn she hits |
+| R9 | Yes for now: asked after the roll, only when it could turn a hit. Joe: could mean a lot of back and forth unless the app handles it |
+| R10 | Yes: Lantern judges humanoid; followers held, a leader saves with advantage, a boss never. Joe: possibly underpowered |
+| R11 | Yes: as hidden |
+| R12 | Yes in principle, but Joe would rather a ladder: upgrade a masterwork weapon into a plus 1 weapon, or a higher cost to masterwork a plus 1 weapon further. Open |
+| R13 | Removed: no ceiling and no kit limit. A high armour class is fine; other damage types come later |
+| R14 | Yes: his own cards only |
+| R15 | Yes: one slot spell a turn |
+| R16 | Yes: cover only where the map's fight table names the squares; none on the Ridge's outcrop |
