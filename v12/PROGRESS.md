@@ -1157,3 +1157,7 @@ Known before the runs: the cards start the heroes as the campaign left them (Rid
 24 runs, 8 adventures of the 12 left. Joe's go: 22:35, "schedule a few more level 2 AI to AI over the maps with parties (prioritising the new ones)".
 
 Job 120 started 22:38:14 (runner was waiting; cards pushed 22:32, queued after five minutes). First record read at 22:41: Brannoc and Corin in the order, Faerie Fire cast, no Tamsin or Sereth anywhere. The table's row for the Ridge's first fight: Old Flint 35 hit points, five hurlers 15, armour class 13, +4 (+6 from the outcrop), 1d6+3, range 12, four raised squares. The forecast above used Flint 29 and 2d4+1 hand to hand: replay from the record before comparing.
+
+### Second sweep (after the targeting and pairing fixes): collected 23:17 and 00:37
+
+Simulator only. Page-sized half (682 cells): every figure within 0.05 of the first sweep except six foes at once in main fights (1.69 to 1.63). Base falls at rating 1000: main 1.38 to 1.31, climax 1.34 to 1.27, optional 2.91 to 2.92; still above the pages' design targets (0.5 and 1.0). Plain-sized half (1,714 cells, all fifteen maps): one figure of 46 moved by 0.05 or more, six foes at once in main fights (2.43 to 2.51). The variable figures hold; the base gap is not explained by the fixes.
