@@ -1068,6 +1068,7 @@ def table(s, h):
 def TARGET_MODE(): return os.environ.get('TARGET') or 'reach'      # from 22:00 on 1 Jan the default at every hero level (Joe's yes); TARGET=weakest is the old way
 def PAIR_MODE(): return os.environ.get('PAIR') != 'old'
 NEARP_DEFAULT = 0.0
+LEAD_DEFAULT = '1'
 def table_pick(s, h, O=None):
     """Table play: one sensible habit per hero, partly fitted to the recorded Dragon fights (1 Jan). Returns the option, or None."""
     O = options(s, h) if O is None else O; F = s.foes()
@@ -1075,7 +1076,11 @@ def table_pick(s, h, O=None):
     def has(o, *ws): return all(any(w in l for l in o[0]) for w in ws)
     def pick(*ws):
         c = [o for o in O if has(o, *ws)]; return c[0] if c else None
-    tgt = min(F, key=lambda f: (f.asleep or f.incap, f.hp <= 0, 0 if f.marked else 1, f.hp, f.num))
+    # Leader first (the earlier engine's habit of 26 Dec, inventory piece 29, not carried into this engine until 2 Jan): sleepers last, then the leader, then the weakest.
+    # LEADFIRST=0 gives the weakest-first pick this engine had.
+    LEAD = LEVEL >= 2 and os.environ.get('LEADFIRST', LEAD_DEFAULT) not in ('0', '', 0)
+    lk = (lambda f: 0 if f.num == 0 else 1) if LEAD else (lambda f: 0)
+    tgt = min(F, key=lambda f: (f.asleep or f.incap, f.hp <= 0, lk(f), 0 if f.marked else 1, f.hp, f.num))
     # 2 Jan (habit walk): real shooters and casters pick the nearest foe more often than the weakest. NEARP: the chance the pick is the nearest (ties to the weakest).
     NEARP = float(os.environ.get('NEARP', NEARP_DEFAULT if LEVEL >= 2 else 0))
     if NEARP and R.random() < NEARP: tgt = min(F, key=lambda f: (f.asleep or f.incap, 0 if f.marked else 1, cheb(h.pos, f.pos), f.hp, f.num))
@@ -1087,11 +1092,11 @@ def table_pick(s, h, O=None):
     tim = ti
     if TARGET_MODE() == 'reach':
         adjs = [f for f in F if s.adj(h.pos, f.pos)]
-        if adjs: tm = min(adjs, key=lambda f: (f.asleep or f.incap, 0 if f.marked else 1, f.hp, f.num))
+        if adjs: tm = min(adjs, key=lambda f: (f.asleep or f.incap, lk(f), 0 if f.marked else 1, f.hp, f.num))
         else:
             dist, _ = s.paths(h); occ = s.occ() - {h.pos}
             can = [f for f in F if any(dist.get(p, 99) <= h.move and p not in occ and s.adj(p, f.pos) for p in dist)]
-            tm = min(can, key=lambda f: (f.asleep or f.incap, f.hp, f.num)) if can else min(F, key=lambda f: (cheb(h.pos, f.pos), f.hp, f.num))
+            tm = min(can, key=lambda f: (f.asleep or f.incap, lk(f), f.hp, f.num)) if can else min(F, key=lambda f: (cheb(h.pos, f.pos), f.hp, f.num))
         tim = [i for i, f in enumerate(F) if f is tm][0]
     def at(word, bonus=None, melee=False):      # the option with this action on the chosen target (per_foe adds options in foe order)
         c = [o for o in O if word in o[0][0] and ((bonus is None and len(o[0]) == 1) or (bonus and len(o[0]) == 2 and bonus in o[0][1]))]

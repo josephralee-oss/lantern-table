@@ -19,11 +19,15 @@ else:
     import replay_best as RP; B = RP.B
 VERB = os.environ.get('VERB')
 def start(e, su):
-    fi, flags, foes, hsq = su; party = [h['name'] for h in e['heroes']]; B.R.seed(1); s = B.State(party, flags); keepF, keepX = B.FIGHTS[fi], B.EXTRA[fi]
-    B.FIGHTS[fi] = (keepF[0], hsq, foes); B.EXTRA[fi] = dict(keepX, traps=0, hazards=[])
-    try: s.fi = fi - 1; s.start_fight()
-    finally: B.FIGHTS[fi], B.EXTRA[fi] = keepF, keepX
-    return s, (RP.NAMEFN[fi])
+    """The fight's start exactly as the replay sets it up (its own code up to the play loop: hit points, armour class, slots, spent abilities, kit, the recorded turn order).
+    Until 2 Jan 11:50 the walks built their own thinner start (no turn order, no spent Action Surge or Channel Divinity), so fromround.py read harder than replay_l2.py from the same record."""
+    import inspect
+    if not hasattr(RP, '_start_fn'):
+        src = inspect.getsource(RP.one); cut = src.index('    while not s.over:'); src = src[:cut].replace('def one(', 'def _start_fn(', 1)
+        last = [l for l in src.rstrip().split('\n')][-1]
+        if last.strip().startswith('by') or last.strip().startswith('byround'): src = '\n'.join(src.rstrip().split('\n')[:-1]) + '\n'
+        src += '    return s\n'; ns = RP.__dict__; exec(src, ns); RP._start_fn = ns['_start_fn']
+    fi = su[0]; return RP._start_fn(e, su, 1), RP.NAMEFN[fi]
 def kind_of(who, a):
     a = a.lower()
     if any(w in a for w in ('sacred flame', 'mockery', 'whisper', 'sleep', 'burning hands', 'magic missile', 'bless', 'healing', 'potion', 'second wind', 'rally', 'inspiration (', 'mark (', 'dodge', 'dash', 'disengage', 'help', 'hide', 'flash powder', 'caltrop', 'smoke', 'shove', 'grapple', 'save', 'spark', 'charm', 'intimidat', 'turn undead', 'faerie', 'hold person')): return None

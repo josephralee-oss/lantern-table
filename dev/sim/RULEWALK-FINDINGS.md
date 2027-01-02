@@ -204,3 +204,30 @@ Fight length at the Ridge is now right with the old heroes (5.8 against 5.3) and
 Unchanged checks moved, as they should: hero level 1 falls 1.8017 to 1.8000; hero level 2 0.2433 to 0.2433 (hit points 23.3233 to 23.3217). The Dragon's road and vault have almost no printed cover.
 
 Also seen: the Mine's records show Lantern asking for a lower number than the engine on 22 of 60 unblessed hand-to-hand rolls (by 1 to 5). Not yet explained (a Bless or Bardic die the walk does not know about, or the foe's armour class); for step 2.
+
+# Steps 2 and 3, first pieces, 2 January 12:20
+
+**A fault in my own walks, fixed.** `habitwalk.py` and `fromround.py` built their own start for each fight (hit points, armour class, slots) and left out the recorded turn order and spent abilities, so they started poorer than `replay_l2.py` does from the same record. They now use the replay's own set-up code (`rulewalk.start`). The from-round table given at 10:45 read too hard because of it. Corrected, Ridge F1 new heroes (real, engine from the table's board): round 1 54.3, 77.4 (142%); round 2 37.0, 57.6 (156%); round 3 18.0, 27.4 (152%); round 4 8.8, 8.8 (100%). The reading stands (the engine loses more from any early round's board) but the size was overstated (it had said 155 to 207%).
+
+**Leader first: carried over from the earlier engine (inventory piece 29), now on from hero level 2** (`LEADFIRST=0` for the old pick). The table's heroes at the Ridge put 4.7 rolls on Old Flint and 0.7 on the rest while he stood (old heroes) and he lived 1.7 turns; this engine's put 6.8 on him and 9.2 on the rest and he lived 4.3. On six sets (80 plays a record): Ridge F1 old 43.1 to 40.2, new 78.4 to 75.2; Ridge F2 old 22.3 to 19.2, new 56.5 to 54.7; Mine F1 new and F2 old within the noise.
+
+**Faerie Fire, looked at and NOT changed.** The table's Corin cast it in round 1 in 5 of 6 Ridge F1 fights, three times on a block that held Old Flint, and 33 of the heroes' 135 attack rolls then had two dice. With the habit switched on the engine puts it on the four hurlers (the fullest block) while the heroes go for Flint: 2.4 of 16.7 rolls at a glowing foe, and no gain (76.0 to 79.5, inside the noise). To be worth anything the block has to be chosen for who the party will attack next, not for how many it holds.
+
+**The gate now** (300 plays a set; moves engine at 11:20, now; table):
+
+| Set | 11:20 | Now | Table | Now as a share |
+|---|---|---|---|---|
+| Ridge F1, old heroes (3) | 46.7 | 39.9 | 26.0 | 153% |
+| Ridge F2, old heroes (3) | 26.0 | 20.6 | 21.3 | 97% |
+| Mine F1, old heroes (5) | 50.8 | 44.7 | 45.8 | 98% |
+| Mine F2, old heroes (5) | 37.4 | 36.4 | 25.2 | 144% |
+| Map Shop F1, old heroes, hero level 3 (5) | 57.4 | 55.3 | 70.4 | 79% |
+| Ridge F1, new heroes (6) | 73.9 | 77.2 | 53.5 | 144% |
+| Ridge F2, new heroes (6) | 54.7 | 54.8 | 78.2 | 70% (the dice streak) |
+| Mine F1, new heroes (5) | 84.7 | 77.4 | 84.2 | 92% |
+
+Weighted over all eight: 99% of the table (104% at 11:20). Old heroes at hero level 2 alone: 118%. Three sets are inside the line that were not; still outside: the Ridge's first fight (both parties), the Mine's hall. Not through the gate at hero level 2 yet.
+
+Unchanged checks: hero level 1 as before (1.8000); hero level 2 moves with leader-first, as it should.
+
+Next to look at: the Mine's hall (144% here, 109% in the earlier engine: the cleanest side-by-side left), then the new heroes at the Ridge (Corin's support: Bardic Inspiration 1.3 a fight at the table, 0.3 here; Faerie Fire's block).

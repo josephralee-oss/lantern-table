@@ -26,13 +26,7 @@ def cat(a):
     c = RP.cat(a); return c
 def walk(e, su, stop=None):
     s, nf = RW.start(e, su); party = {h.name: h for h in s.H}; foes = sorted(e['foes'], key=lambda f: not f.get('leader', False)); tok = {f.get('token'): s.F[i] for i, f in enumerate(foes) if i < len(s.F)}
-    for h, r in zip(s.H, e['heroes']):
-        h.hp = min(h.max, int(r.get('hp') or h.max))
-        if r.get('ac'): h.ac = int(r['ac'])
-        sl = r.get('slots') or {}
-        if isinstance(sl, dict) and h.name in s.slots: s.slots[h.name] = int(sl.get('1', s.slots[h.name]) or 0)
-        un = ' '.join(r.get('unused') or r.get('once_unused') or []).lower()
-        if h.name == 'Hilda' and 'second wind' not in un: s.used.add('secondwind')
+    # the start is the replay's own (rulewalk.start), hit points, armour class, slots, spent abilities and turn order included
     def sq(name):
         try: return nf(name)
         except Exception: return None
