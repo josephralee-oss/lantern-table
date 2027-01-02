@@ -1119,7 +1119,7 @@ def table_pick(s, h, O=None):
         o = o or at('hammer', melee=True) or at('axe', melee=True)
     elif nm == 'Pip':
         if down: o = at('Sacred Flame', 'Healing Word')
-        if not o and s.round == 1 and s.slots['Pip'] >= 2 and len(F) >= 2 and not s.bless and not s.has2('Pip') and (not fit or rr < (0.55 if LEVEL >= 2 else 0.15)): o = pick('Bless')      # recorded: Bless in 4 of 33 fights
+        if not o and s.round == 1 and s.slots['Pip'] >= 2 and len(F) >= 2 and not s.bless and not s.has2('Pip') and (not fit or rr < float(os.environ.get('BLESSP', 0.55 if LEVEL >= 2 else 0.15))): o = pick('Bless')      # recorded: Bless in 4 of 33 fights
         if not o and fit and LEVEL < 2 and 0.15 <= rr < 0.35: o = pick('Dodge')      # recorded Pips Dodge on about a fifth of turns
         if not o and LEVEL >= 2 and any(s.adj(h.pos, f.pos) for f in F) and rr < 0.7: o = at('mace', melee=True)      # hero level 2 records: the mace when a foe is on him (1.7 a fight against 2.7 Sacred Flames)
         if not o and fit and 'firebolt' in s.flags.get('Pip', ()) and rr > 0.75: o = at('Fire Bolt')

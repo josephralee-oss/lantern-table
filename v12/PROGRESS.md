@@ -1190,3 +1190,27 @@ Records: `dev/tests/l2-records/ridge-f1-new-2jan-*`, `ridge-f2-new-2jan-*`. `rep
 ### Hero level 3 in the simulator: built 01:30, 2 January (simulator only)
 
 Every hero level 3 move read against its card and the pages: `dev/sim/L3-RULINGS.md` (the table of moves, 15 rulings wanted, four page edits waiting). Built in `best.py` at `LEVEL=3`; hero levels 1 and 2 unchanged (same figures before and after). Replay of the 8 recorded hero level 3 fights (the Map Shop, step 2.2): real 68.1 hit points lost, 7.9 rounds, 1.12 falls; engine 61.3, 7.1, 1.22, with guessed habits. Status and what is not built: `dev/sim/L3-STATUS.md`. No hero level 3 AI-to-AI run has been made or queued.
+
+### Jobs 122 to 124 (old heroes: the Mine's hall, the Ridge's two fights): reviewed 04:50, 2 January
+
+Runner: 122 finished 02:01, 123 at 02:32, 124 at 02:59; none failed; state waiting; adventures used 26 of 30. All twelve fights won.
+
+| Job | Fight | Runs | Real: hit points lost, falls, rounds | Forecast | Engine from each record's own start |
+|---|---|---|---|---|---|
+| 122 | Mine, the hall | 6 | 27.7, 1.00, 4.3 | 25, 0.8, 4.2 | 37.4, 1.50, 5.2 |
+| 123 | Ridge F1 | 3 | 22.7, 0.33, 5.3 | 50, 1.8, 6.6 | 46.7, 1.21, 6.9 |
+| 124 | Ridge F2 | 3 | 21.3, 0.00, 5.0 | 32, 0.7, 5.0 | 26.0, 0.42, 5.5 |
+
+With jobs 120 and 121: five fights the engine was not fitted to, 24 runs. It reads too hard on four (Ridge F1 both parties by about 40% and 100%; the hall by 35%; Ridge F2 old heroes by 20%) and too easy on one (Ridge F2, new heroes: 54.7 against a real 78.2, where the real foes hit with 66% of their round 1 attacks and one fight had 12 falls).
+
+What the Ridge's first fight shows, both parties (`/tmp` diagnostics, 100 plays a record):
+
+- **Who the foes attack and how often they hit agrees** (old heroes: Hilda 71% of attacks at a 38% hit rate in the engine, 76% at 27% real; new heroes: Hilda 61% at 35%, Brannoc 35% at 58%, against 56% at 35% and 39% at 67%).
+- **How many attacks the foes make does not:** 19.2 a fight in the engine against 9.7 real (old heroes), 29.8 against 16.8 (new). The foes live longer in the engine.
+- **Cover.** In the engine 94% of Tamsin's and Sereth's shots at the outcrop pass a printed square that gives cover (plus 2 or plus 5 to the foe's armour class, `lantern.md` attack table); their hit rates are 58% and 57%. At the table Lantern asked for the plain number every time ("you need 5 or more" with Bless) and they hit 87% and 92%. Switch NOCOVER=1: rounds 6.9 to 5.8 (real 5.3), hit points lost 46.5 to 45.1 (real 22.7). So cover explains the length of the fight, not the damage. For Joe: either Lantern is not applying cover from printed squares, or the page should not give it there.
+- **Sleep.** The real Sereth cast it on the four hurlers in round 1 of all three fights and two slept each time it is recorded (dice: 3 and 2 fail, then 7 and 10). The engine casts it in 80% of fights for 0.83 sleepers. By the card's odds 1.2 would be expected, so the table was also lucky; not an engine fault.
+- Tried and not the cause: height off (46.5 to 40.8), Bless every fight (44.7), all three together (40.1).
+
+No change made to the engine's defaults: nothing tried closes the gap, and the cover question is a ruling. Added switches only: BLESSP (chance Pip opens with Bless), FFHABIT. Unchanged checks after: hero level 1 falls 1.8017, hero level 2 0.2433 (as before). `replay_l2.py` now goes by the tile when the recorder mislabels a fight (the hall was logged once as F1).
+
+Things the records flag for Joe (old heroes, three jobs): a player's roll given with the choice was asked for again and the second roll used (four times in one fight of job 122, each time turning a miss into a hit); Shield bash never offered in the Ridge fights; Bless die missed on a near miss twice; a natural 19 plus Bless 1 called a critical hit; working notes read out ("ROLL block. Need 8 with d4."); a foe placed on a downed hero's square.

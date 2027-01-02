@@ -21,7 +21,10 @@ def dice(sx):
     m = re.search(r'(\d*)d(\d+)\s*(?:\+\s*(\d+))?', str(sx)); return (int(m.group(1) or 1), int(m.group(2)), int(m.group(3) or 0)) if m else (1, 6, 1)
 def words(h, *keys): return ' '.join(str(x) for k in keys for x in (h.get(k) if isinstance(h.get(k), list) else [h.get(k)] if h.get(k) else [])).lower()
 def setup(e):
-    fi = 0 if e.get('fight') == 'F1' else 1; nf = NAMEFN[fi]; flags = {}; acts = collections.defaultdict(str)
+    fi = 0 if e.get('fight') == 'F1' else 1
+    try: NAMEFN[fi](e['heroes'][0]['square'])
+    except Exception: fi = 1 - fi      # the recorder's fight label can be wrong (mine-f2, 2 Jan: the hall logged once as F1): go by the tile
+    nf = NAMEFN[fi]; flags = {}; acts = collections.defaultdict(str)
     for t in e.get('turns') or []:
         if isinstance(t, dict): acts[t.get('who')] += ' ' + str(t.get('action')).lower()
     for h in e['heroes']:
