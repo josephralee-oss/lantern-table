@@ -336,3 +336,26 @@ Habits put in (`H3(name)` in best.py; `H3OFF=all` or `H3OFF=name,name` turns the
 Still short after fitting: Corin's rapier (0.94 against 1.66: the engine's Corin has a foe beside him less often than the table's, a matter of where he stands, not of the choice), Faerie Fire, Sleep, goodberry.
 
 Gate, moves engine, foes' luck out (N=300): before these habits 93% overall (Ridge 99, Mine 93, Valley Road 89, Pantry 86, Circus 91); after 91% (Ridge 101, Mine 87, Valley Road 89, Pantry 84, Circus 92). Sets of five or more: 79, 98, 119, 83, 87, all inside 30%. So the habits are closer to the table move by move and the lean is unchanged or a little wider (old heroes: more Bless and the scroll help them). The lean is not in which moves the heroes pick.
+
+## The luck correction redone (2 Jan 2027, 19:40 to 20:00)
+
+The first correction (`luck.py`) was too crude and overstated the foes' bad luck: it used the first foe's attack bonus for every foe, counted both dice of an advantage or disadvantage roll as two rolls, and left out cover, critical hits, damage dice and the heroes' own dice. It gave 544 hits for 566.7 due (96%).
+
+Fuller ledger (`rulewalk2.py`, run over every set by `luck_full.py`): board in step with the record, each foe's own bonus, cover and height, the kept die, critical hits and damage dice; heroes' weapon and spell attack rolls with Bless.
+
+| Side | Rolls | Due | Made | Share |
+|---|---|---|---|---|
+| Foes, hits by the dice | 1,020 | 457.2 | 458 | 100% |
+| Foes, damage dice on hits | 446 hits | 3,042 | 3,015 | 99% |
+| Foes, damage a roll, all in | 981 | 2,978 | 3,015 | 101% |
+| Heroes, weapon attacks | 807 | 546.2 | 531 | 97% |
+| Heroes, spell attacks | 67 | 42.6 | 48 | 113% |
+
+By party: old heroes met foes at 95% and rolled 101% (weapons) themselves; new heroes met foes at 105% and rolled 94%. So the old party's recorded runs were lucky on both sides and the new party's unlucky on both.
+
+What a hero miss costs (`herohit_sens.py`, eight sets, N=300): 10% fewer hero hits gives 8.8% more hit points lost.
+
+Gate with the fuller correction (real divided by the foes' share and by 1 + 0.88 x the heroes' shortfall), habits in: all sets 96% (raw 95%); old heroes 84%, new heroes 106%; Ridge 116, Mine 83, Valley Road 93, Pantry 87, Circus 102. Sets of five or more: Mine F1 old 75, Mine F2 old 95, Ridge F1 new 139, Ridge F2 new 97, Mine F1 new 83. Ridge F1 with the new heroes is outside 30% (engine 76 hit points lost and 3.2 falls against the table's 53.5 and 0.83; its dice were average).
+
+So: the "8% easy across the board" was mostly the crude correction. The overall lean is about 4%. What is real is a split by party (too easy for the old heroes, a little hard for the new) and the Ridge's first fight with the new heroes.
+Per-set corrections rest on 9 to 137 rolls each and are noisy; trust the pooled figures. `gate_luck.py` still uses the first correction: not yet switched over.
