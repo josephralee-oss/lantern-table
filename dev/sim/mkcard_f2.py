@@ -30,3 +30,28 @@ STEP: 1.3
 - Kit finds: none found. Mission information bought: none.
 - Next free blank card: 50."""
 make('valley-f2', 'ridge-f1', "written by hand, 2 January 2027, from the real end of the second run of job 125 (valley-f1, host-valley-f1-handler-2027-01-02T12-29-52): the party's hit points, slots, used cards and gold as that fight left them. The road between the two fights was not played", '1.3', 1126, 'maps/valley-road.md', 'maps/valley-road-rating-2-4.md', VALLEY_OLD, 'Lantern, continue.')
+
+VALLEY_NEW = """FIGHT ENDED: F1
+RATING PLAYED: 1126
+STEP: 1.3
+
+**Just now, not yet answered:** on the third day the party has walked into Lamp Lane (A5, on Lynx), the last lane before the town. F2 (the hounds in Lamp Lane) starts NOW: the hound-keeper and her shadow hounds step out of the hedges ahead. Clear the board, lay Lynx, set the fight up from its own table, let her ask for the bundle once, then roll initiative whatever the answer.
+
+**Game:** The Valley Road (maps/valley-road.md), Challenge, Normal. Adults and older children. Players roll their heroes, Lantern rolls foes. Kit 10. Level-up to hero level 2 is applied. Player 1 Hilda, Player 2 Pip, Player 3 Brannoc, Player 4 Corin. No game name. Lantern Tavern not yet introduced. All tips are finished: give no more. Rating page maps/valley-road-rating-2-4.md, already read. At 1126: F2 row 1125, the hound-keeper +0 hit points (27), 4 shadow hounds. F3 row 1125, Mossback +0 (135), not fought.
+
+**Heroes** (no injuries; all have 3 Fate tokens, none spent; the two nights on the road restored nothing, and nothing was used or healed on the way)
+- **Hilda:** hit points 14 of 20. Gold 63. Carry 14. In use 6, 7, 8. Carried 9, 9, 14, 21, 41 (Alchemist's fire). From level-up: Action Surge (once a mission) **used**. Cleave (once a fight). Second Wind **used**. Shield bash (once a fight).
+- **Pip:** 17 of 17. Gold 38. Carry 12. Level 1 slots **0 of 4**. Channel Divinity (once a mission: Turn Undead, or Divine Spark, heal or harm 1d8+3 within 6), unused. Card 12 reads "Sacred Flame plus 1 damage, range 18". Cards as the save, and one more card 14, Healing potion (Wenna's honey cordial).
+- **Brannoc:** 11 of 17. Gold 25. Carry 10. Cunning Action (each turn, a bonus action to dash, disengage or hide). Vanish (once a fight, free: hide anywhere, no check). Treasure sense unused. Cards as save.
+- **Corin:** 15 of 15. Gold 14. Carry 10. Slots **0 of 3**. Jack of all trades. Mocking wit (Vicious Mockery plus 1d6). Spell card S50, Faerie Fire. Bardic Inspiration **2 of 3**. Rally **used**. Card 49, Spectacles, worn (unused). Cards as save.
+
+**Table now:** nothing laid yet for Lamp Lane: lay Lynx on its own, Ground level, and place everyone from the fight's table.
+
+**Clock:** the third day, late afternoon, before dusk. Extra time used 10 minutes of 240.
+
+**Story so far:** the party carries shard 1 wrapped in cloth; Hilda has the bundle. F1 (Old Dusk and the dusk moths at Brackwater) was won on the first morning: nobody went down (seven rounds), and Wenna gave 8 gold and the honey cordial. The party then walked the road without stopping to search or talk: they camped twice, crossed the Weir Bridge by paying no heed to anything but the road (the pilgrim was not followed, and Mossback's toll was settled with no fight and no cost), met no trap, and found nothing.
+
+**Secret, never said**
+- Kit finds: none found. Mission information bought: none.
+- Next free blank card: 50."""
+make('valley-f2-new', 'ridge-f1-new', "written by hand, 2 January 2027, from the real end of the second run of job 126 (valley-f1-new, host-valley-f1-new-handler-2027-01-02T12-59-55): the party as that fight left it (the other run lost 131 hit points with three falls on cold dice and was not used). The road between the two fights was not played", '1.3', 1126, 'maps/valley-road.md', 'maps/valley-road-rating-2-4.md', VALLEY_NEW, 'Lantern, continue.')
