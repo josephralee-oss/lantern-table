@@ -24,3 +24,15 @@ Moves a fight, real against engine: Spiritual Weapon 1.4 against 3.3 (the engine
 Close on a first pass with guessed habits, on eight fights whose own spread is wide (20 to 149 hit points lost). Not yet trusted: one map, one party, and the hero level 2 Ridge fights of the same night missed in both directions.
 
 Rulings wanted: `L3-RULINGS.md`.
+
+## 2 January 19:00: brought into line with Joe's rulings (simulator only; pages done at 18:50)
+
+In `best.py`, all behind hero level 3 (the hero level 1 and 2 checks give the same figures before and after: 1.8, 30.6783 and 0.2117, 22.92; hero level 3 moved from 0.0333 to 0.0317 falls):
+
+- Hold Person as ruled: a follower saves at minus 2, a leader at plus 4, never a fight of one creature; no second save; it ends when the held creature takes damage or Corin's concentration goes (`OLDHOLD=1` for the old way).
+- The weapon ladder: a plus 1 weapon replaces masterwork's plus 1 to hit (`OLDLADDER=1`: they add).
+- One slot spell a turn now covers Spiritual Weapon, Misty Step, Scorching Ray, Hold Person and Faerie Fire.
+- Already as ruled, checked in the code: Life Domain only on Healing Word and Healing Touch; Hunter once in each turn she hits; Champion's 19 always; Aid before the mission; Spiritual Weapon no friend for Sneak Attack; invisible as hidden.
+- Built: Thief (climbing costs Brannoc nothing extra; caltrops, smoke pellet and flash powder as a bonus action; `NOTHIEF=1` off) and the level 2 scroll (kit `s2scroll`: Scorching Ray once, no slot).
+
+Still not built: Cloak of Elvenkind, Bag of Holding (left out on purpose: neither changes a fight); quick dash; Iron grip. Habits are still guessed. Nothing at hero level 3 has been tested AI to AI; the single-move test set is not written yet.

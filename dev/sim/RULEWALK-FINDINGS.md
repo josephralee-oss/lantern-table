@@ -262,3 +262,23 @@ Cover from creatures: Joe ruled on 21 December that a shot past another creature
 **Ridge F1, new heroes (6 fights). Here the heroes are faster at the table.** Rounds 5.3 real, 7.4 engine. From round 2: Hilda 1.70 attack rolls a turn against 1.25 and 10.7 damage a hit against 7.7 (9.4 foe hit points a turn against 5.7); Brannoc 11.8 a hit against 7.6. Real Action Surge 1.2 a fight, all in rounds 1 and 2. This is the one set of the three where the engine's heroes are really short, and it is the set with six fights. Next: Hilda's and Brannoc's damage a hit (what the new-heroes Hilda carries; how often Sneak Attack lands; rolls against glowing foes).
 
 Sereth at the Ridge: Sleep in round 1 in 6 of 6 recorded fights (then Magic Missile in round 2 in 5 of 6); at the Mine, with none to two slots and a scroll in hand, never. The engine's 0.8 stays.
+
+# The widest miss, looked at step by step: Valley Road F2, new heroes (201%), 2 January 18:55
+
+Two real fights (29 and 23 hit points lost; 5 and 4 rounds), the moves engine 52 to 55 and 7.1 rounds from the same starts. The party went in with no spell slots at all.
+
+**Rounds 1 and 2 agree.** Damage to the heroes, real fight 1: 18 then 14; engine 14.7 then 12.3. Foe attack rolls: 6 and 5 real; 5.7 and 5.3 engine. The whole gap is from round 3: the real foes made 4 more attack rolls and none hit; the engine's make 13 more.
+
+**Most of it is the foes' dice.** Over the two fights the foes rolled 32 attacks (d20 average 9.5 and 8.8) and hit 11 times where the heroes' armour classes make 16.2 the expected number. Five hits short at about 6.5 each is about 17 hit points a fight: with ordinary dice the real figure would be about 46, and the engine's 52 to 55 about 115 to 120% of it, not 201%.
+
+**What is left is three habits,** each seen in both fights:
+
+| | Table | Engine |
+|---|---|---|
+| Brannoc | Vanish, then a stab from hiding with advantage and Sneak Attack (Vanish 1.0 a fight); 8.7 foe hit points a turn | Vanish 0.1 a fight; 5.7 a turn |
+| Pip, round 1 | Divine Spark to harm the leader (8) when nobody needs healing yet | Keeps Divine Spark to heal |
+| Potions | Poured into a downed friend the same round, as a bonus action, and the giver still attacks: 4 of the 7 potions in rounds 1 and 2 | About the same number of potions, spread over seven rounds; heroes lie down longer (2.98 falls against 1.5) |
+
+Who the foes go for also differs in fight 1 (table: Corin 9 rolls, Hilda 6; engine over the set: Hilda 11.5, Corin 6.3, Brannoc 4.0, Pip 2.2 of 24), on one fight.
+
+**For the gate:** a set of two or three fights cannot be read without the foes' luck. `regress.py` should carry, beside each real figure, the hits the foes were due against the hits they made (and the same for saves against Sleep), so a set like this one or the Ridge's first fight with the old heroes shows as dice and not as an engine fault.
